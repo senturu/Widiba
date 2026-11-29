@@ -47,7 +47,7 @@ input[type=file]{display:none}
   <svg class="molla" viewBox="0 0 2160 1080"><path fill="#D03F65" d="M1187.1,1058.4c-75.7,0-146.2-41.9-185.1-110.6c-93.6-165.4,51.5-411,345.1-583.8 c33.6-19.8,67.9-37.6,102.2-53.4c-13.5-55.6-34.5-105.1-63.3-147.6c-48.5-71.7-124.5-82.5-165.4-82.5 c-133.4,0-299.1,83.3-452.9,221.8c48.4,88.5,74.4,182.1,79.3,285.2c7.8,165-36.6,319.1-115.9,402.1c-39.7,41.6-86.7,63.6-136,63.6 c-112.2,0-196.8-99.4-196.8-231.1c0-153.7,102.2-352.1,266.7-518c4.4-4.5,8.9-8.9,13.4-13.3c-42.3-53.6-100.4-75.5-140.7-75.5 c-151.4,0-332.2,187.6-439.6,452.9c-7.2,17.8-27.5,26.4-45.3,19.2c-17.8-7.2-26.4-27.5-19.2-45.3 c119.6-295.5,322.2-494.1,504.1-494.1c55.4,0,134.3,25.7,191.7,95.3C893.8,98.1,1073.1,13.3,1220.6,13.3c93,0,174.3,40.8,222.9,112 c31.7,46.4,55.2,98.8,70.7,158.1c186.9-71.6,369.7-81,479.4-17.7c41.7,22.3,73.5,64.4,82.6,84c39.5,73.6,45.6,182,16.7,297.7 c-51,204.1-173.9,341.1-305.8,341.1c-57.1,0-116.1-39.2-143.5-95.2c-17.5-36-36.7-109.5,32-197.3c60-76.7,176.1-133.3,318.5-155.3 c0,0,45.3-6.7,46.4-6.7c2-34,0.1-66.5-5.7-94.9c-4.5-22.1-11.3-42-20.4-58.9l-1.6-3.4c-3.4-7.4-26-37.8-53-52.4 c-94-54.6-261.2-39.2-431.5,28.3c8,53.7,10.5,112.4,7.6,176.3c-13.1,286.6-166.8,524.1-342.6,529.4 C1191.3,1058.3,1189.2,1058.4,1187.1,1058.4z M1462.1,381.6c-26.8,12.8-53.4,27-79.6,42.4c-251.1,147.8-391.6,364.1-319.9,491.5 c32.5,57.6,87.7,76.7,128.6,75.6c137.9-4.2,264-218.5,275.2-465.3C1468.8,473.7,1467.4,425.7,1462.1,381.6z M715.5,352.2 c-0.3,0.3-0.7,0.7-1,1C562.4,506.5,467.9,686.7,467.9,823.3c0,80.7,43.7,162.4,127.3,162.4c30.2,0,59.1-14.2,85.7-42.2 c65.6-69.1,103.5-207.5,96.7-352.6C773.4,503.2,753.5,426.8,715.5,352.2z M2031.1,605.4l-26.5,3.9 c-123.1,19.1-226.3,67.6-274.9,129.8c-34.2,43.7-42.6,86.7-24.3,124.2c17.8,36.5,55.1,56.2,81.1,56.2 c98.1,0,196.5-119.4,238.9-289.2C2027.5,622,2029.4,613.7,2031.1,605.4z"/></svg>
   <span class="brandname">CONVERTITORE<b>AZIONI</b></span>
 </div>
-<div class="sub">Converter · v2.1 · Tabella Analitica Azioni · genera catalogo_azioni.json e catalogo_azioni_xlsx.json</div>
+<div class="sub">Converter · v2.2 · Tabella Analitica Azioni · genera catalogo_azioni.json e catalogo_azioni_xlsx.json</div>
 <div class="filetto"></div>
 
 <div class="drop" id="drop" onclick="document.getElementById('file').click()">
@@ -73,8 +73,8 @@ const FONTS={"WidibaLight": "AAEAAAANAIAAAwBQR1BPU6sNX+QAAEzsAAAqfkdTVUIAGQAMAAB
 </script>
 <script>
 /* ===== Convertitore Analitica Azioni — stessa pipeline del build Python ===== */
-const SCHEMA=["i","n","yr","naz","set","sub","dtr","dp","cap","beta","dy","pe","pb","pcf","ps","dev","deb","peg","eps","pz","pmin","pmax","r1","r3"];
-const DICT_FIELDS=["naz","set","sub","dtr","dp"];
+const SCHEMA=["i","n","yr","naz","set","sub","dtr","dp","cap","beta","dy","pe","pb","pcf","ps","dev","deb","peg","eps","pz","pmin","pmax","r1","r3","mac"];
+const DICT_FIELDS=["naz","set","sub","dtr","dp","mac"];
 const NUMK=["cap","beta","dy","pe","pb","pcf","ps","dev","deb","peg","eps","pz","pmin","pmax","r1","r3"];
 let SRC_DATE=null; let lastXab=null, lastXname=null;
 function abToB64(ab){ const u=new Uint8Array(ab); let s=""; for(let i=0;i<u.length;i+=0x8000) s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000)); return btoa(s); } // data del dataset, ricavata dal nome del foglio o del file (mai fissa nel codice)
@@ -121,6 +121,7 @@ function buildColMap(headers){
   map.cap = findCol(H, inc("capitalizzazione"));
   map.naz = findCol(H, inc("nazione gruppo"));
   map.sub = findCol(H, inc("sotto settore"));
+  map.mac = findCol(H, inc("macro settore"));
   map.set = findCol(H, h=> (h==="settore"||h.startsWith("settore")) );
   map.dtr = findCol(H, inc("divisa trattazione"));
   map.dp  = findCol(H, inc("divisa primaria"));
@@ -142,7 +143,7 @@ function buildColMap(headers){
   return map;
 }
 const REQUIRED=["i","n","set","naz"];
-const FIELD_LABELS={i:"ISIN",n:"Nome",dt:"Data collocamento",cap:"Capitalizzazione",naz:"Nazione/Gruppo",set:"Settore",sub:"Sotto-settore",dtr:"Divisa trattazione",dp:"Divisa primaria",beta:"Beta",dy:"Dividend Yield",pe:"P/E",pb:"P/B",pcf:"P/CF",ps:"P/S",dev:"Debt/EV",deb:"Debt/EBITDA",peg:"PEG",eps:"EPS Growth",pz:"Prezzo chiusura",pmin:"Min 52s",pmax:"Max 52s",r1:"Ritorno 1A",r3:"Ritorno 3A"};
+const FIELD_LABELS={i:"ISIN",n:"Nome",dt:"Data collocamento",cap:"Capitalizzazione",naz:"Nazione/Gruppo",set:"Settore",sub:"Sotto-settore",mac:"Macro settore",dtr:"Divisa trattazione",dp:"Divisa primaria",beta:"Beta",dy:"Dividend Yield",pe:"P/E",pb:"P/B",pcf:"P/CF",ps:"P/S",dev:"Debt/EV",deb:"Debt/EBITDA",peg:"PEG",eps:"EPS Growth",pz:"Prezzo chiusura",pmin:"Min 52s",pmax:"Max 52s",r1:"Ritorno 1A",r3:"Ritorno 3A"};
 
 /* --- costruzione JSON compatto --- */
 function buildCatalog(rows){
