@@ -427,7 +427,7 @@ const DB_RAW={"v":"2026-10-29","schema":["i","n","yr","naz","set","sub","dtr","d
 </script>
 <script>
 /* ============ Analitica Azioni · logica (approccio Sinottica) ============ */
-const APP_VER="2.0";
+const APP_VER="2.1";
 const APP_BUILD="2026-11-29";   // data di creazione della versione (mostrata in (i))
 const TOOL={ nameHtml:"Analitica Azioni", src:"advisory", itemsLabel:"Azioni censite",
   xlsx:[{ file:"catalogo_azioni_xlsx.json", fb:"Tabella_Analitica_Azioni", label:"Tabella Analitica Azioni" }] };
@@ -535,7 +535,7 @@ const SUB_ICON={
  "Financial Technology (Fintech) & Infrastructure":"chip","Consumer Goods Conglomerates":"bag",
  "Uranium":"atom","Collective Investments":"layers","Healthcare":"cross"
 };
-function sectIcon(name){ return iconSvg(SECTOR_ICON[name]); }
+function sectIcon(name){ return iconSvg(SECTOR_ICON[name]||SUB_ICON[name]||SECTOR_ICON[BS2ES[name]]); }
 function subIcon(name){ return iconSvg(SUB_ICON[name]); }
 
 /* ---- colori settore ---- */
@@ -544,12 +544,35 @@ const SECT_COLORS={
  "Consumer Cyclicals":"var(--f4)","Consumer Non-Cyclicals":"var(--f2)","Energy":"var(--f5)",
  "Basic Materials":"var(--f3)","Real Estate":"var(--f1)","Utilities":"var(--liquidita,#5E8A8C)",
  "Academic & Educational Services":"var(--grigio)"};
-function sectColor(name){ return SECT_COLORS[name]||"var(--grigio)"; }
+
+/* ---- settori: il file usa i "business sector" Refinitiv/TRBC (es. "Software & IT Services");
+   li riconduco al macro-settore per colore, icona e scorciatoie (Tech, Finanza) ---- */
+const BS2ES={"Technology Equipment":"Technology","Software & IT Services":"Technology","Financial Technology (Fintech) & Infrastructure":"Technology","Telecommunications Services":"Technology",
+ "Retailers":"Consumer Cyclicals","Automobiles & Auto Parts":"Consumer Cyclicals","Cyclical Consumer Products":"Consumer Cyclicals","Cyclical Consumer Services":"Consumer Cyclicals",
+ "Banking & Investment Services":"Financials","Insurance":"Financials","Investment Holding Companies":"Financials","Collective Investments":"Financials",
+ "Pharmaceuticals & Medical Research":"Healthcare","Healthcare Services & Equipment":"Healthcare",
+ "Consumer Goods Conglomerates":"Consumer Non-Cyclicals","Food & Beverages":"Consumer Non-Cyclicals","Personal & Household Products & Services":"Consumer Non-Cyclicals","Food & Drug Retailing":"Consumer Non-Cyclicals",
+ "Energy - Fossil Fuels":"Energy","Renewable Energy":"Energy","Uranium":"Energy",
+ "Industrial & Commercial Services":"Industrials","Industrial Goods":"Industrials","Transportation":"Industrials",
+ "Mineral Resources":"Basic Materials","Chemicals":"Basic Materials","Applied Resources":"Basic Materials"};
+const BS_IT={"Technology Equipment":"Hardware e semiconduttori","Software & IT Services":"Software e servizi IT","Financial Technology (Fintech) & Infrastructure":"Fintech e infrastrutture","Telecommunications Services":"Telecomunicazioni",
+ "Retailers":"Distribuzione al dettaglio","Automobiles & Auto Parts":"Auto e componenti","Cyclical Consumer Products":"Beni di consumo ciclici","Cyclical Consumer Services":"Servizi di consumo ciclici",
+ "Banking & Investment Services":"Banche e servizi d'investimento","Insurance":"Assicurazioni","Investment Holding Companies":"Holding di partecipazioni","Collective Investments":"Investimenti collettivi",
+ "Pharmaceuticals & Medical Research":"Farmaceutica e ricerca medica","Healthcare Services & Equipment":"Servizi e dispositivi sanitari",
+ "Consumer Goods Conglomerates":"Conglomerati beni di consumo","Food & Beverages":"Alimentari e bevande","Personal & Household Products & Services":"Prodotti per persona e casa","Food & Drug Retailing":"Distribuzione alimentare e farmaci",
+ "Energy - Fossil Fuels":"Energia fossile","Renewable Energy":"Energie rinnovabili","Uranium":"Uranio",
+ "Industrial & Commercial Services":"Servizi industriali e commerciali","Industrial Goods":"Beni industriali","Transportation":"Trasporti",
+ "Mineral Resources":"Risorse minerarie","Chemicals":"Chimica","Applied Resources":"Carta, legno e imballaggi"};
+function sectIdxs(es){ const d=(DB&&DB.dicts&&DB.dicts.set)||[]; const out=[]; d.forEach((n,i)=>{ if(n===es||BS2ES[n]===es) out.push(i); }); return out; }
+function sectOn(es){ const ix=sectIdxs(es); return ix.length>0&&ix.every(i=>S.filters.set.has(i)); }
+function toggleSect(es){ const ix=sectIdxs(es); if(!ix.length){ toast("Settore non presente nei dati"); return; }
+  const on=sectOn(es); ix.forEach(i=>on?S.filters.set.delete(i):S.filters.set.add(i)); applyAndRender(); }
+function sectColor(name){ return SECT_COLORS[name]||SECT_COLORS[BS2ES[name]]||"var(--grigio)"; }
 const SECT_IT={ "Technology":"Tecnologia","Healthcare":"Salute","Financials":"Finanza","Industrials":"Industria",
  "Consumer Cyclicals":"Consumi ciclici","Consumer Non-Cyclicals":"Consumi difensivi","Energy":"Energia",
  "Basic Materials":"Materie prime","Real Estate":"Immobiliare","Utilities":"Utilities",
  "Academic & Educational Services":"Istruzione"};
-function sectLabel(n){ return SECT_IT[n]||n; }
+function sectLabel(n){ return SECT_IT[n]||BS_IT[n]||n; }
 
 /* ---- indicizzazione ---- */
 function indexDB(){
@@ -909,12 +932,12 @@ function renderChips(){
     {l:"Miglior 1A",act:()=>quickSort("r1")},
     {l:"Dividendo alto",act:()=>quickSort("dy")},
     {l:"P/E basso",act:()=>quickSort("pe")},
-    {l:"Italia",act:()=>toggleCat("naz","Italy")},
-    {l:"Tech",act:()=>toggleCat("set","Technology")},
-    {l:"Finanza",act:()=>toggleCat("set","Financials")},
+    {l:"Italia",act:()=>toggleCat("naz","Italy"),on:()=>{const i=DB.dicts.naz.indexOf("Italy");return i>=0&&S.filters.naz.has(i);}},
+    {l:"Tech",act:()=>toggleSect("Technology"),on:()=>sectOn("Technology")},
+    {l:"Finanza",act:()=>toggleSect("Financials"),on:()=>sectOn("Financials")},
   ];
   el.innerHTML=(S.sel.size?`<button class="chip cnt" onclick="goto('compare')"><span style="color:var(--magenta)">●</span> ${S.sel.size} selez. <span class="x" onclick="event.stopPropagation();clearSel()">×</span></button>`:"")+
-    chips.map((c,i)=>`<button class="chip ${c.fav&&S.filters.favOnly?'on':''}" onclick="CHIPACT[${i}]()">${c.l}</button>`).join("");
+    chips.map((c,i)=>`<button class="chip ${(c.fav&&S.filters.favOnly)||(c.on&&c.on())?'on':''}" onclick="CHIPACT[${i}]()">${c.l}</button>`).join("");
   window.CHIPACT=chips.map(c=>c.act);
 }
 function toggleFavOnly(){ S.filters.favOnly=!S.filters.favOnly; applyAndRender(); }
