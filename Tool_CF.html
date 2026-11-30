@@ -32,12 +32,12 @@ body{margin:0;background:var(--avorio);font-family:'WidibaBook',system-ui,sans-s
 .legend i.tool{background:var(--magenta)}
 .legend i.conv{background:var(--grigio)}
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
-.toolcard{background:#fff;border:1px solid var(--hair);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.toolcard{background:#fff;border:1px solid var(--hair);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:12px}
 .toolmain{display:flex;flex-direction:column;align-items:center;gap:12px;background:none;border:0;cursor:pointer;padding:6px 0}
-.toolmain img{width:76px;height:76px;border-radius:18px}
+.toolmain img{width:76px;height:76px;border-radius:10px}
 .toolmain.unset img{opacity:.55}
 .tname{font-family:'WidibaMedium',system-ui;font-size:14px;color:var(--blu);text-align:center;line-height:1.3}
-.convbtn{display:flex;align-items:center;gap:9px;background:var(--avorio2);border:1px dashed var(--hair);border-radius:12px;
+.convbtn{display:flex;align-items:center;gap:9px;background:var(--avorio2);border:1px dashed var(--hair);border-radius:10px;
   padding:8px 12px;cursor:pointer}
 .convbtn.unset{opacity:.55}
 .convbtn img{width:28px;height:28px;border-radius:8px;flex:0 0 auto}
@@ -59,12 +59,12 @@ body{margin:0;background:var(--avorio);font-family:'WidibaBook',system-ui,sans-s
 .btn{flex:1 1 130px;border-radius:10px;padding:12px;font-family:'WidibaMedium',system-ui;font-size:13px;cursor:pointer;border:0}
 .btn.ghost{background:var(--avorio2);color:var(--blu)}
 .btn.primary{background:var(--blu);color:#fff}
-.settings-intro{font-size:12px;color:var(--ink2);line-height:1.5;background:var(--avorio2);border-radius:12px;padding:12px;margin-bottom:16px}
+.settings-intro{font-size:12px;color:var(--ink2);line-height:1.5;background:var(--avorio2);border-radius:10px;padding:12px;margin-bottom:16px}
 .settings-intro code{background:#fff;padding:1px 5px;border-radius:5px}
 .settings-group{margin-bottom:16px}
 .settings-label{display:flex;align-items:center;gap:8px;font-family:'WidibaMedium',system-ui;font-size:12.5px;margin-bottom:6px}
 .settings-label img{width:22px;height:22px;border-radius:6px}
-.settings-group input{width:100%;padding:9px 11px;border:1px solid var(--hair);border-radius:9px;font-size:12.5px;
+.settings-group input{width:100%;padding:9px 11px;border:1px solid var(--hair);border-radius:3px;font-size:12.5px;
   margin-bottom:6px;font-family:'WidibaBook',system-ui;color:var(--blu)}
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--blu);color:#fff;
   padding:11px 20px;border-radius:999px;font-size:12.5px;font-family:'WidibaMedium',system-ui;opacity:0;transition:.25s;pointer-events:none;z-index:80}
@@ -74,11 +74,11 @@ body{margin:0;background:var(--avorio);font-family:'WidibaBook',system-ui,sans-s
 .convbtn.none{cursor:default;opacity:.5;justify-content:center;border-style:dotted}
 .addcard{border:1.5px dashed var(--hair);background:transparent;align-items:center;justify-content:center;cursor:pointer;min-height:180px;color:var(--ink2)}
 .addcard:hover{border-color:var(--magenta);color:var(--magenta)}
-.addplus{width:56px;height:56px;border-radius:16px;background:var(--avorio2);display:grid;place-items:center;font-size:30px;font-family:'WidibaLight',system-ui;color:var(--magenta)}
-.titem{background:#fff;border:1px solid var(--hair);border-radius:14px;padding:12px;margin-bottom:10px}
+.addplus{width:56px;height:56px;border-radius:10px;background:var(--avorio2);display:grid;place-items:center;font-size:30px;font-family:'WidibaLight',system-ui;color:var(--magenta)}
+.titem{background:#fff;border:1px solid var(--hair);border-radius:10px;padding:12px;margin-bottom:10px}
 .titem label{display:block;font-family:'WidibaMedium',system-ui;font-size:11.5px;color:var(--ink2);margin:9px 0 4px}
 .titem label .opt{font-family:'WidibaBook',system-ui;color:var(--grigio)}
-.titem input[type=url],.titem select{width:100%;padding:9px 11px;border:1px solid var(--hair);border-radius:9px;font-size:12.5px;font-family:'WidibaBook',system-ui;color:var(--blu);background:#fff}
+.titem input[type=url],.titem select{width:100%;padding:9px 11px;border:1px solid var(--hair);border-radius:3px;font-size:12.5px;font-family:'WidibaBook',system-ui;color:var(--blu);background:#fff}
 .tihead{display:flex;align-items:center;gap:8px}
 .tiprev{width:40px;height:40px;border-radius:10px;flex:0 0 auto;object-fit:cover}
 .tiname{flex:1;min-width:0;padding:9px 11px;border:1px solid var(--hair);border-radius:9px;font-size:14px;font-family:'WidibaMedium',system-ui;color:var(--blu)}
@@ -93,7 +93,7 @@ body{margin:0;background:var(--avorio);font-family:'WidibaBook',system-ui,sans-s
   <div id="top">
     <div class="brandrow">
       <svg class="molla" viewBox="0 0 2160 1080"><path fill="#D03F65" d="M1187.1,1058.4c-75.7,0-146.2-41.9-185.1-110.6c-93.6-165.4,51.5-411,345.1-583.8 c33.6-19.8,67.9-37.6,102.2-53.4c-13.5-55.6-34.5-105.1-63.3-147.6c-48.5-71.7-124.5-82.5-165.4-82.5 c-133.4,0-299.1,83.3-452.9,221.8c48.4,88.5,74.4,182.1,79.3,285.2c7.8,165-36.6,319.1-115.9,402.1c-39.7,41.6-86.7,63.6-136,63.6 c-112.2,0-196.8-99.4-196.8-231.1c0-153.7,102.2-352.1,266.7-518c4.4-4.5,8.9-8.9,13.4-13.3c-42.3-53.6-100.4-75.5-140.7-75.5 c-151.4,0-332.2,187.6-439.6,452.9c-7.2,17.8-27.5,26.4-45.3,19.2c-17.8-7.2-26.4-27.5-19.2-45.3 c119.6-295.5,322.2-494.1,504.1-494.1c55.4,0,134.3,25.7,191.7,95.3C893.8,98.1,1073.1,13.3,1220.6,13.3c93,0,174.3,40.8,222.9,112 c31.7,46.4,55.2,98.8,70.7,158.1c186.9-71.6,369.7-81,479.4-17.7c41.7,22.3,73.5,64.4,82.6,84c39.5,73.6,45.6,182,16.7,297.7 c-51,204.1-173.9,341.1-305.8,341.1c-57.1,0-116.1-39.2-143.5-95.2c-17.5-36-36.7-109.5,32-197.3c60-76.7,176.1-133.3,318.5-155.3 c0,0,45.3-6.7,46.4-6.7c2-34,0.1-66.5-5.7-94.9c-4.5-22.1-11.3-42-20.4-58.9l-1.6-3.4c-3.4-7.4-26-37.8-53-52.4 c-94-54.6-261.2-39.2-431.5,28.3c8,53.7,10.5,112.4,7.6,176.3c-13.1,286.6-166.8,524.1-342.6,529.4 C1191.3,1058.3,1189.2,1058.4,1187.1,1058.4z M1462.1,381.6c-26.8,12.8-53.4,27-79.6,42.4c-251.1,147.8-391.6,364.1-319.9,491.5 c32.5,57.6,87.7,76.7,128.6,75.6c137.9-4.2,264-218.5,275.2-465.3C1468.8,473.7,1467.4,425.7,1462.1,381.6z M715.5,352.2 c-0.3,0.3-0.7,0.7-1,1C562.4,506.5,467.9,686.7,467.9,823.3c0,80.7,43.7,162.4,127.3,162.4c30.2,0,59.1-14.2,85.7-42.2 c65.6-69.1,103.5-207.5,96.7-352.6C773.4,503.2,753.5,426.8,715.5,352.2z M2031.1,605.4l-26.5,3.9 c-123.1,19.1-226.3,67.6-274.9,129.8c-34.2,43.7-42.6,86.7-24.3,124.2c17.8,36.5,55.1,56.2,81.1,56.2 c98.1,0,196.5-119.4,238.9-289.2C2027.5,622,2029.4,613.7,2031.1,605.4z"/></svg>
-      <div><span class="logotype">BANCA<b>WIDIBA</b></span><div class="up">Tool CF · v2.0</div></div>
+      <div><span class="logotype">BANCA<b>WIDIBA</b></span><div class="up">Tool CF · v2.1</div></div>
       <button class="gearbtn" onclick="openSettings()" aria-label="Impostazioni">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.9l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.9-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1-1.6 1.7 1.7 0 00-1.9.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.9 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1 1.7 1.7 0 00-.3-1.9l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.9.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.9-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.9V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>
       </button>
@@ -182,7 +182,7 @@ function tiSlug(s){ return (s||"tool").toLowerCase().normalize("NFD").replace(/[
    - "tools": elenco completo e ordinato (formato v2)
    - "links": chiave -> {tool, converter} (formato v1, mantenuto per compatibilità)
    Il file si scarica o si pubblica direttamente su GitHub dalle Impostazioni, come prima. */
-const APP_VER="2.0";
+const APP_VER="2.1";
 const LINKS_FILE="tool_cf_links.json";
 const GH_PAGES="https://senturu.github.io/Widiba/";
 const DEFAULT_TOOLS=[
@@ -570,5 +570,52 @@ const GH=(function(){
 if(typeof document!=="undefined") GH_ready_hook();
 function GH_ready_hook(){ const go=()=>{ try{ GH.fab(); }catch(e){} }; if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",go); else go(); }
 </script>
+<style id="applook">
+/* ===== Stile app Widiba: pulsanti-card con ombra e ricerca bianca (v. app Banca Widiba) ===== */
+:root{--appsh:0 1px 2px rgba(44,46,57,.05),0 8px 22px -8px rgba(44,46,57,.20);--appsh-press:0 1px 2px rgba(44,46,57,.08),0 3px 10px -4px rgba(44,46,57,.18)}
+/* ricerca */
+#searchwrap{gap:10px!important}
+#searchwrap .search,#searchrow .searchbox,.hero-search{background:#fff!important;border:0!important;border-radius:3px!important;
+  min-height:50px;padding:0 14px!important;gap:12px!important;box-shadow:var(--appsh)!important;flex-direction:row!important;transition:box-shadow .15s}
+#searchwrap .search:focus-within,#searchrow .searchbox:focus-within,.hero-search:focus-within{box-shadow:0 0 0 2px rgba(208,63,101,.45),var(--appsh)!important}
+#searchwrap .search svg,#searchrow .searchbox>svg{width:22px!important;height:22px!important;opacity:1!important;stroke:#5E6170!important;color:#5E6170!important;order:-1}
+#searchwrap .search input,#searchrow .searchbox input,.hero-search input{font-family:var(--tBook,'Widiba Rounded',system-ui)!important;font-size:16px!important;color:var(--blu,#2C2E39)!important;min-width:0;padding:12px 0!important}
+#searchwrap .search input::placeholder,#searchrow .searchbox input::placeholder,.hero-search input::placeholder{color:#9497A3;opacity:1}
+.hero-search .hero-search-go{order:-1;width:24px!important;height:24px!important;background:none!important;border-radius:0!important;color:#5E6170!important;padding:0}
+.hero-search .hero-search-go svg{width:22px;height:22px}
+#searchwrap .iconbtn,#searchrow .filterbtn{width:50px!important;height:50px!important;border:0!important;border-radius:3px!important;background:#fff!important;box-shadow:var(--appsh)!important}
+/* pulsanti-card */
+.picktile,.bankcard,.bankpick,.profcard,.fcard,.cmp-card{border:0!important;border-radius:10px!important;box-shadow:var(--appsh)!important;
+  transition:transform .12s,box-shadow .12s!important}
+.picktile:active,.bankcard:active,.bankpick:active,.profcard:active,.fcard:active,.cmp-card:active{transform:scale(.98);box-shadow:var(--appsh-press)!important}
+/* Strumenti in Focus: icona colorata in alto a sinistra, etichetta in basso */
+.pickrow,.viewrow{padding-top:4px!important;padding-bottom:16px!important}
+.picktile{align-items:flex-start!important;justify-content:flex-start!important;text-align:left!important;padding:14px 14px 12px!important;gap:3px!important;border-top:0!important}
+.picktile .pt-icon{color:var(--pc,var(--magenta));font-size:22px!important;height:26px;margin-bottom:auto}
+.picktile .pt-icon svg{stroke:currentColor}
+.picktile .pt-label{font-size:13.5px!important;text-align:left;line-height:1.2}
+.picktile.wide .pt-label{font-size:13px!important}
+.picktile .pt-n{font-size:11px!important}
+.viewrow .picktile{height:118px!important}
+/* Portafogli Modello: banca e profili */
+.bankcard{align-items:flex-start!important;text-align:left!important;padding:18px 18px 16px!important}
+.bankcard-logo{justify-content:flex-start!important}
+.bankcard-name{font-size:16px!important}
+.bankcard.active{box-shadow:0 0 0 2px var(--magenta),var(--appsh)!important;background:#fff!important}
+.bankcard.na{box-shadow:none!important;border:1px dashed var(--hair)!important}
+.bankcard.dimmed::after{border-radius:10px!important}
+.bankpick{align-items:flex-start!important}
+.profcard{padding:15px 16px!important}
+.profcard.sm{border-radius:10px!important;padding:10px 13px!important}
+.card.sel,.cmp-card.sel{box-shadow:0 0 0 2px var(--magenta),var(--appsh)!important}
+.hero-filterbtn{background:#fff!important;border:0!important;border-radius:3px!important;box-shadow:var(--appsh)!important;min-height:50px;color:var(--blu)!important}
+.hero-filterbtn svg{color:var(--magenta);stroke:var(--magenta);width:18px;height:18px}
+.proflist.compact{display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important;padding-bottom:20px!important}
+.proflist.compact .profcard.sm{width:100%;min-height:54px;justify-content:center}
+/* card delle liste e di Tool CF: niente bordo, ombra come in app */
+.card,.toolcard,.chartcard{border-color:transparent!important;box-shadow:var(--appsh)!important}
+.card.sel{box-shadow:0 0 0 2px var(--magenta),var(--appsh)!important}
+@media print{.card,.toolcard,.chartcard{box-shadow:none!important;border-color:#ddd!important}}
+</style>
 </body>
 </html>
