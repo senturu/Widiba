@@ -695,7 +695,7 @@ const DATA_RAW={"generato":"2026-11-30","headerNote":"La view sulle singole stra
 </script>
 <script>
 /* ============ Widiba · Strumenti in Focus — data layer ============ */
-const APP_VER="2.2";
+const APP_VER="2.3";
 const APP_BUILD="2026-11-30";   // data di creazione della versione (mostrata in (i))
 const TOOL={ nameHtml:"Strumenti in Focus", src:"advisory", itemsLabel:"Strategie in focus",
   xlsx:[{ file:"strumenti_in_focus_xlsx.json", fb:"Strumenti_in_Focus", label:"Strumenti in Focus" }] };
@@ -797,7 +797,7 @@ function openInfo(){
   if(typeof disclaimerHTML==="function") h+=`<div class="legfoot">${disclaimerHTML()}</div>`;
   openSheet("Informazioni e legenda",h,null,true);
 }
-const S={ mode:"home", q:"", assetClass:[], view:[], area:[], tipo:[], modelloOnly:false, cat:[], art:"", sel:new Set(), openRow:null };
+const S={ mode:"home", q:"", assetClass:[], view:[], area:[], strat:[], tipo:[], modelloOnly:false, cat:[], art:"", sel:new Set(), openRow:null };
 let toastT=null;
 let DATA=null;
 const CATALOG_CACHE={};
@@ -939,6 +939,7 @@ function passes(row){
   if(f.assetClass.length && !f.assetClass.includes(row.assetClass)) return false;
   if(f.view.length && !f.view.includes(row.view)) return false;
   if(f.area.length && !f.area.includes(row.areaGeo)) return false;
+  if(f.strat&&f.strat.length && !f.strat.includes(row.strategia)) return false;
   if(f.tipo.length && !f.tipo.some(t=>row.strumenti[t]&&row.strumenti[t].length)) return false;
   if(f.modelloOnly){
     const hasModello=Object.values(row.strumenti).some(arr=>arr.some(i=>i.modello));
@@ -977,7 +978,7 @@ function currentResults(){
   return DATA.rows.filter(r=>passes(r)&&searchMatch(r,words));
 }
 function activeFilterCount(){
-  return (S.cat&&S.cat.length?1:0)+S.assetClass.length+S.view.length+S.area.length+S.tipo.length+(S.modelloOnly?1:0);
+  return (S.cat&&S.cat.length?1:0)+S.assetClass.length+S.view.length+S.area.length+S.strat.length+S.tipo.length+(S.modelloOnly?1:0);
 }
 function instrCount(row){ return Object.values(row.strumenti).reduce((a,arr)=>a+arr.length,0); }
 function rowHasModello(row){ return Object.values(row.strumenti).some(arr=>arr.some(i=>i.modello)); }
@@ -1060,11 +1061,16 @@ function onHomeSearch(v){
   S.q=v;
   const box=document.getElementById("homeSuggest");
   if(!v.trim()){ box.innerHTML=""; box.classList.add("hidden"); return; }
-  const items=buildSuggestions(v).slice(0,6);
-  if(!items.length){
+  const cats=catSuggestions(v.trim().toLowerCase().split(/\s+/).filter(Boolean));
+  const items=buildSuggestions(v).slice(0,cats.length?4:6);
+  const catHTML=cats.map(o=>`<button class="sugg-item sugg-cat" onmousedown="event.preventDefault()" onclick="openStratFromSuggest('${escq(o.name)}')">
+      <span class="sugg-catic">${flagFor(o.area)}</span>
+      <span class="sugg-text"><span class="sugg-kind">Categoria</span><br><b>${esc(o.name)}</b><br><span class="tiny">${esc(o.ac)} · ${o.rows} ${o.rows>1?"righe":"riga"} · ${o.n} strumenti</span></span>
+      <span class="sugg-go">›</span></button>`).join("");
+  if(!items.length&&!cats.length){
     box.innerHTML=`<div class="sugg-empty">Nessun risultato per "${esc(v)}"</div>`;
   }else{
-    box.innerHTML=items.map(it=>{
+    box.innerHTML=catHTML+items.map(it=>{
       const badge=it.isInstrument?`<span class="sugg-tipo">${TIPO_META[it.tipo].icon}</span>`:`<span class="sugg-flag">${flagFor(it.row.areaGeo)}</span>`;
       return `<button class="sugg-item" onclick="closeSuggestAndOpen(${it.idx})">
         ${badge}
@@ -1086,7 +1092,7 @@ function submitHomeSearch(){
 }
 function enterExplore(preset){
   S.cat=preset.cat||[]; S.art=preset.art||"";
-  S.assetClass=preset.assetClass||[]; S.view=preset.view||[]; S.area=preset.area||[]; S.tipo=preset.tipo||[]; S.modelloOnly=false;
+  S.assetClass=preset.assetClass||[]; S.view=preset.view||[]; S.area=preset.area||[]; S.strat=preset.strat||[]; S.tipo=preset.tipo||[]; S.modelloOnly=false;
   S.mode="explore"; goto("explore"); renderExplore();
 }
 function openFiltersFromHome(){
@@ -1112,6 +1118,41 @@ function assetClassOfArea(area){
    Strumenti_in_Focus.html#cat=Azionario Usa Value|Azionario Usa Large Cap&art=Titolo articolo
    (anche ?cat=… ; i parametri utm_* sono ignorati). Più categorie = tutte le righe di quelle categorie.
    I settori si possono scrivere "Azionario Settoriale X": vale anche per le righe chiamate "X" o "Azionario Global X". */
+
+/* ===== v2.2 · filtro per "Area geografica / Strategia / Singolo paese" (colonna D) e suggerimenti di categoria ===== */
+function stratList(){ const seen=new Map(); DATA.rows.forEach(r=>{ if(!r.strategia) return; const k=r.strategia;
+  if(!seen.has(k)) seen.set(k,{name:k,area:r.areaGeo,ac:r.assetClass,rows:0,n:0}); const o=seen.get(k); o.rows++; o.n+=instrCount(r); }); return [...seen.values()]; }
+function stratOptsHTML(q){
+  q=String(q||"").trim().toLowerCase();
+  const words=q.split(/\s+/).filter(Boolean);
+  let list=stratList();
+  if(S.assetClass.length) list=list.filter(o=>S.assetClass.includes(o.ac));
+  if(S.area.length) list=list.filter(o=>S.area.includes(o.area));
+  if(words.length) list=list.filter(o=>words.every(w=>fuzzyIncludes((o.name+" "+o.area).toLowerCase(),w)));
+  // le selezionate restano sempre visibili
+  S.strat.forEach(n=>{ if(!list.some(o=>o.name===n)){ const o=stratList().find(x=>x.name===n); if(o) list.unshift(o); } });
+  if(!list.length) return `<div class="stratnote">Nessuna voce trovata.</div>`;
+  const byArea={}; list.forEach(o=>{ (byArea[o.area]=byArea[o.area]||[]).push(o); });
+  return Object.entries(byArea).map(([a,arr])=>`<div class="stratgrp"><div class="stratgrp-h">${flagFor(a)} ${esc(a)}</div><div class="opts">${
+    arr.map(o=>`<button class="opt ${S.strat.includes(o.name)?'on':''}" onclick="togF2('strat','${escq(o.name)}',this)">${esc(o.name.replace(new RegExp("^"+a.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+" ","i"),"")||o.name)}</button>`).join("")
+  }</div></div>`).join("");
+}
+function stratGroupHTML(){
+  return `<input class="stratsearch" placeholder="Cerca: infra, Japan, covered call…" oninput="document.getElementById('stratbox').innerHTML=stratOptsHTML(this.value)">
+    <div class="stratnote">${S.area.length||S.assetClass.length?"Mostro solo le voci delle aree / asset class scelte sopra.":"Le voci sono raggruppate per area geografica."}</div>
+    <div id="stratbox">${stratOptsHTML("")}</div>`;
+}
+function catSuggestions(words){
+  if(!words.length) return [];
+  return stratList().filter(o=>words.every(w=>fuzzyIncludes(o.name.toLowerCase(),w)))
+    .sort((a,b)=>a.name.length-b.name.length).slice(0,3);
+}
+function openStratFromSuggest(name){
+  document.getElementById("homeSuggest").classList.add("hidden");
+  S.q=""; const qh=document.getElementById("qhome"); if(qh) qh.value="";
+  enterExplore({strat:[name]});
+}
+function removeStrat(name){ const i=S.strat.indexOf(name); if(i>=0) S.strat.splice(i,1); renderExplore(); }
 function catKey(s){ return String(s||"").toLowerCase().replace(/\s+/g," ").trim().replace(/\bdefense\b/g,"defence"); }
 function catMatch(row,c){
   const r=catKey(row.strategia), k=catKey(c);
@@ -1150,6 +1191,7 @@ function contextBreadcrumb(){
     segs.push(`${AC_ICON[S.assetClass[0]]||""} ${esc(S.assetClass[0])}`);
   }
   if(S.view.length===1){ const v=VIEW_STYLE[S.view[0]]; segs.push(`${v.arrow} ${v.label}`); }
+  (S.strat||[]).forEach(n=>segs.push(`${esc(n)}<button class="bc-x" aria-label="Togli ${esc(n)}" onclick="removeStrat('${escq(n)}')">×</button>`));
   if(!segs.length) return "";
   return `<div class="breadcrumb">${segs.map(s=>`<span class="bc-seg">${s}</span>`).join('<span class="bc-sep">›</span>')}</div>`;
 }
@@ -1227,9 +1269,10 @@ function openFilters(){
   h+=fgroup("View",`<div class="opts">${optSet("view",S.view,["Positive","Neutral","Negative"],{Positive:VIEW_STYLE.Positive.arrow,Neutral:VIEW_STYLE.Neutral.arrow,Negative:VIEW_STYLE.Negative.arrow})}</div>`);
   h+=fgroup("Tipologia di strumento",`<div class="opts">${optSet("tipo",S.tipo,Object.keys(TIPO_META),Object.fromEntries(Object.entries(TIPO_META).map(([k,v])=>[k,v.icon])))}</div>`);
   h+=fgroup("Area geografica",`<div class="opts">${optSet("area",S.area,areas,Object.fromEntries(areas.map(a=>[a,flagFor(a)])))}</div>`);
+  h+=fgroup("Area geografica / Strategia / Singolo paese",stratGroupHTML());
   h+=fgroup("Solo modello",`<label class="ndchk" style="font-size:13px"><input type="checkbox" ${S.modelloOnly?"checked":""} onchange="S.modelloOnly=this.checked;previewCount2()"> Mostra solo strategie con strumenti modello (portafogli MPS) ★</label>`);
   openSheet("Filtri",h,`
-    <button class="btn ghost" onclick="S.cat=[];S.art='';S.assetClass=[];S.view=[];S.area=[];S.tipo=[];S.modelloOnly=false;closeSheet();renderExplore()">Azzera</button>
+    <button class="btn ghost" onclick="S.cat=[];S.art='';S.assetClass=[];S.view=[];S.area=[];S.strat=[];S.tipo=[];S.modelloOnly=false;closeSheet();renderExplore()">Azzera</button>
     <button class="btn primary" onclick="renderExplore();closeSheet()">Mostra <span id="fcount2">${currentResults().length}</span> risultati</button>`,true);
 }
 function bindSearch(){
@@ -1871,6 +1914,17 @@ window.addEventListener("load",()=>{
 .card,.toolcard,.chartcard{border-color:transparent!important;box-shadow:var(--appsh)!important}
 .card.sel{box-shadow:0 0 0 2px var(--magenta),var(--appsh)!important}
 @media print{.card,.toolcard,.chartcard{box-shadow:none!important;border-color:#ddd!important}}
+</style>
+<style id="stratcss">
+.sugg-cat{background:rgba(208,63,101,.04)}
+.sugg-cat .sugg-kind{font-family:var(--tMed);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--magenta)}
+.sugg-catic{width:28px;height:28px;border-radius:8px;background:rgba(208,63,101,.10);color:var(--magenta);display:flex;align-items:center;justify-content:center;flex:0 0 auto;font-size:16px}
+.sugg-go{color:var(--magenta);font-size:18px;flex:0 0 auto}
+.stratsearch{width:100%;border:0;border-radius:3px;background:#fff;box-shadow:var(--appsh);padding:11px 12px;font-size:14px;margin-bottom:10px;font-family:var(--tBook)}
+.stratgrp{margin:0 0 10px}
+.stratgrp-h{font-size:11px;color:var(--grigio);margin:0 0 6px;display:flex;align-items:center;gap:6px}
+.stratnote{font-size:12px;color:var(--grigio);margin:0 0 8px}
+.bc-x{border:0;background:none;color:var(--magenta);font-size:15px;line-height:1;padding:0 0 0 4px;cursor:pointer}
 </style>
 </body>
 </html>
