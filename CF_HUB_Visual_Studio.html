@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="it">
+<html lang="it" data-hub-app="vs">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -66,6 +66,106 @@ h3{font:500 12px WidibaMedium;letter-spacing:.16em;text-transform:uppercase;marg
 .elrow{border:1px solid var(--line);border-radius:10px;padding:8px;display:grid;gap:6px;background:#fff}.elrow.on{border-color:var(--mag)}.elh{display:flex;justify-content:space-between;align-items:center;font-size:12px}.elh button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:2px 8px;font-size:11px;cursor:pointer;margin-left:4px}.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-items:end}
 .ptbar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:end;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 14px}.ptbar label{display:grid;gap:2px;font-size:11px;color:var(--mut);width:auto}.ptbar input[type=number]{width:78px;padding:5px 7px}.ptbar select{width:auto;padding:5px 8px}
 </style>
+<script>
+/* ============ Widiba · icone Tool CF (formato 400×400, condiviso tra Tool CF ed Editor CF HUB) ============
+   Stesso stile delle icone dei tool: fondo grigio caldo, card chiara con ombra, simbolo blu con filetto magenta,
+   nome in maiuscolo sotto. Variante "converter": simbolo attenuato e badge ↻ in alto a sinistra. */
+const TI_GLYPHS={
+  table:{lab:"Tabella",d:"M52 56h96a8 8 0 018 8v72a8 8 0 01-8 8H52a8 8 0 01-8-8V64a8 8 0 018-8z M44 82h112 M44 108h112 M44 126h112 M82 82v62 M120 82v62"},
+  chart:{lab:"Grafico",d:"M48 148V60 M48 148h108 M58 128l26-30 22 18 36-44 M147 72a5 5 0 1 1-10 0a5 5 0 1 1 10 0"},
+  doc:{lab:"Documento",d:"M66 48h50l26 26v80a6 6 0 01-6 6H66a6 6 0 01-6-6V54a6 6 0 016-6z M116 48v26h26 M76 98h48 M76 116h48 M76 134h30"},
+  edit:{lab:"Editor",d:"M60 46h56l24 24v80a6 6 0 01-6 6H60a6 6 0 01-6-6V52a6 6 0 016-6z M72 92h44 M72 110h30 M146 92l14 14-44 44-18 4 4-18z"},
+  link:{lab:"Link",d:"M92 112a22 22 0 0031 0l20-20a22 22 0 00-31-31l-9 9 M108 88a22 22 0 00-31 0l-20 20a22 22 0 0031 31l9-9"},
+  folder:{lab:"Cartella",d:"M44 66a8 8 0 018-8h30l12 14h54a8 8 0 018 8v62a8 8 0 01-8 8H52a8 8 0 01-8-8z"},
+  calc:{lab:"Calcolatrice",d:"M68 44h64a10 10 0 0110 10v92a10 10 0 01-10 10H68a10 10 0 01-10-10V54a10 10 0 0110-10z M76 58h48a4 4 0 014 4v14a4 4 0 01-4 4H76a4 4 0 01-4-4V62a4 4 0 014-4z M76 100h4 M98 100h4 M120 100h4 M76 120h4 M98 120h4 M120 120h4 M76 140h4 M98 140h4 M120 140h4"},
+  users:{lab:"Persone",d:"M102 80a18 18 0 1 1-36 0a18 18 0 1 1 36 0 M52 144c0-20 14-34 32-34s32 14 32 34 M144 86a14 14 0 1 1-28 0a14 14 0 1 1 28 0 M122 112c18 0 30 12 30 30"},
+  globe:{lab:"Mondo",d:"M150 100a50 50 0 1 1-100 0a50 50 0 1 1 100 0 M50 100h100 M100 50c-18 18-18 82 0 100 M100 50c18 18 18 82 0 100"},
+  star:{lab:"In evidenza",d:"M100 50l14 30 33 4-24 23 6 33-29-16-29 16 6-33-24-23 33-4z"},
+  megaphone:{lab:"Comunicazione",d:"M52 92v24a6 6 0 006 6h14l40 26V60L72 86H58a6 6 0 00-6 6z M72 122l8 26 M132 86a20 20 0 010 36"},
+  calendar:{lab:"Calendario",d:"M54 58h92a8 8 0 018 8v76a8 8 0 01-8 8H54a8 8 0 01-8-8V66a8 8 0 018-8z M46 84h108 M76 48v20 M124 48v20 M70 108h12 M94 108h12 M118 108h12 M70 128h12 M94 128h12"}
+};
+function tiRoundRect(g,x,y,w,h,r){ g.beginPath(); g.moveTo(x+r,y); g.arcTo(x+w,y,x+w,y+h,r); g.arcTo(x+w,y+h,x,y+h,r); g.arcTo(x,y+h,x,y,r); g.arcTo(x,y,x+w,y,r); g.closePath(); }
+function tiBadge(g){
+  g.save(); g.translate(82,82);
+  g.beginPath(); g.arc(0,0,38,0,Math.PI*2); g.fillStyle="#fff"; g.fill(); g.lineWidth=7; g.strokeStyle="#2C2E39"; g.stroke();
+  g.strokeStyle="#D03F65"; g.lineWidth=6; g.lineCap="round"; g.lineJoin="round";
+  g.beginPath(); g.arc(0,0,20,Math.PI*1.08,Math.PI*1.9); g.stroke();
+  g.beginPath(); g.arc(0,0,20,Math.PI*0.08,Math.PI*0.9); g.stroke();
+  g.beginPath(); g.moveTo(14,-24); g.lineTo(18,-13); g.lineTo(7,-10); g.stroke();
+  g.beginPath(); g.moveTo(-14,24); g.lineTo(-18,13); g.lineTo(-7,10); g.stroke();
+  g.restore();
+}
+/* opts: {name, glyph, image (HTMLImageElement|null), variant:"tool"|"converter", label:true} -> canvas 400×400 */
+function tiRender(opts){
+  const S=400, c=document.createElement("canvas"); c.width=S; c.height=S; const g=c.getContext("2d");
+  const conv=opts.variant==="converter";
+  g.fillStyle="#EEEDEA"; g.fillRect(0,0,S,S);
+  g.save(); g.shadowColor="rgba(44,46,57,.16)"; g.shadowBlur=22; g.shadowOffsetY=7;
+  tiRoundRect(g,70,42,260,250,40); g.fillStyle="#F9F8F6"; g.fill(); g.restore();
+  g.save(); tiRoundRect(g,70,42,260,250,40); g.clip();
+  if(opts.image){
+    const im=opts.image, pad=34, bw=260-2*pad, bh=250-2*pad, r=Math.min(bw/im.width,bh/im.height), w=im.width*r, h=im.height*r;
+    g.globalAlpha=conv?.6:1; g.drawImage(im,70+(260-w)/2,42+(250-h)/2,w,h); g.globalAlpha=1;
+  } else {
+    const gl=TI_GLYPHS[opts.glyph]||TI_GLYPHS.doc, s=1.45;
+    g.translate(200,170); g.scale(s,s); g.translate(-100,-100);
+    g.fillStyle=conv?"#7A3B50":"#D03F65"; tiRoundRect(g,44,30,112,9,4.5); g.fill();
+    g.globalAlpha=conv?.6:1; g.strokeStyle="#2C2E39"; g.lineWidth=6.5; g.lineCap="round"; g.lineJoin="round";
+    g.stroke(new Path2D(gl.d)); g.globalAlpha=1;
+  }
+  g.restore();
+  if(conv) tiBadge(g);
+  if(opts.label!==false&&opts.name){
+    const txt=String(opts.name).toUpperCase(); let fs=24;
+    g.fillStyle="#2C2E39"; g.textAlign="center"; g.textBaseline="middle";
+    const fam="'WidibaLight','Widiba Rounded',system-ui,sans-serif";
+    try{ g.letterSpacing="2px"; }catch(e){}
+    do{ g.font=`300 ${fs}px ${fam}`; fs--; }while(g.measureText(txt).width>360&&fs>12);
+    g.fillText(txt,200,350);
+  }
+  return c;
+}
+function tiDataURL(opts){ return tiRender(opts).toDataURL("image/png"); }
+function tiSlug(s){ return (s||"tool").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"_").replace(/^_|_$/g,"").slice(0,40)||"tool"; }
+
+</script>
+<script>
+/* ===== CF HUB Studio · ponte tra le app (Visual Studio, Editor CF HUB, Tool CF) =====
+   Quando l'app è aperta dentro CF HUB Studio parla con il guscio tramite postMessage:
+   - "ready"            l'app è pronta (il guscio le manda la configurazione GitHub e i messaggi in attesa)
+   - "gh-config"        il guscio passa la configurazione GitHub condivisa (wdb_gh_cfg)
+   - "gh-config-set"    l'app ha salvato una nuova configurazione: il guscio la gira alle altre
+   - qualsiasi altro tipo con "to" viene consegnato dal guscio all'app indicata.
+   Fuori dal guscio non fa nulla (WDBHUB.inHub = false). */
+(function(){
+  var APP=document.documentElement.getAttribute("data-hub-app")||"";
+  var inHub=false; try{ inHub=window.parent!==window; }catch(e){ inHub=true; }
+  var H={};
+  var api={
+    inHub:inHub, app:APP,
+    on:function(t,f){ (H[t]=H[t]||[]).push(f); },
+    send:function(type,payload,to){ if(!inHub) return false; window.parent.postMessage({wdbHub:1,type:type,payload:payload,to:to||"",from:APP},"*"); return true; }
+  };
+  window.WDBHUB=api;
+  window.addEventListener("message",function(e){
+    var d=e.data; if(!d||d.wdbHub!==1||e.source!==window.parent) return;
+    (H[d.type]||[]).forEach(function(f){ try{ f(d.payload,d); }catch(err){ console.error(err); } });
+  });
+  /* configurazione GitHub condivisa: la stessa chiave usata da converter, Tool CF e Visual Studio */
+  var K="wdb_gh_cfg", applying=false;
+  api.on("gh-config",function(c){ if(!c) return; try{ applying=true; var cur={}; try{ cur=JSON.parse(localStorage.getItem(K)||"{}"); }catch(e){}
+    var n=Object.assign({},cur,c); if(!c.token&&cur.token) n.token=cur.token; localStorage.setItem(K,JSON.stringify(n)); }catch(e){} finally{ applying=false; } });
+  try{ var orig=Storage.prototype.setItem;
+    Storage.prototype.setItem=function(k,v){ orig.call(this,k,v); if(inHub&&!applying&&k===K){ try{ if(this===window.localStorage) api.send("gh-config-set",JSON.parse(v)); }catch(e){} } };
+  }catch(e){}
+  if(inHub){
+    document.documentElement.classList.add("in-hub");
+    var go=function(){ api.send("ready",{app:APP,title:document.title}); };
+    if(document.readyState==="complete") setTimeout(go,0); else window.addEventListener("load",go);
+  }
+})();
+
+</script>
 </head>
 <body>
 <header><h1>CF HUB Visual Studio</h1><span>Visual, card e icone coerenti con le guideline · tutto nel browser, nessun dato esce dal tuo computer</span></header>
@@ -624,7 +724,15 @@ function build(){
    <label>Descrizione (facoltativa)<input type="text" id="calDesc" placeholder="Collegati al webinar con il link Teams qui sotto."></label>
    <div class="row3"><button class="btn sm" id="calOut">Copia link Outlook</button><button class="btn sm" id="calGoo">Copia link Google</button><button class="btn sm" id="calIcs">Scarica .ics</button></div>
    <label>Link Outlook (aggiungi al calendario Office)<textarea id="calOutT" rows="3" readonly></textarea></label>
-   <div id="calMsg" style="font-size:12px;color:var(--mut)"></div>`);
+   <div id="calMsg" style="font-size:12px;color:var(--mut)"></div>
+   <div style="border-top:1px solid var(--line);padding-top:10px;font-size:12px;color:var(--mut)"><b style="color:var(--navy)">Un solo link per tutti</b> · pubblica su GitHub una pagina "Aggiungi al calendario": dall'iPhone apre il calendario del telefono (file .ics), da PC Outlook, da Android Google. È il link da mettere nell'App CF HUB.</div>
+   <div class="row3"><button class="btn sm" id="calPub">☁ Pubblica pagina invito</button><button class="btn sm" id="calPageCopy">Copia link pagina</button><button class="btn sm" id="calGhCfg">⚙ GitHub</button></div>
+   <div id="calGh" style="display:none;border:1px solid var(--line);border-radius:10px;padding:8px;background:#fff">
+     <div class="row"><label>Owner<input type="text" id="ghOwner"></label><label>Repository<input type="text" id="ghRepo"></label><label>Branch<input type="text" id="ghBranch"></label></div>
+     <label>Token GitHub (scrittura sui contenuti; resta solo in questo browser, lo stesso dei converter)<input type="password" id="ghToken" autocomplete="off"></label>
+     <button class="btn sm" id="ghSave">Salva</button></div>
+   <label>Link da mettere nell'App CF HUB<textarea id="calPageT" rows="2" readonly placeholder="compare dopo la pubblicazione"></textarea></label>
+   <div id="calPubMsg" style="font-size:12px;color:var(--mut)"></div>`);
   sec('3 · Sfondo',true,`<div class="sw" id="sw">${BGS.filter(b=>!['photo','custom','bokeh'].includes(b.id)).map(b=>`<button data-v="${b.id}" title="${b.l}" style="background:${b.c1?`linear-gradient(135deg,${b.c0},${b.c1})`:b.c0}"></button>`).join('')}</div>
    <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)">Sfondi master (Template Focus 3:4)</div>
    <div class="sw" id="swm">${MASTER.map(([id,l])=>`<button data-v="${id}" title="${l}" style="background:center/cover url(data:image/jpeg;base64,${BGIMG[id]})"></button>`).join('')}</div>
@@ -662,12 +770,24 @@ function build(){
    <div class="hint">Lo zip contiene tutti i formati spuntati, adattando automaticamente il layout alle proporzioni.</div>
    <div class="row"><button class="btn sm" id="icoC">Icona PNG trasparente · a colori</button></div>
    <div class="row"><button class="btn sm" id="icoW">Icona bianca</button><button class="btn sm" id="icoK">Icona nera</button></div>`);
+  sec('8 · Icone Tool CF',false,`<div style="font-size:12px;color:var(--mut)">Le due icone (tool e converter) nel formato di <b>Tool CF</b>: 400×400 px, card chiara, simbolo Widiba e nome sotto.</div>
+   <label>Nome del tool (compare sotto l'icona)<input type="text" id="tiName" value="Nuovo tool" maxlength="40"></label>
+   <div class="row"><label>Simbolo<select id="tiGlyph">${Object.entries(TI_GLYPHS).map(([k,g])=>`<option value="${k}">${g.lab}</option>`).join('')}<option value="__img">Immagine mia…</option></select></label><label style="display:none" id="tiImgL">Immagine<input type="file" id="tiImg" accept="image/*"></label></div>
+   <label class="chk"><input type="checkbox" id="tiLabel" checked> Mostra il nome sotto l'icona</label>
+   <div style="display:flex;gap:10px;margin:6px 0"><figure style="margin:0;text-align:center;font-size:11px;color:var(--mut)"><canvas id="tiC1" width="400" height="400" style="width:120px;height:120px;border-radius:10px"></canvas><figcaption>Tool</figcaption></figure><figure style="margin:0;text-align:center;font-size:11px;color:var(--mut)"><canvas id="tiC2" width="400" height="400" style="width:120px;height:120px;border-radius:10px"></canvas><figcaption>Converter</figcaption></figure></div>
+   <div class="row3"><button class="btn sm" id="tiDl">Scarica le due icone</button><button class="btn sm" id="tiSend">→ Invia a Tool CF</button></div>
+   <div id="tiMsg" style="font-size:12px;color:var(--mut)"></div>`);
+  sec('9 · Invia ad altre app',false,`<div style="font-size:12px;color:var(--mut)" id="hubNote"></div>
+   <label>Formato da inviare<select id="hubFmt"></select></label>
+   <label class="chk"><input type="checkbox" id="hubWeb" checked> Includi i dati del webinar (titolo, data, link Teams, pagina invito)</label>
+   <div class="row3"><button class="btn sm" id="hubToEd">→ Invia all'Editor CF HUB</button><button class="btn sm" id="hubDl">Scarica PNG</button></div>
+   <div id="hubMsg" style="font-size:12px;color:var(--mut)"></div>`);
   sec('7 · Salva / carica',false,`<div class="row"><button class="btn sm" id="saveJ">Scarica configurazione</button><label style="display:block"><input type="file" id="loadJ" accept=".json"></label></div><div class="hint">Le immagini caricate (logo, foto) non vengono salvate nel file: ricaricale dopo.</div>`);
   const fm=$('#fmts');const groups=[...new Set(FORMATS.map(f=>f.g))];
   fm.innerHTML=groups.map(g=>`<div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:8px 0 4px">${g}</div><div class="fmts">${FORMATS.filter(f=>f.g===g).map(f=>`<label class="chk"><input type="checkbox" data-f="${f.id}"> <span data-p="${f.id}" style="cursor:pointer">${f.l}</span></label>`).join('')}</div>`).join('')+`<div class="row" style="margin-top:8px"><input type="number" id="cw" placeholder="larghezza" min="50" max="6000"><input type="number" id="ch" placeholder="altezza" min="50" max="6000"><button class="btn sm" id="cadd">Aggiungi</button></div>`;
   $('#icSvg').innerHTML=Object.entries(SVGI).map(([k,v])=>`<button data-v="${k}" title="${v.l}"><img alt="${v.l}"></button>`).join('');
   Object.entries(SVGI).forEach(async([k,v])=>{const img=$(`#icSvg [data-v="${k}"] img`);if(v.img){const t=await tinted(await MOLLAI,C.mag,160,80);img.src=t.toDataURL()}else{const i=await svgImage(k,C.navy,C.mag);img.src=i.src}});
-  $('#glc').textContent=GLYPHS.length+' icone';ldRebuild();
+  $('#glc').textContent=GLYPHS.length+' icone';ldRebuild();if(window.hubAfterBuild)hubAfterBuild();
 }
 /* ---------- invito calendario ---------- */
 const MESI={gennaio:1,febbraio:2,marzo:3,aprile:4,maggio:5,giugno:6,luglio:7,agosto:8,settembre:9,ottobre:10,novembre:11,dicembre:12};
@@ -689,6 +809,84 @@ function calIcs(c){const e=t=>t.replace(/\\/g,'\\\\').replace(/;/g,'\\;').replac
 function calSync(){const t=$('#calOutT');const c=calData();if(t)t.value=c?calOutlook(c):'';const m=$('#calMsg');if(m)m.textContent=c?'Evento: '+c.st.toLocaleString('it-IT',{timeZone:'Europe/Rome',dateStyle:'full',timeStyle:'short'})+' (ora italiana) · '+c.dur+' min'+(c.link?'':' · manca il link Teams'):'Inserisci data e ora.'}
 function calFill(){const p=parseWhen(S.when);if(!S.calDateMan&&p.date)S.calDate=p.date;if(!S.calTimeMan&&p.time)S.calTime=p.time;if(!(+S.calDur>0))S.calDur=60;
   const set=(id,v)=>{const el=$('#'+id);if(el&&document.activeElement!==el)el.value=v||''};set('calDate',S.calDate);set('calTime',S.calTime);set('calDur',S.calDur);set('calTeams',S.calTeams);set('calTitle',S.calTitle);set('calDesc',S.calDesc);calSync()}
+
+/* ---------- pagina "Aggiungi al calendario" pubblicata su GitHub Pages ---------- */
+const GHK='wdb_gh_cfg',GHDEF={owner:'senturu',repo:'Widiba',branch:'main',folder:'',token:''};
+function ghLoad(){try{return Object.assign({},GHDEF,JSON.parse(localStorage.getItem(GHK)||'{}'))}catch(e){return Object.assign({},GHDEF)}}
+function ghSave(c){try{localStorage.setItem(GHK,JSON.stringify(c))}catch(e){}}
+function ghB64(str){const u=new TextEncoder().encode(str);let s='';for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s)}
+async function ghPut(c,path,text,msg){const url='https://api.github.com/repos/'+encodeURIComponent(c.owner)+'/'+encodeURIComponent(c.repo)+'/contents/'+path.split('/').map(encodeURIComponent).join('/');
+  const H={'Accept':'application/vnd.github+json','Authorization':'Bearer '+c.token,'X-GitHub-Api-Version':'2022-11-28'};let sha=null;
+  const g=await fetch(url+'?ref='+encodeURIComponent(c.branch),{headers:H,cache:'no-store'});if(g.ok){sha=(await g.json()).sha||null}else if(g.status!==404)throw new Error('GitHub '+g.status+(g.status===401?': token non valido':g.status===403?': permesso negato':g.status===404?': repo non trovato':''));
+  const b={message:msg,content:ghB64(text),branch:c.branch};if(sha)b.sha=sha;
+  const p=await fetch(url,{method:'PUT',headers:Object.assign({'Content-Type':'application/json'},H),body:JSON.stringify(b)});if(!p.ok){let j={};try{j=await p.json()}catch(e){}throw new Error('GitHub '+p.status+': '+(j.message||''))}return true}
+function calSlug(c){const d=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome'}).format(c.st);
+  const t=(S.model==='fgp'?'flash-gp':'linea-diretta')+'-'+(S.title||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40);return(d+'-'+t).replace(/-+$/,'')}
+function pagesBase(c){const o=c.owner.toLowerCase(),r=c.repo;return r.toLowerCase()===o+'.github.io'?'https://'+o+'.github.io/':'https://'+o+'.github.io/'+r+'/'}
+function calPage(c,icsName){const x=t=>String(t).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+  const when=(w=>w.charAt(0).toUpperCase()+w.slice(1))(c.st.toLocaleString('it-IT',{timeZone:'Europe/Rome',weekday:'long',day:'numeric',month:'long',year:'numeric'})),ora=c.st.toLocaleTimeString('it-IT',{timeZone:'Europe/Rome',hour:'2-digit',minute:'2-digit'}),
+    fine=c.en.toLocaleTimeString('it-IT',{timeZone:'Europe/Rome',hour:'2-digit',minute:'2-digit'}),nm=S.model==='fgp'?'Flash GP':'Linea Diretta',col=S.model==='fgp'?'#7F2330':'#D03F65';
+  return `<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>${x(c.title)} · Aggiungi al calendario</title>
+<style>:root{--a:${col};--n:#2C2E39;--iv:#F5F1E9}*{box-sizing:border-box}body{margin:0;background:var(--iv);color:var(--n);font:16px/1.45 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:460px;margin:0 auto;padding:28px 20px 40px}.k{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--a);margin:0 0 6px}
+h1{font-size:24px;line-height:1.2;margin:0 0 14px}.when{background:#fff;border-radius:10px;padding:14px 16px;box-shadow:0 1px 2px rgba(44,46,57,.05),0 8px 22px -8px rgba(44,46,57,.2);margin:0 0 22px}
+.when b{display:block;font-size:17px}.when span{color:#6C6F7A;font-size:14px}
+a.b{display:flex;align-items:center;gap:12px;background:#fff;color:var(--n);text-decoration:none;border-radius:10px;padding:15px 16px;margin:0 0 10px;box-shadow:0 1px 2px rgba(44,46,57,.05),0 8px 22px -8px rgba(44,46,57,.2);font-weight:600}
+a.b small{display:block;font-weight:400;color:#6C6F7A;font-size:13px}a.b.p{background:var(--a);color:#fff}a.b.p small{color:rgba(255,255,255,.85)}a.b i{font-style:normal;font-size:22px;width:28px;text-align:center}
+.t{margin-top:22px;font-size:13px;color:#6C6F7A}</style></head><body><main>
+<p class="k">${x(nm)} · webinar</p><h1>${x(c.title)}</h1>
+<div class="when"><b>${x(when)}</b><span>ore ${ora} – ${fine} (ora italiana) · promemoria 15 minuti prima</span></div>
+<a class="b" id="ios" href="${x(icsName)}"><i>📅</i><span>Calendario dell'iPhone o del Mac<small>Apre il calendario del telefono: tocca “Aggiungi”</small></span></a>
+<a class="b" id="out" href="${x(calOutlook(c))}" target="_blank" rel="noopener"><i>✉️</i><span>Outlook · calendario aziendale<small>Da PC o con l'app Outlook</small></span></a>
+<a class="b" id="goo" href="${x(calGoogle(c))}" target="_blank" rel="noopener"><i>🗓️</i><span>Google Calendar<small>Android e account Google</small></span></a>
+${c.link?`<a class="b" href="${x(c.link)}" target="_blank" rel="noopener"><i>🎥</i><span>Apri il link Teams<small>Il giorno del webinar</small></span></a>`:''}
+<p class="t">Banca Widiba · Comunicazione Rete</p></main>
+<script>(function(){var u=navigator.userAgent,id=/iPhone|iPad|iPod|Macintosh/.test(u)&&!/Windows/.test(u)?'ios':/Android/.test(u)?'goo':'out',e=document.getElementById(id);if(e){e.className+=' p';e.parentNode.insertBefore(e,document.getElementById('ios'))}})();<\/script>
+</body></html>`}
+async function calPublish(){const m=$('#calPubMsg'),c=calData();if(!c){m.textContent='Inserisci data e ora del webinar.';return}
+  const g=ghLoad();if(!g.token){m.textContent='Manca il token GitHub: aprilo da ⚙ GitHub.';$('#calGh').style.display='';ghFill();return}
+  const slug=calSlug(c),dir='calendario/',ics=slug+'.ics',html=slug+'.html',when=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome',dateStyle:'short',timeStyle:'short'}).format(new Date());
+  $('#calPub').disabled=true;m.textContent='Pubblicazione in corso…';
+  const icsTxt=calIcs(c).replace(/UID:[^\r\n]+/,'UID:'+slug+'@cfhub-widiba');
+  try{await ghPut(g,dir+ics,icsTxt,'Invito calendario '+ics+' ('+when+')');await ghPut(g,dir+html,calPage(c,ics),'Pagina invito '+html+' ('+when+')');
+    const url=pagesBase(g)+dir+html;S.calPage=url;$('#calPageT').value=url;m.innerHTML='✅ Pubblicata. GitHub Pages la mette online in 1–2 minuti, poi incolla il link nell’App CF HUB. <a href="'+url+'" target="_blank" rel="noopener">Apri la pagina</a>'}
+  catch(e){m.textContent='Errore: '+e.message}finally{$('#calPub').disabled=false}}
+function ghFill(){const g=ghLoad();$('#ghOwner').value=g.owner;$('#ghRepo').value=g.repo;$('#ghBranch').value=g.branch;$('#ghToken').value=g.token}
+
+/* ---------- CF HUB Studio: icone Tool CF e invio alle altre app ---------- */
+let TIIMG=null;
+function tiOpts(){return{name:($('#tiName')||{}).value||'',glyph:($('#tiGlyph')||{}).value||'doc',image:(($('#tiGlyph')||{}).value==='__img')?TIIMG:null,label:!!($('#tiLabel')||{}).checked}}
+function tiSlugN(s){return(s||'tool').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'').slice(0,40)||'tool'}
+async function tiDraw(){const a=$('#tiC1'),b=$('#tiC2');if(!a||!b)return;try{await ensureFonts()}catch(e){}const o=tiOpts();
+  a.getContext('2d').drawImage(tiRender(Object.assign({},o,{variant:'tool'})),0,0);b.getContext('2d').drawImage(tiRender(Object.assign({},o,{variant:'converter'})),0,0);
+  const l=$('#tiImgL');if(l)l.style.display=o.glyph==='__img'?'':'none'}
+function hubFmtFill(){const sel=$('#hubFmt');if(!sel)return;const ids=(S.sel&&S.sel.length?S.sel:[S.fmt]);const cur=sel.value;
+  sel.innerHTML=ids.map(id=>{const f=FORMATS.find(x=>x.id===id)||customF(id);return f?`<option value="${id}">${f.l||id}</option>`:''}).join('');if(ids.includes(cur))sel.value=cur;
+  const n=$('#hubNote');if(n)n.innerHTML=window.WDBHUB&&WDBHUB.inHub?'Sei dentro <b>CF HUB Studio</b>: l’immagine arriva nell’Editor CF HUB, dove scegli se metterla nel blocco selezionato o in uno nuovo.':'Per inviare all’Editor apri il Visual Studio da <b>CF HUB Studio</b>. Da qui puoi comunque scaricare il PNG.'}
+window.hubAfterBuild=function(){hubFmtFill();tiDraw()};
+async function hubPng(id){const f=FORMATS.find(x=>x.id===id)||customF(id);await ensureFonts();const c=document.createElement('canvas');c.width=f.w;c.height=f.h;await render(c.getContext('2d'),f.w,f.h,S);return{url:c.toDataURL('image/png'),w:f.w,h:f.h}}
+function hubName(id){const t=(S.title||S.model||'visual').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'visual';return S.model+'_'+t+'_'+id+'.png'}
+function hubWebinar(){if(!(S.model==='ld'||S.model==='fgp'))return null;const c=calData();if(!c)return null;
+  const whenTxt=c.st.toLocaleString('it-IT',{timeZone:'Europe/Rome',weekday:'long',day:'numeric',month:'long'})+' · ore '+c.st.toLocaleTimeString('it-IT',{timeZone:'Europe/Rome',hour:'2-digit',minute:'2-digit'});
+  return{title:c.title,start:c.st.toISOString(),end:c.en.toISOString(),when:whenTxt.charAt(0).toUpperCase()+whenTxt.slice(1),teams:c.link||'',page:S.calPage||($('#calPageT')&&$('#calPageT').value)||'',outlook:calOutlook(c)}}
+document.addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;
+  if(t.id==='tiDl'){const o=tiOpts(),n=tiSlugN(o.name);const b1=await new Promise(r=>tiRender(Object.assign({},o,{variant:'tool'})).toBlob(r,'image/png'));dl(b1,n+'_tool.png');
+    const b2=await new Promise(r=>tiRender(Object.assign({},o,{variant:'converter'})).toBlob(r,'image/png'));setTimeout(()=>dl(b2,n+'_converter.png'),400)}
+  else if(t.id==='tiSend'){const o=tiOpts(),m=$('#tiMsg');if(!(window.WDBHUB&&WDBHUB.inHub)){m.innerHTML='Apri il Visual Studio da <b>CF HUB Studio</b> per inviare a Tool CF, oppure scarica le icone.';return}
+    WDBHUB.send('to-toolcf',{what:'icone «'+(o.name||'tool')+'»',name:o.name,tool:tiRender(Object.assign({},o,{variant:'tool'})).toDataURL('image/png'),conv:tiRender(Object.assign({},o,{variant:'converter'})).toDataURL('image/png')},'toolcf');m.textContent='Icone inviate a Tool CF: scegli il tool e salva.'}
+  else if(t.id==='hubToEd'||t.id==='hubDl'){const m=$('#hubMsg'),id=$('#hubFmt').value||S.fmt;m.textContent='Preparo l’immagine…';
+    try{const p=await hubPng(id),name=hubName(id);
+      if(t.id==='hubDl'){const b=await (await fetch(p.url)).blob();dl(b,name);m.textContent='PNG scaricato.';return}
+      if(!(window.WDBHUB&&WDBHUB.inHub)){m.innerHTML='Apri il Visual Studio da <b>CF HUB Studio</b> per inviare all’Editor, oppure scarica il PNG.';return}
+      const web=$('#hubWeb').checked?hubWebinar():null;
+      WDBHUB.send('to-editor',{what:(web?'webinar ':'immagine ')+'«'+(S.title||name)+'»',name,dataURL:p.url,w:p.w,h:p.h,title:S.title||'',subtitle:S.sub||'',webinar:web},'editor');
+      m.textContent='Inviata all’Editor CF HUB.'+(web&&!web.page?' Pubblica la pagina invito (sezione 2c) per avere anche il link al calendario.':'')}catch(err){m.textContent='Errore: '+err.message}}
+});
+document.addEventListener('input',e=>{if(e.target.id==='tiName')tiDraw()});
+document.addEventListener('change',e=>{const t=e.target;if(t.id==='tiGlyph'||t.id==='tiLabel')tiDraw();
+  else if(t.id==='tiImg'&&t.files[0]){const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{TIIMG=im;tiDraw()};im.src=fr.result};fr.readAsDataURL(t.files[0])}
+  else if(t.dataset&&t.dataset.f)setTimeout(hubFmtFill,0)});
 async function calCopy(txt,ok){try{await navigator.clipboard.writeText(txt);$('#calMsg').textContent=ok}catch(e){const t=$('#calOutT');t.value=txt;t.select();$('#calMsg').textContent='Copia a mano il testo qui sopra (Cmd/Ctrl+C).'}}
 function sync(){
   $$('#mod button').forEach(b=>b.classList.toggle('on',b.dataset.v===S.model));
@@ -785,6 +983,10 @@ function bind(){
     else if(t.closest('#icSvg')){S.icon.t='svg';S.icon.svg=t.dataset.v}
     else if(t.id==='calOut'){const c=calData();if(c)calCopy(calOutlook(c),'Link Outlook copiato: incollalo nell\'App CF HUB.');else calSync()}
     else if(t.id==='calGoo'){const c=calData();if(c)calCopy(calGoogle(c),'Link Google copiato.');else calSync()}
+    else if(t.id==='calPub'){calPublish()}
+    else if(t.id==='calPageCopy'){const v=$('#calPageT').value;if(v)calCopy(v,'Link della pagina copiato: incollalo nell\'App CF HUB.');else $('#calPubMsg').textContent='Pubblica prima la pagina.'}
+    else if(t.id==='calGhCfg'){const b=$('#calGh');b.style.display=b.style.display==='none'?'':'none';ghFill()}
+    else if(t.id==='ghSave'){ghSave(Object.assign(ghLoad(),{owner:$('#ghOwner').value.trim(),repo:$('#ghRepo').value.trim(),branch:$('#ghBranch').value.trim()||'main',token:$('#ghToken').value.trim()}));$('#calGh').style.display='none';$('#calPubMsg').textContent='Impostazioni GitHub salvate.'}
     else if(t.id==='calIcs'){const c=calData();if(c)dl(new Blob([calIcs(c)],{type:'text/calendar'}),'webinar.ics');else calSync()}
     else if(t.id==='ldRauto'){S.ldRx=null;S.ldRy=null}
     else if(t.id==='useC'){S.bg='custom';S.custom0=$('#c0').value;S.custom1=''}
