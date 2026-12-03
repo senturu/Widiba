@@ -482,7 +482,7 @@ const DB_RAW={"v":"2026-10-20","schema":["i","n","status","emittente","domicilio
 </script>
 <script>
 /* ============ Widiba · Analitica ETC & ETN — data layer ============ */
-const APP_VER="2.1";
+const APP_VER="2.2";
 const APP_BUILD="2026-11-30";   // data di creazione della versione (mostrata in (i))
 const TOOL={ nameHtml:"Analitica ETC &amp; ETN", src:"advisory", itemsLabel:"Strumenti censiti",
   xlsx:[{ file:"catalogo_etc_etn_xlsx.json", fb:"Tabella_Analitica_ETC_ETN", label:"Tabella Analitica ETC &amp; ETN" }] };
@@ -591,9 +591,8 @@ async function downloadXlsx(btn,i){
     const bin=atob(j.b64), u=new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) u[i]=bin.charCodeAt(i);
     const blob=new Blob([u],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"});
     const name=(j.name&&/\.xlsx$/i.test(j.name))?j.name:(c.fb+(j.v?"_"+j.v:"")+".xlsx");
-    const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=name;
-    document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),8000);
-    toast("Excel scaricato"+(j.v?" · dati del "+fmtDate(j.v):""));
+    const ok=await wdbSave(blob,name,{token:"x:"+(i||0)});
+    if(ok) toast("Excel pronto"+(j.v?" · dati del "+fmtDate(j.v):""));
   }catch(e){ toast("Excel momentaneamente non disponibile. Riprova più tardi."); }
   finally{ if(btn){ btn.disabled=false; if(lab) lab.textContent=old; } }
 }
@@ -1286,28 +1285,27 @@ function distBlock(title,items,key,colmap){
 }
 
 /* ============ export CSV ============ */
-function exportCSV(){
+function exportCSV(ids){
   const I=DB.idx; const useSel=S.sel.size>0;
-  const items=useSel?[...S.sel].map(is=>DB.rows.find(r=>r[I.i]===is)).filter(Boolean):RESULTS;
-  const cols=[["i","ISIN"],["n","Nome"],["emittente","Emittente"],["domicilio","Domicilio"],["cat","Categoria"],
-    ["sub","Sotto categoria"],["repl","Metodo replica"],["divBase","Divisa base"],
-    ["costi","Costi correnti %"],["aum","AUM rank"],["p1yB","Perf 1A base %"],["p1y","Perf 1A EUR %"],
-    ["p3y","Perf 3A EUR %"],["p5y","Perf 5A EUR %"],["sh1","Sharpe 1A rank"],["sd1","DevStd 1A rank"],
-    ["dd1","MaxDD 1A rank"],["var","VaR rank"],["spread","Spread rank"],["__st","Stato (col. A)"]];
+  const items=ids?ids.map(is=>DB.rows.find(r=>r[I.i]===is)).filter(Boolean):(useSel?[...S.sel].map(is=>DB.rows.find(r=>r[I.i]===is)).filter(Boolean):RESULTS);
+  if(!items.length){ toast("Nessuno strumento da esportare"); return; }
+  const SHEET="ETC ETN", TNAME="Analitica ETC & ETN", NOUN="strumenti", FILE="widiba_etc_etn_"+(DB.v||"export");
+  const COLS=[["i","ISIN","txt"],["n","Nome","txt"],["emittente","Emittente","txt"],["domicilio","Domicilio","txt"],["cat","Categoria","txt"],
+    ["sub","Sotto categoria","txt"],["repl","Metodo replica","txt"],["divBase","Divisa base","txt"],
+    ["costi","Costi correnti %"],["aum","AUM rank","int"],["p1yB","Perf 1A base %"],["p1y","Perf 1A EUR %"],
+    ["p3y","Perf 3A EUR %"],["p5y","Perf 5A EUR %"],["sh1","Sharpe 1A rank","int"],["sd1","DevStd 1A rank","int"],
+    ["dd1","MaxDD 1A rank","int"],["var","VaR rank","int"],["spread","Spread rank","int"],["__st","Stato (col. A)","txt"]];
   const dictKeys=["emittente","domicilio","cat","sub","repl","divBase"];
-  let csv=cols.map(c=>c[1]).join(";")+"\n";
-  items.forEach(r=>{
-    csv+=cols.map(([k])=>{
-      let v=k==="__st"?dictv(r,"status"):(dictKeys.includes(k)?dictv(r,k):r[I[k]]);
-      if(v==null) v="";
-      v=(""+v).replace(/;/g,",");
-      return v;
-    }).join(";")+"\n";
-  });
-  const blob=new Blob([csv],{type:"text/csv;charset=utf-8"});
-  const a=document.createElement("a"); a.href=URL.createObjectURL(blob);
-  a.download="analitica_etc_etn_export.csv"; document.body.appendChild(a); a.click(); a.remove();
-  toast("CSV esportato ("+items.length+" strumenti)");
+  const VAL=(r,k)=>{ let v=k==="__st"?dictv(r,"status"):(dictKeys.includes(k)?dictv(r,k):r[I[k]]); return v==null?"":v; };
+  const IDF=r=>r[I.i];
+  const src=(typeof srcInfo==="function")?srcInfo():{who:"Advisory Desk",mail:"advisorydesk@widiba.it"};
+  const dv=(typeof dataDate==="function")?dataDate():null;
+  const blob=wdbXlsx({sheet:SHEET,title:"Banca Widiba · "+TNAME+" · "+(ids||useSel?"selezione":"risultati della ricerca"),
+    subtitle:items.length+" "+NOUN+(dv?" · dati del "+fmtDate(dv):"")+" · esportato il "+new Date().toLocaleDateString("it-IT"),
+    note:"Dati elaborati da "+src.who+" ("+src.mail+"). Documento a uso interno della Rete Widiba.",
+    cols:COLS.map(c=>({h:c[1],fmt:c[2]||"num2"})),rows:items.map(r=>COLS.map(c=>VAL(r,c[0])))});
+  const idl=items.map(IDF); const token=idl.length&&idl.length<=400?"sel:"+idl.join(","):"";
+  wdbSave(blob,FILE+".xlsx",{token}).then(ok=>{ if(ok) toast("Excel pronto: "+items.length+" "+NOUN); });
 }
 
 
@@ -1354,8 +1352,8 @@ function renderSettings(){
     <button class="btn ghost" style="padding:10px;margin-top:10px;width:100%" onclick="checkUpdates(this)">Verifica aggiornamenti ora</button>
     ${isStored?`<button class="btn ghost" style="padding:10px;margin-top:8px;width:100%;border-color:var(--hair);color:var(--ink2)" onclick="restoreSnapshot()">Ripristina i dati in dotazione</button>`:""}</div></div>`;
   h+=`<div class="block"><div class="bh">Esporta</div>
-    <div class="set-row"><div class="sd">Esporta in CSV gli strumenti selezionati oppure, senza selezione, i risultati della ricerca corrente.</div>
-    <button class="btn ghost" style="padding:10px;margin-top:10px;width:100%" onclick="exportCSV()">Esporta CSV</button></div></div>`;
+    <div class="set-row"><div class="sd">Esporta in Excel gli strumenti selezionati oppure, senza selezione, i risultati della ricerca corrente.</div>
+    <button class="btn ghost" style="padding:10px;margin-top:10px;width:100%" onclick="exportCSV()">Esporta Excel</button></div></div>`;
   h+=`<div class="verline">${TOOL.nameHtml} · versione ${APP_VER} del ${fmtDate(APP_BUILD)}<br><button onclick="openInfo()">Informazioni e legenda</button></div>`;
   h+=`<div class="notebox" style="margin-top:6px">${disclaimerHTML()}</div>`;
   el.innerHTML=h;
@@ -1432,5 +1430,170 @@ window.addEventListener("load",()=>{
 .card.sel{box-shadow:0 0 0 2px var(--magenta),var(--appsh)!important}
 @media print{.card,.toolcard,.chartcard{box-shadow:none!important;border-color:#ddd!important}}
 </style>
+<script>
+/* ============ Widiba · file da scaricare (Excel formattato + salva/condividi) ============
+   wdbXlsx({sheet,title,subtitle,note,cols:[{h,fmt:'txt'|'num2'|'int',w}],rows:[[...]],freeze})  → Blob .xlsx
+   wdbSave(blob,name,{token})  → sul telefono apre il foglio di condivisione (Salva su File, Mail, WhatsApp, Teams…);
+     sul computer scarica; nel browser interno di un'app che non permette la condivisione propone di aprire in Safari.
+   Il "token" permette di rifare lo stesso download dopo aver aperto la pagina in Safari (#wdbdl=…). */
+(function(){
+/* ---------- zip (senza compressione) ---------- */
+const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(u){let c=0xFFFFFFFF;for(let i=0;i<u.length;i++)c=CRC[(c^u[i])&255]^(c>>>8);return (c^0xFFFFFFFF)>>>0}
+function zip(files){ // files: [{name, data:Uint8Array}]
+  const enc=new TextEncoder(), parts=[], cen=[]; let off=0;
+  const d=new Date(), dt=((d.getFullYear()-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate(), tm=(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1);
+  for(const f of files){
+    const nm=enc.encode(f.name), data=f.data, crc=crc32(data);
+    const h=new DataView(new ArrayBuffer(30));
+    h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0x0800,true);h.setUint16(8,0,true);h.setUint16(10,tm,true);h.setUint16(12,dt,true);
+    h.setUint32(14,crc,true);h.setUint32(18,data.length,true);h.setUint32(22,data.length,true);h.setUint16(26,nm.length,true);h.setUint16(28,0,true);
+    parts.push(new Uint8Array(h.buffer),nm,data);
+    const c=new DataView(new ArrayBuffer(46));
+    c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint16(8,0x0800,true);c.setUint16(10,0,true);c.setUint16(12,tm,true);c.setUint16(14,dt,true);
+    c.setUint32(16,crc,true);c.setUint32(20,data.length,true);c.setUint32(24,data.length,true);c.setUint16(28,nm.length,true);c.setUint32(42,off,true);
+    cen.push(new Uint8Array(c.buffer),nm);
+    off+=30+nm.length+data.length;
+  }
+  const csize=cen.reduce((a,b)=>a+b.length,0);
+  const e=new DataView(new ArrayBuffer(22));
+  e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,csize,true);e.setUint32(16,off,true);
+  return new Blob([...parts,...cen,new Uint8Array(e.buffer)],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"});
+}
+/* ---------- xlsx ---------- */
+const X=s=>String(s).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g,"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+function colL(i){let s="";i++;while(i>0){const m=(i-1)%26;s=String.fromCharCode(65+m)+s;i=Math.floor((i-1)/26)}return s}
+const STYLES=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">
+<numFmts count="2"><numFmt numFmtId="164" formatCode="#,##0.00"/><numFmt numFmtId="165" formatCode="#,##0"/></numFmts>
+<fonts count="6">
+<font><sz val="10"/><color rgb="FF2C2E39"/><name val="Arial"/><family val="2"/></font>
+<font><b/><sz val="15"/><color rgb="FF2C2E39"/><name val="Arial"/><family val="2"/></font>
+<font><sz val="10"/><color rgb="FF6C6F7A"/><name val="Arial"/><family val="2"/></font>
+<font><b/><sz val="10"/><color rgb="FFFFFFFF"/><name val="Arial"/><family val="2"/></font>
+<font><i/><sz val="9"/><color rgb="FF958B87"/><name val="Arial"/><family val="2"/></font>
+<font><b/><sz val="10"/><color rgb="FFD03F65"/><name val="Arial"/><family val="2"/></font>
+</fonts>
+<fills count="4"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill>
+<fill><patternFill patternType="solid"><fgColor rgb="FF2C2E39"/><bgColor indexed="64"/></patternFill></fill>
+<fill><patternFill patternType="solid"><fgColor rgb="FFF5F1E9"/><bgColor indexed="64"/></patternFill></fill></fills>
+<borders count="3"><border><left/><right/><top/><bottom/><diagonal/></border>
+<border><left/><right/><top/><bottom style="thin"><color rgb="FFE4DCCB"/></bottom><diagonal/></border>
+<border><left/><right/><top/><bottom style="medium"><color rgb="FFD03F65"/></bottom><diagonal/></border></borders>
+<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>
+<cellXfs count="12">
+<xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/>
+<xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/>
+<xf numFmtId="0" fontId="2" fillId="0" borderId="0" xfId="0" applyFont="1"/>
+<xf numFmtId="0" fontId="3" fillId="2" borderId="2" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf>
+<xf numFmtId="0" fontId="0" fillId="0" borderId="1" xfId="0" applyBorder="1" applyAlignment="1"><alignment vertical="top"/></xf>
+<xf numFmtId="164" fontId="0" fillId="0" borderId="1" xfId="0" applyNumberFormat="1" applyBorder="1" applyAlignment="1"><alignment vertical="top"/></xf>
+<xf numFmtId="165" fontId="0" fillId="0" borderId="1" xfId="0" applyNumberFormat="1" applyBorder="1" applyAlignment="1"><alignment vertical="top"/></xf>
+<xf numFmtId="0" fontId="0" fillId="3" borderId="1" xfId="0" applyFill="1" applyBorder="1" applyAlignment="1"><alignment vertical="top"/></xf>
+<xf numFmtId="164" fontId="0" fillId="3" borderId="1" xfId="0" applyNumberFormat="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment vertical="top"/></xf>
+<xf numFmtId="165" fontId="0" fillId="3" borderId="1" xfId="0" applyNumberFormat="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment vertical="top"/></xf>
+<xf numFmtId="0" fontId="4" fillId="0" borderId="0" xfId="0" applyFont="1"/>
+<xf numFmtId="0" fontId="5" fillId="0" borderId="0" xfId="0" applyFont="1"/>
+</cellXfs>
+<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>
+</styleSheet>`;
+function wdbXlsx(o){
+  const cols=o.cols, rows=o.rows||[], H=4, n=cols.length, last=colL(n-1), lastRow=H+rows.length;
+  const freeze=o.freeze==null?Math.min(2,n):o.freeze;
+  const strC=(r,c,v,s)=>`<c r="${colL(c)}${r}" s="${s}" t="inlineStr"><is><t xml:space="preserve">${X(v)}</t></is></c>`;
+  const numC=(r,c,v,s)=>`<c r="${colL(c)}${r}" s="${s}"><v>${v}</v></c>`;
+  const widths=cols.map((c,i)=>{ if(c.w) return c.w; let m=String(c.h).length*0.9+2;
+    for(let k=0;k<Math.min(rows.length,400);k++){ const v=rows[k][i]; if(v==null) continue; const L=typeof v==="number"?(c.fmt==="int"?String(Math.round(v)).length+3:String(Math.round(v)).length+5):String(v).length+2; if(L>m)m=L; }
+    return Math.max(8,Math.min(m,c.fmt==="txt"||!c.fmt?48:18)); });
+  let x=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+<sheetPr><pageSetUpPr fitToPage="1"/></sheetPr><dimension ref="A1:${last}${Math.max(lastRow+2,H)}"/>
+<sheetViews><sheetView workbookViewId="0" showGridLines="0"><pane${freeze?` xSplit="${freeze}"`:""} ySplit="${H}" topLeftCell="${colL(freeze)}${H+1}" activePane="${freeze?"bottomRight":"bottomLeft"}" state="frozen"/></sheetView></sheetViews>
+<sheetFormatPr defaultRowHeight="15"/><cols>${widths.map((w,i)=>`<col min="${i+1}" max="${i+1}" width="${w.toFixed(1)}" customWidth="1"/>`).join("")}</cols><sheetData>`;
+  x+=`<row r="1" ht="24" customHeight="1">${strC(1,0,o.title||"",1)}</row>`;
+  x+=`<row r="2">${strC(2,0,o.subtitle||"",2)}</row>`;
+  x+=`<row r="4" ht="30" customHeight="1">${cols.map((c,i)=>strC(H,i,c.h,3)).join("")}</row>`;
+  rows.forEach((r,k)=>{ const R=H+1+k, alt=k%2===1;
+    x+=`<row r="${R}">`+cols.map((c,i)=>{ const v=r[i];
+      if(v==null||v==="") return "";
+      if(typeof v==="number"&&isFinite(v)){ const s=c.fmt==="int"?(alt?9:6):(c.fmt==="txt"?(alt?7:4):(alt?8:5)); return c.fmt==="txt"?strC(R,i,v,s):numC(R,i,v,s); }
+      const iso=typeof v==="string"&&/^(\d{4})-(\d{2})-(\d{2})$/.exec(v); return strC(R,i,iso?iso[3]+"/"+iso[2]+"/"+iso[1]:v,alt?7:4); }).join("")+`</row>`; });
+  if(o.note) x+=`<row r="${lastRow+2}">${strC(lastRow+2,0,o.note,10)}</row>`;
+  x+=`</sheetData>${rows.length?`<autoFilter ref="A${H}:${last}${lastRow}"/>`:""}<pageMargins left="0.4" right="0.4" top="0.5" bottom="0.5" header="0.3" footer="0.3"/><pageSetup orientation="landscape" paperSize="9" fitToWidth="1" fitToHeight="0"/></worksheet>`;
+  const sheet=String(o.sheet||"Dati").replace(/[\\\/\?\*\[\]:]/g," ").slice(0,31);
+  const enc=new TextEncoder(), F=(name,s)=>({name,data:enc.encode(s)});
+  return zip([
+    F("[Content_Types].xml",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/><Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/></Types>`),
+    F("_rels/.rels",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/></Relationships>`),
+    F("docProps/core.xml",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>${X(o.title||"")}</dc:title><dc:creator>Banca Widiba</dc:creator><dcterms:created xsi:type="dcterms:W3CDTF">${new Date().toISOString().replace(/\.\d+Z$/,"Z")}</dcterms:created></cp:coreProperties>`),
+    F("xl/workbook.xml",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><bookViews><workbookView/></bookViews><sheets><sheet name="${X(sheet)}" sheetId="1" r:id="rId1"/></sheets>${rows.length?`<definedNames><definedName name="_xlnm._FilterDatabase" localSheetId="0" hidden="1">'${X(sheet).replace(/'/g,"''")}'!$A$${H}:$${last}$${lastRow}</definedName><definedName name="_xlnm.Print_Titles" localSheetId="0">'${X(sheet).replace(/'/g,"''")}'!$${H}:$${H}</definedName></definedNames>`:""}</workbook>`),
+    F("xl/_rels/workbook.xml.rels",`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`),
+    F("xl/styles.xml",STYLES),
+    F("xl/worksheets/sheet1.xml",x)
+  ]);
+}
+/* ---------- salva / condividi ---------- */
+const UA=navigator.userAgent||"";
+const IOS=/iPhone|iPad|iPod/i.test(UA)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+const MOBILE=IOS||/Android/i.test(UA);
+const INAPP_IOS=IOS&&!/Safari\//.test(UA); // browser interno di un'app (WKWebView): niente "Safari/" nello user agent
+function plainDownload(blob,name){ const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),15000); }
+function tip(m){ if(typeof window.toast==="function") window.toast(m); }
+async function wdbSave(blob,name,opt){
+  opt=opt||{};
+  if(MOBILE&&navigator.share&&typeof File!=="undefined"){
+    let file=null; try{ file=new File([blob],name,{type:blob.type||"application/octet-stream"}); }catch(e){}
+    if(file&&(!navigator.canShare||navigator.canShare({files:[file]}))){
+      try{ await navigator.share({files:[file],title:name}); return true; }
+      catch(e){ if(e&&e.name==="AbortError") return false; }
+    }
+  }
+  if(INAPP_IOS){ sheet(blob,name,opt); return false; }
+  plainDownload(blob,name); return true;
+}
+function safariURL(token){ const u=location.href.split("#")[0]+(token?"#wdbdl="+encodeURIComponent(token):""); return u; }
+function css(){ if(document.getElementById("wdbfcss")) return; const s=document.createElement("style"); s.id="wdbfcss"; s.textContent=`
+.wdbf-bk{position:fixed;inset:0;background:rgba(44,46,57,.45);z-index:9999;display:flex;align-items:flex-end;justify-content:center}
+.wdbf{background:#F5F1E9;color:#2C2E39;width:min(520px,100%);border-radius:16px 16px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom));font:14px/1.45 -apple-system,system-ui,sans-serif;box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+.wdbf h4{margin:0 0 4px;font-size:16px}.wdbf p{margin:0 0 14px;color:#5E6170;font-size:13px}
+.wdbf .fn{display:inline-block;background:#fff;border-radius:6px;padding:2px 8px;font-size:12px;color:#2C2E39;margin-top:4px;word-break:break-all}
+.wdbf button,.wdbf a{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:10px;padding:13px;margin:0 0 8px;font:600 15px -apple-system,system-ui,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 1px 2px rgba(44,46,57,.05),0 8px 22px -8px rgba(44,46,57,.2)}
+.wdbf .p{background:#D03F65;color:#fff}.wdbf .s{background:#fff;color:#2C2E39}.wdbf .g{background:none;box-shadow:none;color:#5E6170;font-weight:500}
+.wdbf-ban{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9998;background:#2C2E39;color:#fff;border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:10px;font:14px -apple-system,system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.wdbf-ban span{flex:1}.wdbf-ban button{border:0;border-radius:8px;padding:9px 12px;background:#D03F65;color:#fff;font:600 14px -apple-system,system-ui,sans-serif}.wdbf-ban .x{background:none;padding:6px;font-size:18px}`; document.head.appendChild(s); }
+function sheet(blob,name,opt){
+  css(); const url=safariURL(opt.token);
+  const bk=document.createElement("div"); bk.className="wdbf-bk";
+  bk.innerHTML=`<div class="wdbf" role="dialog" aria-label="Salva o condividi"><h4>Salva o condividi il file</h4>
+    <p>Questa app non permette di salvare i file dal suo browser interno. Apri la pagina in Safari: il file si prepara di nuovo e da lì puoi salvarlo su File, inviarlo per mail, WhatsApp o Teams.<br><span class="fn">${X(name)}</span></p>
+    <a class="p" href="x-safari-${X(url)}">Apri in Safari</a>
+    <button class="s" data-a="copy">Copia il link della pagina</button>
+    <button class="s" data-a="view">Mostra qui il file</button>
+    <button class="g" data-a="close">Annulla</button></div>`;
+  document.body.appendChild(bk);
+  bk.addEventListener("click",async e=>{ const b=e.target.closest("[data-a]"); if(e.target===bk||(b&&b.dataset.a==="close")){ bk.remove(); return; } if(!b) return;
+    if(b.dataset.a==="copy"){ try{ await navigator.clipboard.writeText(url); b.textContent="Link copiato: incollalo in Safari"; }catch(err){ prompt("Copia questo link e aprilo in Safari:",url); } }
+    if(b.dataset.a==="view"){ bk.remove(); plainDownload(blob,name); } });
+}
+/* riapertura in Safari con #wdbdl=…: il download riparte con un tocco (serve un gesto dell'utente) */
+const HANDLERS={};
+function wdbOnToken(prefix,fn){ HANDLERS[prefix]=fn; }
+function checkHash(){
+  const m=location.hash.match(/#wdbdl=([^&]+)/); if(!m) return;
+  const token=decodeURIComponent(m[1]); const pre=token.split(":")[0]; const fn=HANDLERS[pre]; if(!fn) return;
+  css(); const ban=document.createElement("div"); ban.className="wdbf-ban";
+  ban.innerHTML=`<span>Il file che hai chiesto è pronto.</span><button data-go>Scarica</button><button class="x" aria-label="Chiudi">×</button>`;
+  document.body.appendChild(ban);
+  ban.addEventListener("click",e=>{ if(e.target.closest("[data-go]")){ try{ fn(token.slice(pre.length+1)); }catch(err){ console.error(err); } }
+    if(e.target.closest("[data-go]")||e.target.closest(".x")){ ban.remove(); history.replaceState(null,"",location.href.split("#")[0]); } });
+}
+window.addEventListener("load",()=>setTimeout(checkHash,1200));
+window.wdbXlsx=wdbXlsx; window.wdbSave=wdbSave; window.wdbOnToken=wdbOnToken;
+window.wdbEnv={IOS,MOBILE,INAPP_IOS};
+})();
+
+wdbOnToken("x",a=>downloadXlsx(null,+a||0));
+wdbOnToken("sel",a=>exportCSV(a.split(",").filter(Boolean)));
+</script>
 </body>
 </html>
