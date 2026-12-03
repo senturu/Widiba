@@ -351,8 +351,12 @@ document.addEventListener("click",e=>{const b=e.target.closest(".ac [data-a]");i
   try{await Promise.all(["WBook","WMed","WBold","WLight"].map(f=>document.fonts.load("20px "+f)))}catch(e){}
   try{const r=await fetch(new URL("parole_che_contano.json",document.baseURI).href,{cache:"no-store"});if(r.ok){const j=await r.json();if(j&&Array.isArray(j.cards))DATA=Object.assign({},DEF,j)}}catch(e){}
   render();
-  if(/#admin/.test(location.hash))renderAdmin();
+  checkAdmin(true);
 })();
+function wantAdmin(){return /admin/i.test(location.hash)||/(^|[?&])admin\b/i.test(location.search)}
+function checkAdmin(first){if(!wantAdmin()||document.body.classList.contains("admin"))return;renderAdmin();setTimeout(()=>$("#admin").scrollIntoView({behavior:first?"auto":"smooth",block:"start"}),60)}
+window.addEventListener("hashchange",()=>checkAdmin(false));
+(function(){let n=0,t;document.addEventListener("click",e=>{if(!e.target.closest("#title"))return;n++;clearTimeout(t);t=setTimeout(()=>n=0,1500);if(n>=5){n=0;if(!document.body.classList.contains("admin")){renderAdmin();$("#admin").scrollIntoView({behavior:"smooth"})}}})})();
 window.addEventListener("load",()=>{if(window.wdbOnToken)wdbOnToken("card",id=>{const c=DATA.cards.find(x=>x.id===id),f=c&&FILES[c.id];if(f)wdbSave(f,f.name,{})})});
 </script>
 <script>
