@@ -1,5 +1,41 @@
 <!DOCTYPE html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="it" data-hub-app="editor"><head><meta charset="utf-8"><script>
+/* ===== CF HUB Studio · ponte tra le app (Visual Studio, Editor CF HUB, Tool CF) =====
+   Quando l'app è aperta dentro CF HUB Studio parla con il guscio tramite postMessage:
+   - "ready"            l'app è pronta (il guscio le manda la configurazione GitHub e i messaggi in attesa)
+   - "gh-config"        il guscio passa la configurazione GitHub condivisa (wdb_gh_cfg)
+   - "gh-config-set"    l'app ha salvato una nuova configurazione: il guscio la gira alle altre
+   - qualsiasi altro tipo con "to" viene consegnato dal guscio all'app indicata.
+   Fuori dal guscio non fa nulla (WDBHUB.inHub = false). */
+(function(){
+  var APP=document.documentElement.getAttribute("data-hub-app")||"";
+  var inHub=false; try{ inHub=window.parent!==window; }catch(e){ inHub=true; }
+  var H={};
+  var api={
+    inHub:inHub, app:APP,
+    on:function(t,f){ (H[t]=H[t]||[]).push(f); },
+    send:function(type,payload,to){ if(!inHub) return false; window.parent.postMessage({wdbHub:1,type:type,payload:payload,to:to||"",from:APP},"*"); return true; }
+  };
+  window.WDBHUB=api;
+  window.addEventListener("message",function(e){
+    var d=e.data; if(!d||d.wdbHub!==1||e.source!==window.parent) return;
+    (H[d.type]||[]).forEach(function(f){ try{ f(d.payload,d); }catch(err){ console.error(err); } });
+  });
+  /* configurazione GitHub condivisa: la stessa chiave usata da converter, Tool CF e Visual Studio */
+  var K="wdb_gh_cfg", applying=false;
+  api.on("gh-config",function(c){ if(!c) return; try{ applying=true; var cur={}; try{ cur=JSON.parse(localStorage.getItem(K)||"{}"); }catch(e){}
+    var n=Object.assign({},cur,c); if(!c.token&&cur.token) n.token=cur.token; localStorage.setItem(K,JSON.stringify(n)); }catch(e){} finally{ applying=false; } });
+  try{ var orig=Storage.prototype.setItem;
+    Storage.prototype.setItem=function(k,v){ orig.call(this,k,v); if(inHub&&!applying&&k===K){ try{ if(this===window.localStorage) api.send("gh-config-set",JSON.parse(v)); }catch(e){} } };
+  }catch(e){}
+  if(inHub){
+    document.documentElement.classList.add("in-hub");
+    var go=function(){ api.send("ready",{app:APP,title:document.title}); };
+    if(document.readyState==="complete") setTimeout(go,0); else window.addEventListener("load",go);
+  }
+})();
+
+</script><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Widiba · Editor CF HUB</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTU0MCAyMTYwIDIxNjAiPjxwYXRoIGZpbGw9IiNEMDNGNjUiIGQ9Ik0xMTg3LjEsMTA1OC40Yy03NS43LDAtMTQ2LjItNDEuOS0xODUuMS0xMTAuNmMtOTMuNi0xNjUuNCw1MS41LTQxMSwzNDUuMS01ODMuOCBjMzMuNi0xOS44LDY3LjktMzcuNiwxMDIuMi01My40Yy0xMy41LTU1LjYtMzQuNS0xMDUuMS02My4zLTE0Ny42Yy00OC41LTcxLjctMTI0LjUtODIuNS0xNjUuNC04Mi41IGMtMTMzLjQsMC0yOTkuMSw4My4zLTQ1Mi45LDIyMS44YzQ4LjQsODguNSw3NC40LDE4Mi4xLDc5LjMsMjg1LjJjNy44LDE2NS0zNi42LDMxOS4xLTExNS45LDQwMi4xYy0zOS43LDQxLjYtODYuNyw2My42LTEzNiw2My42IGMtMTEyLjIsMC0xOTYuOC05OS40LTE5Ni44LTIzMS4xYzAtMTUzLjcsMTAyLjItMzUyLjEsMjY2LjctNTE4YzQuNC00LjUsOC45LTguOSwxMy40LTEzLjNjLTQyLjMtNTMuNi0xMDAuNC03NS41LTE0MC43LTc1LjUgYy0xNTEuNCwwLTMzMi4yLDE4Ny42LTQzOS42LDQ1Mi45Yy03LjIsMTcuOC0yNy41LDI2LjQtNDUuMywxOS4yYy0xNy44LTcuMi0yNi40LTI3LjUtMTkuMi00NS4zIGMxMTkuNi0yOTUuNSwzMjIuMi00OTQuMSw1MDQuMS00OTQuMWM1NS40LDAsMTM0LjMsMjUuNywxOTEuNyw5NS4zQzg5My44LDk4LjEsMTA3My4xLDEzLjMsMTIyMC42LDEzLjNjOTMsMCwxNzQuMyw0MC44LDIyMi45LDExMiBjMzEuNyw0Ni40LDU1LjIsOTguOCw3MC43LDE1OC4xYzE4Ni45LTcxLjYsMzY5LjctODEsNDc5LjQtMTcuN2M0MS43LDIyLjMsNzMuNSw2NC40LDgyLjYsODRjMzkuNSw3My42LDQ1LjYsMTgyLDE2LjcsMjk3LjcgYy01MSwyMDQuMS0xNzMuOSwzNDEuMS0zMDUuOCwzNDEuMWMtNTcuMSwwLTExNi4xLTM5LjItMTQzLjUtOTUuMmMtMTcuNS0zNi0zNi43LTEwOS41LDMyLTE5Ny4zYzYwLTc2LjcsMTc2LjEtMTMzLjMsMzE4LjUtMTU1LjMgYzAsMCw0NS4zLTYuNyw0Ni40LTYuN2MyLTM0LDAuMS02Ni41LTUuNy05NC45Yy00LjUtMjIuMS0xMS4zLTQyLTIwLjQtNTguOWwtMS42LTMuNGMtMy40LTcuNC0yNi0zNy44LTUzLTUyLjQgYy05NC01NC42LTI2MS4yLTM5LjItNDMxLjUsMjguM2M4LDUzLjcsMTAuNSwxMTIuNCw3LjYsMTc2LjNjLTEzLjEsMjg2LjYtMTY2LjgsNTI0LjEtMzQyLjYsNTI5LjQgQzExOTEuMywxMDU4LjMsMTE4OS4yLDEwNTguNCwxMTg3LjEsMTA1OC40eiBNMTQ2Mi4xLDM4MS42Yy0yNi44LDEyLjgtNTMuNCwyNy03OS42LDQyLjRjLTI1MS4xLDE0Ny44LTM5MS42LDM2NC4xLTMxOS45LDQ5MS41IGMzMi41LDU3LjYsODcuNyw3Ni43LDEyOC42LDc1LjZjMTM3LjktNC4yLDI2NC0yMTguNSwyNzUuMi00NjUuM0MxNDY4LjgsNDczLjcsMTQ2Ny40LDQyNS43LDE0NjIuMSwzODEuNnogTTcxNS41LDM1Mi4yIGMtMC4zLDAuMy0wLjcsMC43LTEsMUM1NjIuNCw1MDYuNSw0NjcuOSw2ODYuNyw0NjcuOSw4MjMuM2MwLDgwLjcsNDMuNywxNjIuNCwxMjcuMywxNjIuNGMzMC4yLDAsNTkuMS0xNC4yLDg1LjctNDIuMiBjNjUuNi02OS4xLDEwMy41LTIwNy41LDk2LjctMzUyLjZDNzczLjQsNTAzLjIsNzUzLjUsNDI2LjgsNzE1LjUsMzUyLjJ6IE0yMDMxLjEsNjA1LjRsLTI2LjUsMy45IGMtMTIzLjEsMTkuMS0yMjYuMyw2Ny42LTI3NC45LDEyOS44Yy0zNC4yLDQzLjctNDIuNiw4Ni43LTI0LjMsMTI0LjJjMTcuOCwzNi41LDU1LjEsNTYuMiw4MS4xLDU2LjIgYzk4LjEsMCwxOTYuNS0xMTkuNCwyMzguOS0yODkuMkMyMDI3LjUsNjIyLDIwMjkuNCw2MTMuNywyMDMxLjEsNjA1LjR6Ii8+PC9zdmc+">
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAEPElEQVRYhc2XXWxTZRjHf+9pT097tnZdO8rWjvGxDGcYOiUyJRBBiUYYaoxI4qIxkY8rYuIFiR8heqGit174EbggSjR4IWQybxREAgyIYSM6hFkBRxldu36fdv06x4uZ1somIIP6XJ7nfZ7f//2/73nPewR/hWEMK5lE3RYD43mgA6hhZkMDfhaIPTZH/FMh2rIAAiCdDvuMQvEABvfOMHS6GBCyqVtVGwLCMIaVdNJx4g7CSyJUR+JBKZOo21IFOEBnJlG3STIweqoAB8DA6BFaPJgEaqukISVVEQ5QK1URDkDVBZhvpdjQdSbOByiMjmNy1mDrWICQTTfVQ2jxoHGzYD2bJ7bvKMkjg1jbW7A0uSmE4mTOjeB9swezu25mBGT9V4h/e5JCJIm1vQXnUw+Ruxgk+OHXOB65D+e6ZRUzTp8eJtbbj3f7C7cuILL3MFr/EA0vPY7sdZE4OEDyxzMIs5nGbRuweN1TNrz8+k7qn15O9sJVJs6PUBhPIllMKHfPpf7JZZjdjorxU+6B2IF+sr+P4ntvE5IyOUT21FMIx5m1ae208PSgn0JMY/yLQzjXLqVh4xrk2fUYeR3t5FkCb+9mzo7NSKoyvYDM0CWSB0/je7cMzwxdIrr/KM3vvExoZx+OR++vqNG1DGMf9VJMZrAv70CSzThWLynbrEjYVywmNzKGduIs9lWdpVzla2gYhHf1MfvV9SW4kSsw9nEvjds2oLR6KWoZjEKxVJIPxRh5bRdKWzO+t15EmdeIns1N6ZDscZIPRqdfgtTxX7DMb8TiaygvR+8x7MsXY2matF2e5SQfimFpcqOnMgS278az8QnUJQsBKESTSLayxbkr48R7j6MN+tFTaVzPrqwQUOFA9sJVXM+t+pu3BolDAzjXLp1yRqFdfTi7u0pwgPxICEuzB4DkwdNcff9LrO0ttHywGbVjAda7mqcX4O5ZjexxltUHI8ieeqQaW+lZIZzA7LJTjKWY8I/iXNNVyhm6TnrQj23RXPJjMSL7jjJnx0bsD9+DUSiSvTyGdeG/CPhnFCNJzC57GR5JImQTkmIh98cYtvYWEKKU106dQ2nzIdXayP4WoKazFWFTQDcIffINrvUrK8ZzvaPY4pvFhH8Uo6gjTBLRvT9Q99gDk4VNbrL+AIauIySJwniCyJ7vaXpj8nph65hP+LPvMDlUtAE/1rZm7CsWX8O47lEc3X+M1JEzSLU2TM5aGl95pjSL6FeH0U79irLAS3roIp4t67Atmld2bDxB+qdhlNYmlFbvlP1v6FtQjKXQJ3LIja5rcvlglHwohrWtGUmRr9fqvwm4nVH1+8D/QkCqivyEBAxVUcCQJBCfV4suEHsmf80Sjn6g8wZqZjIGVEe4SxKiLStkUzcwcCfhQjZ1C7EoJwGoakNAdYS7BGIr0H+bNmYKOC4QW1VHuEtVGwIAfwKrkaEBHkTG+QAAAABJRU5ErkJggg==">
@@ -67,7 +103,7 @@ button{cursor:pointer}
 #sw .c:hover{outline:2px solid var(--magenta);outline-offset:1px}
 #sw .auto{width:auto;padding:0 9px;font-size:12px;display:flex;align-items:center;background:#fff}
 /* area canvas */
-#stage{flex:1 1 auto;min-height:0;overflow:auto;padding:22px 20px 120px;display:flex;justify-content:center}
+#stage{flex:1 1 auto;min-height:0;overflow:auto;padding:22px 20px 120px;display:flex;justify-content:center;align-items:flex-start}
 #phone{width:400px;flex:0 0 auto;background:var(--app);border-radius:30px;box-shadow:0 18px 50px rgba(44,46,57,.18),0 0 0 9px #fff,0 0 0 10px var(--hair);min-height:760px;padding-bottom:30px;position:relative}
 #phone.wide{width:680px}
 #phone .apphead{height:56px;line-height:56px;text-align:center;position:relative;font-family:WidibaMedium;font-size:16px;padding:0 44px 0 52px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -100,7 +136,7 @@ button{cursor:pointer}
 .futureStyle-headline4{font-family:WidibaMedium;font-size:19px;line-height:1.25}
 .futureStyle-headline5{font-family:WidibaMedium;font-size:17px;line-height:1.28}
 .futureStyle-headline6{font-family:WidibaMedium;font-size:15px;line-height:1.3;letter-spacing:.3px}
-.rt strong,.rt b,.rtv strong{font-family:WidibaBold;font-weight:400}
+.rt strong,.rt b,.rtv strong,.rtv b{font-family:WidibaBold;font-weight:700;font-synthesis:none}
 .rt em,.rt i{font-style:italic}
 .rt:empty:before{content:attr(data-ph);color:#B6AEA4}
 .rt[contenteditable]:focus{background:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1px #EBD3DA;border-radius:4px}
@@ -248,7 +284,6 @@ pre.code{background:#1F2029;color:#E9E6F0;border-radius:10px;padding:12px;font-s
   <span class="sep"></span>
   <button class="tb" onclick="App.showJSON()" title="Vedi il JSON che verrà esportato">JSON</button>
   <button class="tb" onclick="App.copyArticle()" title="Copia l'articolo formattato, da incollare in un altro strumento">Copia articolo</button>
-  <button class="tb" onclick="App.toolIcons()" title="Crea le icone (tool e converter) nel formato di Tool CF">Icone Tool CF</button>
   <button class="tb" onclick="App.settings()" title="Impostazioni">⚙</button>
   <button class="tb pri" onclick="App.exportPackage()" title="Scarica il pacchetto .zip: JSON, immagini, PDF, istruzioni e articolo HTML">Scarica pacchetto</button>
 </div>
@@ -514,6 +549,7 @@ RT.serialize=function(lines){
   return h||"<p><br></p>";
 };
 RT.clean=function(html){ const d=document.createElement("div"); d.innerHTML=html||""; return RT.normalize(d); };
+RT.cleanPaste=function(html){ const d=document.createElement("div"); d.innerHTML=RT.clean(html); d.querySelectorAll("span,font").forEach(sp=>sp.replaceWith(...sp.childNodes)); return d.innerHTML; };
 RT.plain=function(html){ const d=document.createElement("div"); d.innerHTML=String(html||"").replace(/<\/(p|li|div)>/g,"$&\n").replace(/<br\s*\/?>/g,"\n"); return d.textContent.replace(/\n{3,}/g,"\n\n").trim(); };
 /* l'HTML Quill si può mostrare così com'è nell'area modificabile */
 RT.toEdit=html=>{ const h=String(html||"").trim(); if(!h) return "<p><br></p>"; return /^<(p|ul|ol|div|h\d)/i.test(h)?h:"<p>"+h+"</p>"; };
@@ -533,10 +569,14 @@ RT.field=function(holder,key,opts={}){
   el.addEventListener("input",()=>{ clearTimeout(tmr); tmr=setTimeout(save,350); });
   el.addEventListener("blur",()=>{ clearTimeout(tmr); save(); });
   el.addEventListener("focus",()=>{ ACTIVE={el,holder,key,html,save}; if(opts.uid) App.select(opts.uid,true); TB.refresh(); });
-  el.addEventListener("keydown",e=>{ if(!html&&e.key==="Enter"){ e.preventDefault(); } });
+  el.addEventListener("keydown",e=>{ if(!html&&e.key==="Enter"){ e.preventDefault(); return; }
+    if(!html||!(e.metaKey||e.ctrlKey)||e.altKey) return; const k=e.key.toLowerCase();
+    const map=e.shiftKey?{x:"strikeThrough",7:"insertOrderedList",8:"insertUnorderedList",l:"al",e:"ac",r:"ar",j:"aj"}:{b:"bold",i:"italic",u:"underline",k:"link","\\":"clear"};
+    const c=map[k]||(e.shiftKey&&map[e.code&&e.code.replace(/^Digit/,"")]); if(!c) return;
+    e.preventDefault(); e.stopPropagation(); SAVEDRANGE=getSelection().rangeCount?getSelection().getRangeAt(0).cloneRange():null; TB.cmd(c); });
   el.addEventListener("paste",e=>{ e.preventDefault(); const cd=e.clipboardData;
     const h=cd.getData("text/html"), t=cd.getData("text/plain");
-    if(html&&h){ const clean=RT.clean(h.replace(/<!--[\s\S]*?-->/g,"")); document.execCommand("insertHTML",false,clean.replace(/^<p>([\s\S]*)<\/p>$/,"$1")); }
+    if(html&&h){ const clean=RT.cleanPaste(h.replace(/<!--[\s\S]*?-->/g,"")); document.execCommand("insertHTML",false,/^<p>((?!<\/p>)[\s\S])*<\/p>$/.test(clean)?clean.slice(3,-4):clean); ACTIVE.el.querySelectorAll("p:empty").forEach(x=>x.remove()); }
     else document.execCommand("insertText",false,html?t:t.replace(/\s*\n\s*/g," ")); });
   el.addEventListener("drop",e=>{ if(e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files.length) e.preventDefault(); });
   el.addEventListener("keyup",()=>TB.refresh()); el.addEventListener("mouseup",()=>TB.refresh());
@@ -553,11 +593,11 @@ TB.build=function(){
   <div class="g"><select id="tbStyle" title="Stile del paragrafo" onmousedown="TB.keep()">
     <option value="0">Testo normale</option><option value="1">Titolo 1</option><option value="2">Titolo 2</option><option value="3">Titolo 3</option><option value="4">Titolo 4</option><option value="5">Titolo 5</option><option value="6">Titolo 6</option></select>
     <select id="tbSize" title="Dimensione del testo" onmousedown="TB.keep()"><option value="">Normale</option><option value="small">Piccolo</option><option value="large">Grande</option><option value="huge">Molto grande</option></select></div>
-  <div class="g">${b("bold","bold","Grassetto (Ctrl+B)")}${b("italic","italic","Corsivo (Ctrl+I)")}${b("underline","under","Sottolineato (Ctrl+U)")}${b("strikeThrough","strike","Barrato")}
+  <div class="g">${b("bold","bold","Grassetto (Cmd/Ctrl+B)")}${b("italic","italic","Corsivo (Cmd/Ctrl+I)")}${b("underline","under","Sottolineato (Cmd/Ctrl+U)")}${b("strikeThrough","strike","Barrato (Cmd/Ctrl+Maiusc+X)")}
     <span class="swwrap"><button data-c="color" title="Colore del testo" onmousedown="event.preventDefault()">${ico("color")}<span id="tbCol" style="display:inline-block;width:10px;height:10px;border-radius:3px;margin-left:3px;background:var(--blu)"></span></button><div id="sw"></div></span></div>
   <div class="g">${b("al","al","Allinea a sinistra")}${b("ac","ac","Centra")}${b("ar","ar","Allinea a destra")}${b("aj","aj","Giustifica")}</div>
   <div class="g">${b("insertUnorderedList","ul","Elenco puntato")}${b("insertOrderedList","ol","Elenco numerato")}</div>
-  <div class="g">${b("link","link","Inserisci link (web, e-mail, telefono, PDF del pacchetto)")}${b("unlink","unlink","Togli link")}${b("var","user","Inserisci il nome del CF ({{usermeta.id_firstname}})")}${b("emoji","emoji","Inserisci un simbolo")}${b("clear","clear","Togli formattazione")}</div>
+  <div class="g">${b("link","link","Inserisci link (web, e-mail, telefono, PDF del pacchetto)")}${b("unlink","unlink","Togli link")}${b("var","user","Inserisci il nome del CF ({{usermeta.id_firstname}})")}${b("emoji","emoji","Inserisci un simbolo")}${b("clear","clear","Togli formattazione (Cmd/Ctrl+\\). Senza selezione vale per tutto il testo")}</div>
   <span class="hint" id="tbHint">Clicca su un testo nella pagina per scrivere e formattare</span>`;
   $("#tbar").addEventListener("click",e=>{ const bt=e.target.closest("button[data-c]"); if(bt) TB.cmd(bt.dataset.c,bt); });
   $("#tbStyle").addEventListener("change",e=>TB.headline(+e.target.value));
@@ -614,7 +654,10 @@ TB.cmd=function(c,btn){
   else if(c==="link") return TB.link();
   else if(c==="var") document.execCommand("insertText",false,"{{usermeta.id_firstname}}");
   else if(c==="emoji") return TB.emoji();
-  else if(c==="clear"){ document.execCommand("removeFormat"); TB.lines().forEach(el=>{ $$("span",el).forEach(sp=>{ if(/futureStyle|ql-size/.test(sp.className)) sp.replaceWith(...sp.childNodes); }); }); }
+  else if(c==="clear"){ const s0=getSelection(); if(s0.isCollapsed){ const r=document.createRange(); r.selectNodeContents(ACTIVE.el); s0.removeAllRanges(); s0.addRange(r); }
+    document.execCommand("removeFormat");
+    const rg=getSelection().rangeCount?getSelection().getRangeAt(0):null;
+    $$("b,strong,i,em,u,s,strike,del,font,span",ACTIVE.el).forEach(n=>{ if(!rg||rg.intersectsNode(n)) n.replaceWith(...n.childNodes); }); TB.lines().forEach(el=>{ $$("span",el).forEach(sp=>{ if(/futureStyle|ql-size/.test(sp.className)) sp.replaceWith(...sp.childNodes); }); }); }
   TB.after();
 };
 TB.headline=function(n){
@@ -1716,4 +1759,34 @@ App.toolIcons=function(){
   (document.fonts&&document.fonts.load?document.fonts.load("300 24px WidibaLight"):Promise.resolve()).then(draw,draw);
 };
 
+
+/* ============ CF HUB Studio: immagini e webinar che arrivano dal Visual Studio ============ */
+App.fromVS=async function(p){
+  if(!p||!p.dataURL) return;
+  const blob=await (await fetch(p.dataURL)).blob(); const file=()=>new File([blob],p.name||"visual.png",{type:"image/png"});
+  const s=sel(); const canImg=s&&["image","card","grid_element"].includes(s.type);
+  const w=p.webinar;
+  const opts=[];
+  if(canImg) opts.push(["sel","Metti nel blocco selezionato","«"+typeLabel(s)+(s._name?" · "+s._name:"")+"»: sostituisce la sua immagine"]);
+  opts.push(["img","Nuova immagine",(App.where(T.image()).desc)+(w&&w.page?", collegata alla pagina «Aggiungi al calendario»":"")]);
+  if(w) opts.push(["card","Card del webinar","Immagine, titolo, data"+(w.page||w.teams?" e collegamento al "+(w.page?"calendario":"link Teams"):"")]);
+  if(w&&w.page) opts.push(["btn","Solo il pulsante «Aggiungi al calendario»","Un pulsante che apre la pagina invito"]);
+  const body=`<div style="display:flex;gap:14px;align-items:flex-start">
+      <img src="${p.dataURL}" style="width:150px;max-height:200px;object-fit:contain;border-radius:8px;background:#fff;box-shadow:0 1px 2px rgba(44,46,57,.08),0 6px 16px -8px rgba(44,46,57,.3)">
+      <div style="font-size:13px;line-height:1.45"><b>${esc(p.name||"immagine")}</b><br>${p.w}×${p.h} px
+      ${w?`<div style="margin-top:8px"><b>${esc(w.title)}</b><br>${esc(w.when)}${w.page?`<br><span style="color:#6C6F7A">Pagina invito pronta</span>`:`<br><span style="color:#B5543C">Pagina invito non ancora pubblicata</span>`}</div>`:""}</div></div>
+    <div style="margin-top:14px;display:flex;flex-direction:column;gap:8px">${opts.map((o,i)=>`<label style="display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:10px;padding:10px 12px;box-shadow:0 1px 2px rgba(44,46,57,.05),0 6px 16px -8px rgba(44,46,57,.2);cursor:pointer">
+      <input type="radio" name="vsopt" value="${o[0]}"${i===0?" checked":""} style="margin-top:3px"><span><b>${esc(o[1])}</b><br><span style="font-size:12px;color:#6C6F7A">${esc(o[2])}</span></span></label>`).join("")}</div>`;
+  const md=UIX.modal("Dal Visual Studio",body,`<button class="btn" data-r="0">Annulla</button><button class="btn pri" data-r="1">Inserisci</button>`);
+  md.el.querySelector(".mf").addEventListener("click",async e=>{ const b=e.target.closest("[data-r]"); if(!b) return;
+    const v=(md.el.querySelector('input[name="vsopt"]:checked')||{}).value; md.close(); if(b.dataset.r!=="1"||!v) return;
+    const link=w&&(w.page||w.teams)?{type:"url",url:w.page||w.teams}:null;
+    if(v==="sel"){ await P.setImage(s,file()); }
+    else if(v==="img"){ const nb=App.insert("image",{focus:false}); nb._name=(p.title||"visual").toLowerCase().slice(0,30); if(w&&w.page) ed(nb).link={type:"url",url:w.page}; await P.setImage(nb,file()); }
+    else if(v==="card"){ const nb=App.insert("card",{focus:false}); nb.title=TXT(w.title,false); nb.caption=TXT(w.when+" · ora italiana",false); nb._name=(w.title||"webinar").toLowerCase().slice(0,30); if(link) ed(nb).link=link; await P.setImage(nb,file()); }
+    else if(v==="btn"){ const nb=App.insert("button",{focus:false}); nb.cta_btn.text="Aggiungi al calendario"; nb._name="aggiungi al calendario"; ed(nb).link={type:"url",url:w.page}; App.changed(uid(nb)); }
+    toast("Inserito dal Visual Studio");
+  });
+};
+if(window.WDBHUB) WDBHUB.on("to-editor",p=>App.fromVS(p));
 </script></body></html>
