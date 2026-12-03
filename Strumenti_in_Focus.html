@@ -690,7 +690,7 @@ const DATA_RAW={"generato":"2026-11-30","headerNote":"La view sulle singole stra
 </script>
 <script>
 /* ============ Widiba · Strumenti in Focus — data layer ============ */
-const APP_VER="2.4";
+const APP_VER="2.5";
 const APP_BUILD="2026-11-30";   // data di creazione della versione (mostrata in (i))
 const TOOL={ nameHtml:"Strumenti in Focus", src:"advisory", itemsLabel:"Strategie in focus",
   xlsx:[{ file:"strumenti_in_focus_xlsx.json", fb:"Strumenti_in_Focus", label:"Strumenti in Focus" }] };
@@ -1163,9 +1163,10 @@ function openStratFromSuggest(name){
 }
 function removeStrat(name){ const i=S.strat.indexOf(name); if(i>=0) S.strat.splice(i,1); renderExplore(); }
 function catKey(s){ return String(s||"").toLowerCase().replace(/\s+/g," ").trim().replace(/\bdefense\b/g,"defence"); }
+function areaLabel(row){ const a=row.areaGeo||"", ac=row.assetClass||""; return /^(Azionario|Obbligazionario)$/.test(ac)&&a.indexOf(ac)===0?a:(ac+" "+a); }
 function catMatch(row,c){
   const r=catKey(row.strategia), k=catKey(c);
-  if(r===k) return true;
+  if(r===k||catKey(areaLabel(row))===k) return true;
   const m=/^azionario settoriale (.+)$/.exec(k);
   if(m) return r===m[1] || r==="azionario global "+m[1];
   return false;
