@@ -1,33 +1,118 @@
 {
-  "generato": "2026-11-25",
+  "generato": "2026-12-03",
+  "versione": 2,
+  "tools": [
+    {
+      "key": "sinottica",
+      "name": "Tabella Sinottica",
+      "icon": "builtin:sinottica",
+      "tool": "https://senturu.github.io/Widiba/Sinottica_Interno.html",
+      "converter": "https://senturu.github.io/Widiba/Sinottica_Converter.html"
+    },
+    {
+      "key": "fondietf",
+      "name": "Analitica Fondi & ETF",
+      "icon": "builtin:fondietf",
+      "tool": "https://senturu.github.io/Widiba/Analitica_Fondi_ETF_Interno.html",
+      "converter": "https://senturu.github.io/Widiba/Analitica_Fondi_ETF_Converter.html"
+    },
+    {
+      "key": "etcetn",
+      "name": "Analitica ETC & ETN",
+      "icon": "builtin:etcetn",
+      "tool": "https://senturu.github.io/Widiba/Analitica_ETC_ETN_Interno.html",
+      "converter": "https://senturu.github.io/Widiba/Analitica_ETC_ETN_Converter.html"
+    },
+    {
+      "key": "bond",
+      "name": "Analitica Bond",
+      "icon": "builtin:bond",
+      "tool": "https://senturu.github.io/Widiba/Analitica_Bond_Interno.html",
+      "converter": "https://senturu.github.io/Widiba/Analitica_Bond_Converter.html"
+    },
+    {
+      "key": "azioni",
+      "name": "Analitica Azioni",
+      "icon": "builtin:azioni",
+      "tool": "https://senturu.github.io/Widiba/Analitica_Azioni_Interno.html",
+      "converter": "https://senturu.github.io/Widiba/Analitica_Azioni_Converter.html"
+    },
+    {
+      "key": "focus",
+      "name": "Strumenti in Focus",
+      "icon": "builtin:focus",
+      "tool": "https://senturu.github.io/Widiba/Strumenti_in_Focus_Interno.html",
+      "converter": "https://senturu.github.io/Widiba/Strumenti_in_Focus_Converter.html"
+    },
+    {
+      "key": "portafogli",
+      "name": "Portafogli Modello",
+      "icon": "builtin:portafogli",
+      "tool": "https://senturu.github.io/Widiba/Portafogli_Modello_Interno.html",
+      "converter": "https://senturu.github.io/Widiba/Portafogli_Modello_Converter.html"
+    },
+    {
+      "key": "editor",
+      "name": "Editor CF HUB",
+      "icon": "glyph:edit",
+      "tool": "https://senturu.github.io/Widiba/Editor_CFHUB.html",
+      "converter": ""
+    },
+    {
+      "key": "focuslink",
+      "name": "Link Strumenti in Focus",
+      "icon": "glyph:link",
+      "tool": "https://senturu.github.io/Widiba/Strumenti_in_Focus_Link.html",
+      "converter": ""
+    },
+    {
+      "key": "parolechecontano",
+      "name": "Parole che contano",
+      "icon": "glyph:doc",
+      "tool": "https://senturu.github.io/Widiba/Parole_che_contano.html",
+      "converter": ""
+    }
+  ],
   "links": {
     "sinottica": {
-      "tool": "https://senturu.github.io/Widiba/Sinottica_302_Interno.html",
+      "tool": "https://senturu.github.io/Widiba/Sinottica_Interno.html",
       "converter": "https://senturu.github.io/Widiba/Sinottica_Converter.html"
     },
     "fondietf": {
-      "tool": "https://senturu.github.io/Widiba/Analitica_Fondi_ETF_217_Interno.html",
+      "tool": "https://senturu.github.io/Widiba/Analitica_Fondi_ETF_Interno.html",
       "converter": "https://senturu.github.io/Widiba/Analitica_Fondi_ETF_Converter.html"
     },
     "etcetn": {
-      "tool": "https://senturu.github.io/Widiba/Analitica_ETC_ETN_11_Interno.html",
+      "tool": "https://senturu.github.io/Widiba/Analitica_ETC_ETN_Interno.html",
       "converter": "https://senturu.github.io/Widiba/Analitica_ETC_ETN_Converter.html"
     },
     "bond": {
-      "tool": "https://senturu.github.io/Widiba/Analitica_Bond_155_Interno.html",
-      "converter": "https://senturu.github.io/Widiba/Analitica_Bond_Converter_130.html"
+      "tool": "https://senturu.github.io/Widiba/Analitica_Bond_Interno.html",
+      "converter": "https://senturu.github.io/Widiba/Analitica_Bond_Converter.html"
     },
     "azioni": {
-      "tool": "https://senturu.github.io/Widiba/Analitica_Azioni_17_Interno.html",
+      "tool": "https://senturu.github.io/Widiba/Analitica_Azioni_Interno.html",
       "converter": "https://senturu.github.io/Widiba/Analitica_Azioni_Converter.html"
     },
     "focus": {
-      "tool": "https://senturu.github.io/Widiba/Strumenti_in_Focus_18_Interno.html",
+      "tool": "https://senturu.github.io/Widiba/Strumenti_in_Focus_Interno.html",
       "converter": "https://senturu.github.io/Widiba/Strumenti_in_Focus_Converter.html"
     },
     "portafogli": {
       "tool": "https://senturu.github.io/Widiba/Portafogli_Modello_Interno.html",
       "converter": "https://senturu.github.io/Widiba/Portafogli_Modello_Converter.html"
+    },
+    "editor": {
+      "tool": "https://senturu.github.io/Widiba/Editor_CFHUB.html",
+      "converter": ""
+    },
+    "focuslink": {
+      "tool": "https://senturu.github.io/Widiba/Strumenti_in_Focus_Link.html",
+      "converter": ""
+    },
+    "parolechecontano": {
+      "tool": "https://senturu.github.io/Widiba/Parole_che_contano.html",
+      "converter": ""
     }
   }
 }
