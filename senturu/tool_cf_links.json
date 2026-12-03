@@ -70,7 +70,7 @@
       "name": "Parole che contano",
       "icon": "glyph:doc",
       "tool": "https://senturu.github.io/Widiba/Parole_che_contano.html",
-      "converter": ""
+      "converter": "https://senturu.github.io/Widiba/Parole_che_contano.html#admin"
     }
   ],
   "links": {
@@ -112,7 +112,7 @@
     },
     "parolechecontano": {
       "tool": "https://senturu.github.io/Widiba/Parole_che_contano.html",
-      "converter": ""
+      "converter": "https://senturu.github.io/Widiba/Parole_che_contano.html#admin"
     }
   }
 }
