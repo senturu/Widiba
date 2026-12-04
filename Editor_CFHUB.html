@@ -247,6 +247,22 @@ textarea.in{resize:vertical;min-height:64px;font-family:ui-monospace,Menlo,monos
 .issues li.info{background:var(--soft);border-color:#B9B0A2}
 pre.code{background:#1F2029;color:#E9E6F0;border-radius:10px;padding:12px;font-size:11.5px;line-height:1.45;overflow:auto;max-height:60vh;white-space:pre-wrap;word-break:break-all}
 /* generatore SiF */
+.ldgrid{display:grid;grid-template-columns:minmax(300px,1fr) minmax(320px,1fr);gap:18px}
+.ldf{max-height:68vh;overflow:auto;padding-right:6px}.ldf .in{margin:3px 0}
+.ldp{display:flex;flex-direction:column;gap:8px;min-width:0}
+.ldprev{border:1px solid #ddd;border-radius:10px;background:#fff;padding:8px;min-height:300px;max-height:56vh;overflow:auto}
+.ldfr{width:100%;height:420px;border:0;background:#C2B392}
+.ldsub{font-size:13px;margin:0 0 6px}.ldtxt{font:14px/1.4 WidibaBook,sans-serif;padding:6px}.ldtxt p{margin:0}
+.ldpre{white-space:pre-wrap;font:13px/1.45 system-ui,sans-serif;margin:0;padding:6px}
+.ldact{display:flex;flex-wrap:wrap;gap:6px}
+.ldrow{display:flex;gap:6px;align-items:center}.ldrow .in{flex:1;min-width:0}.ldrow .in.sm{flex:0 0 66px}
+.ldrow3{align-items:end;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px}
+.ldx{border:1px dashed #ccc;border-radius:8px;padding:6px;margin:6px 0}.ldx .chk{display:inline-flex;margin:4px 10px 0 0}
+.ldcases{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}.ldcases .chip{background:#F5F1E9;border-radius:99px;padding:3px 6px 3px 10px;font-size:12px}.ldcases .chip button{border:0;background:none;cursor:pointer;font-size:14px}
+.ldimg{display:flex;gap:8px;align-items:center;margin:5px 0}.ldimg>span{flex:1}.ldimg img{height:34px;border-radius:4px;border:1px solid #ddd}
+.btn.sm{padding:4px 9px;font-size:12px}
+@media(max-width:820px){.ldgrid{grid-template-columns:1fr}}
+
 .sifgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .siftabs{display:flex;gap:6px}.siftabs button{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:1px;position:relative;font:inherit;font-family:WidibaMedium;font-size:13px;color:var(--blu);background:#fff;border:1px solid var(--hair);border-radius:10px;padding:8px 12px;cursor:pointer;text-align:left}.siftabs button small{font-family:WidibaBook;font-size:11px;color:var(--grigio2)}.siftabs button.on{border-color:var(--magenta);box-shadow:inset 0 0 0 1px var(--magenta)}.siftabs button b{position:absolute;right:8px;top:8px;font-family:WidibaBold;font-weight:400;font-size:11px;color:#fff;background:var(--magenta);border-radius:9px;min-width:18px;height:18px;line-height:18px;text-align:center;padding:0 5px}.siftabs button b:empty{display:none}
 .siflist{max-height:46vh;overflow:auto;border:1px solid var(--hair);border-radius:10px;padding:4px 8px}
@@ -880,14 +896,14 @@ const PAL=[
   ["Immagini e documenti",[["image","image","Immagine"],["zoom","zoom","Immagine ingrandibile (con PDF)",1],["doc_row","doc","Documento PDF"],["card","card","Card con immagine"],["carousel","carousel","Carosello di card"]]],
   ["Righe e pulsanti",[["action_row","row","Riga con freccia"],["button","button","Pulsante"],["tag","tag","Etichetta colorata"],["structured_content","news","Notizia (titolo, fonte, Vai)"],["label_value_row","lv","Etichetta e valore"]]],
   ["Struttura",[["spacer","spacer","Spaziatura"],["divider","divider","Linea divisoria"],["item_display","box","Contenitore"],["list_items","list","Lista con divisori"],["grid_layout","grid","Griglia di icone"],["tabs","tabs","Schede"],["nested_page","page","Pagina collegata"]]],
-  ["Strumenti CF",[["__sif","sif","Strumenti in Focus · link e immagini",1]]],
+  ["Strumenti CF",[["__sif","sif","Strumenti in Focus · link e immagini",1],["__ld","doc","Linea Diretta · mail, app, invito",1]]],
 ];
 App.palette=function(){
   let s=`<div class="where" id="palWhere"></div>`;
   for(const [g,items] of PAL){ s+=`<div class="pgrp">${g}</div>`; for(const [k,ic,l,f] of items) s+=`<button class="pbtn${f?" feat":""}" data-k="${k}">${ico(ic)}<span>${l}</span></button>`; }
   s+=`<div class="pgrp">Aiuto</div><div class="where">Clicca un elemento nella pagina per selezionarlo: a destra trovi le sue impostazioni (immagine, link, stile). Il nuovo elemento viene inserito <b>dopo</b> quello selezionato, o <b>dentro</b> se è un contenitore.<br><br>Quando hai finito, <b>Scarica pacchetto</b> crea lo zip con JSON, immagini, PDF e istruzioni.</div>`;
   $("#pal").innerHTML=s;
-  $("#pal").addEventListener("click",e=>{ const b=e.target.closest(".pbtn"); if(!b) return; const k=b.dataset.k; if(k==="__sif") return SIF.open(); App.insert(k); });
+  $("#pal").addEventListener("click",e=>{ const b=e.target.closest(".pbtn"); if(!b) return; const k=b.dataset.k; if(k==="__sif") return SIF.open(); if(k==="__ld") return LD.open(); App.insert(k); });
   App.palHint();
 };
 App.palHint=function(){ const el=$("#palWhere"); if(!el) return; const s=sel(); el.innerHTML=s?`Inserisci: <b>${esc(App.where(T.text()).desc)}</b> · <a href="#" onclick="App.deselect();return false">in fondo</a>`:"Inserisci: <b>in fondo alla pagina</b>"; };
@@ -1807,4 +1823,308 @@ App.fromVS=async function(p){
   });
 };
 if(window.WDBHUB) WDBHUB.on("to-editor",p=>App.fromVS(p));
-</script></body></html>
+</script><script>
+/* ============ Linea Diretta · mail, testi, pagina app, calendario, pacchetto ============ */
+const LD={NV:"800 475 475",MAG:"rgb(208, 63, 101)"};
+LD.LOGO="data:image/png;base64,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";
+LD.CASES=["Algebris", "Allianz GI", "Amundi", "Anima", "Arca Fondi SGR", "AXA (sigla)", "AXA IM (con payoff)", "AXA Investment Managers", "BlackRock", "BNP Paribas AM", "BNY Mellon IM", "Candriam", "Carmignac", "Columbia Threadneedle", "DWS", "Fidelity International", "Franklin Templeton", "GAM Investments", "Goldman Sachs AM", "Invesco", "J.P. Morgan AM", "Kairos", "Lemanik", "M&G Investments", "Mediobanca", "Mediobanca SGR", "Morgan Stanley IM", "Natixis IM", "Nordea AM", "Pictet AM", "PIMCO", "Quaestio", "Raiffeisen", "Schroders", "UBS AM", "Vanguard"];
+LD.MESI=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
+LD.GIORNI=["domenica","lunedì","martedì","mercoledì","giovedì","venerdì","sabato"];
+LD.blank=()=>{ const d=new Date(); d.setDate(d.getDate()+((2-d.getDay()+7)%7||7));
+  return {v:1,kind:"normale",cases:[],title:"",short:"",subject:"",subjectAuto:true,
+    intro:"nel prossimo appuntamento di **{ld}**, {relatori} ci guideranno alla scoperta di …",
+    date:d.getFullYear()+"-"+pad2(d.getMonth()+1)+"-"+pad2(d.getDate()),time:"15:00",dur:60,teams:"",
+    speakers:[{n:"",r:"",g:"m"}],mods:[{n:"Francesco Pizzolante",r:"Comunicazione Rete",g:"m"}],extras:[],
+    mail:{greet:"Care e cari Consulenti,",access:"[Cliccate qui] per collegarvi direttamente all’evento!",attach:"In **allegato**, facendo **doppio clic**, potrete inserire l’appuntamento in calendario.",close:"Buon lavoro,\nil team Widiba",bold:true},
+    app:{greet:"Ciao {{usermeta.id_firstname}},",access:"Per collegarti direttamente all'evento clicca sul pulsante in basso.",close:"Buon lavoro,\nil team Widiba",bold:false},
+    tm:{bold:false},imgs:{banner:null,mail:null,card:null},cal:{page:"",mode:"page"}}; };
+LD.example=()=>{ const s=LD.blank();
+  Object.assign(s,{title:"PIR - Piano Individuale di Risparmio: vantaggi e opportunità di investimento",short:"PIR: vantaggi e opportunità di investimento",
+    intro:"nel prossimo appuntamento di **{ld}**, {relatori} ci guideranno alla scoperta delle **opportunità offerte dai PIR**, con un focus sui prodotti disponibili e sui vantaggi fiscali, per valorizzare questa soluzione nelle proposte di investimento ai vostri clienti.",
+    date:"2026-12-09",time:"15:00",dur:60,teams:"https://teams.microsoft.com/meet/3245292103214201?p=r3mDLRclVCIBUD3Yq5",
+    speakers:[{n:"Marzia Sisaro",r:"Investimenti e Trading",g:"f"},{n:"Antonio Collini",r:"Pianificazione e Sviluppo Commerciale",g:"m"}]});
+  return s; };
+LD.S=LD.blank();
+
+/* ---------- testi ---------- */
+LD.list=a=>{ a=a.map(x=>String(x).trim()).filter(Boolean); return a.length<2?a.join(""):a.slice(0,-1).join(", ")+" e "+a[a.length-1]; };
+LD.ldName=S=>S.kind==="speciale"?"Speciale Linea Diretta":"Linea Diretta";
+LD.withCase=S=>LD.ldName(S)+(S.cases.filter(Boolean).length?" con "+LD.list(S.cases):"");
+LD.subject=S=>LD.withCase(S)+" | "+(S.title||"…");
+LD.group=(arr,kind)=>{ const a=arr.filter(x=>x.n.trim()), f=a.filter(x=>x.g==="f").length, allF=a.length>0&&f===a.length;
+  if(kind==="rel") return {a,lab:a.length>1?(allF?"Relatrici":"Relatori"):(allF?"Relatrice":"Relatore"),e:"🎙️"};
+  return {a,lab:a.length>1?(allF?"Moderatrici":"Moderatori"):(allF?"Moderatrice":"Moderatore"),e:allF?"👩‍💻":(f?"🧑‍💻":"👨‍💻")}; };
+LD.romeUtc=(date,time)=>{ const [y,m,d]=date.split("-").map(Number),[hh,mm]=time.split(":").map(Number); let u=Date.UTC(y,m-1,d,hh,mm);
+  const off=ts=>{ const p=new Intl.DateTimeFormat("en-US",{timeZone:"Europe/Rome",hourCycle:"h23",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric"}).formatToParts(new Date(ts)).reduce((a,x)=>(a[x.type]=+x.value,a),{}); return Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)-ts; };
+  u-=off(u); u=Date.UTC(y,m-1,d,hh,mm)-off(u); return new Date(u); };
+LD.when=S=>{ if(!/^\d{4}-\d{2}-\d{2}$/.test(S.date||"")||!/^\d{1,2}:\d{2}$/.test(S.time||"")) return null;
+  const [y,m,d]=S.date.split("-").map(Number),[hh,mm]=S.time.split(":").map(Number); const wd=LD.GIORNI[new Date(Date.UTC(y,m-1,d,12)).getUTCDay()];
+  const st=LD.romeUtc(S.date,S.time), en=new Date(st.getTime()+(+S.dur>0?+S.dur:60)*60000);
+  return {st,en,line:(wd+" "+d+" "+LD.MESI[m-1]).toUpperCase()+" – ore "+hh+"."+pad2(mm),long:wd+" "+d+" "+LD.MESI[m-1]+" "+y}; };
+LD.expand=(S,s)=>String(s||"").replace(/\{ld\}/g,LD.withCase(S)).replace(/\{relatori\}/g,LD.list(S.speakers.map(x=>x.n))||"…").replace(/\{moderatori\}/g,LD.list(S.mods.map(x=>x.n))).replace(/\{casa\}/g,LD.list(S.cases)).replace(/\{titolo\}/g,S.title||"");
+/* mini-formattazione: **grassetto**, [testo] = link al webinar */
+LD.runs=(S,s,o)=>{ o=o||{}; const out=[]; const re=/\*\*([^*]+)\*\*|\[([^\]]+)\]/g; let i=0,m; s=LD.expand(S,s);
+  while((m=re.exec(s))){ if(m.index>i) out.push({t:s.slice(i,m.index)}); if(m[1]!=null) out.push({t:m[1],b:true}); else out.push(o.link&&S.teams?{t:m[2],a:S.teams}:{t:m[2]}); i=m.index+m[0].length; }
+  if(i<s.length) out.push({t:s.slice(i)}); return out; };
+/* modello neutro: righe di "pezzi" (run); riga vuota = [] */
+LD.lines=(S,ch)=>{ const L=[],bd=(ch==="mail"?S.mail:ch==="app"?S.app:S.tm).bold,mail=ch==="mail",nb=mail;
+  const P=(...r)=>L.push(r.flat()), blank=()=>L.push([]);
+  const head=(e,t)=>P({t:e+" ",e:1},{t,c:"mag",b:bd});
+  if(ch!=="teams"){ const g=(mail?S.mail:S.app).greet; if(g){ P(...LD.runs(S,g)); blank(); } }
+  let intro=LD.expand(S,S.intro).trim(); if(ch==="teams") intro=intro.charAt(0).toUpperCase()+intro.slice(1);
+  if(intro){ LD.paras(intro).forEach(p=>{ P(...LD.runs(S,p,{link:mail})); blank(); }); }
+  const w=LD.when(S); if(w){ head("📆",w.line); blank(); }
+  const t=(S.short||S.title||"").trim(); if(t){ P({t:"🖥️ ",e:1},{t,b:bd}); blank(); }
+  for(const [k,arr] of [["rel",S.speakers],["mod",S.mods]]){ const g=LD.group(arr,k); if(!g.a.length) continue; head(g.e,g.lab);
+    g.a.forEach(x=>P({t:x.n.trim(),b:nb},...(x.r.trim()?[{t:" | "},{t:x.r.trim(),i:mail}]:[]))); blank(); }
+  for(const x of S.extras){ if(!(x.ch||{})[ch]&&!(ch==="app"&&x.ch&&x.ch.app)) continue; if(x.t||x.x){ head(x.e||"•",x.t); LD.paras(x.x||"").forEach(p=>P(...LD.runs(S,p,{link:mail}))); blank(); } }
+  if(ch!=="teams"){ const a=(mail?S.mail:S.app).access; if(a){ head("👉","ECCO COME ACCEDERE"); P(...LD.runs(S,a,{link:mail})); blank(); } }
+  if(mail&&S.mail.attach){ P({t:"📎 ",e:1},...LD.runs(S,S.mail.attach)); blank(); }
+  if(ch!=="teams"){ const c=(mail?S.mail:S.app).close; if(c) c.split("\n").forEach(x=>P(...LD.runs(S,x))); }
+  while(L.length&&!L[L.length-1].length) L.pop();
+  return L; };
+LD.paras=s=>String(s).split(/\n/).map(x=>x.trim()).filter(Boolean);
+LD.plain=(S,ch)=>LD.lines(S,ch).map(l=>l.map(r=>r.a?r.t+" ("+r.a+")":r.t).join("")).join("\n");
+const _h=s=>esc(s);
+LD.richHTML=(S,ch)=>LD.lines(S,ch).map(l=>l.length?`<p style="margin:0">${l.map(r=>{ let x=_h(r.t); if(r.b) x=`<b>${x}</b>`; if(r.i) x=`<i>${x}</i>`; if(r.a) x=`<a href="${esc(r.a)}">${x}</a>`; return r.c?`<span style="color:#D03F65">${x}</span>`:x; }).join("")}</p>`:`<p style="margin:0">&nbsp;</p>`).join("");
+LD.quill=S=>LD.lines(S,"app").map(l=>l.length?`<p>${l.map(r=>{ let x=_h(r.t); if(r.b) x=`<strong>${x}</strong>`; if(r.i) x=`<em>${x}</em>`; if(r.a) x=`<a href="${esc(r.a)}" target="_blank">${x}</a>`; return r.c?`<span style="color: ${LD.MAG};">${x}</span>`:x; }).join("")}</p>`:"<p><br></p>").join("");
+/* mail Outlook: stesse regole di stile del template Widiba (Open Sans, emoji Segoe UI) */
+LD.mailLines=S=>LD.lines(S,"mail").map(l=>{ if(!l.length) return `<p class="MsoNormal" style="margin: 0cm; font-family: Open Sans, sans-serif; font-size: 11pt;">&nbsp;</p>`;
+  return `<p class="MsoNormal" style="margin: 0cm; font-family: Open Sans, sans-serif; font-size: 11pt; color: black;">${l.map(r=>{ let x=_h(r.t);
+    if(r.b) x=`<b>${x}</b>`; if(r.i) x=`<i>${x}</i>`; if(r.a) x=`<a href="${esc(r.a)}" style="margin-top: 0px; margin-bottom: 0px;">${x}</a>`;
+    const f=r.e?"Segoe UI Emoji, sans-serif":"Open Sans, sans-serif", c=r.c?LD.MAG:(r.i?"rgb(33, 33, 33)":"black");
+    return `<span style="font-family: ${f}; font-size: 11pt; color: ${c};">${x}</span>`; }).join("")}</p>`; }).join("\n");
+LD.mailHTML=(S,o)=>{ o=o||{}; const logo=o.logo||LD.LOGO, ban=o.banner||(S.imgs.mail&&S.imgs.mail.d)||"";
+  return `<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"></head><body>
+<div align="center"><table class="MsoNormalTable" cellspacing="0" cellpadding="0" border="0" style="background-color: rgb(194, 179, 146); width: 100%; box-sizing: border-box; border-collapse: collapse; border-spacing: 0px;"><tbody><tr><td class="MsoNormalTable" style="padding: 0cm;">
+<div align="center"><table class="MsoNormalTable" cellspacing="0" cellpadding="0" border="0" style="background-color: rgb(194, 179, 146); max-width: 450pt; box-sizing: border-box; border-collapse: collapse; border-spacing: 0px;"><tbody>
+<tr><td class="MsoNormalTable" style="padding: 7.5pt;"><p class="MsoNormal" style="text-align: center; margin: 0cm;"><img src="${logo}" width="246" height="25" style="width: 2.5625in; height: 0.2708in; margin-top: 0px; margin-bottom: 0px;"></p></td></tr>
+${ban?`<tr><td class="MsoNormalTable" style="padding: 0cm; vertical-align: top;"><div class="MsoNormal" style="text-align: center; margin: 0px 0cm;"><img src="${ban}" alt="${esc(LD.withCase(S))}" width="600" height="300" style="width: 600px; height: 300px;"></div></td></tr>`:""}
+<tr><td class="MsoNormalTable" style="border-bottom-left-radius: 5px; border-bottom-right-radius: 5px; background-color: rgb(255, 255, 255); padding: 22.5pt 61.2pt 45pt; vertical-align: top;">
+${LD.mailLines(S)}
+</td></tr>
+<tr><td class="MsoNormalTable" style="padding: 7.5pt 0cm; vertical-align: top;"><div align="center"><table class="MsoNormalTable" cellspacing="0" cellpadding="0" border="0" style="max-width: 450pt; border-collapse: collapse;"><tbody><tr><td class="MsoNormalTable" style="background-color: white; padding: 7.5pt; vertical-align: top;"><p class="MsoNormal" style="text-align: center; margin: 0cm;"><span style="font-family: Open Sans, sans-serif; color: rgb(44, 46, 57);">Numero Verde <b>${LD.NV}</b></span></p></td></tr>
+<tr><td class="MsoNormalTable" style="background-color: rgb(194, 179, 146); padding: 7.5pt 0cm; vertical-align: top;"><p class="MsoNormal" style="text-align: center; margin: 0cm;"><span style="font-family: Open Sans, sans-serif; font-size: 7pt; color: rgb(44, 46, 57);">Tutti i diritti riservati © Banca Widiba – Gruppo Montepaschi</span></p></td></tr></tbody></table></div></td></tr>
+</tbody></table></div></td></tr></tbody></table></div></body></html>`; };
+
+/* ---------- calendario ---------- */
+LD.slug=S=>{ const w=LD.when(S); return ((w?S.date:"senza-data")+"-"+slug(LD.withCase(S)+" "+(S.short||S.title),60)).replace(/-+$/,""); };
+LD.cal=S=>{ const w=LD.when(S); if(!w) return null; const sub=LD.subject(S);
+  const body=LD.plain(S,"teams")+(S.teams?"\n\nPartecipa a: "+S.teams:""); return {st:w.st,en:w.en,title:sub,link:S.teams,body}; };
+LD.iso=d=>d.toISOString().replace(/\.\d{3}Z$/,"Z"); LD.icsd=d=>LD.iso(d).replace(/[-:]/g,"");
+LD.outlook=c=>"https://outlook.office.com/calendar/0/deeplink/compose?"+new URLSearchParams({path:"/calendar/action/compose",rru:"addevent",subject:c.title,startdt:LD.iso(c.st),enddt:LD.iso(c.en),body:c.body,location:c.link||"Microsoft Teams Meeting"}).toString().replace(/\+/g,"%20");
+LD.outlookApp=c=>"ms-outlook://events/new?"+new URLSearchParams({subject:c.title,startdt:LD.iso(c.st),enddt:LD.iso(c.en),body:c.body,location:c.link||"Microsoft Teams Meeting"}).toString().replace(/\+/g,"%20");
+LD.google=c=>"https://calendar.google.com/calendar/render?"+new URLSearchParams({action:"TEMPLATE",text:c.title,dates:LD.icsd(c.st)+"/"+LD.icsd(c.en),details:c.body,location:c.link||"Microsoft Teams Meeting"}).toString().replace(/\+/g,"%20");
+LD.fold=l=>{ const enc=new TextEncoder(); if(enc.encode(l).length<=74) return l; const o=[]; let cur="",n=0; for(const ch of l){ const b=enc.encode(ch).length; if(n+b>(o.length?73:74)){ o.push(cur); cur="";n=0; } cur+=ch;n+=b; } o.push(cur); return o.join("\r\n "); };
+LD.ics=S=>{ const c=LD.cal(S); if(!c) return ""; const e=t=>String(t).replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\r?\n/g,"\\n");
+  const L=["BEGIN:VCALENDAR","PRODID:-//CF HUB//Linea Diretta//IT","VERSION:2.0","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT","UID:"+LD.slug(S)+"@cfhub-widiba","DTSTAMP:"+LD.icsd(new Date()),"DTSTART:"+LD.icsd(c.st),"DTEND:"+LD.icsd(c.en),"SUMMARY:"+e(c.title),"DESCRIPTION:"+e(c.body),"LOCATION:Microsoft Teams Meeting"];
+  if(c.link) L.push("X-MICROSOFT-SKYPETEAMSMEETINGURL:"+c.link,"X-MICROSOFT-ONLINEMEETINGINFORMATION:"+JSON.stringify({OnlineMeetingChannelId:null,OnlineMeetingProvider:3}).replace(/,/g,"\\,"));
+  L.push("CLASS:PUBLIC","STATUS:CONFIRMED","TRANSP:OPAQUE","X-MICROSOFT-CDO-BUSYSTATUS:BUSY","BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:Promemoria","TRIGGER:-PT15M","END:VALARM","END:VEVENT","END:VCALENDAR");
+  return L.map(LD.fold).join("\r\n")+"\r\n"; };
+LD.calPage=(S,icsName)=>{ const c=LD.cal(S),w=LD.when(S),x=esc; const ora=c.st.toLocaleTimeString("it-IT",{timeZone:"Europe/Rome",hour:"2-digit",minute:"2-digit"}),fine=c.en.toLocaleTimeString("it-IT",{timeZone:"Europe/Rome",hour:"2-digit",minute:"2-digit"});
+  return `<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>${x(c.title)} · Aggiungi al calendario</title>
+<style>:root{--a:#D03F65;--n:#2C2E39;--iv:#F5F1E9}*{box-sizing:border-box}body{margin:0;background:var(--iv);color:var(--n);font:16px/1.45 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:460px;margin:0 auto;padding:28px 20px 40px}.k{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--a);margin:0 0 6px}
+h1{font-size:23px;line-height:1.2;margin:0 0 14px}.when{background:#fff;border-radius:10px;padding:14px 16px;box-shadow:0 1px 2px rgba(44,46,57,.05),0 8px 22px -8px rgba(44,46,57,.2);margin:0 0 20px}
+.when b{display:block;font-size:17px;text-transform:capitalize}.when span{color:#6C6F7A;font-size:14px}
+a.b{display:flex;align-items:center;gap:12px;background:#fff;color:var(--n);text-decoration:none;border-radius:10px;padding:15px 16px;margin:0 0 10px;box-shadow:0 1px 2px rgba(44,46,57,.05),0 8px 22px -8px rgba(44,46,57,.2);font-weight:600}
+a.b small{display:block;font-weight:400;color:#6C6F7A;font-size:13px}a.b.p{background:var(--a);color:#fff}a.b.p small{color:rgba(255,255,255,.85)}a.b i{font-style:normal;font-size:22px;width:28px;text-align:center}
+#hint{display:none;background:#fff;border-left:4px solid var(--a);border-radius:8px;padding:12px 14px;margin:0 0 16px;font-size:14px;color:#4b4e5a}#hint a{color:var(--a);font-weight:600}.t{margin-top:22px;font-size:13px;color:#6C6F7A}</style></head><body><main>
+<p class="k">${x(LD.withCase(S))}</p><h1>${x(S.short||S.title)}</h1>
+<div class="when"><b>${x(w.long)}</b><span>ore ${ora} – ${fine} (ora italiana) · promemoria 15 minuti prima</span></div>
+<div id="hint"></div>
+<a class="b" id="ios" href="${x(icsName)}"><i>📅</i><span>Calendario dell'iPhone o del Mac<small>Tocca “Aggiungi” per salvare l'evento</small></span></a>
+<a class="b" id="goo" href="${x(LD.google(c))}" target="_blank" rel="noopener"><i>🗓️</i><span>Google Calendar<small>Android e account Google: non scarica nessun file</small></span></a>
+<a class="b" id="out" href="${x(LD.outlook(c))}" target="_blank" rel="noopener"><i>✉️</i><span>Outlook · calendario aziendale<small>Si apre su Outlook web: serve l'accesso</small></span></a>
+<a class="b" id="oap" href="${x(LD.outlookApp(c))}" style="display:none"><i>📲</i><span>App Outlook sul telefono<small>Da provare: se non si apre, usa «Outlook · calendario aziendale»</small></span></a>
+${c.link?`<a class="b" href="${x(c.link)}" target="_blank" rel="noopener"><i>🎥</i><span>Link Teams<small>Per collegarti il giorno dell'evento</small></span></a>`:""}
+<p class="t">Banca Widiba · Comunicazione Rete</p></main>
+<script>(function(){var u=navigator.userAgent,IOS=/iPhone|iPad|iPod/.test(u)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),AND=/Android/.test(u),INAPP=(IOS&&!/Safari\\//.test(u))||(AND&&/; wv\\)/.test(u));
+if(IOS||AND)document.getElementById('oap').style.display='flex';var id=IOS?'ios':AND?'goo':'out',e=document.getElementById(id);if(e){e.className+=' p';e.parentNode.insertBefore(e,document.getElementById('hint').nextSibling)}
+var h=document.getElementById('hint'),pg=location.href.split('#')[0];
+if(INAPP&&IOS){h.style.display='block';h.innerHTML='Se il calendario non si apre da questa app, <a href="x-safari-'+pg+'">apri la pagina in Safari</a>.'}
+else if(INAPP&&AND){h.style.display='block';h.innerHTML='Da questa app il file del calendario potrebbe non scaricarsi: usa <b>Google Calendar</b> oppure <a href="intent://'+pg.replace(/^https?:\\/\\//,'')+'#Intent;scheme=https;package=com.android.chrome;end">apri la pagina in Chrome</a>.'}})();<\/script></body></html>`; };
+
+/* ---------- mail .eml (bozza non inviata, con immagini e calendario) ---------- */
+LD.b64=(u8,n=76)=>{ let s="",o=[]; for(let i=0;i<u8.length;i+=0x8000) s+=String.fromCharCode.apply(null,u8.subarray(i,i+0x8000)); s=btoa(s); for(let i=0;i<s.length;i+=n) o.push(s.slice(i,i+n)); return o.join("\r\n"); };
+LD.b64s=t=>LD.b64(new TextEncoder().encode(t));
+LD.hdrWord=t=>{ const enc=new TextEncoder(),out=[]; let cur="",n=0; for(const ch of t){ const b=enc.encode(ch).length; if(n+b>40){ out.push(cur); cur="";n=0; } cur+=ch;n+=b; } if(cur) out.push(cur); return out.map(x=>"=?utf-8?B?"+btoa(String.fromCharCode(...enc.encode(x)))+"?=").join("\r\n "); };
+LD.dataU8=d=>{ const b=atob(d.split(",")[1]); const u=new Uint8Array(b.length); for(let i=0;i<b.length;i++) u[i]=b.charCodeAt(i); return u; };
+LD.mime=d=>(/^data:([^;,]+)/.exec(d)||[])[1]||"image/png";
+LD.eml=S=>{ const bd="----=_LD_"+Date.now().toString(36), r="rel"+bd, a="alt"+bd, ban=S.imgs.mail;
+  const html=LD.mailHTML(S,{logo:"cid:logo@cfhub",banner:ban?"cid:banner@cfhub":""}), txt=LD.plain(S,"mail"), ics=LD.ics(S);
+  const P=[]; const add=(...l)=>P.push(...l);
+  add("X-Unsent: 1","From: Comunicazione Rete <ComunicazioneRete@widiba.it>","Subject: "+LD.hdrWord(LD.subject(S)),"MIME-Version: 1.0",`Content-Type: multipart/mixed; boundary="${bd}"`,"",
+    "--"+bd,`Content-Type: multipart/related; boundary="${r}"`,"",
+    "--"+r,`Content-Type: multipart/alternative; boundary="${a}"`,"",
+    "--"+a,"Content-Type: text/plain; charset=utf-8","Content-Transfer-Encoding: base64","",LD.b64s(txt),"",
+    "--"+a,"Content-Type: text/html; charset=utf-8","Content-Transfer-Encoding: base64","",LD.b64s(html),"",
+    "--"+a+"--","");
+  const img=(cid,d,nm)=>add("--"+r,`Content-Type: ${LD.mime(d)}; name="${nm}"`,"Content-Transfer-Encoding: base64",`Content-ID: <${cid}>`,`Content-Disposition: inline; filename="${nm}"`,"",LD.b64(LD.dataU8(d)),"");
+  img("logo@cfhub",LD.LOGO,"logo.png"); if(ban) img("banner@cfhub",ban.d,"visual."+IO.ext(LD.mime(ban.d)));
+  add("--"+r+"--","");
+  if(ics) add("--"+bd,`Content-Type: text/calendar; charset=utf-8; method=PUBLISH; name="${LD.slug(S)}.ics"`,"Content-Transfer-Encoding: base64",`Content-Disposition: attachment; filename="${LD.slug(S)}.ics"`,"",LD.b64s(ics),"");
+  add("--"+bd+"--",""); return P.join("\r\n"); };
+
+/* ---------- importa un invito Teams (.ics) ---------- */
+LD.parseIcs=txt=>{ const un=txt.replace(/\r?\n[ \t]/g,""); const get=k=>{ const m=new RegExp("^"+k+"(?:;[^:\\n]*)?:(.*)$","m").exec(un); return m?m[1].replace(/\r$/,""):""; };
+  const val=s=>s.replace(/\\n/gi,"\n").replace(/\\,/g,",").replace(/\\;/g,";").replace(/\\\\/g,"\\");
+  const ev=(/BEGIN:VEVENT([\s\S]*?)END:VEVENT/.exec(un)||[0,un])[1]; const get2=k=>{ const m=new RegExp("^"+k+"(?:;[^:\\n]*)?:(.*)$","m").exec(ev); return m?m[1].replace(/\r$/,""):""; };
+  const sum=val(get2("SUMMARY")), desc=val(get2("DESCRIPTION")), ds=get2("DTSTART"), de=get2("DTEND");
+  const s=LD.blank(); const m=/^(Speciale\s+)?Linea\s+Diretta(?:\s+con\s+(.+?))?\s*[|:–-]\s*(.+)$/i.exec(sum.trim());
+  if(m){ if(m[1]) s.kind="speciale"; if(m[2]) s.cases=m[2].split(/\s*,\s*|\s+e\s+/).filter(Boolean); s.title=m[3].trim(); } else s.title=sum.trim();
+  const p=x=>{ const k=/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z$/.exec(x); return k?new Date(Date.UTC(+k[1],k[2]-1,+k[3],+k[4],+k[5],+k[6])):null; };
+  const st=p(ds),en=p(de); if(st){ const q=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Rome",hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"}).formatToParts(st).reduce((a,x)=>(a[x.type]=x.value,a),{});
+    s.date=q.year+"-"+q.month+"-"+q.day; s.time=q.hour+":"+q.minute; if(en) s.dur=Math.round((en-st)/60000); }
+  let u=(/Partecipa a:\s*(https?:\/\/\S+)/.exec(desc)||[])[1]||get2("X-MICROSOFT-SKYPETEAMSMEETINGURL"); if(u) s.teams=u.trim();
+  const inv=/invitato a:\s*\n+([^\n]+)\n+([\s\S]*?)\n+\s*📆/.exec(desc);
+  if(inv){ let it=inv[2].trim().replace(/\n{2,}/g,"\n"); s.intro=it; }
+  const sh=/🖥️?\s*([^\n]+)/.exec(desc); if(sh) s.short=sh[1].trim();
+  const ppl=lab=>{ const ls=desc.split("\n"); const k=ls.findIndex(x=>new RegExp("^\\s*(?:🎙️?|👨‍💻|👩‍💻|🧑‍💻)\\s*("+lab+")\\s*$").test(x)); if(k<0) return null;
+    const f=/trice|trici/i.test(ls[k]); const out=[]; for(let q=k+1;q<ls.length;q++){ const x=ls[q].trim(); if(!x) continue; if(x.indexOf("|")<0) break; const [n,...rr]=x.split("|"); out.push({n:n.trim(),r:rr.join("|").trim(),g:f?"f":"m"}); } return out; };
+  const rel=ppl("Relat\\w+"), mod=ppl("Moderat\\w+"); if(rel&&rel.length) s.speakers=rel; if(mod&&mod.length) s.mods=mod;
+  if(rel&&rel.length){ const nl=LD.list(rel.map(x=>x.n)); s.intro=s.intro.split(nl).join("{relatori}"); }
+  s.intro=s.intro.replace(/^[Nn]el prossimo appuntamento di (Speciale )?Linea Diretta(?: con [^,]+)?,/,m=>"nel prossimo appuntamento di **{ld}**,");
+  return s; };
+
+/* ---------- salvataggio ---------- */
+LD.KEY="wdb_ld_state";
+LD.load=()=>{ try{ const o=JSON.parse(localStorage.getItem(LD.KEY)||"null"); if(o&&o.v===1) LD.S=Object.assign(LD.blank(),o); }catch(e){} };
+LD.save=()=>{ try{ localStorage.setItem(LD.KEY,JSON.stringify(LD.S)); }catch(e){ try{ const c=JSON.parse(JSON.stringify(LD.S)); c.imgs={banner:null,mail:null,card:null}; localStorage.setItem(LD.KEY,JSON.stringify(c)); }catch(_){} } };
+LD.IMGS={banner:["Banner pagina app","2200×600",2200,600],mail:["Visual mail","1200×600 (nella mail 600×300)",1200,600],card:["Card per l'app","come da Visual Studio",0,0]};
+LD.readImg=f=>new Promise((ok,ko)=>{ const r=new FileReader(); r.onload=()=>{ const d=r.result,i=new Image(); i.onload=()=>ok({d,name:f.name,w:i.naturalWidth,h:i.naturalHeight}); i.onerror=()=>ko(new Error("immagine non leggibile")); i.src=d; }; r.onerror=()=>ko(new Error("file non leggibile")); r.readAsDataURL(f); });
+LD.sel=(id,v,opts)=>`<select class="in" id="${id}">${opts.map(([k,l])=>`<option value="${k}"${k===v?" selected":""}>${l}</option>`).join("")}</select>`;
+
+LD.open=function(){
+  LD.load(); const S=LD.S; let TAB="mail";
+  const body=h("div","ldgrid");
+  const pers=(key,arr,lab)=>`<label class="fl">${lab}</label><div id="ld_${key}">${arr.map((x,i)=>`<div class="ldrow" data-i="${i}"><input class="in" data-k="n" placeholder="Nome e cognome" value="${esc(x.n)}"><input class="in" data-k="r" placeholder="Ruolo / area" value="${esc(x.r)}"><select class="in sm" data-k="g"><option value="m"${x.g==="m"?" selected":""}>lui</option><option value="f"${x.g==="f"?" selected":""}>lei</option></select><button type="button" class="btn sm" data-del="${i}" title="Togli">×</button></div>`).join("")}</div><button type="button" class="btn sm" data-add="${key}">+ Aggiungi</button>`;
+  const form=()=>{ const S=LD.S;
+    body.querySelector("#ldF").innerHTML=`
+    ${fld("Tipo",LD.sel("ldKind",S.kind,[["normale","Linea Diretta"],["speciale","Speciale Linea Diretta"]]))}
+    <label class="fl">Casa di gestione <span class="note">(nessuna, una o più)</span></label><div id="ldCases" class="ldcases">${S.cases.map((c,i)=>`<span class="chip">${esc(c)}<button type="button" data-rc="${i}">×</button></span>`).join("")}</div>
+    <div class="ldrow"><input class="in" id="ldCaseIn" list="ldCaseL" placeholder="Scegli o scrivi (Invio per aggiungere)"><datalist id="ldCaseL">${LD.CASES.map(c=>`<option value="${esc(c)}">`).join("")}</datalist></div>
+    ${fld("Titolo (oggetto mail e invito)",`<input class="in" id="ldTitle" value="${esc(S.title)}">`)}
+    ${fld("Titolo breve (🖥️ nei testi)",`<input class="in" id="ldShort" value="${esc(S.short)}" placeholder="se vuoto uso il titolo">`)}
+    ${fld("Oggetto mail",`<input class="in" id="ldSubj" value="${esc(S.subjectAuto?LD.subject(S):S.subject)}"><label class="chk"><input type="checkbox" id="ldSubjA"${S.subjectAuto?" checked":""}> Costruiscilo da solo</label>`)}
+    ${fld("Intro <span class='note'>**grassetto** · {ld} {relatori} {moderatori} {casa}</span>",`<textarea class="in" id="ldIntro" rows="5">${esc(S.intro)}</textarea>`)}
+    <div class="ldrow3">${fld("Data",`<input class="in" type="date" id="ldDate" value="${esc(S.date)}">`)}${fld("Ora",`<input class="in" type="time" id="ldTime" value="${esc(S.time)}">`)}${fld("Minuti",`<input class="in" type="number" id="ldDur" min="15" step="15" value="${S.dur}">`)}</div>
+    ${fld("Link Teams",`<input class="in" id="ldTeams" value="${esc(S.teams)}" placeholder="https://teams.microsoft.com/meet/…">`)}
+    ${pers("speakers",S.speakers,"Relatori")}${pers("mods",S.mods,"Moderatori")}
+    <label class="fl">Altri blocchi <span class="note">(es. «A chi è rivolto», «Materiali»)</span></label>
+    <div id="ld_extras">${S.extras.map((x,i)=>`<div class="ldx" data-i="${i}"><div class="ldrow"><input class="in sm" data-k="e" value="${esc(x.e)}" style="max-width:54px"><input class="in" data-k="t" placeholder="TITOLO" value="${esc(x.t)}"><button type="button" class="btn sm" data-delx="${i}">×</button></div><textarea class="in" data-k="x" rows="2" placeholder="Testo">${esc(x.x)}</textarea><label class="chk"><input type="checkbox" data-c="mail"${x.ch.mail?" checked":""}> mail</label><label class="chk"><input type="checkbox" data-c="app"${x.ch.app?" checked":""}> app</label><label class="chk"><input type="checkbox" data-c="teams"${x.ch.teams?" checked":""}> invito Teams</label></div>`).join("")}</div>
+    <button type="button" class="btn sm" data-addx="1">+ Aggiungi blocco</button>
+    <label class="fl">Istruzioni di accesso e chiusura <span class="note">(diverse per mail e app)</span></label>
+    <div class="note"><b>Mail</b></div>
+    <input class="in" data-m="greet" value="${esc(S.mail.greet)}"><input class="in" data-m="access" value="${esc(S.mail.access)}" title="[parole] = link al webinar"><input class="in" data-m="attach" value="${esc(S.mail.attach)}"><textarea class="in" data-m="close" rows="2">${esc(S.mail.close)}</textarea>
+    <label class="chk"><input type="checkbox" id="ldBM"${S.mail.bold?" checked":""}> Titoli in grassetto nella mail</label>
+    <div class="note" style="margin-top:8px"><b>App</b></div>
+    <input class="in" data-a="greet" value="${esc(S.app.greet)}"><input class="in" data-a="access" value="${esc(S.app.access)}"><textarea class="in" data-a="close" rows="2">${esc(S.app.close)}</textarea>
+    <label class="chk"><input type="checkbox" id="ldBA"${S.app.bold?" checked":""}> Titoli in grassetto nell'app</label>
+    <label class="chk"><input type="checkbox" id="ldBT"${S.tm.bold?" checked":""}> Titoli in grassetto nell'invito Teams (in Teams il colore non c'è)</label>
+    <label class="fl">Immagini</label>
+    ${Object.entries(LD.IMGS).map(([k,[l,sz]])=>`<div class="ldimg"><span><b>${l}</b><br><span class="note">${sz}${S.imgs[k]?" · caricata "+S.imgs[k].w+"×"+S.imgs[k].h:""}</span></span>${S.imgs[k]?`<img src="${S.imgs[k].d}">`:""}<label class="btn sm">Scegli<input type="file" accept="image/*" data-img="${k}" hidden></label>${S.imgs[k]?`<button type="button" class="btn sm" data-noimg="${k}">×</button>`:""}</div>`).join("")}
+    ${fld("Indirizzo pagina calendario",`<input class="in" id="ldCalUrl" value="${esc(S.cal.page)}" placeholder="vuoto = lo pubblico su GitHub e lo compilo io"><div class="note">Pubblicandola, il link si compila da solo e finisce nel pulsante «Aggiungi al calendario» dell'app.</div>`)}`; };
+  body.innerHTML=`<div id="ldF" class="ldf"></div><div class="ldp"><div class="siftabs" id="ldT">${[["mail","Mail"],["app","Testo app"],["teams","Invito Teams"],["page","Pagina app"]].map(([k,l])=>`<button type="button" data-t="${k}">${l}<b></b></button>`).join("")}</div><div id="ldPrev" class="ldprev"></div><div class="ldact" id="ldAct"></div></div>`;
+  const md=UIX.modal("Linea Diretta · mail, testi per l'app, invito e pagina",body,
+    `<span class="note" id="ldMsg"></span><button class="btn" data-r="ex">Esempio</button><label class="btn">Importa invito .ics<input type="file" id="ldIcs" accept=".ics,text/calendar" hidden></label><button class="btn" data-r="pub">Pubblica calendario</button><button class="btn" data-r="page">Crea pagina app</button><button class="btn pri" data-r="zip">Scarica pacchetto</button>`,{big:true,onclose:()=>LD.save()});
+  const $m=s=>md.el.querySelector(s), msg=t=>{ $m("#ldMsg").textContent=t; };
+  const prev=()=>{ const S=LD.S; if(S.subjectAuto) S.subject=LD.subject(S); const P=$m("#ldPrev"),A=$m("#ldAct");
+    md.el.querySelectorAll("#ldT button").forEach(b=>b.classList.toggle("on",b.dataset.t===TAB));
+    const bar=(...b)=>A.innerHTML=b.map(([k,l])=>`<button type="button" class="btn sm" data-a="${k}">${l}</button>`).join("");
+    if(TAB==="mail"){ const ifr=document.createElement("iframe"); ifr.className="ldfr"; ifr.srcdoc=LD.mailHTML(S); P.innerHTML=`<div class="ldsub"><b>Oggetto:</b> ${esc(LD.subject(S))}</div>`; P.appendChild(ifr);
+      bar(["emlD","Scarica bozza .eml"],["copyO","Copia per Outlook"],["htmlD","Scarica .html"],["subjC","Copia oggetto"],["txtC","Copia testo semplice"]); }
+    else if(TAB==="app"){ P.innerHTML=`<div class="ldtxt">${LD.richHTML(S,"app")}</div>`; bar(["appC","Copia testo (con colori)"],["appT","Copia testo semplice"]); }
+    else if(TAB==="teams"){ P.innerHTML=`<pre class="ldpre">${esc(LD.plain(S,"teams"))}</pre>`; bar(["tmC","Copia testo invito"],["icsD","Scarica .ics"]); }
+    else { const c=LD.cal(S); P.innerHTML=`<div class="note">La pagina dell'app contiene: banner, testo, pulsante Teams e pulsante «Aggiungi al calendario» (apre la pagina con i pulsanti per iPhone, Google, Outlook).</div>`+(c?`<iframe class="ldfr" srcdoc="${esc(LD.calPage(S,LD.slug(S)+".ics"))}"></iframe>`:`<div class="note">Inserisci data e ora.</div>`); bar(["calD","Scarica pagina calendario"],["icsD","Scarica .ics"]); }
+  };
+  const full=()=>{ form(); prev(); };
+  const cp=async(t,m)=>{ try{ await navigator.clipboard.writeText(t); msg(m||"Copiato"); }catch(e){ msg("Copia non riuscita"); } };
+  const cpHtml=async(html,plain,m)=>{ try{ await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([html],{type:"text/html"}),"text/plain":new Blob([plain],{type:"text/plain"})})]); msg(m); }catch(e){ msg("Copia non riuscita: usa «Scarica»"); } };
+  const dl=(txt,name,type)=>{ IO.download(new Blob([txt],{type:type||"text/plain;charset=utf-8"}),name); };
+  const act=async a=>{ const S=LD.S;
+    if(a==="emlD") dl(LD.eml(S),LD.slug(S)+".eml","message/rfc822");
+    else if(a==="htmlD") dl(LD.mailHTML(S),LD.slug(S)+"_mail.html","text/html;charset=utf-8");
+    else if(a==="copyO"){ const ifr=$m("#ldPrev iframe"),d=ifr.contentDocument; const r=d.createRange(); r.selectNodeContents(d.body); const s=ifr.contentWindow.getSelection(); s.removeAllRanges(); s.addRange(r); let ok=false; try{ ok=d.execCommand("copy"); }catch(e){} s.removeAllRanges(); msg(ok?"Copiata: in Outlook, nuovo messaggio → Incolla":"Copia non riuscita: scarica la bozza .eml"); }
+    else if(a==="subjC") cp(LD.subject(S),"Oggetto copiato");
+    else if(a==="txtC") cp(LD.plain(S,"mail"),"Testo copiato");
+    else if(a==="appC") cpHtml(LD.richHTML(S,"app"),LD.plain(S,"app"),"Testo copiato");
+    else if(a==="appT") cp(LD.plain(S,"app"));
+    else if(a==="tmC") cp(LD.plain(S,"teams"),"Testo dell'invito copiato");
+    else if(a==="icsD"){ const x=LD.ics(S); if(!x) return msg("Inserisci data e ora"); dl(x,LD.slug(S)+".ics","text/calendar;charset=utf-8"); }
+    else if(a==="calD"){ if(!LD.cal(S)) return msg("Inserisci data e ora"); dl(LD.calPage(S,LD.slug(S)+".ics"),LD.slug(S)+".html","text/html;charset=utf-8"); } };
+  const bumpF=()=>{ prev(); LD.save(); };
+  md.el.addEventListener("click",async e=>{ const t=e.target.closest("button,[data-r]"); if(!t) return; const S=LD.S;
+    if(t.dataset.t){ TAB=t.dataset.t; return prev(); }
+    if(t.dataset.a) return act(t.dataset.a);
+    if(t.dataset.rc!=null){ S.cases.splice(+t.dataset.rc,1); return full(); }
+    if(t.dataset.add){ (t.dataset.add==="speakers"?S.speakers:S.mods).push({n:"",r:"",g:"m"}); return full(); }
+    if(t.dataset.del!=null){ const ar=t.closest("#ld_speakers")?S.speakers:S.mods; ar.splice(+t.dataset.del,1); if(!ar.length) ar.push({n:"",r:"",g:"m"}); return full(); }
+    if(t.dataset.addx){ S.extras.push({e:"👉",t:"",x:"",ch:{mail:true,app:true,teams:true}}); return full(); }
+    if(t.dataset.delx!=null){ S.extras.splice(+t.dataset.delx,1); return full(); }
+    if(t.dataset.noimg){ S.imgs[t.dataset.noimg]=null; LD.save(); return full(); }
+    const r=t.dataset.r; if(!r) return;
+    if(r==="ex"){ if(await UIX.confirm("Caricare l'esempio?","I dati attuali del modulo verranno sostituiti.","Carica","Annulla")){ LD.S=LD.example(); full(); } }
+    else if(r==="pub") LD.publish(msg);
+    else if(r==="page"){ if(await LD.makePage(true)){ md.close(); } }
+    else if(r==="zip") LD.zipAll(msg); });
+  md.el.addEventListener("input",e=>{ const t=e.target,S=LD.S; const row=t.closest(".ldrow[data-i]");
+    if(t.id==="ldTitle") S.title=t.value; else if(t.id==="ldShort") S.short=t.value; else if(t.id==="ldSubj"){ S.subject=t.value; S.subjectAuto=false; $m("#ldSubjA").checked=false; }
+    else if(t.id==="ldIntro") S.intro=t.value; else if(t.id==="ldDate") S.date=t.value; else if(t.id==="ldTime") S.time=t.value; else if(t.id==="ldDur") S.dur=+t.value||60; else if(t.id==="ldTeams") S.teams=t.value.trim(); else if(t.id==="ldCalUrl") S.cal.page=t.value.trim();
+    else if(t.id==="ldKind") S.kind=t.value; else if(t.id==="ldBM") S.mail.bold=t.checked; else if(t.id==="ldBA") S.app.bold=t.checked; else if(t.id==="ldBT") S.tm.bold=t.checked;
+    else if(t.id==="ldSubjA"){ S.subjectAuto=t.checked; if(t.checked) $m("#ldSubj").value=LD.subject(S); }
+    else if(t.dataset.m) S.mail[t.dataset.m]=t.value; else if(t.dataset.a) S.app[t.dataset.a]=t.value;
+    else if(row&&t.dataset.k){ const ar=row.closest("#ld_speakers")?S.speakers:row.closest("#ld_mods")?S.mods:null; if(ar) ar[+row.dataset.i][t.dataset.k]=t.value; }
+    else if(t.closest(".ldx")){ const x=S.extras[+t.closest(".ldx").dataset.i]; if(t.dataset.c) x.ch[t.dataset.c]=t.checked; else if(t.dataset.k) x[t.dataset.k]=t.value; }
+    if(S.subjectAuto&&t.id!=="ldSubj"){ const el=$m("#ldSubj"); if(el&&document.activeElement!==el) el.value=LD.subject(S); }
+    bumpF(); });
+  md.el.addEventListener("change",async e=>{ const t=e.target,S=LD.S;
+    if(t.id==="ldKind") full();
+    if(t.dataset.k==="g") { full(); }
+    if(t.dataset.img){ const f=t.files[0]; if(!f) return; try{ const im=await LD.readImg(f); const sp=LD.IMGS[t.dataset.img]; S.imgs[t.dataset.img]=im; LD.save(); full(); if(sp[2]&&Math.abs(im.w/im.h-sp[2]/sp[3])>.02) msg("Attenzione: il formato è "+im.w+"×"+im.h+", quello atteso è "+sp[2]+"×"+sp[3]); }catch(er){ msg(er.message); } }
+    if(t.id==="ldIcs"){ const f=t.files[0]; if(!f) return; try{ const p=LD.parseIcs(await f.text()); p.imgs=S.imgs; p.mail=S.mail; p.app=S.app; p.tm=S.tm; p.cal=S.cal; LD.S=p; full(); msg("Invito importato: controlla i campi"); }catch(er){ msg("File non leggibile: "+er.message); } } });
+  md.el.addEventListener("keydown",e=>{ if(e.target.id==="ldCaseIn"&&e.key==="Enter"){ e.preventDefault(); const v=e.target.value.trim(); if(v){ LD.S.cases.push(v); full(); md.el.querySelector("#ldCaseIn").focus(); } } });
+  md.el.addEventListener("change",e=>{ if(e.target.id==="ldCaseIn"){ const v=e.target.value.trim(); if(v&&LD.CASES.includes(v)){ LD.S.cases.push(v); full(); } } });
+  full(); return md; };
+
+/* ---------- pubblicazione calendario su GitHub ---------- */
+LD.ghCfg=()=>{ try{ return Object.assign({owner:"senturu",repo:"Widiba",branch:"main",token:""},JSON.parse(localStorage.getItem("wdb_gh_cfg")||"{}")); }catch(e){ return {owner:"senturu",repo:"Widiba",branch:"main",token:""}; } };
+LD.ghPut=async function(c,path,text,msg){ const url="https://api.github.com/repos/"+encodeURIComponent(c.owner)+"/"+encodeURIComponent(c.repo)+"/contents/"+path.split("/").map(encodeURIComponent).join("/");
+  const H={Accept:"application/vnd.github+json",Authorization:"Bearer "+c.token,"X-GitHub-Api-Version":"2022-11-28"}; let sha=null;
+  const g=await fetch(url+"?ref="+encodeURIComponent(c.branch),{headers:H,cache:"no-store"}); if(g.ok) sha=(await g.json()).sha||null; else if(g.status!==404) throw new Error("GitHub "+g.status+(g.status===401?": token non valido":g.status===403?": permesso negato":""));
+  const b={message:msg,content:LD.b64s(text).replace(/\r?\n/g,""),branch:c.branch}; if(sha) b.sha=sha;
+  const p=await fetch(url,{method:"PUT",headers:Object.assign({"Content-Type":"application/json"},H),body:JSON.stringify(b)}); if(!p.ok){ let j={}; try{ j=await p.json(); }catch(e){} throw new Error("GitHub "+p.status+": "+(j.message||"")); } return true; };
+LD.publish=async function(msg){ const S=LD.S; if(!LD.cal(S)) return msg("Inserisci data e ora"); const g=LD.ghCfg();
+  if(!g.token) return msg("Manca il token GitHub: impostalo in CF HUB Studio (⚙ GitHub)"); const sl=LD.slug(S);
+  msg("Pubblico…"); try{ await LD.ghPut(g,"calendario/"+sl+".ics",LD.ics(S),"Invito calendario "+sl); await LD.ghPut(g,"calendario/"+sl+".html",LD.calPage(S,sl+".ics"),"Pagina invito "+sl);
+    S.cal.page="https://"+g.owner+".github.io/"+g.repo+"/calendario/"+sl+".html"; LD.save(); const el=document.querySelector("#ldCalUrl"); if(el) el.value=S.cal.page; msg("Pubblicata (online tra 1-2 minuti)"); }
+  catch(e){ msg("Errore: "+e.message); } };
+
+/* ---------- pagina app ---------- */
+LD.buildBlocks=function(){ const S=LD.S,out=[];
+  const setAsset=(b,im,nm)=>{ const id=newAssetId(); ASSETS.set(id,im.d); ed(b).asset={id,mime:LD.mime(im.d),name:nm,w:im.w,h:im.h}; };
+  if(S.imgs.banner){ const b=T.image(); b._name="banner"; setAsset(b,S.imgs.banner,"banner."+IO.ext(LD.mime(S.imgs.banner.d))); out.push(b); }
+  const t=T.text(); t._name="testo"; t.text=LD.quill(S); out.push(t);
+  if(S.teams){ const b=T.button(); b._name="partecipa su teams"; b.cta_btn.text="Partecipa su Teams"; b.cta_btn.variant="filled"; ed(b).link={type:"url",url:S.teams}; out.push(b); }
+  if(S.cal.page||LD.cal(S)){ const b=T.button(); b._name="aggiungi al calendario"; b.cta_btn.text="Aggiungi al calendario"; ed(b).link={type:"url",url:S.cal.page||"https://senturu.github.io/Widiba/calendario/"+LD.slug(S)+".html"}; out.push(b); }
+  return out; };
+LD.makePage=async function(ask){ const S=LD.S;
+  if(ask&&PAGE.blocks.length&&!(await UIX.confirm("Creare la pagina dell'app?","La pagina attuale verrà sostituita. Se non l'hai esportata, scarica prima il pacchetto.","Crea","Annulla"))) return false;
+  ASSETS.clear(); const bl=LD.buildBlocks(); App.setPage({id:"",title:S.short||S.title||"Linea Diretta",blocks:bl,ld:JSON.parse(JSON.stringify(S))}); toast("Pagina app creata"); return true; };
+LD.zipAll=async function(msg){ const S=LD.S; if(!S.title) return msg("Manca il titolo");
+  if(PAGE.blocks.length&&!(await UIX.confirm("Creare il pacchetto?","Per il pacchetto uso la pagina dell'app generata dal modulo: la pagina attuale dell'Editor verrà sostituita.","Procedi","Annulla"))) return;
+  await LD.makePage(false); msg("Preparo il pacchetto…");
+  const pk=await IO.buildPackage(), z=await IO.unzip(await pk.blob.arrayBuffer()), F=[]; const dir=pk.name.replace(/\.zip$/,"")+"/";
+  for(const n of z.names){ if(/\/$/.test(n)) continue; F.push({name:n,data:await z.read(n)}); }
+  const sl=LD.slug(S), add=(n,d)=>F.push({name:dir+"linea_diretta/"+n,data:typeof d==="string"?new TextEncoder().encode(d):d});
+  add("oggetto.txt",LD.subject(S)); add(sl+"_mail.html",LD.mailHTML(S)); add(sl+".eml",LD.eml(S)); add("testo_mail.txt",LD.plain(S,"mail"));
+  add("testo_app.txt",LD.plain(S,"app")); add("testo_app.html",LD.richHTML(S,"app")); add("testo_invito_teams.txt",LD.plain(S,"teams"));
+  if(LD.cal(S)){ add(sl+".ics",LD.ics(S)); add(sl+"_calendario.html",LD.calPage(S,sl+".ics")); }
+  for(const [k,im] of Object.entries(S.imgs)) if(im) add("visual_"+k+"."+IO.ext(LD.mime(im.d)),LD.dataU8(im.d));
+  add("linea_diretta.json",JSON.stringify(Object.assign({__cfhub_ld:1},S)));
+  add("LEGGIMI.txt",["Linea Diretta · "+LD.subject(S),"","- "+sl+".eml: bozza non inviata, si apre in Outlook con logo, visual e calendario già allegati.","- _mail.html / «Copia per Outlook» (dal modulo): incolla il corpo in un nuovo messaggio.","- testo_app.html: testo dell'app con titoli magenta (copia e incolla nell'editor del backoffice).","- testo_invito_teams.txt: testo da incollare nell'invito Teams.","- _calendario.html + .ics: da pubblicare in calendario/ (lo fa il pulsante «Pubblica calendario»).","- La cartella principale contiene la pagina dell'app (JSON per il backoffice, immagini, ISTRUZIONI.html)."].join("\n"));
+  IO.download(await IO.zip(F),pk.name); msg("Pacchetto scaricato"); };
+
+</script>
+</body></html>
