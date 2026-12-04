@@ -1837,7 +1837,7 @@ LD.blank=()=>{ const d=new Date(); d.setDate(d.getDate()+((2-d.getDay()+7)%7||7)
     speakers:[{n:"",r:"",g:"m"}],mods:[{n:"Francesco Pizzolante",r:"Comunicazione Rete",g:"m"}],extras:[],
     mail:{greet:"Care e cari Consulenti,",access:"[Cliccate qui] per collegarvi direttamente all’evento!",attach:"In **allegato**, facendo **doppio clic**, potrete inserire l’appuntamento in calendario.",close:"Buon lavoro,\nil team Widiba",bold:true},
     app:{greet:"Ciao {{usermeta.id_firstname}},",access:"Per collegarti direttamente all'evento clicca sul pulsante in basso.",close:"Buon lavoro,\nil team Widiba",bold:false},
-    tm:{bold:false},imgs:{banner:null,mail:null,card:null},cal:{page:"",mode:"page"}}; };
+    tm:{bold:false},vis:{title:"",sub:"",card:"1920x1080",custom:""},imgs:{banner:null,mail:null,card:null},cal:{page:"",mode:"page"}}; };
 LD.example=()=>{ const s=LD.blank();
   Object.assign(s,{title:"PIR - Piano Individuale di Risparmio: vantaggi e opportunità di investimento",short:"PIR: vantaggi e opportunità di investimento",
     intro:"nel prossimo appuntamento di **{ld}**, {relatori} ci guideranno alla scoperta delle **opportunità offerte dai PIR**, con un focus sui prodotti disponibili e sui vantaggi fiscali, per valorizzare questa soluzione nelle proposte di investimento ai vostri clienti.",
@@ -1988,9 +1988,34 @@ LD.parseIcs=txt=>{ const un=txt.replace(/\r?\n[ \t]/g,""); const get=k=>{ const 
   s.intro=s.intro.replace(/^[Nn]el prossimo appuntamento di (Speciale )?Linea Diretta(?: con [^,]+)?,/,m=>"nel prossimo appuntamento di **{ld}**,");
   return s; };
 
+/* ---------- visual: generati dal Visual Studio (iframe nascosto, stessi modelli) ---------- */
+LD.CASEKEYS={"Algebris": "algebris", "Allianz GI": "allianz", "Amundi": "amundi", "Anima": "anima", "Arca Fondi SGR": "arca", "AXA (sigla)": "axa", "AXA IM (con payoff)": "axa_investment_managers_1", "AXA Investment Managers": "axa_investment_managers_2", "BlackRock": "blackrock", "BNP Paribas AM": "bnp_paribas", "BNY Mellon IM": "bny_mellon", "Candriam": "candriam", "Carmignac": "carmignac", "Columbia Threadneedle": "columbia_threadneedle", "DWS": "dws", "Fidelity International": "fidelity", "Franklin Templeton": "franklin_templeton", "GAM Investments": "gam", "Goldman Sachs AM": "goldman_sachs", "Invesco": "invesco", "J.P. Morgan AM": "jp_morgan", "Kairos": "kairos", "Lemanik": "lemanik", "M&G Investments": "m&g", "Mediobanca": "mediobanca", "Mediobanca SGR": "mediobanca_sgr", "Morgan Stanley IM": "moran_stanley", "Natixis IM": "natixis", "Nordea AM": "nordea", "Pictet AM": "pictet", "PIMCO": "pimco", "Quaestio": "quaestio", "Raiffeisen": "raiffeisen", "Schroders": "schroders", "UBS AM": "ubs", "Vanguard": "vanguard"};
+LD.CARDS=[["1920x1080","16:9 · 1920×1080"],["1280x720","16:9 · 1280×720"],["1200x900","4:3 · 1200×900"],["900x1200","3:4 · 900×1200"],["1200x1600","3:4 · 1200×1600"],["1080x1350","4:5 · 1080×1350"],["1080x1080","Quadrato · 1080×1080"],["1080x1920","9:16 · 1080×1920"],["custom","Altro formato…"]];
+LD.visTitle=S=>(S.vis&&S.vis.title)||S.short||S.title||"";
+LD.visSub=S=>{ const v=S.vis&&S.vis.sub; if(v!=null&&v!=="") return v; const n=S.speakers.map(x=>x.n.trim()).filter(Boolean); return n.length?"Con "+LD.list(n):""; };
+LD.visPreset=S=>{ const n=S.cases.filter(Boolean).length; return S.kind==="speciale"?"Linea Diretta · Speciale":n>1?"Linea Diretta · Più case di gestione":n===1?"Linea Diretta · Una casa di gestione":"Linea Diretta · Interna"; };
+LD.visSet=S=>{ const w=LD.when(S); const keys=S.cases.map(c=>LD.CASEKEYS[c]).filter(Boolean).map(k=>"lib:"+k);
+  const when=w?w.line.replace(" – ORE "," · ORE ").replace(" – ore "," · ORE ").replace(/ORE (\d+)\.(\d+)/,"ORE $1:$2"):"";
+  return {title:LD.visTitle(S),sub:LD.visSub(S),when,ldLogos:keys,ldLabel:keys.length?"CON":""}; };
+LD.cardFmt=S=>{ const c=S.vis.card==="custom"?String(S.vis.custom||"").replace(/[×X ]/g,"x"):S.vis.card; return /^\d{2,5}x\d{2,5}$/.test(c)?c:"1920x1080"; };
+LD._fr=null;
+LD.frame=function(){ return new Promise((ok,ko)=>{ if(LD._fr&&LD._fr.ready) return ok(LD._fr);
+  let f=LD._fr; if(!f){ const el=document.createElement("iframe"); el.style.cssText="position:fixed;left:-9999px;top:0;width:1300px;height:900px;border:0;opacity:0;pointer-events:none"; el.setAttribute("aria-hidden","true"); el.src=(CFG.toolBase||"")+"CF_HUB_Visual_Studio.html";
+    f=LD._fr={el,ready:false,wait:[]}; window.addEventListener("message",e=>{ if(e.source===el.contentWindow&&e.data&&e.data.type==="wdb-ld-ready"){ f.ready=true; f.wait.splice(0).forEach(r=>r()); } }); document.body.appendChild(el); }
+  const t=setTimeout(()=>{ ko(new Error("Visual Studio non raggiungibile: metti CF_HUB_Visual_Studio.html (versione aggiornata) nella stessa cartella dell'Editor")); },25000);
+  f.wait.push(()=>{ clearTimeout(t); ok(f); }); }); };
+LD.render=async function(S,formats){ const f=await LD.frame(); const id="r"+Date.now()+Math.random();
+  return new Promise((ok,ko)=>{ const t=setTimeout(()=>{ window.removeEventListener("message",h); ko(new Error("il Visual Studio non risponde")); },60000);
+    const h=e=>{ const d=e.data; if(!d||d.type!=="wdb-ld-result"||d.id!==id) return; clearTimeout(t); window.removeEventListener("message",h); d.error?ko(new Error(d.error)):ok(d.images); };
+    window.addEventListener("message",h); f.el.contentWindow.postMessage({type:"wdb-ld-render",id,preset:LD.visPreset(S),set:LD.visSet(S),formats},"*"); }); };
+LD.genVisuals=async function(S,which){ const want={banner:"2200x600",mail:"1200x600",card:LD.cardFmt(S)}; const keys=which||["banner","mail","card"];
+  const fm=[...new Set(keys.map(k=>want[k]))]; const im=await LD.render(S,fm);
+  for(const k of keys){ const r=im.find(x=>x.id===want[k]); if(r) S.imgs[k]={d:r.dataURL,name:"visual_"+k+".png",w:r.w,h:r.h,gen:true}; }
+  LD.save(); };
+
 /* ---------- salvataggio ---------- */
 LD.KEY="wdb_ld_state";
-LD.load=()=>{ try{ const o=JSON.parse(localStorage.getItem(LD.KEY)||"null"); if(o&&o.v===1) LD.S=Object.assign(LD.blank(),o); }catch(e){} };
+LD.load=()=>{ try{ const o=JSON.parse(localStorage.getItem(LD.KEY)||"null"); if(o&&o.v===1){ LD.S=Object.assign(LD.blank(),o); LD.S.vis=Object.assign({title:"",sub:"",card:"1920x1080",custom:""},o.vis||{}); } }catch(e){} };
 LD.save=()=>{ try{ localStorage.setItem(LD.KEY,JSON.stringify(LD.S)); }catch(e){ try{ const c=JSON.parse(JSON.stringify(LD.S)); c.imgs={banner:null,mail:null,card:null}; localStorage.setItem(LD.KEY,JSON.stringify(c)); }catch(_){} } };
 LD.IMGS={banner:["Banner pagina app","2200×600",2200,600],mail:["Visual mail","1200×600 (nella mail 600×300)",1200,600],card:["Card per l'app","come da Visual Studio",0,0]};
 LD.readImg=f=>new Promise((ok,ko)=>{ const r=new FileReader(); r.onload=()=>{ const d=r.result,i=new Image(); i.onload=()=>ok({d,name:f.name,w:i.naturalWidth,h:i.naturalHeight}); i.onerror=()=>ko(new Error("immagine non leggibile")); i.src=d; }; r.onerror=()=>ko(new Error("file non leggibile")); r.readAsDataURL(f); });
@@ -2023,8 +2048,12 @@ LD.open=function(){
     <input class="in" data-a="greet" value="${esc(S.app.greet)}"><input class="in" data-a="access" value="${esc(S.app.access)}"><textarea class="in" data-a="close" rows="2">${esc(S.app.close)}</textarea>
     <label class="chk"><input type="checkbox" id="ldBA"${S.app.bold?" checked":""}> Titoli in grassetto nell'app</label>
     <label class="chk"><input type="checkbox" id="ldBT"${S.tm.bold?" checked":""}> Titoli in grassetto nell'invito Teams (in Teams il colore non c'è)</label>
-    <label class="fl">Immagini</label>
-    ${Object.entries(LD.IMGS).map(([k,[l,sz]])=>`<div class="ldimg"><span><b>${l}</b><br><span class="note">${sz}${S.imgs[k]?" · caricata "+S.imgs[k].w+"×"+S.imgs[k].h:""}</span></span>${S.imgs[k]?`<img src="${S.imgs[k].d}">`:""}<label class="btn sm">Scegli<input type="file" accept="image/*" data-img="${k}" hidden></label>${S.imgs[k]?`<button type="button" class="btn sm" data-noimg="${k}">×</button>`:""}</div>`).join("")}
+    <label class="fl">Visual <span class="note">(Linea Diretta, case di gestione e speciale: si scelgono da soli dal form)</span></label>
+    ${fld("Titolo sul visual",`<input class="in" id="ldVT" value="${esc((S.vis||{}).title||"")}" placeholder="${esc(S.short||S.title)}">`)}
+    ${fld("Sottotitolo sul visual",`<input class="in" id="ldVS" value="${esc((S.vis||{}).sub||"")}" placeholder="${esc(LD.visSub(S))}">`)}
+    ${fld("Formato card",LD.sel("ldCard",(S.vis||{}).card||"1920x1080",LD.CARDS)+`<input class="in" id="ldCardC" placeholder="es. 1200x1600" value="${esc((S.vis||{}).custom||"")}" style="${(S.vis||{}).card==="custom"?"":"display:none"}">`)}
+    <button type="button" class="btn pri sm" data-gen="all">Genera i 3 visual</button> <span class="note" id="ldGenMsg"></span>
+    ${Object.entries(LD.IMGS).map(([k,[l,sz]])=>`<div class="ldimg"><span><b>${l}</b><br><span class="note">${k==="card"?LD.cardFmt(S).replace("x","×"):sz}${S.imgs[k]?(S.imgs[k].gen?" · generato ":" · caricato ")+S.imgs[k].w+"×"+S.imgs[k].h:""}</span></span>${S.imgs[k]?`<img src="${S.imgs[k].d}">`:""}<label class="btn sm">Carica<input type="file" accept="image/*" data-img="${k}" hidden></label>${S.imgs[k]?`<button type="button" class="btn sm" data-noimg="${k}">×</button>`:""}</div>`).join("")}
     ${fld("Indirizzo pagina calendario",`<input class="in" id="ldCalUrl" value="${esc(S.cal.page)}" placeholder="vuoto = lo pubblico su GitHub e lo compilo io"><div class="note">Pubblicandola, il link si compila da solo e finisce nel pulsante «Aggiungi al calendario» dell'app.</div>`)}`; };
   body.innerHTML=`<div id="ldF" class="ldf"></div><div class="ldp"><div class="siftabs" id="ldT">${[["mail","Mail"],["app","Testo app"],["teams","Invito Teams"],["page","Pagina app"]].map(([k,l])=>`<button type="button" data-t="${k}">${l}<b></b></button>`).join("")}</div><div id="ldPrev" class="ldprev"></div><div class="ldact" id="ldAct"></div></div>`;
   const md=UIX.modal("Linea Diretta · mail, testi per l'app, invito e pagina",body,
@@ -2063,6 +2092,7 @@ LD.open=function(){
     if(t.dataset.del!=null){ const ar=t.closest("#ld_speakers")?S.speakers:S.mods; ar.splice(+t.dataset.del,1); if(!ar.length) ar.push({n:"",r:"",g:"m"}); return full(); }
     if(t.dataset.addx){ S.extras.push({e:"👉",t:"",x:"",ch:{mail:true,app:true,teams:true}}); return full(); }
     if(t.dataset.delx!=null){ S.extras.splice(+t.dataset.delx,1); return full(); }
+    if(t.dataset.gen){ const gm=md.el.querySelector("#ldGenMsg"); gm.textContent="Genero…"; t.disabled=true; try{ await LD.genVisuals(S); full(); msg("Visual generati"); }catch(er){ gm.textContent=er.message; } t.disabled=false; return; }
     if(t.dataset.noimg){ S.imgs[t.dataset.noimg]=null; LD.save(); return full(); }
     const r=t.dataset.r; if(!r) return;
     if(r==="ex"){ if(await UIX.confirm("Caricare l'esempio?","I dati attuali del modulo verranno sostituiti.","Carica","Annulla")){ LD.S=LD.example(); full(); } }
@@ -2072,6 +2102,7 @@ LD.open=function(){
   md.el.addEventListener("input",e=>{ const t=e.target,S=LD.S; const row=t.closest(".ldrow[data-i]");
     if(t.id==="ldTitle") S.title=t.value; else if(t.id==="ldShort") S.short=t.value; else if(t.id==="ldSubj"){ S.subject=t.value; S.subjectAuto=false; $m("#ldSubjA").checked=false; }
     else if(t.id==="ldIntro") S.intro=t.value; else if(t.id==="ldDate") S.date=t.value; else if(t.id==="ldTime") S.time=t.value; else if(t.id==="ldDur") S.dur=+t.value||60; else if(t.id==="ldTeams") S.teams=t.value.trim(); else if(t.id==="ldCalUrl") S.cal.page=t.value.trim();
+    else if(t.id==="ldVT"){ S.vis=S.vis||{}; S.vis.title=t.value; } else if(t.id==="ldVS"){ S.vis=S.vis||{}; S.vis.sub=t.value; } else if(t.id==="ldCardC"){ S.vis=S.vis||{}; S.vis.custom=t.value; }
     else if(t.id==="ldKind") S.kind=t.value; else if(t.id==="ldBM") S.mail.bold=t.checked; else if(t.id==="ldBA") S.app.bold=t.checked; else if(t.id==="ldBT") S.tm.bold=t.checked;
     else if(t.id==="ldSubjA"){ S.subjectAuto=t.checked; if(t.checked) $m("#ldSubj").value=LD.subject(S); }
     else if(t.dataset.m) S.mail[t.dataset.m]=t.value; else if(t.dataset.a) S.app[t.dataset.a]=t.value;
@@ -2081,11 +2112,12 @@ LD.open=function(){
     bumpF(); });
   md.el.addEventListener("change",async e=>{ const t=e.target,S=LD.S;
     if(t.id==="ldKind") full();
+    if(t.id==="ldCard"){ S.vis=S.vis||{}; S.vis.card=t.value; if(S.imgs.card&&S.imgs.card.gen&&t.value!=="custom"){ try{ await LD.genVisuals(S,["card"]); }catch(er){ msg(er.message); } } full(); }
     if(t.dataset.k==="g") { full(); }
     if(t.dataset.img){ const f=t.files[0]; if(!f) return; try{ const im=await LD.readImg(f); const sp=LD.IMGS[t.dataset.img]; S.imgs[t.dataset.img]=im; LD.save(); full(); if(sp[2]&&Math.abs(im.w/im.h-sp[2]/sp[3])>.02) msg("Attenzione: il formato è "+im.w+"×"+im.h+", quello atteso è "+sp[2]+"×"+sp[3]); }catch(er){ msg(er.message); } }
-    if(t.id==="ldIcs"){ const f=t.files[0]; if(!f) return; try{ const p=LD.parseIcs(await f.text()); p.imgs=S.imgs; p.mail=S.mail; p.app=S.app; p.tm=S.tm; p.cal=S.cal; LD.S=p; full(); msg("Invito importato: controlla i campi"); }catch(er){ msg("File non leggibile: "+er.message); } } });
-  md.el.addEventListener("keydown",e=>{ if(e.target.id==="ldCaseIn"&&e.key==="Enter"){ e.preventDefault(); const v=e.target.value.trim(); if(v){ LD.S.cases.push(v); full(); md.el.querySelector("#ldCaseIn").focus(); } } });
-  md.el.addEventListener("change",e=>{ if(e.target.id==="ldCaseIn"){ const v=e.target.value.trim(); if(v&&LD.CASES.includes(v)){ LD.S.cases.push(v); full(); } } });
+    if(t.id==="ldIcs"){ const f=t.files[0]; if(!f) return; try{ const p=LD.parseIcs(await f.text()); p.imgs=S.imgs; p.vis=S.vis; p.mail=S.mail; p.app=S.app; p.tm=S.tm; p.cal=S.cal; LD.S=p; full(); msg("Invito importato: controlla i campi"); }catch(er){ msg("File non leggibile: "+er.message); } } });
+  md.el.addEventListener("keydown",e=>{ if(e.target.id==="ldCaseIn"&&e.key==="Enter"){ e.preventDefault(); const v=e.target.value.trim(); if(v){ if(!LD.S.cases.includes(v)) LD.S.cases.push(v); full(); md.el.querySelector("#ldCaseIn").focus(); } } });
+  md.el.addEventListener("change",e=>{ if(e.target.id==="ldCaseIn"){ const v=e.target.value.trim(); if(v&&LD.CASES.includes(v)){ if(!LD.S.cases.includes(v)) LD.S.cases.push(v); full(); } } });
   full(); return md; };
 
 /* ---------- pubblicazione calendario su GitHub ---------- */

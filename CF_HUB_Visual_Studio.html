@@ -1164,5 +1164,21 @@ try{const sv=JSON.parse(localStorage.getItem('wvs')||'null');if(sv)S=Object.assi
 build();bind();ovInit();upOpts();sync();refresh();
 window.__S=()=>S;window.__setS=o=>{Object.assign(S,o);sync();return refresh()};
 </script>
+<script>
+/* ===== Linea Diretta: render su richiesta dall'Editor CF HUB (postMessage) ===== */
+(function(){
+  const reply=(ev,m)=>{ try{ ev.source.postMessage(m,"*"); }catch(e){} };
+  window.addEventListener("message",async ev=>{ const d=ev.data; if(!d||d.type!=="wdb-ld-render") return;
+    const keep=S;
+    try{ await ensureFonts(); const p=PRESETS[d.preset]; if(!p) throw new Error("modello non trovato: "+d.preset);
+      const st=Object.assign(JSON.parse(JSON.stringify(DEF)),JSON.parse(JSON.stringify(p)),JSON.parse(JSON.stringify(d.set||{})));
+      st.icon=Object.assign({t:"svg",svg:"scadenze",glyph:"E002",tint:true},st.icon); S=st; const out=[];
+      for(const id of d.formats){ const f=FORMATS.find(x=>x.id===id)||customF(id); if(!f) throw new Error("formato non valido: "+id);
+        const c=document.createElement("canvas"); c.width=f.w; c.height=f.h; await render(c.getContext("2d"),f.w,f.h,st); out.push({id,w:f.w,h:f.h,dataURL:c.toDataURL("image/png")}); }
+      S=keep; reply(ev,{type:"wdb-ld-result",id:d.id,images:out}); }
+    catch(e){ S=keep; reply(ev,{type:"wdb-ld-result",id:d.id,error:String(e&&e.message||e)}); } });
+  try{ if(window.parent&&window.parent!==window) window.parent.postMessage({type:"wdb-ld-ready"},"*"); }catch(e){}
+})();
+</script>
 </body>
 </html>
