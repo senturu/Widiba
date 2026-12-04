@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+PRODID:-//CF HUB//Linea Diretta//IT
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-09-linea-diretta-pir-vantaggi-e-opportunita-di-investimento@cf
+ hub-widiba
+DTSTAMP:20261204T165419Z
+DTSTART:20261209T140000Z
+DTEND:20261209T150000Z
+SUMMARY:Linea Diretta | PIR - Piano Individuale di Risparmio: vantaggi e o
+ pportunità di investimento
+DESCRIPTION:Nel prossimo appuntamento di Linea Diretta\, Marzia Sisaro e A
+ ntonio Collini\, insieme a Federico Piacentini di Anima SGR\, ci guideran
+ no alla scoperta delle opportunità offerte dai PIR\, con un focus sui pr
+ odotti disponibili e sui vantaggi fiscali\, per valorizzare questa soluzi
+ one nelle proposte di investimento ai vostri clienti.\n\n📆 MERCOLEDÌ 
+ 9 DICEMBRE – ore 15.00\n\n🖥️ PIR: vantaggi e opportunità di inves
+ timento\n\n🎙️ Relatori\nFederico Piacentini | Head of Financial Advi
+ sory Distribution - Anima Sgr\nMarzia Sisaro | Investimenti e Trading - B
+ anca Widiba\nAntonio Collini | Pianificazione e Sviluppo Commerciale - Ba
+ nca Widiba\n\n👩‍💻 Moderatrice\nMarzia Sisaro | Investimenti e Tra
+ ding - Banca Widiba\n\nPartecipa a: https://teams.microsoft.com/meet/3245
+ 292103214201?p=r3mDLRclVCIBUD3Yq5
+LOCATION:Microsoft Teams Meeting
+X-MICROSOFT-SKYPETEAMSMEETINGURL:https://teams.microsoft.com/meet/32452921
+ 03214201?p=r3mDLRclVCIBUD3Yq5
+X-MICROSOFT-ONLINEMEETINGINFORMATION:{"OnlineMeetingChannelId":null\,"Onli
+ neMeetingProvider":3}
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Promemoria
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
