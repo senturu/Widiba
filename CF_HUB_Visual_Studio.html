@@ -46,6 +46,7 @@ input[type=range]{width:100%;accent-color:var(--mag)}
 .gal{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}
 .gal figure{margin:0;text-align:center;font-size:11px;color:var(--mut)}
 .gal canvas{display:block;height:110px;width:auto;border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.15);margin-bottom:4px;background:#fff}
+#rtb,.rtb{display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin:2px 0 4px}.rtb span{font-size:11px;color:var(--mut);margin-right:4px}.rtb button{min-width:28px;height:26px;border:1px solid #d9d2c3;background:#fff;border-radius:6px;cursor:pointer;font:13px WidibaBook}.rtb button:hover{border-color:var(--mag)}.rth{font-size:10.5px;color:var(--mut);margin:0 0 8px}
 h3{font:500 12px WidibaMedium;letter-spacing:.16em;text-transform:uppercase;margin:22px 0 10px}
 .modal{position:fixed;inset:0;background:rgba(44,46,58,.55);display:none;align-items:center;justify-content:center;z-index:10}
 .modal.on{display:flex}
@@ -225,9 +226,24 @@ const BGEL={};const BGREADY=Promise.all(Object.entries(BGIMG).map(([k,v])=>imgP(
 const LOGOEL={};const LOGOREADY=Promise.all(Object.entries(LOGOS).map(([k,v])=>imgP('data:image/png;base64,'+v).then(i=>{LOGOEL[k]=i})));
 const MODELS={news:'News · icona a destra',focus:'Focus / Promo · testo a sinistra',strumento:'Card Strumento / Attività',report:'Card Report (pannello + titolo)',alert:'Card Alert / liste (cerchi)',tessera:'Tessera Accesso rapido',ld:'Linea Diretta · webinar',fgp:'Flash GP · il TG delle Gestioni Patrimoniali',chat:'Mittente chat · tinta unita + icona'};
 /* ---------- testo ---------- */
-function mw(ctx,t,tr){let w=0;for(const ch of t)w+=ctx.measureText(ch).width+tr;return w-(t.length?tr:0)}
-function drawT(ctx,t,x,y,tr,align){const w=mw(ctx,t,tr);let cx=align==='center'?x-w/2:align==='right'?x-w:x;ctx.textAlign='left';for(const ch of t){ctx.fillText(ch,cx,y);cx+=ctx.measureText(ch).width+tr}}
-function wrap(ctx,text,maxW,tr){const out=[];for(const p of text.split('\n')){const ws=p.split(/\s+/).filter(Boolean);if(!ws.length){out.push('');continue}let cur='';for(const w of ws){const t=cur?cur+' '+w:w;if(mw(ctx,t,tr)<=maxW||!cur)cur=t;else{out.push(cur);cur=w}}out.push(cur)}return out}
+/* rich text: markers PUA E010..E018 (b,m,l,r,reset-weight,i on,i off,mag on,mag off) */
+const RTM={b:'',m:'',l:'',r:'','/b':'','/m':'','/l':'','/r':'',i:'','/i':'',c:'','/c':''};
+const RTF_FAM={'':'WidibaBold','':'WidibaMedium','':'WidibaLight','':'WidibaBook'};
+const isMk=ch=>ch>=''&&ch<='';
+function RT(t){return (t||'').replace(/\[(\/?[bmlric])\]/g,(m,k)=>RTM[k])}
+function plainT(t){return (t||'').replace(/\[\/?[bmlric]\]/g,'').replace(/[-]/g,'')}
+function stAdv(s,str){for(const ch of str){if(!isMk(ch))continue;if(RTF_FAM[ch])s.w=ch;else if(ch==='')s.w=0;else if(ch==='')s.i=1;else if(ch==='')s.i=0;else if(ch==='')s.c=1;else if(ch==='')s.c=0}return s}
+function stPre(s){return (s.w||'')+(s.i?'':'')+(s.c?'':'')}
+function baseF(ctx){const m=/^(.*?)([\d.]+)px\s+(.+)$/.exec(ctx.font);return m?{px:parseFloat(m[2]),fam:m[3].replace(/["']/g,'')}:{px:16,fam:'WidibaBook'}}
+function mw(ctx,t,tr){if(!/[-]/.test(t)){let w=0;for(const ch of t)w+=ctx.measureText(ch).width+tr;return w-(t.length?tr:0)}
+  const B=baseF(ctx),f0=ctx.font;let fam=B.fam,w=0,n=0;for(const ch of t){if(isMk(ch)){if(RTF_FAM[ch])fam=RTF_FAM[ch];else if(ch==='')fam=B.fam;else continue;ctx.font=`${B.px}px ${fam}`;continue}w+=ctx.measureText(ch).width+tr;n++}ctx.font=f0;return w-(n?tr:0)}
+function drawT(ctx,t,x,y,tr,align){const w=mw(ctx,t,tr);let cx=align==='center'?x-w/2:align==='right'?x-w:x;ctx.textAlign='left';
+  if(!/[-]/.test(t)){for(const ch of t){ctx.fillText(ch,cx,y);cx+=ctx.measureText(ch).width+tr}return}
+  const B=baseF(ctx),f0=ctx.font,fs0=ctx.fillStyle;let fam=B.fam,it=0;
+  for(const ch of t){if(isMk(ch)){if(RTF_FAM[ch])fam=RTF_FAM[ch];else if(ch==='')fam=B.fam;else if(ch==='')it=1;else if(ch==='')it=0;else if(ch==='')ctx.fillStyle=C.mag;else if(ch==='')ctx.fillStyle=fs0;ctx.font=`${B.px}px ${fam}`;continue}
+    if(it){ctx.save();ctx.translate(cx,y);ctx.transform(1,0,-.2,1,0,0);ctx.fillText(ch,0,0);ctx.restore()}else ctx.fillText(ch,cx,y);cx+=ctx.measureText(ch).width+tr}
+  ctx.font=f0;ctx.fillStyle=fs0}
+function wrap(ctx,text,maxW,tr){const out=[],S0={w:0,i:0,c:0};for(const p of text.split('\n')){const ws=p.split(/\s+/).filter(Boolean);if(!ws.length){out.push('');continue}let cur='',ls={...S0};for(const w of ws){const t=cur?cur+' '+w:w;if(mw(ctx,stPre(ls)+t,tr)<=maxW||!cur)cur=t;else{out.push(stPre(ls)+cur);stAdv(ls,cur);cur=w}}out.push(stPre(ls)+cur);stAdv(ls,cur);Object.assign(S0,ls)}return out}
 /* items: {text,fam,k,tr(em),lh,col,gap(em of s)} ; fit in maxW x maxH */
 function fit(ctx,items,maxW,maxH,maxS,minS){
   {const f=(CURTX&&CURTX.fs>0)?CURTX.fs/100:1;maxS*=f;minS*=f}
@@ -312,6 +328,7 @@ async function drawModelOn(ctx,W,H,st){
   return b}
 async function render0(ctx,W,H,st){
   if(st.base||(st.fo&&Object.keys(st.fo).length)){const e=(st.fo&&st.fo[W+'x'+H])||st.base;if(e)st=Object.assign({},st,{tx:e.tx,els:e.els,scale:e.scale,pt:e.pt||{},ldRx:e.rx!==undefined?e.rx:null,ldRy:e.ry!==undefined?e.ry:null,ldRings:e.rg})}
+  st=Object.assign({},st,{kicker:RT(st.kicker),title:RT(st.title),sub:RT(st.sub),badgeText:RT(st.badgeText)});
   CURWH={W,H};CURTX=st.tx||null;BASEBB=null;
   const t=st.tx||{};const aligned=t.pton||(t.h&&t.h!=='auto')||(t.v&&t.v!=='auto');
   if(aligned&&st.pt&&Object.keys(st.pt).length){/* misura il blocco senza le modifiche ai singoli elementi, così spostarne uno non muove gli altri */
@@ -606,7 +623,7 @@ function build(){
    <div class="hint">Salva posizioni, dimensioni, spaziature e formati personalizzati con un nome: li ritrovi qui ogni volta (restano in questo browser; i loghi caricati vanno ricaricati).</div>
    <label class="chk"><input type="checkbox" id="topBar"> Barra magenta in alto (8 px su 720 di larghezza)</label>
    <label>Bordino magenta<select id="border">${opt([['none','Nessuno'],['top','Barra in alto'],['bottom','Barra in basso'],['frame','Cornice']],'none')}</select></label>`);
-  sec('2 · Testi',true,`<label>Etichetta sopra il titolo (es. ATTIVITÀ CF)<input type="text" id="kicker"></label>
+  sec('2 · Testi',true,`<div class="rtb" id="rtb"><span>Stile parola/lettera (seleziona nel campo):</span><button data-rt="b" title="Grassetto (Ctrl+B)"><b>B</b></button><button data-rt="m" title="Medium">M</button><button data-rt="r" title="Regular">R</button><button data-rt="l" title="Light" style="font-family:WidibaLight">L</button><button data-rt="i" title="Corsivo (Ctrl+I)"><i>I</i></button><button data-rt="c" title="Colore magenta" style="color:#D03F65">●</button><button data-rt="x" title="Rimuovi stili dalla selezione">✕</button></div><div class="rth">Nel testo compaiono codici tipo [b]parola[/b]: nel visual non si vedono, applicano solo lo stile.</div><label>Etichetta sopra il titolo (es. ATTIVITÀ CF)<input type="text" id="kicker"></label>
    <label>Titolo (vai a capo per più righe, il testo si adatta da solo)<textarea id="title"></textarea></label>
    <label>Sottotitolo<input type="text" id="sub"></label>
    <label class="chk"><input type="checkbox" id="upper"> Tutto maiuscolo con spaziatura (stile Widiba)</label>
@@ -693,7 +710,7 @@ function romeUtc(date,time){const[y,m,d]=date.split('-').map(Number),[hh,mm]=tim
   const off=ts=>{const p=new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Rome',hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric'}).formatToParts(new Date(ts)).reduce((a,x)=>(a[x.type]=+x.value,a),{});return Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)-ts};
   u-=off(u);u=Date.UTC(y,m-1,d,hh,mm)-off(u);return new Date(u)}
 function calData(){const date=S.calDate,time=S.calTime;if(!date||!time)return null;const st=romeUtc(date,time),dur=(+S.calDur>0?+S.calDur:60),en=new Date(st.getTime()+dur*60000);
-  const nm=S.model==='fgp'?'Flash GP':'Linea Diretta',title=(S.calTitle||'').trim()||(nm+(S.title?' · '+S.title:'')),link=(S.calTeams||'').trim(),desc=(S.calDesc||'').trim()||'Collegati al webinar con il link Teams.';
+  const nm=S.model==='fgp'?'Flash GP':'Linea Diretta',title=(S.calTitle||'').trim()||(nm+(S.title?' · '+plainT(S.title).replace(/\n/g,' '):'')),link=(S.calTeams||'').trim(),desc=(S.calDesc||'').trim()||'Collegati al webinar con il link Teams.';
   const body=desc+(link?'\n'+link:'');return{st,en,title,link,body,dur}}
 const iso=d=>d.toISOString().replace(/\.\d{3}Z$/,'Z'),icsd=d=>iso(d).replace(/[-:]/g,'');
 function calOutlook(c){const q=new URLSearchParams({path:'/calendar/action/compose',rru:'addevent',subject:c.title,startdt:iso(c.st),enddt:iso(c.en),body:c.body,location:c.link||'Microsoft Teams'});return 'https://outlook.office.com/calendar/0/deeplink/compose?'+q.toString().replace(/\+/g,'%20')}
@@ -755,7 +772,7 @@ function blobOf(cv,type){return new Promise(r=>cv.toBlob(r,type==='jpg'?'image/j
 async function renderTo(f,st,type){commitEdit();const c=document.createElement('canvas');c.width=f.w;c.height=f.h;const x=c.getContext('2d');await ensureFonts();
   if(type==='jpg'){x.fillStyle='#fff';x.fillRect(0,0,f.w,f.h)}await render(x,f.w,f.h,st);return blobOf(c,type)}
 function dl(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},800)}
-const slug=()=>((S.title||S.kicker||S.icon.svg||'visual').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'').slice(0,40))||'visual';
+const slug=()=>((plainT(S.title)||plainT(S.kicker)||S.icon.svg||'visual').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'').slice(0,40))||'visual';
 /* zip (store) */
 const CRC=(()=>{const t=[];for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
 function crc32(u){let c=~0;for(let i=0;i<u.length;i++)c=CRC[(c^u[i])&255]^(c>>>8);return(~c)>>>0}
@@ -904,6 +921,21 @@ function ptSync(){const sel=$('#ptSel');if(!sel)return;const L=ptList();if(ptMod
   if(!L.includes(OV.part))OV.part=L.includes('title')?'title':L[0];sel.value=OV.part;const p=(S.pt||{})[OV.part]||{};
   Object.entries(PTK).forEach(([id,k])=>{const el=$('#'+id);if(el&&document.activeElement!==el)el.value=((k==='sz'||k==='th'||k==='w')?(p[k]>0?p[k]:100):(p[k]||0))});const h=$('#pthide');if(h)h.checked=!!p.hide;const dm=$('#dragMode');if(dm)dm.value=S.dragMode||'part'}
 const clone=o=>JSON.parse(JSON.stringify(o));
+
+let RTFLD=null;const RTIDS=['kicker','title','sub','badgeText'];
+document.addEventListener('focusin',e=>{if(RTIDS.includes(e.target.id))RTFLD=e.target});
+function rtApply(code){const el=RTFLD&&document.body.contains(RTFLD)?RTFLD:$('#title');if(!el)return;el.focus();let a=el.selectionStart,b=el.selectionEnd,v=el.value;
+  const W=['b','m','r','l'];const stripG=(t,g)=>t.replace(new RegExp('\\[\\/?('+g.join('|')+')\\]','g'),'');
+  if(code==='x'){if(a===b){a=0;b=v.length}const seg=v.slice(a,b).replace(/\[\/?[bmlric]\]/g,'');el.value=v.slice(0,a)+seg+v.slice(b);el.setSelectionRange(a,a+seg.length)}
+  else{if(a===b){const ins='['+code+'][/'+code+']';el.value=v.slice(0,a)+ins+v.slice(b);el.setSelectionRange(a+code.length+2,a+code.length+2)}
+   else{let seg=v.slice(a,b);const op='['+code+']',cl='[/'+code+']';
+    if(seg.startsWith(op)&&seg.endsWith(cl))seg=seg.slice(op.length,seg.length-cl.length);
+    else if(v.slice(a-op.length,a)===op&&v.slice(b,b+cl.length)===cl){el.value=v.slice(0,a-op.length)+seg+v.slice(b+cl.length);el.setSelectionRange(a-op.length,a-op.length+seg.length);el.dispatchEvent(new Event('input',{bubbles:true}));return}
+    else{if(W.includes(code))seg=stripG(seg,W);else seg=stripG(seg,[code]);seg=op+seg+cl}
+    el.value=v.slice(0,a)+seg+v.slice(b);el.setSelectionRange(a,a+seg.length)}}
+  el.dispatchEvent(new Event('input',{bubbles:true}))}
+document.addEventListener('mousedown',e=>{const bt=e.target.closest&&e.target.closest('#rtb button');if(bt){e.preventDefault();rtApply(bt.dataset.rt)}});
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&RTIDS.includes(e.target.id)&&(e.key==='b'||e.key==='i')){e.preventDefault();rtApply(e.key)}});
 function upGet(){try{return JSON.parse(localStorage.getItem('wvs_user')||'{}')}catch(e){return{}}}
 function upPut(o){try{localStorage.setItem('wvs_user',JSON.stringify(o))}catch(e){}}
 function upOpts(sel){const o=upGet(),el=$('#upSel');if(!el)return;el.innerHTML='<option value="">— i miei preset —</option>'+Object.keys(o).map(n=>`<option>${n.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</option>`).join('');if(sel)el.value=sel}
