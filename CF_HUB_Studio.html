@@ -106,10 +106,11 @@ h1{font-family:WBold;font-weight:normal;font-size:34px;line-height:1.1;margin:0 
     <button class="nav" data-go="vs"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.6"/></svg>Visual Studio<i class="dot"></i></button>
     <button class="nav" data-go="editor"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M9 7h6M9 11h6M9 15h3"/></svg>Editor CF HUB<i class="dot"></i></button>
     <button class="nav" data-go="toolcf"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Tool CF<i class="dot"></i></button>
+    <button class="nav" data-go="evento"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.4" fill="currentColor" stroke="none"/></svg>Eventi<i class="dot"></i></button>
     <div class="grow"></div>
     <div class="navsep"></div>
     <button class="nav" id="ghBtn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>GitHub</button>
-    <div class="railfoot">v1.0 · 30/11/2026<br>Comunicazione Rete</div>
+    <div class="railfoot">v1.1 · 09/12/2026<br>Comunicazione Rete</div>
   </nav>
   <main id="main">
     <section class="view on" id="home"><div class="wrap">
@@ -120,12 +121,14 @@ h1{font-family:WBold;font-weight:normal;font-size:34px;line-height:1.1;margin:0 
         <button class="appcard" data-go="vs"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.6"/></svg></span><h3>Visual Studio</h3><p>Card, visual, Linea Diretta e Flash GP, invito al calendario, icone di Tool CF.</p><span class="go">Apri ›</span></button>
         <button class="appcard" data-go="editor"><span class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></span><h3>Editor CF HUB</h3><p>Pagine e articoli dell'App CF HUB: blocchi, card, Strumenti in Focus, pacchetto per il backoffice.</p><span class="go">Apri ›</span></button>
         <button class="appcard" data-go="toolcf"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><h3>Tool CF</h3><p>L'elenco dei tool e dei converter, le loro icone e la pubblicazione su GitHub.</p><span class="go">Apri ›</span></button>
+        <button class="appcard" data-go="evento"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.4" fill="currentColor" stroke="none"/></svg></span><h3>Evento calendario</h3><p>Incontri WAN, formatori, comodatari e altri eventi: file .ics, pagina con i pulsanti per il calendario e link da mettere nell'app.</p><span class="go">Apri ›</span></button>
       </div>
       <div class="sect">Come si parlano le app</div>
       <div class="flows">
         <div class="flow"><b>Visual Studio → Editor CF HUB</b>Una card o un visual va nella pagina come immagine, nel blocco scelto o in uno nuovo.</div>
         <div class="flow"><b>Webinar → Editor CF HUB</b>Titolo, data e pagina «Aggiungi al calendario» diventano una card o un pulsante.</div>
         <div class="flow"><b>Visual Studio → Tool CF</b>Le icone tool e converter arrivano nella scheda del tool, pronte da salvare.</div>
+        <div class="flow"><b>Evento calendario → App CF HUB</b>Pubblichi la pagina dell'invito e copi il link da mettere nell'app.</div>
         <div class="flow"><b>GitHub, una volta sola</b>Token e repository inseriti qui (o in un'app) valgono per tutte.</div>
       </div>
       <div class="sect">Tool e converter</div>
@@ -137,11 +140,12 @@ h1{font-family:WBold;font-weight:normal;font-size:34px;line-height:1.1;margin:0 
 </div>
 <div id="toast"></div>
 <script>
-const VER="1.0";
+const VER="1.1";
 const APPS={
   vs:{name:"Visual Studio",file:"CF_HUB_Visual_Studio.html"},
   editor:{name:"Editor CF HUB",file:"Editor_CFHUB.html"},
-  toolcf:{name:"Tool CF",file:"Tool_CF.html"}
+  toolcf:{name:"Tool CF",file:"Tool_CF.html"},
+  evento:{name:"Evento calendario",file:"Evento_Calendario.html"}
 };
 const KIND={"to-editor":"immagine","to-toolcf":"icone"};
 const F={}, READY={}, QUEUE={}; let CUR="home";
