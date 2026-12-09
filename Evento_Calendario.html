@@ -60,10 +60,60 @@ label.chk{display:inline-flex;align-items:center;gap:6px;margin:0 12px 8px 0;fon
 #msg{min-height:20px;margin:8px 0 0;font-size:13.5px;color:#2d7a4f}#msg.err{color:#B5543C}
 .url{display:flex;gap:8px;margin-top:10px}.url input{margin:0}
 .dlg{position:fixed;inset:0;background:rgba(44,46,57,.5);display:flex;align-items:center;justify-content:center;padding:16px;z-index:9}.box{background:var(--iv);border-radius:12px;padding:20px;width:100%;max-width:420px}.box h3{margin:0 0 6px;font:400 16px WidibaMedium,sans-serif;letter-spacing:.08em;text-transform:uppercase}
-</style></head><body><div id="app"></div>
+.lbl{font:400 13px WidibaMedium,sans-serif;margin:0 0 10px}.lbl small{font:400 12px WidibaBook,sans-serif;color:#6C6F7A}</style></head><body><div id="app"></div>
 <script>
+/* ===== mini editor di testo con i colori del brand (condiviso: Evento calendario e Visual Studio) ===== */
+const RTE=(()=>{
+  const COLORS=[["#D03F65","Magenta"],["#2C2E39","Blu"],["#7F2330","Bordeaux"],["#8A7A5C","Sabbia"]];
+  const OK=new Set(["B","I","U","A","BR","UL","OL","LI","P","SPAN","DIV"]);
+  const hex=c=>{ if(!c) return ""; c=String(c).trim().toLowerCase(); let m=/^#([0-9a-f]{6})$/.exec(c); if(m) return "#"+m[1]; m=/^#([0-9a-f])([0-9a-f])([0-9a-f])$/.exec(c); if(m) return "#"+m[1]+m[1]+m[2]+m[2]+m[3]+m[3]; m=/^rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/.exec(c); if(m) return "#"+[m[1],m[2],m[3]].map(n=>(+n).toString(16).padStart(2,"0")).join(""); return ""; };
+  const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  /* ripulisce l'HTML: tiene solo grassetto, corsivo, sottolineato, link, elenchi, a capo e colore */
+  function sanitize(html){ const doc=new DOMParser().parseFromString("<body>"+(html||"")+"</body>","text/html"); const NAVY="#2c2e39";
+    const walk=(n)=>{ let o=""; for(const c of n.childNodes){ if(c.nodeType===3){ o+=esc(c.nodeValue); continue; } if(c.nodeType!==1) continue; let t=c.tagName; if(t==="STRONG") t="B"; if(t==="EM") t="I"; if(t==="FONT") t="SPAN";
+        const inner=walk(c); const st=(c.getAttribute("style")||"").toLowerCase(); let col=hex((/(?:^|;)\s*color\s*:\s*([^;]+)/.exec(st)||[])[1])||(c.tagName==="FONT"?hex(c.getAttribute("color")):"");
+        const bold=/font-weight\s*:\s*(bold|[6-9]00)/.test(st), ital=/font-style\s*:\s*italic/.test(st), und=/text-decoration[^;]*underline/.test(st);
+        if(!OK.has(t)&&t!=="FONT"){ o+=inner; continue; }
+        let r=inner;
+        if(t==="BR") { o+="<br>"; continue; }
+        if(t==="A"){ const h=c.getAttribute("href")||""; r=/^(https?:|mailto:)/i.test(h)?`<a href="${esc(h)}">${inner}</a>`:inner; }
+        else if(t==="UL"||t==="OL"||t==="LI") r=`<${t.toLowerCase()}>${inner}</${t.toLowerCase()}>`;
+        else if(t==="P"||t==="DIV"){ if(!inner.trim()&&!/<br/.test(inner)) { o+="<br>"; continue; } r=inner+"<br>"; if(/<\/?(ul|ol)\b/.test(inner)&&!/<br>$/.test(inner)) r=inner; }
+        else if(t==="B") r=`<b>${inner}</b>`; else if(t==="I") r=`<i>${inner}</i>`; else if(t==="U") r=`<u>${inner}</u>`;
+        if(t!=="B"&&bold) r=`<b>${r}</b>`; if(t!=="I"&&ital) r=`<i>${r}</i>`; if(t!=="U"&&und&&t!=="A") r=`<u>${r}</u>`;
+        if(col&&col!==NAVY&&t!=="BR") r=`<span style="color:${col}">${r}</span>`;
+        o+=r; }
+      return o; };
+    return walk(doc.body).replace(/(<br>)+$/,"").replace(/<br>\s*(<\/?(ul|ol)>)/g,"$1").replace(/(<\/li>)<br>/g,"$1"); }
+  const plain=html=>{ const d=document.createElement("div"); d.innerHTML=sanitize(html).replace(/<br>/g,"\n").replace(/<(ul|ol)>/g,"\n").replace(/<li>/g,"• ").replace(/<\/li>/g,"\n").replace(/<\/(ul|ol)>/g,"\n"); return d.textContent.replace(/\n{3,}/g,"\n\n").trim(); };
+  /* versione per Google Calendar: niente colori */
+  const simple=html=>sanitize(html).replace(/<span style="[^"]*">/g,"").replace(/<\/span>/g,"");
+  const has=html=>/<(b|i|u|a|ul|ol|span)\b/.test(sanitize(html));
+  /* HTML con stili in linea, per pagina, Outlook e appunti */
+  const rich=(html,navy)=>sanitize(html).replace(/<ul>/g,'<ul style="margin:4px 0 4px 20px;padding:0">').replace(/<ol>/g,'<ol style="margin:4px 0 4px 20px;padding:0">').replace(/<a href=/g,'<a style="color:#D03F65" href=');
+  const CSS=`.rte{border:1px solid #CFC8B9;border-radius:8px;background:#fff;margin-top:4px}.rte .tb{display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding:5px 6px;border-bottom:1px solid #E4DED2;background:#FAF8F3;border-radius:8px 8px 0 0}
+.rte .tb button{border:1px solid transparent;background:none;border-radius:6px;min-width:28px;height:28px;padding:0 7px;font:15px/1 WidibaMedium,system-ui,sans-serif;color:#2C2E39;cursor:pointer}.rte .tb button:hover{background:#EEE9DF;border-color:#D8D1C2}
+.rte .tb .sw{width:20px;min-width:20px;height:20px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #CFC8B9;padding:0}.rte .tb i{width:1px;height:18px;background:#DDD6C8;margin:0 3px}
+.rte .ed{min-height:84px;max-height:260px;overflow:auto;padding:9px 10px;font:15px/1.4 WidibaBook,-apple-system,system-ui,sans-serif;color:#2C2E39;outline:none;border-radius:0 0 8px 8px}.rte .ed:focus{box-shadow:inset 0 0 0 2px rgba(208,63,101,.3)}
+.rte .ed:empty:before{content:attr(data-ph);color:#9a9ca6}.rte .ed a{color:#D03F65}.rte .ed ul,.rte .ed ol{margin:4px 0 4px 20px;padding:0}`;
+  function mount(host,o){ o=o||{}; if(!document.getElementById("rteCss")){ const s=document.createElement("style"); s.id="rteCss"; s.textContent=CSS; document.head.appendChild(s); }
+    host.innerHTML=`<div class="rte"><div class="tb"><button type="button" data-c="bold" title="Grassetto"><b>B</b></button><button type="button" data-c="italic" title="Corsivo"><i>I</i></button><button type="button" data-c="underline" title="Sottolineato"><u>S</u></button><i></i>${COLORS.map(c=>`<button type="button" class="sw" data-col="${c[0]}" title="${c[1]}" style="background:${c[0]}"></button>`).join("")}<button type="button" data-col="#2C2E39" title="Colore normale" style="font-size:12px">A</button><i></i><button type="button" data-c="insertUnorderedList" title="Elenco puntato">•≡</button><button type="button" data-c="insertOrderedList" title="Elenco numerato">1.</button><button type="button" data-c="link" title="Link">🔗</button><button type="button" data-c="removeFormat" title="Togli formattazione" style="font-size:12px">Tx</button></div><div class="ed" contenteditable="true" data-ph="${esc(o.placeholder||"")}"></div></div>`;
+    const ed=host.querySelector(".ed"); ed.innerHTML=sanitize(o.html||"");
+    const fire=()=>{ if(o.onchange) o.onchange(sanitize(ed.innerHTML)); };
+    ed.addEventListener("input",fire);
+    ed.addEventListener("paste",e=>{ e.preventDefault(); const h=e.clipboardData.getData("text/html"), t=e.clipboardData.getData("text/plain"); document.execCommand("insertHTML",false,h?sanitize(h):esc(t).replace(/\r?\n/g,"<br>")); });
+    host.querySelector(".tb").addEventListener("mousedown",e=>{ if(e.target.closest("button")) e.preventDefault(); });
+    host.querySelector(".tb").addEventListener("click",e=>{ const b=e.target.closest("button"); if(!b) return; ed.focus(); try{ document.execCommand("styleWithCSS",false,true); }catch(x){}
+      if(b.dataset.col) document.execCommand("foreColor",false,b.dataset.col);
+      else if(b.dataset.c==="link"){ const u=prompt("Indirizzo del link (https://…)"); if(u&&/^(https?:|mailto:)/i.test(u.trim())) document.execCommand("createLink",false,u.trim()); }
+      else document.execCommand(b.dataset.c,false,null);
+      fire(); });
+    return {set:h=>{ ed.innerHTML=sanitize(h||""); }, get:()=>sanitize(ed.innerHTML), el:ed};
+  }
+  return {sanitize,plain,simple,rich,has,mount,esc};
+})();
 /* ===== Evento calendario · generatore di eventi generici (CF HUB) ===== */
-const VER="1.0";
+const VER="1.1";
 const $=s=>document.querySelector(s), esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const pad2=n=>String(n).padStart(2,"0");
 const slugify=(s,max=60)=>String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,max).replace(/-+$/,"")||"evento";
@@ -79,7 +129,7 @@ const PRESETS={
   libero:{name:"Personalizzato",kicker:"",lead:"Scegli dove salvare l'appuntamento.",dur:60,linkLabel:"Apri il link",accent:"#BF4262"}
 };
 const ACCENTS=[["#BF4262","Magenta"],["#2C2E39","Blu"],["#7F2330","Bordeaux"],["#8A7A5C","Sabbia"]];
-const BLANK=()=>({preset:"wan",title:"",kicker:PRESETS.wan.kicker,lead:PRESETS.wan.lead,date:"",time:"",dur:60,allday:false,place:"",link:"",linkLabel:PRESETS.wan.linkLabel,desc:"",rem:15,rep:"",repN:4,accent:PRESETS.wan.accent,bGoo:true,bOut:true,bIos:true,bLink:true});
+const BLANK=()=>({preset:"wan",title:"",kicker:PRESETS.wan.kicker,lead:PRESETS.wan.lead,date:"",time:"",dur:60,allday:false,place:"",link:"",linkLabel:PRESETS.wan.linkLabel,desc:"",descHtml:"",showDesc:true,rem:15,rep:"",repN:4,accent:PRESETS.wan.accent,bGoo:true,bOut:true,bIos:true,bLink:true});
 let S=BLANK();
 try{ const j=JSON.parse(localStorage.getItem("ev_state")||"null"); if(j&&typeof j==="object") S=Object.assign(BLANK(),j); }catch(e){}
 const save=()=>{ try{ localStorage.setItem("ev_state",JSON.stringify(S)); }catch(e){} };
@@ -92,10 +142,13 @@ const iso=d=>d.toISOString().replace(/\.\d{3}Z$/,"Z"), icsd=d=>iso(d).replace(/[
 const ymd=d=>d.getUTCFullYear()+pad2(d.getUTCMonth()+1)+pad2(d.getUTCDate());
 function ev(S){ if(!/^\d{4}-\d{2}-\d{2}$/.test(S.date||"")) return null; const title=(S.title||"").trim(); if(!title) return null;
   const [y,m,d]=S.date.split("-").map(Number);
-  let r={title,link:(S.link||"").trim(),place:(S.place||"").trim(),desc:S.desc||"",allday:!!S.allday};
+  let r={title,link:(S.link||"").trim(),place:(S.place||"").trim(),allday:!!S.allday};
+  r.descHtml=RTE.sanitize(S.descHtml||RTE.esc(S.desc||"").replace(/\r?\n/g,"<br>")); r.desc=RTE.plain(r.descHtml);
   r.teams=/teams\.(microsoft|live)\.com/i.test(r.link);
   r.loc=r.place||(r.teams?"Microsoft Teams Meeting":"");
   r.body=(r.desc?r.desc:"")+(r.link?(r.desc?"\n\n":"")+(r.teams?"Partecipa a: ":"Link: ")+r.link:"");
+  r.fmt=RTE.has(r.descHtml);
+  r.bodyHtml=r.descHtml+(r.link?(r.descHtml?"<br><br>":"")+(r.teams?"Partecipa a: ":"Link: ")+`<a href="${RTE.esc(r.link)}">${RTE.esc(r.link)}</a>`:"");
   if(r.allday){ r.d0=new Date(Date.UTC(y,m-1,d)); r.d1=new Date(Date.UTC(y,m-1,d+1)); r.st=new Date(Date.UTC(y,m-1,d,10)); r.en=r.d1; }
   else{ if(!/^\d{1,2}:\d{2}$/.test(S.time||"")) return null; r.st=romeUtc(S.date,S.time); r.en=new Date(r.st.getTime()+(+S.dur>0?+S.dur:60)*60000); }
   return r; }
@@ -103,14 +156,14 @@ const slugOf=S=>S.date+"-"+slugify(S.title,60);
 
 /* ---------- link e file ---------- */
 function google(c){ const dates=c.allday?ymd(c.d0)+"/"+ymd(c.d1):icsd(c.st)+"/"+icsd(c.en);
-  return "https://calendar.google.com/calendar/render?"+new URLSearchParams({action:"TEMPLATE",text:c.title,dates,details:c.body,location:c.loc}).toString().replace(/\+/g,"%20"); }
-function outlook(c){ const q={path:"/calendar/action/compose",rru:"addevent",subject:c.title,startdt:c.allday?S.date:iso(c.st),enddt:c.allday?ymd(c.d1).replace(/(\d{4})(\d{2})(\d{2})/,"$1-$2-$3"):iso(c.en),body:c.body,location:c.loc}; if(c.allday) q.allday="true";
+  return "https://calendar.google.com/calendar/render?"+new URLSearchParams({action:"TEMPLATE",text:c.title,dates,details:c.fmt?RTE.simple(c.bodyHtml):c.body,location:c.loc}).toString().replace(/\+/g,"%20"); }
+function outlook(c){ const q={path:"/calendar/action/compose",rru:"addevent",subject:c.title,startdt:c.allday?S.date:iso(c.st),enddt:c.allday?ymd(c.d1).replace(/(\d{4})(\d{2})(\d{2})/,"$1-$2-$3"):iso(c.en),body:c.fmt?RTE.rich(c.bodyHtml):c.body,location:c.loc}; if(c.allday) q.allday="true";
   return "https://outlook.office.com/calendar/0/deeplink/compose?"+new URLSearchParams(q).toString().replace(/\+/g,"%20"); }
 function fold(l){ const enc=new TextEncoder(); if(enc.encode(l).length<=74) return l; const o=[]; let cur="",n=0; for(const ch of l){ const b=enc.encode(ch).length; if(n+b>(o.length?73:74)){ o.push(cur); cur="";n=0; } cur+=ch;n+=b; } o.push(cur); return o.join("\r\n "); }
 function ics(S){ const c=ev(S); if(!c) return ""; const e=t=>String(t).replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\r?\n/g,"\\n");
   const L=["BEGIN:VCALENDAR","PRODID:-//CF HUB//Evento//IT","VERSION:2.0","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT","UID:"+slugOf(S)+"@cfhub-widiba","DTSTAMP:"+icsd(new Date())];
   if(c.allday) L.push("DTSTART;VALUE=DATE:"+ymd(c.d0),"DTEND;VALUE=DATE:"+ymd(c.d1)); else L.push("DTSTART:"+icsd(c.st),"DTEND:"+icsd(c.en));
-  L.push("SUMMARY:"+e(c.title)); if(c.body) L.push("DESCRIPTION:"+e(c.body)); if(c.loc) L.push("LOCATION:"+e(c.loc));
+  L.push("SUMMARY:"+e(c.title)); if(c.body) L.push("DESCRIPTION:"+e(c.body)); if(c.fmt) L.push("X-ALT-DESC;FMTTYPE=text/html:"+e("<html><body style=\"font-family:Arial,sans-serif;font-size:11pt;color:#2C2E39\">"+RTE.rich(c.bodyHtml)+"</body></html>")); if(c.loc) L.push("LOCATION:"+e(c.loc));
   if(c.link&&c.teams) L.push("X-MICROSOFT-SKYPETEAMSMEETINGURL:"+c.link,"X-MICROSOFT-ONLINEMEETINGINFORMATION:"+JSON.stringify({OnlineMeetingChannelId:null,OnlineMeetingProvider:3}).replace(/,/g,"\\,"));
   else if(c.link) L.push("URL:"+c.link);
   if(S.rep==="WEEKLY"||S.rep==="MONTHLY"){ const n=Math.max(2,Math.min(60,+S.repN||2)); L.push("RRULE:FREQ="+S.rep+";COUNT="+n); }
@@ -120,7 +173,7 @@ function ics(S){ const c=ev(S); if(!c) return ""; const e=t=>String(t).replace(/
 const REMTXT=m=>{ m=+m; if(!(m>=0)) return ""; if(m===0) return "ti ricorderemo l'evento all'ora di inizio"; if(m<60) return "ti ricorderemo l'evento "+m+" minuti prima"; if(m<1440) return "ti ricorderemo l'evento "+(m/60)+(m===60?" ora prima":" ore prima"); return "ti ricorderemo l'evento "+(m/1440)+(m===1440?" giorno prima":" giorni prima"); };
 
 /* ---------- pagina dell'invito (stessa grafica della pagina di Linea Diretta) ---------- */
-function page(S,icsName){ const c=ev(S); if(!c) return ""; const x=esc, acc=S.accent||"#BF4262";
+function page(S,icsName,imgSrc){ const c=ev(S); if(!c) return ""; const x=esc, acc=S.accent||"#BF4262";
   const tz={timeZone:"Europe/Rome"};
   const ora=c.allday?"":c.st.toLocaleTimeString("it-IT",Object.assign({hour:"2-digit",minute:"2-digit"},tz)), fine=c.allday?"":c.en.toLocaleTimeString("it-IT",Object.assign({hour:"2-digit",minute:"2-digit"},tz));
   const rm=o=>c.st.toLocaleDateString("it-IT",Object.assign({},tz,o)); const dd=rm({day:"numeric"}), mm=rm({month:"short"}).replace(".","").toUpperCase(), wd=rm({weekday:"long"}).toUpperCase(), yy=rm({year:"numeric"});
@@ -136,6 +189,7 @@ function page(S,icsName){ const c=ev(S); if(!c) return ""; const x=esc, acc=S.ac
 <style>${FONTCSS}:root{--a:#D03F65;--n:#2C2E39;--iv:#F5F1E9;--ac:${acc};--sh:0 1px 2px rgba(44,46,57,.08),0 6px 16px -6px rgba(44,46,57,.28)}*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--iv);color:var(--n);font:16px/1.45 WidibaBook,-apple-system,system-ui,"Segoe UI",Roboto,sans-serif}
 main{max-width:460px;margin:0 auto;padding:26px 16px 36px}
 h1{font:400 24px/1.18 WidibaMedium,sans-serif;text-transform:uppercase;letter-spacing:.07em;margin:0 0 12px}.lead{font-size:15.5px;line-height:1.4;color:#3d4050;margin:0 0 18px;white-space:pre-line}
+.card{display:block;width:100%;height:auto;border-radius:8px;box-shadow:var(--sh);margin:0 0 18px}.dsc{font-size:15px;line-height:1.5;color:#3d4050;margin:0 0 22px;padding:0 2px}.dsc a{color:var(--a)}
 .ev{border-radius:8px;overflow:hidden;box-shadow:var(--sh);margin:0 0 14px;background:#fff}
 .evt{position:relative;background:var(--ac) repeating-radial-gradient(circle at 86% 24%,rgba(255,255,255,0) 0 34px,rgba(255,255,255,.07) 34px 35px);color:#fff;padding:20px 20px 22px;display:flex;align-items:center;gap:18px}
 .evt .k{position:absolute;top:12px;left:20px;font:400 11px WidibaMedium,sans-serif;letter-spacing:.16em;text-transform:uppercase;opacity:.9}
@@ -146,10 +200,10 @@ a.b{display:flex;flex-direction:column;align-items:center;justify-content:center
 a.b i{display:none}a.b span{display:block}
 a.b small{display:block;font:400 12.5px/1.3 WidibaBook,sans-serif;color:#6C6F7A;letter-spacing:0;text-transform:none;margin-top:1px}a.b small:empty{display:none}a.b.p{background:var(--n);color:#fff}a.b.p small{color:rgba(255,255,255,.82)}
 #hint{display:none;background:#fff;border-left:4px solid var(--a);border-radius:8px;padding:12px 14px;margin:0 0 14px;font-size:14px;color:#4b4e5a;box-shadow:var(--sh)}#hint a{color:var(--a);font-weight:600}.t{margin-top:24px;font-size:13px;color:#6C6F7A;text-align:center}</style></head><body><main>
-<h1>${x(c.title)}</h1>${(S.lead||rem)?`<p class="lead">${x(S.lead||"")}${rem?(S.lead?" ":"")+x(rem.charAt(0).toUpperCase()+rem.slice(1))+".":""}</p>`:""}
+${imgSrc?`<img class="card" src="${x(imgSrc)}" alt="${x(c.title)}">`:""}<h1>${x(c.title)}</h1>${(S.lead||rem)?`<p class="lead">${x(S.lead||"")}${rem?(S.lead?" ":"")+x(rem.charAt(0).toUpperCase()+rem.slice(1))+".":""}</p>`:""}
 <div class="ev"><div class="evt">${S.kicker?`<span class="k">${x(S.kicker)}</span>`:""}<div class="day">${dd}</div><div class="mo">${mm}<small>${wd} · ${yy}</small></div></div><div class="evf"><b style="font-weight:400">${c.allday?"tutto il giorno":"ore "+ora+" – "+fine}</b><span>${c.allday?"":"ora italiana"}${rep?(c.allday?"":" · ")+rep:""}</span></div></div>
 ${c.place?`<p class="pl"><b>Dove</b> · ${x(c.place)}</p>`:`<div style="height:8px"></div>`}
-<div id="hint"></div>
+${c.fmt||c.desc?(S.showDesc!==false?`<div class="dsc">${RTE.rich(c.descHtml)}</div>`:""):""}<div id="hint"></div>
 ${btn.join("\n")}
 <p class="t">ver. ${VER}</p></main>
 <script>(function(){var u=navigator.userAgent,IOS=/iPhone|iPad|iPod/.test(u)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),AND=/Android/.test(u),INAPP=(IOS&&!/Safari\\//.test(u))||(AND&&/; wv\\)/.test(u));
@@ -164,10 +218,10 @@ else if(INAPP&&AND){h.style.display='block';h.innerHTML='Da questa app il file d
 /* ---------- GitHub ---------- */
 const ghCfg=()=>{ try{ return Object.assign({owner:"senturu",repo:"Widiba",branch:"main",token:""},JSON.parse(localStorage.getItem("wdb_gh_cfg")||"{}")); }catch(e){ return {owner:"senturu",repo:"Widiba",branch:"main",token:""}; } };
 const b64u=t=>{ const u=new TextEncoder().encode(t); let s=""; for(let i=0;i<u.length;i+=0x8000) s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000)); return btoa(s); };
-async function ghPut(c,path,text,msg){ const url="https://api.github.com/repos/"+encodeURIComponent(c.owner)+"/"+encodeURIComponent(c.repo)+"/contents/"+path.split("/").map(encodeURIComponent).join("/");
+async function ghPut(c,path,text,msg,b64){ const url="https://api.github.com/repos/"+encodeURIComponent(c.owner)+"/"+encodeURIComponent(c.repo)+"/contents/"+path.split("/").map(encodeURIComponent).join("/");
   const H={Accept:"application/vnd.github+json",Authorization:"Bearer "+c.token,"X-GitHub-Api-Version":"2022-11-28"}; let sha=null;
   const g=await fetch(url+"?ref="+encodeURIComponent(c.branch),{headers:H,cache:"no-store"}); if(g.ok) sha=(await g.json()).sha||null; else if(g.status!==404) throw new Error("GitHub "+g.status+(g.status===401?": token non valido":g.status===403?": permesso negato":""));
-  const b={message:msg,content:b64u(text),branch:c.branch}; if(sha) b.sha=sha;
+  const b={message:msg,content:b64||b64u(text),branch:c.branch}; if(sha) b.sha=sha;
   const p=await fetch(url,{method:"PUT",headers:Object.assign({"Content-Type":"application/json"},H),body:JSON.stringify(b)}); if(!p.ok){ let j={}; try{ j=await p.json(); }catch(e){} throw new Error("GitHub "+p.status+": "+(j.message||"")); } return true; }
 const pageUrl=(g,sl)=>"https://"+g.owner+".github.io/"+g.repo+"/calendario/"+sl+".html";
 
@@ -182,6 +236,12 @@ function download(blob,name){ const a=document.createElement("a"); a.href=URL.cr
 
 /* ---------- interfaccia ---------- */
 const MODELS_KEY="ev_models";
+let IMG=null; try{ IMG=JSON.parse(localStorage.getItem("ev_img")||"null"); }catch(e){}
+const saveImg=()=>{ try{ if(IMG) localStorage.setItem("ev_img",JSON.stringify(IMG)); else localStorage.removeItem("ev_img"); }catch(e){ msg("Immagine troppo grande per essere ricordata dal browser: la usi solo in questa sessione"); } };
+function imgInfo(){ const e=$("#imgI"); if(e) e.textContent=IMG?IMG.name+" · "+IMG.w+"×"+IMG.h+" px":"Nessuna immagine"; }
+/* ridimensiona a max 1200 px di larghezza e salva in JPEG: pagina leggera */
+function loadImg(file){ return new Promise((ok,ko)=>{ const u=URL.createObjectURL(file), im=new Image(); im.onload=()=>{ const k=Math.min(1,1200/im.width), w=Math.round(im.width*k), h=Math.round(im.height*k), c=document.createElement("canvas"); c.width=w; c.height=h; const x=c.getContext("2d"); x.fillStyle="#F5F1E9"; x.fillRect(0,0,w,h); x.drawImage(im,0,0,w,h); URL.revokeObjectURL(u); ok({data:c.toDataURL("image/jpeg",.9),w,h,name:file.name||"immagine"}); }; im.onerror=()=>{ URL.revokeObjectURL(u); ko(new Error("Immagine non leggibile")); }; im.src=u; }); }
+const dataBytes=d=>{ const b=atob(d.split(",")[1]),u=new Uint8Array(b.length); for(let i=0;i<b.length;i++) u[i]=b.charCodeAt(i); return u; };
 const models=()=>{ try{ return JSON.parse(localStorage.getItem(MODELS_KEY)||"[]"); }catch(e){ return []; } };
 const msg=(t,err)=>{ const m=$("#msg"); m.textContent=t||""; m.className=err?"err":""; };
 function ui(){
@@ -199,7 +259,7 @@ function ui(){
     <label class="chk"><input id="allday" type="checkbox"> Tutto il giorno</label>
     <label>Luogo <small>(sede, indirizzo, sala; se vuoto e c'è un link Teams, indica Microsoft Teams)</small><input id="place" placeholder="Es. Milano, sede Widiba — Sala Rossa"></label>
     <label>Link <small>(Teams o altro)</small><input id="link" placeholder="https://teams.microsoft.com/…"></label>
-    <label>Descrizione <small>(finisce nell'invito: agenda, indicazioni)</small><textarea id="desc" rows="4"></textarea></label>
+    <label>Descrizione <small>(finisce nell'invito e nella pagina: agenda, indicazioni; puoi usare grassetto, colori del brand, elenchi, link)</small></label><div id="descHost" style="margin:-6px 0 10px"></div>
     <div class="row3"><label>Promemoria<select id="rem"><option value="-1">Nessuno</option><option value="0">All'inizio</option><option value="15">15 minuti prima</option><option value="30">30 minuti prima</option><option value="60">1 ora prima</option><option value="1440">1 giorno prima</option><option value="2880">2 giorni prima</option></select></label>
     <label>Ripetizione<select id="rep"><option value="">Nessuna</option><option value="WEEKLY">Ogni settimana</option><option value="MONTHLY">Ogni mese</option></select></label><label>Quante volte<input id="repN" type="number" min="2" max="60"></label></div>
     <h2>Pagina dell'invito</h2>
@@ -207,6 +267,8 @@ function ui(){
     <label>Testo introduttivo<textarea id="lead" rows="2"></textarea></label>
     <div class="row3"><label>Testo del pulsante link<input id="linkLabel"></label><label>Colore della card<select id="accent">${ACCENTS.map(a=>`<option value="${a[0]}">${a[1]}</option>`).join("")}</select></label></div>
     <div class="chks"><span>Pulsanti:</span><label class="chk"><input id="bIos" type="checkbox"> iPhone</label><label class="chk"><input id="bGoo" type="checkbox"> Google</label><label class="chk"><input id="bOut" type="checkbox"> Outlook</label><label class="chk"><input id="bLink" type="checkbox"> Link</label></div>
+    <label class="chk" style="margin-top:6px"><input id="showDesc" type="checkbox"> Mostra la descrizione sulla pagina</label>
+    <div style="margin-top:8px"><div class="lbl">Card visual in cima alla pagina <small>(immagine: anche quella creata nel Visual Studio)</small></div><div class="row" style="margin-top:6px"><label class="btn" style="margin:0">Carica immagine<input type="file" id="imgF" accept="image/*" hidden></label><button class="btn" id="imgX">Togli</button><span class="note" id="imgI" style="margin:0;align-self:center"></span></div></div>
     <div class="row" style="margin-top:14px"><button class="btn" id="saveModel">Salva come mio modello</button><button class="btn" id="delModel">Elimina modello</button><button class="btn" id="reset">Nuovo evento</button></div>
   </section>
   <section class="col">
@@ -214,18 +276,23 @@ function ui(){
     <div class="pv"><iframe id="pv" title="Anteprima"></iframe></div>
     <div id="msg" aria-live="polite"></div>
     <h2>Esporta</h2>
-    <div class="row"><button class="btn pri" id="bIcs">Scarica .ics</button><button class="btn" id="bPage">Scarica pagina</button><button class="btn" id="bZip">Scarica pacchetto (.zip)</button></div>
+    <div class="row"><button class="btn pri" id="bIcs">Scarica .ics</button><button class="btn" id="bRich">Copia testo formattato</button><button class="btn" id="bPage">Scarica pagina</button><button class="btn" id="bZip">Scarica pacchetto (.zip)</button></div>
     <div class="row" style="margin-top:8px"><button class="btn" id="bGoogle">Copia link Google</button><button class="btn" id="bOutlook">Copia link Outlook</button></div>
     <h2>Pubblica per l'app</h2>
     <div class="row"><button class="btn pri" id="bPub">☁ Pubblica pagina invito</button><button class="btn" id="bCfg">Impostazioni GitHub</button></div>
     <div class="url"><input id="url" readonly placeholder="Il link della pagina comparirà qui dopo la pubblicazione"><button class="btn" id="bCopy">Copia</button></div>
     <div class="note">Il link è quello da mettere nell'App CF HUB (pulsante o testo). Ripubblicando lo stesso evento la pagina e il file si aggiornano, non si duplicano.</div>
   </section></div>`;
-  const F=["title","date","time","dur","place","link","desc","rem","rep","repN","kicker","lead","linkLabel","accent"], C=["allday","bIos","bGoo","bOut","bLink"];
-  const fill=()=>{ F.forEach(k=>{ const e=$("#"+k); if(e) e.value=S[k]==null?"":S[k]; }); C.forEach(k=>$("#"+k).checked=!!S[k]); $("#preset").value=S.preset in PRESETS?S.preset:"libero"; $("#time").disabled=$("#dur").disabled=!!S.allday; $("#repN").disabled=!S.rep; };
+  const F=["title","date","time","dur","place","link","rem","rep","repN","kicker","lead","linkLabel","accent"], C=["allday","bIos","bGoo","bOut","bLink","showDesc"];
+  const descHtml0=()=>S.descHtml||RTE.esc(S.desc||"").replace(/\r?\n/g,"<br>"); const rte=RTE.mount($("#descHost"),{html:descHtml0(),placeholder:"Agenda, indicazioni…",onchange:h=>{ S.descHtml=h; S.desc=""; refresh(); }});
+  const fill=()=>{ F.forEach(k=>{ const e=$("#"+k); if(e) e.value=S[k]==null?"":S[k]; }); C.forEach(k=>$("#"+k).checked=!!S[k]); $("#preset").value=S.preset in PRESETS?S.preset:"libero"; $("#time").disabled=$("#dur").disabled=!!S.allday; $("#repN").disabled=!S.rep; rte.set(descHtml0()); imgInfo(); };
   fill();
   F.forEach(k=>$("#"+k).addEventListener("input",e=>{ S[k]=["dur","rem","repN"].includes(k)?(e.target.value===""?"":+e.target.value):e.target.value; if(k==="rep") $("#repN").disabled=!S.rep; refresh(); }));
   C.forEach(k=>$("#"+k).addEventListener("change",e=>{ S[k]=e.target.checked; if(k==="allday") $("#time").disabled=$("#dur").disabled=S.allday; refresh(); }));
+  $("#imgF").addEventListener("change",async e=>{ const f=e.target.files[0]; e.target.value=""; if(!f) return; try{ IMG=await loadImg(f); saveImg(); imgInfo(); refresh(); msg("Immagine caricata"); }catch(er){ msg(er.message,1); } });
+  $("#imgX").onclick=()=>{ IMG=null; saveImg(); imgInfo(); refresh(); };
+  $("#bRich").onclick=async()=>{ const c=need(); if(!c) return; const tz={timeZone:"Europe/Rome"}; const d=c.st.toLocaleDateString("it-IT",Object.assign({weekday:"long",day:"numeric",month:"long",year:"numeric"},tz)); const h=`<div style="font-family:Arial,sans-serif;font-size:11pt;color:#2C2E39"><p style="margin:0 0 6px"><b style="color:#D03F65">${RTE.esc(c.title)}</b></p><p style="margin:0 0 6px"><b>${RTE.esc(d.charAt(0).toUpperCase()+d.slice(1))}</b>${c.allday?"":" · ore "+c.st.toLocaleTimeString("it-IT",Object.assign({hour:"2-digit",minute:"2-digit"},tz))+" – "+c.en.toLocaleTimeString("it-IT",Object.assign({hour:"2-digit",minute:"2-digit"},tz))}</p>${c.place?`<p style="margin:0 0 6px"><b>Dove</b> · ${RTE.esc(c.place)}</p>`:""}${c.bodyHtml?`<p style="margin:0">${RTE.rich(c.bodyHtml)}</p>`:""}</div>`;
+    try{ await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([h],{type:"text/html"}),"text/plain":new Blob([c.title+"\n"+d+"\n"+c.body],{type:"text/plain"})})]); msg("Testo formattato copiato: incollalo nell'invito Teams o in una mail"); }catch(er){ msg("Il browser non permette di copiare testo formattato da qui",1); } };
   $("#preset").addEventListener("change",e=>{ const p=PRESETS[e.target.value]; S.preset=e.target.value; if(p){ S.kicker=p.kicker; S.lead=p.lead; S.dur=p.dur; S.linkLabel=p.linkLabel; S.accent=p.accent; } fill(); refresh(); });
   $("#mine").addEventListener("change",e=>{ const m=models()[+e.target.value]; if(!m) return; const keep={title:S.title,date:S.date,time:S.time}; S=Object.assign(BLANK(),m.dati,keep); fill(); refresh(); e.target.value=""; });
   $("#saveModel").onclick=()=>{ const n=(prompt("Nome del modello (es. «Incontro WAN — sede Milano»)")||"").trim(); if(!n) return; const d=Object.assign({},S); delete d.title; delete d.date; delete d.time; const l=models().filter(m=>m.nome!==n); l.push({nome:n,dati:d}); localStorage.setItem(MODELS_KEY,JSON.stringify(l)); ui(); msg("Modello «"+n+"» salvato in questo browser"); };
@@ -233,19 +300,19 @@ function ui(){
   $("#reset").onclick=()=>{ if(S.title&&!confirm("Cancello i dati dell'evento attuale?")) return; S=BLANK(); fill(); $("#url").value=""; refresh(); };
   const need=()=>{ const c=ev(S); if(!c){ msg(S.allday?"Inserisci titolo e data":"Inserisci titolo, data e ora di inizio",1); return null; } return c; };
   $("#bIcs").onclick=()=>{ if(!need()) return; download(new Blob([ics(S)],{type:"text/calendar"}),slugOf(S)+".ics"); msg("File .ics scaricato"); };
-  $("#bPage").onclick=()=>{ if(!need()) return; download(new Blob([page(S,slugOf(S)+".ics")],{type:"text/html"}),slugOf(S)+".html"); msg("Pagina scaricata: va messa nella stessa cartella del .ics"); };
-  $("#bZip").onclick=()=>{ if(!need()) return; const sl=slugOf(S); download(zip([{name:sl+".ics",data:ics(S)},{name:sl+".html",data:page(S,sl+".ics")},{name:"evento.json",data:JSON.stringify(S,null,1)}]),sl+".zip"); msg("Pacchetto scaricato"); };
+  $("#bPage").onclick=()=>{ if(!need()) return; download(new Blob([page(S,slugOf(S)+".ics",IMG&&IMG.data)],{type:"text/html"}),slugOf(S)+".html"); msg("Pagina scaricata: va messa nella stessa cartella del .ics"); };
+  $("#bZip").onclick=()=>{ if(!need()) return; const sl=slugOf(S); download(zip([{name:sl+".ics",data:ics(S)},{name:sl+".html",data:page(S,sl+".ics",IMG&&sl+".jpg")},...(IMG?[{name:sl+".jpg",data:dataBytes(IMG.data)}]:[]),{name:"evento.json",data:JSON.stringify(S,null,1)}]),sl+".zip"); msg("Pacchetto scaricato"); };
   const cp=async(t,ok)=>{ try{ await navigator.clipboard.writeText(t); msg(ok); }catch(e){ prompt("Copia il link:",t); } };
   $("#bGoogle").onclick=()=>{ const c=need(); if(c) cp(google(c),"Link Google Calendar copiato"); };
   $("#bOutlook").onclick=()=>{ const c=need(); if(c) cp(outlook(c),"Link Outlook copiato"); };
   $("#bCopy").onclick=()=>{ const v=$("#url").value; if(v) cp(v,"Link della pagina copiato"); };
   $("#bCfg").onclick=cfgDlg;
   $("#bPub").onclick=async()=>{ if(!need()) return; const g=ghCfg(); if(!g.token){ msg("Manca il token GitHub: apri «Impostazioni GitHub»",1); return; } const sl=slugOf(S);
-    msg("Pubblico…"); try{ await ghPut(g,"calendario/"+sl+".ics",ics(S),"Invito calendario "+sl); await ghPut(g,"calendario/"+sl+".html",page(S,sl+".ics"),"Pagina invito "+sl); const u=pageUrl(g,sl); $("#url").value=u; S.pageUrl=u; save(); msg("Pubblicata: sarà online tra 1-2 minuti"); }catch(e){ msg("Errore: "+e.message,1); } };
+    msg("Pubblico…"); try{ await ghPut(g,"calendario/"+sl+".ics",ics(S),"Invito calendario "+sl); if(IMG) await ghPut(g,"calendario/"+sl+".jpg","","Card invito "+sl,IMG.data.split(",")[1]); await ghPut(g,"calendario/"+sl+".html",page(S,sl+".ics",IMG&&sl+".jpg"),"Pagina invito "+sl); const u=pageUrl(g,sl); $("#url").value=u; S.pageUrl=u; save(); msg("Pubblicata: sarà online tra 1-2 minuti"); }catch(e){ msg("Errore: "+e.message,1); } };
   refresh();
 }
 let t0=0;
-function refresh(){ save(); clearTimeout(t0); t0=setTimeout(()=>{ const f=$("#pv"); if(!f) return; const c=ev(S); f.srcdoc=c?page(S,"#").replace("</head>","<base target=\"_blank\"></head>"):`<body style="font:15px sans-serif;color:#6C6F7A;padding:30px;text-align:center">${S.allday?"Inserisci titolo e data":"Inserisci titolo, data e ora"}<br>per vedere la pagina dell'invito.</body>`; if(S.pageUrl&&!$("#url").value) $("#url").value=S.pageUrl; },120); }
+function refresh(){ save(); clearTimeout(t0); t0=setTimeout(()=>{ const f=$("#pv"); if(!f) return; const c=ev(S); f.srcdoc=c?page(S,"#",IMG&&IMG.data).replace("</head>","<base target=\"_blank\"></head>"):`<body style="font:15px sans-serif;color:#6C6F7A;padding:30px;text-align:center">${S.allday?"Inserisci titolo e data":"Inserisci titolo, data e ora"}<br>per vedere la pagina dell'invito.</body>`; if(S.pageUrl&&!$("#url").value) $("#url").value=S.pageUrl; },120); }
 function cfgDlg(){ const g=ghCfg(); const d=document.createElement("div"); d.className="dlg"; d.innerHTML=`<div class="box"><h3>Impostazioni GitHub</h3><p class="note">Sono le stesse degli altri tool (restano in questo browser). Il token serve solo per pubblicare la pagina in <b>calendario/</b>.</p>
   <label>Proprietario<input id="g1" value="${esc(g.owner)}"></label><label>Repository<input id="g2" value="${esc(g.repo)}"></label><label>Branch<input id="g3" value="${esc(g.branch)}"></label><label>Token<input id="g4" type="password" value="${esc(g.token)}" placeholder="ghp_… / github_pat_…"></label>
   <div class="row" style="margin-top:14px"><button class="btn pri" id="gOk">Salva</button><button class="btn" id="gNo">Annulla</button></div></div>`;
