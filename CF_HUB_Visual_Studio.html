@@ -829,19 +829,24 @@ const RTE=(()=>{
 .rte .tb button{border:1px solid transparent;background:none;border-radius:6px;min-width:28px;height:28px;padding:0 7px;font:15px/1 WidibaMedium,system-ui,sans-serif;color:#2C2E39;cursor:pointer}.rte .tb button:hover{background:#EEE9DF;border-color:#D8D1C2}
 .rte .tb .sw{width:20px;min-width:20px;height:20px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #CFC8B9;padding:0}.rte .tb i{width:1px;height:18px;background:#DDD6C8;margin:0 3px}
 .rte .ed{min-height:84px;max-height:260px;overflow:auto;padding:9px 10px;font:15px/1.4 WidibaBook,-apple-system,system-ui,sans-serif;color:#2C2E39;outline:none;border-radius:0 0 8px 8px}.rte .ed:focus{box-shadow:inset 0 0 0 2px rgba(208,63,101,.3)}
-.rte .ed:empty:before{content:attr(data-ph);color:#9a9ca6}.rte .ed a{color:#D03F65}.rte .ed ul,.rte .ed ol{margin:4px 0 4px 20px;padding:0}`;
+.rte .ed:empty:before{content:attr(data-ph);color:#9a9ca6}.rte .ed a{color:#D03F65}.rte .ed b,.rte .ed strong{font-family:WidibaBold,WidibaMedium,system-ui,sans-serif;font-weight:400}.rte .tb button.on{background:#2C2E39;color:#fff;border-color:#2C2E39}.rte .tb .sw.on{box-shadow:0 0 0 2px #2C2E39}.rte .tb button[data-col="#2C2E39"].on{background:#2C2E39;color:#fff}.rte .ed ul,.rte .ed ol{margin:4px 0 4px 20px;padding:0}`;
   function mount(host,o){ o=o||{}; if(!document.getElementById("rteCss")){ const s=document.createElement("style"); s.id="rteCss"; s.textContent=CSS; document.head.appendChild(s); }
     host.innerHTML=`<div class="rte"><div class="tb"><button type="button" data-c="bold" title="Grassetto"><b>B</b></button><button type="button" data-c="italic" title="Corsivo"><i>I</i></button><button type="button" data-c="underline" title="Sottolineato"><u>S</u></button><i></i>${COLORS.map(c=>`<button type="button" class="sw" data-col="${c[0]}" title="${c[1]}" style="background:${c[0]}"></button>`).join("")}<button type="button" data-col="#2C2E39" title="Colore normale" style="font-size:12px">A</button><i></i><button type="button" data-c="insertUnorderedList" title="Elenco puntato">•≡</button><button type="button" data-c="insertOrderedList" title="Elenco numerato">1.</button><button type="button" data-c="link" title="Link">🔗</button><button type="button" data-c="removeFormat" title="Togli formattazione" style="font-size:12px">Tx</button></div><div class="ed" contenteditable="true" data-ph="${esc(o.placeholder||"")}"></div></div>`;
     const ed=host.querySelector(".ed"); ed.innerHTML=sanitize(o.html||"");
     const fire=()=>{ if(o.onchange) o.onchange(sanitize(ed.innerHTML)); };
     ed.addEventListener("input",fire);
     ed.addEventListener("paste",e=>{ e.preventDefault(); const h=e.clipboardData.getData("text/html"), t=e.clipboardData.getData("text/plain"); document.execCommand("insertHTML",false,h?sanitize(h):esc(t).replace(/\r?\n/g,"<br>")); });
+    const upd=()=>{ const sl=getSelection(); if(!sl.rangeCount||!ed.contains(sl.anchorNode)) return; const q=c=>{ try{ return document.queryCommandState(c); }catch(e){ return false; } };
+      host.querySelectorAll("[data-c]").forEach(b=>{ if(["bold","italic","underline","insertUnorderedList","insertOrderedList"].includes(b.dataset.c)) b.classList.toggle("on",q(b.dataset.c)); });
+      let col=""; try{ col=hex(document.queryCommandValue("foreColor")); }catch(e){}
+      host.querySelectorAll("[data-col]").forEach(b=>b.classList.toggle("on",!!col&&hex(b.dataset.col)===col&&!(b.dataset.col==="#2C2E39"&&false))); };
+    document.addEventListener("selectionchange",upd); ed.addEventListener("keyup",upd); ed.addEventListener("mouseup",upd);
     host.querySelector(".tb").addEventListener("mousedown",e=>{ if(e.target.closest("button")) e.preventDefault(); });
     host.querySelector(".tb").addEventListener("click",e=>{ const b=e.target.closest("button"); if(!b) return; ed.focus(); try{ document.execCommand("styleWithCSS",false,true); }catch(x){}
       if(b.dataset.col) document.execCommand("foreColor",false,b.dataset.col);
       else if(b.dataset.c==="link"){ const u=prompt("Indirizzo del link (https://…)"); if(u&&/^(https?:|mailto:)/i.test(u.trim())) document.execCommand("createLink",false,u.trim()); }
       else document.execCommand(b.dataset.c,false,null);
-      fire(); });
+      fire(); upd(); });
     return {set:h=>{ ed.innerHTML=sanitize(h||""); }, get:()=>sanitize(ed.innerHTML), el:ed};
   }
   return {sanitize,plain,simple,rich,has,mount,esc};
