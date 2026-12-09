@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+PRODID:-//CF HUB//Evento//IT
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-back-to-wan-un-nuovo-capitolo-sta-per-iniziare@cfhub-widiba
+DTSTAMP:20261209T134432Z
+DTSTART:20261211T083000Z
+DTEND:20261211T090000Z
+SUMMARY:Back to WAN: un nuovo capitolo sta per iniziare
+DESCRIPTION:È passato un po' di tempo dal nostro ultimo appuntamento. In 
+ questi mesi ognuno di voi ha continuato a pubblicare\, sperimentare e met
+ terci la faccia\, e lo abbiamo visto.\n\nAdesso è il momento di ritrovar
+ ci e di preparare insieme un nuovo inizio.\n\nL'APPUNTAMENTO\n📆 Data: 
+ VENERDÍ 11 DICEMBRE\n🕒 Orario: dalle 9.30 alle 10.00\n\n Sarà un inc
+ ontro informale\, come nella vera natura del WAN: nessuna cattedra\, molt
+ o ascolto.\n\nCON NOI CI SARÀ NICOLA VISCANTI\nIl Responsabile della Dir
+ ezione Rete CF sarà con noi per condividere la visione e il valore che l
+ a Banca riconosce ai suoi Brand Ambassador.\n\nIL WAN CRESCE\nNel 2027 al
+ tri consulenti entreranno a far parte del programma. Saranno nuove voci\,
+  nuove competenze e nuove idee da condividere. Contiamo su di voi per acc
+ oglierli e fare da punto di riferimento\, come avete fatto finora l'uno p
+ er l'altro.\n\nDI COSA PARLEREMO\nNon sarà niente di impegnativo\, ma un
+  momento per capire insieme:\nDove siamo: cosa ha funzionato nel programm
+ a\, cosa possiamo fare meglio\nLe vostre esperienze: un risultato\, un co
+ ntenuto riuscito\, una difficoltà\nIl 2027 del WAN: nuovi ingressi\, nuo
+ ve attività\, workshop e appuntamenti in presenza per ridare slancio al 
+ programma\nI progetti in cui potete essere protagonisti\, a partire da Da
+  vicino.\n\nPRIMA DI COLLEGARVI\nPensate a una cosa che vi piacerebbe tro
+ vare nel WAN del 2027: un tema\, un formato\, un esperto da incontrare. P
+ otete rispondere a questa mail o portare l'idea direttamente alla call. P
+ artiremo da lì per costruire il calendario.\n\nPartecipa a: https://team
+ s.microsoft.com/meet/334199560845312?p=06CYVDJbO4bsYROuOW
+X-ALT-DESC;FMTTYPE=text/html:<html><body style="font-family:Arial\,sans-se
+ rif\;font-size:11pt\;color:#2C2E39">È passato un po' di tempo dal nostro
+  ultimo appuntamento. In questi mesi ognuno di voi ha continuato a pubbli
+ care\, sperimentare e metterci la faccia\, e lo abbiamo visto.<br><br>Ade
+ sso è il momento di ritrovarci e di preparare insieme un nuovo inizio.<b
+ r><span style="color:#d03f65"><br><b>L'APPUNTAMENTO</b></span><b><br></b>
+ 📆 Data: VENERDÍ 11 DICEMBRE<br>🕒 Orario: dalle 9.30 alle 10.00<br>
+ <br> Sarà un incontro informale\, come nella vera natura del WAN: nessun
+ a cattedra\, molto ascolto.<br><span style="color:#d03f65"><b><br>CON NOI
+  CI SARÀ NICOLA VISCANTI</b></span><br>Il Responsabile della Direzione R
+ ete CF sarà con noi per condividere la visione e il valore che la Banca 
+ riconosce ai suoi Brand Ambassador.<br><span style="color:#d03f65"><b><br
+ >IL WAN CRESCE</b></span><br>Nel 2027 altri consulenti entreranno a far p
+ arte del programma. Saranno nuove voci\, nuove competenze e nuove idee da
+  condividere. Contiamo su di voi per accoglierli e fare da punto di rifer
+ imento\, come avete fatto finora l'uno per l'altro.<br><span style="color
+ :#d03f65"><b><br>DI COSA PARLEREMO</b></span><br>Non sarà niente di impe
+ gnativo\, ma un momento per capire insieme:<br>Dove siamo: cosa ha funzio
+ nato nel programma\, cosa possiamo fare meglio<br>Le vostre esperienze: u
+ n risultato\, un contenuto riuscito\, una difficoltà<br>Il 2027 del WAN:
+  nuovi ingressi\, nuove attività\, workshop e appuntamenti in presenza p
+ er ridare slancio al programma<br>I progetti in cui potete essere protago
+ nisti\, a partire da Da vicino.<br><br><b><span style="color:#d03f65">PRI
+ MA DI COLLEGARVI</span><br></b>Pensate a una cosa che vi piacerebbe trova
+ re nel WAN del 2027: un tema\, un formato\, un esperto da incontrare. Pot
+ ete rispondere a questa mail o portare l'idea direttamente alla call. Par
+ tiremo da lì per costruire il calendario.<br><br>Partecipa a: <a style="
+ color:#D03F65" href="https://teams.microsoft.com/meet/334199560845312?p=0
+ 6CYVDJbO4bsYROuOW">https://teams.microsoft.com/meet/334199560845312?p=06C
+ YVDJbO4bsYROuOW</a></body></html>
+LOCATION:Riunione Microsoft Teams
+X-MICROSOFT-SKYPETEAMSMEETINGURL:https://teams.microsoft.com/meet/33419956
+ 0845312?p=06CYVDJbO4bsYROuOW
+X-MICROSOFT-ONLINEMEETINGINFORMATION:{"OnlineMeetingChannelId":null\,"Onli
+ neMeetingProvider":3}
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Promemoria
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
