@@ -517,8 +517,8 @@ const DB_RAW={"v":"2026-06-25","schema":["isin","status","casa","gamma","nome","
 </script>
 <script>
 /* ============ data layer ============ */
-const APP_VER="4.2";   // versione applicazione (visibile in alto, in (i), nei report)
-const APP_BUILD="2026-11-30";   // data di creazione della versione
+const APP_VER="4.3";   // versione applicazione (visibile in alto, in (i), nei report)
+const APP_BUILD="2026-12-09";   // data di creazione della versione
 const TOOL={ nameHtml:"Tabella Sinottica", src:"commerciale", itemsLabel:"Fondi in tabella",
   xlsx:[{ file:"catalogo_xlsx.json", fb:"Tabella_Sinottica_Widiba", label:"Tabella Sinottica" }] };
 function infoCount(){ return (DB&&DB._n!=null)?DB._n.toLocaleString("it-IT"):"—"; }
@@ -2094,4 +2094,32 @@ window.wdbEnv={IOS,MOBILE,INAPP_IOS};
 
 wdbOnToken("x",a=>downloadXlsx(null,+a||0));
 wdbOnToken("sel",a=>exportCSV(a.split(",").filter(Boolean)));
+</script>
+<style id="cxfix">
+/* CX · ritocchi di leggibilità e accessibilità · dic 2026 (solo CSS e attributi: nessun dato toccato) */
+:root{--grigio:#6F6762;--altro:#6F6762;--bilanciato:#7A6A44;--obbligazionario:#5E7274;--ink-faint:#74757F;--r9:#6E6F78}
+.tag,.statusb,.badgePlus{font-size:11px!important}
+.sk,.l,.yl,.lab,.cisin,.isin,.footdisc,.pt-n,.k,.sttag,.w52 .lbl,.w52 .lbl span,.fgh,.msort-addh{font-size:11px!important}
+.isinpill{min-height:32px}
+.chip{min-height:36px}
+.favbtn,.selbtn{min-width:36px;min-height:36px}
+.hero-search-go{min-width:32px;min-height:32px}
+.hdrmeta{min-height:28px}
+.sortbtn,#viewsBtn{min-height:32px}
+.iss,.csub{white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+<script id="cxfixjs">
+/* CX · colore del testo sui tag colorati in base al contrasto, nomi accessibili ai pulsanti, lingua della pagina */
+function cxLum(r,g,b){var a=[r,g,b].map(function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*a[0]+.7152*a[1]+.0722*a[2]}
+function cxCr(l1,l2){return (Math.max(l1,l2)+.05)/(Math.min(l1,l2)+.05)}
+function cxPass(){
+  if(!document.documentElement.lang) document.documentElement.lang="it";
+  var t=document.querySelectorAll('.tag.cat:not([data-cx]),.tag.sett:not([data-cx]),.tag.risk:not([data-cx]),.tag.rat:not([data-cx])');
+  for(var i=0;i<t.length;i++){var e=t[i];e.setAttribute('data-cx','1');var m=/rgba?\((\d+),\s*(\d+),\s*(\d+)/.exec(getComputedStyle(e).backgroundColor);if(!m)continue;
+    var L=cxLum(+m[1],+m[2],+m[3]),cw=cxCr(1,L),cn=cxCr(cxLum(44,46,57),L);if(cw<4.5&&cn>cw){e.style.color='#2C2E39';}else if(cw<4.5){var r=+m[1],g=+m[2],b=+m[3],n=0;while(n++<12&&cxCr(1,cxLum(r,g,b))<4.5){r=Math.round(r*.94);g=Math.round(g*.94);b=Math.round(b*.94)}e.style.background='rgb('+r+','+g+','+b+')';}}
+  var f=document.querySelectorAll('.favbtn:not([aria-label])');for(i=0;i<f.length;i++)f[i].setAttribute('aria-label','Aggiungi o togli dai preferiti');
+  var s=document.querySelectorAll('.selbtn:not([aria-label])');for(i=0;i<s.length;i++)s[i].setAttribute('aria-label','Aggiungi o togli dal confronto');
+}
+var cxT=0;function cxSoon(){if(cxT)return;cxT=requestAnimationFrame(function(){cxT=0;cxPass()})}
+new MutationObserver(cxSoon).observe(document.documentElement,{childList:true,subtree:true});cxSoon();
 </script>
