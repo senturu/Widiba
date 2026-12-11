@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+PRODID:-//CF HUB//Linea Diretta//IT
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-16-linea-diretta-con-mediobanca-la-prima-obbligazione-struttur
+ a@cfhub-widiba
+DTSTAMP:20261211T120833Z
+DTSTART:20261216T140000Z
+DTEND:20261216T150000Z
+SUMMARY:Linea Diretta con Mediobanca | La prima Obbligazione strutturata i
+ n collocamento sul Mercato Primario
+DESCRIPTION:Nel prossimo appuntamento di Linea Diretta con Mediobanca\, Ma
+ rzia Sisaro insieme a Luca Lucente di Mediobanca ci parleranno della prim
+ a Obbligazione strutturata in collocamento sul Mercato Primario “Mediob
+ anca Interest Rate Fix To Floater Febbraio 2034”\n\n📆 MERCOLEDÌ 16 
+ DICEMBRE – ore 15.00\n\n🖥️ La prima Obbligazione strutturata in co
+ llocamento sul Mercato Primario in Banca Widiba\n\n🎙️ Relatori\nLuca
+  Lucente | Strutturatore - Mediobanca\nMarzia Sisaro | Investimenti e Tra
+ ding - Banca Widiba\n\n👩‍💻 Moderatrice\nMarzia Sisaro | Investime
+ nti e Trading - Banca Widiba\n\nPartecipa a: https://teams.microsoft.com/
+ meet/3850874431119343?p=xhOUto9zYhhceTHJ8F
+LOCATION:Microsoft Teams Meeting
+X-MICROSOFT-SKYPETEAMSMEETINGURL:https://teams.microsoft.com/meet/38508744
+ 31119343?p=xhOUto9zYhhceTHJ8F
+X-MICROSOFT-ONLINEMEETINGINFORMATION:{"OnlineMeetingChannelId":null\,"Onli
+ neMeetingProvider":3}
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Promemoria
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
