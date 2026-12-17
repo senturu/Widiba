@@ -43,20 +43,36 @@ input[type=file]{display:none}
 <div class="top">
   <svg class="molla" viewBox="0 0 2160 1080"><path fill="#D03F65" d="M1187.1,1058.4c-75.7,0-146.2-41.9-185.1-110.6c-93.6-165.4,51.5-411,345.1-583.8 c33.6-19.8,67.9-37.6,102.2-53.4c-13.5-55.6-34.5-105.1-63.3-147.6c-48.5-71.7-124.5-82.5-165.4-82.5 c-133.4,0-299.1,83.3-452.9,221.8c48.4,88.5,74.4,182.1,79.3,285.2c7.8,165-36.6,319.1-115.9,402.1c-39.7,41.6-86.7,63.6-136,63.6 c-112.2,0-196.8-99.4-196.8-231.1c0-153.7,102.2-352.1,266.7-518c4.4-4.5,8.9-8.9,13.4-13.3c-42.3-53.6-100.4-75.5-140.7-75.5 c-151.4,0-332.2,187.6-439.6,452.9c-7.2,17.8-27.5,26.4-45.3,19.2c-17.8-7.2-26.4-27.5-19.2-45.3 c119.6-295.5,322.2-494.1,504.1-494.1c55.4,0,134.3,25.7,191.7,95.3C893.8,98.1,1073.1,13.3,1220.6,13.3c93,0,174.3,40.8,222.9,112 c31.7,46.4,55.2,98.8,70.7,158.1c186.9-71.6,369.7-81,479.4-17.7c41.7,22.3,73.5,64.4,82.6,84c39.5,73.6,45.6,182,16.7,297.7 c-51,204.1-173.9,341.1-305.8,341.1c-57.1,0-116.1-39.2-143.5-95.2c-17.5-36-36.7-109.5,32-197.3c60-76.7,176.1-133.3,318.5-155.3 c0,0,45.3-6.7,46.4-6.7c2-34,0.1-66.5-5.7-94.9c-4.5-22.1-11.3-42-20.4-58.9l-1.6-3.4c-3.4-7.4-26-37.8-53-52.4 c-94-54.6-261.2-39.2-431.5,28.3c8,53.7,10.5,112.4,7.6,176.3c-13.1,286.6-166.8,524.1-342.6,529.4 C1191.3,1058.3,1189.2,1058.4,1187.1,1058.4z M1462.1,381.6c-26.8,12.8-53.4,27-79.6,42.4c-251.1,147.8-391.6,364.1-319.9,491.5 c32.5,57.6,87.7,76.7,128.6,75.6c137.9-4.2,264-218.5,275.2-465.3C1468.8,473.7,1467.4,425.7,1462.1,381.6z M715.5,352.2 c-0.3,0.3-0.7,0.7-1,1C562.4,506.5,467.9,686.7,467.9,823.3c0,80.7,43.7,162.4,127.3,162.4c30.2,0,59.1-14.2,85.7-42.2 c65.6-69.1,103.5-207.5,96.7-352.6C773.4,503.2,753.5,426.8,715.5,352.2z M2031.1,605.4l-26.5,3.9 c-123.1,19.1-226.3,67.6-274.9,129.8c-34.2,43.7-42.6,86.7-24.3,124.2c17.8,36.5,55.1,56.2,81.1,56.2 c98.1,0,196.5-119.4,238.9-289.2C2027.5,622,2029.4,613.7,2031.1,605.4z"/></svg>
   <span class="logotype">BANCA<b>WIDIBA</b></span>
-  <span class="sub">Converter · v2.1<br>Portafogli Modello</span>
+  <span class="sub">Converter · v3.0<br>Portafogli Modello</span>
 </div>
 <div class="wrap">
   <h1>Converter · Portafogli Modello</h1>
-  <div class="intro">Trasforma il file Excel con i portafogli modello di Banca MPS e Mediobanca nel file <code>portafogli_modello_data.json</code> che il tool <b>Portafogli Modello</b> cerca automaticamente nella propria cartella.</div>
+  <div class="intro">Costruisce il file <code>portafogli_modello_data.json</code> che il tool <b>Portafogli Modello</b> cerca nella propria cartella. Lavora su <b>due file</b>: quello dei portafogli modello MPS (e Mediobanca) e quello delle strategie <b>Banca Widiba</b> (template Excel). Si può aggiornare anche uno solo dei due: per l'altro carica l'ultimo <b>.json</b> già pubblicato.</div>
 
   <div class="card">
     <div class="filetto"></div>
-    <h2>File portafogli modello</h2>
+    <h2>1 · File MPS · portafogli modello</h2>
     <p>Il file Excel dei portafogli modello: foglio <b>MPS</b> e, se disponibile, foglio <b>Mediobanca</b> (anche un file con il solo foglio MPS, pure se chiamato "Sheet1"). Colonne lette per nome: Isin, Descrizione, categorie e i profili presenti (es. BT01, MT01…LT11). La data viene presa dal nome del file (es. 2026-11-04_…). Accetta il file <b>.xlsx</b> originale o un <b>.json</b> già convertito.</p>
     <input type="file" id="portFile" accept=".xlsx,.json" onchange="onPickPort(this)">
-    <button class="btn" onclick="document.getElementById('portFile').click()">Scegli file</button>
+    <button class="btn" onclick="document.getElementById('portFile').click()">Scegli file MPS</button>
     <div id="statusPort" class="status"></div>
-    <div class="note">Output: <b>portafogli_modello_data.json</b> e, se carichi l'.xlsx, <b>portafogli_modello_xlsx.json</b>. Pubblicali entrambi (o mettili nella stessa cartella di <b>Portafogli_Modello.html</b>): il primo aggiorna i dati, il secondo serve al download dell'Excel.</div>
+  </div>
+
+  <div class="card">
+    <div class="filetto"></div>
+    <h2>2 · File Widiba · strategie Banca Widiba</h2>
+    <p>Il template Excel delle strategie Widiba (fogli <b>Strategie</b> e <b>Strumenti</b>): per ogni strategia il razionale e i portafogli per tipologia (Fondi, ETF, Multi asset) con strumenti, ISIN e pesi. Accetta l'<b>.xlsx</b> o un <b>.json</b> già convertito.</p>
+    <input type="file" id="widFile" accept=".xlsx,.json" onchange="onPickWid(this)">
+    <button class="btn" onclick="document.getElementById('widFile').click()">Scegli file Widiba</button>
+    <div id="statusWid" class="status"></div>
+  </div>
+
+  <div class="card">
+    <div class="filetto"></div>
+    <h2>Risultato</h2>
+    <p>Appena carichi uno o entrambi i file, qui compaiono i file da pubblicare.</p>
+    <div id="statusOut" class="status"></div>
+    <div class="note">Output: <b>portafogli_modello_data.json</b> e, per ogni .xlsx caricato, la copia per il pulsante «Scarica l'Excel originale»: <b>portafogli_modello_xlsx.json</b> (MPS) e <b>portafogli_widiba_xlsx.json</b> (Widiba). Pubblicali nella stessa cartella di <b>Portafogli_Modello.html</b>.</div>
   </div>
 
   <div class="note" style="margin-top:8px">
@@ -215,7 +231,7 @@ function sanityWarnings(obj){
   const w=[], ord={BT:0,MT:1,LT:2};
   const codes=obj.profiles.map(p=>p.code);
   for(const [bk,b] of Object.entries(obj.banche)){
-    if(!b.items.length) continue;
+    if(!b.items.length||bk==="widiba") continue;
     const miss=codes.filter(c=>!b.items.some(it=>it.pesi[c]!=null));
     if(miss.length) w.push(`${b.short}: nessun peso per ${miss.join(", ")} (nel tool apparirà "non disponibile").`);
     const eq={};
@@ -239,9 +255,9 @@ function sanityWarnings(obj){
 function toast(msg){ const t=document.getElementById("toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(window._tt); window._tt=setTimeout(()=>t.classList.remove("show"),2600); }
 function downloadJson(obj,filename,statusElId){
   const js=JSON.stringify(obj);
-  const nMps=obj.banche.mps.items.length, nMb=obj.banche.mediobanca.items.length;
+  const nMps=obj.banche.mps.items.length, nMb=obj.banche.mediobanca.items.length, nW=(obj.banche.widiba&&obj.banche.widiba.items.length)||0;
   const st=document.getElementById(statusElId);
-  if(st) st.innerHTML=`✅ <b>${filename}</b> generato · MPS: ${nMps} strumenti · Mediobanca: ${nMb?nMb+" strumenti":"non presente (sarà nascosta nel tool)"} · profili: ${obj.profiles.map(p=>p.code).join(", ")} · data ${obj.generato} · ${(js.length/1024).toFixed(0)} KB<br><span class="tiny">Carica questo file nella stessa cartella di Portafogli_Modello.html per l'aggiornamento automatico.</span>`;
+  if(st) st.innerHTML=`✅ <b>${filename}</b> generato · MPS: ${nMps} strumenti · Mediobanca: ${nMb?nMb+" strumenti":"non presente (sarà nascosta nel tool)"} · Widiba: ${nW?nW+" strumenti":"non presente"} · profili: ${obj.profiles.map(p=>p.code).join(", ")} · data ${obj.generato} · ${(js.length/1024).toFixed(0)} KB<br><span class="tiny">Carica questo file nella stessa cartella di Portafogli_Modello.html per l'aggiornamento automatico.</span>`;
   const warn=sanityWarnings(obj);
   if(st && warn.length) st.innerHTML+=`<div style="margin-top:10px;padding:10px 12px;border-left:3px solid #D03F65;background:#fff;border-radius:0 10px 10px 0;font-size:12px;line-height:1.5">⚠️ <b>Controllo di coerenza</b> — verifica con chi ha inviato l'Excel prima di pubblicare:<br>${warn.map(esc).join("<br>")}</div>`;
   if(st) GH.mount(st,js,filename);
@@ -255,23 +271,128 @@ function mountXlsxCopy(ab,origName,ver,filename,statusElId){
   box.innerHTML=`✅ <b>${filename}</b> generato · copia esatta di ${esc(origName)} (${(xj.length/1048576).toFixed(1)} MB)<br><span class="tiny">Serve al pulsante «Scarica l'Excel originale» del tool: va pubblicato accanto al tool, come il file dei dati.</span>`;
   st.appendChild(box); GH.mount(box,xj,filename);
 }
+const CV={mps:null,mpsAb:null,mpsName:null,mpsDate:null,wid:null,widAb:null,widName:null,widDate:null};
+function emitAll(){
+  const st=document.getElementById("statusOut"); st.innerHTML="";
+  const dates=[CV.mpsDate,CV.widDate].filter(Boolean).sort();
+  const gen=dates.length?dates[dates.length-1]:new Date().toISOString().slice(0,10);
+  const base=CV.mps||{banche:{mps:{label:"Banca Monte dei Paschi di Siena",short:"MPS",items:[]},mediobanca:{label:"Mediobanca",short:"Mediobanca",items:[]}}};
+  const banche={mps:Object.assign({},base.banche.mps),mediobanca:Object.assign({},base.banche.mediobanca)};
+  if(CV.mpsDate){ banche.mps.generato=CV.mpsDate; banche.mediobanca.generato=CV.mpsDate; }
+  if(CV.wid) banche.widiba=Object.assign({},CV.wid,{generato:CV.widDate||gen});
+  const data={generato:gen,profiles:(base.profiles||PROFILES_STD.map(code=>({code,label:profLabel(code)}))),banche};
+  downloadJson(data,"portafogli_modello_data.json","statusOut");
+  if(CV.mpsAb) mountXlsxCopy(CV.mpsAb,CV.mpsName,CV.mpsDate||gen,"portafogli_modello_xlsx.json","statusOut");
+  if(CV.widAb) mountXlsxCopy(CV.widAb,CV.widName,CV.widDate||gen,"portafogli_widiba_xlsx.json","statusOut");
+}
+async function loadFile(file){
+  if(/\.json$/i.test(file.name)) return {json:JSON.parse(await file.text()),ab:null};
+  if(typeof DecompressionStream==="undefined") throw new Error("Questo browser non supporta la lettura .xlsx: usa Chrome/Safari aggiornati");
+  return {ab:await file.arrayBuffer()};
+}
 async function onPickPort(input){
   const file=input.files[0]; if(!file) return;
   const st=document.getElementById("statusPort"); st.textContent="Lettura in corso…";
   try{
-    let data, xab=null;
-    if(/\.json$/i.test(file.name)) data=JSON.parse(await file.text());
-    else if(typeof DecompressionStream==="undefined"){ st.textContent="Questo browser non supporta la lettura .xlsx: usa Chrome/Safari aggiornati."; return; }
-    else { xab=await file.arrayBuffer(); data=await parseXlsxPortafogli(xab,file.name); }
-    if(!data||!data.banche||(!data.banche.mps.items.length&&!data.banche.mediobanca.items.length)) throw new Error("nessuna riga letta");
-    const det=(/\.json$/i.test(file.name)&&data.generato)?{iso:data.generato,src:"dal file JSON caricato"}:await cvdDetect(file,xab);
-    cvdRun(st,det,iso=>{ data.generato=iso;
-      downloadJson(data,"portafogli_modello_data.json","statusPort");
-      if(xab) mountXlsxCopy(xab,file.name,iso,"portafogli_modello_xlsx.json","statusPort"); });
-    toast("portafogli_modello_data.json generato");
+    const L=await loadFile(file); let data;
+    if(L.json) data=L.json; else data=await parseXlsxPortafogli(L.ab,file.name);
+    if(!data||!data.banche||!data.banche.mps||(!data.banche.mps.items.length&&!(data.banche.mediobanca&&data.banche.mediobanca.items.length))) throw new Error("nessuna riga letta");
+    if(!data.banche.mediobanca) data.banche.mediobanca={label:"Mediobanca",short:"Mediobanca",items:[]};
+    const det=(L.json&&(data.banche.mps.generato||data.generato))?{iso:data.banche.mps.generato||data.generato,src:"dal file JSON caricato"}:await cvdDetect(file,L.ab);
+    st.innerHTML=`✅ <b>${esc(file.name)}</b> · MPS ${data.banche.mps.items.length} strumenti · Mediobanca ${data.banche.mediobanca.items.length}`;
+    cvdRun(st,det,iso=>{ CV.mps=data; CV.mpsAb=L.ab; CV.mpsName=file.name; CV.mpsDate=iso; emitAll(); });
+    toast("File MPS letto");
   }catch(e){ st.textContent="File non leggibile: "+((e&&e.message)||e)+". Verifica che sia il file dei portafogli modello (foglio MPS e/o Mediobanca, con colonne Isin e profili BT01…LT11)."; }
 }
-
+async function onPickWid(input){
+  const file=input.files[0]; if(!file) return;
+  const st=document.getElementById("statusWid"); st.textContent="Lettura in corso…";
+  try{
+    const L=await loadFile(file); let w, warns=[];
+    if(L.json){ w=L.json.banche&&L.json.banche.widiba; if(!w||!w.items||!w.items.length) throw new Error("nel JSON non ci sono dati Widiba"); }
+    else { const r=await parseXlsxWidiba(L.ab); w=r.widiba; warns=r.warns; }
+    const det=(L.json&&w.generato)?{iso:w.generato,src:"dal file JSON caricato"}:await cvdDetect(file,L.ab);
+    st.innerHTML=`✅ <b>${esc(file.name)}</b> · ${w.strategie.length} strategie · ${w.items.length} strumenti`+(warns.length?`<div class="note" style="margin-top:8px"><b>Da controllare</b><br>${warns.map(esc).join("<br>")}</div>`:"");
+    cvdRun(st,det,iso=>{ CV.wid=w; CV.widAb=L.ab; CV.widName=file.name; CV.widDate=iso; emitAll(); });
+    toast("File Widiba letto");
+  }catch(e){ st.textContent="File non leggibile: "+((e&&e.message)||e)+". Verifica che sia il template «Strategie Widiba» con i fogli Strategie e Strumenti."; }
+}
+async function readAllSheets(ab){
+  const u8=new Uint8Array(ab), dv=new DataView(ab); const E=zipEntries(u8,dv);
+  const wb=await zipText(u8,dv,E,"xl/workbook.xml"), rels=await zipText(u8,dv,E,"xl/_rels/workbook.xml.rels");
+  let shared=[]; if(E["xl/sharedStrings.xml"]){ const ss=await zipText(u8,dv,E,"xl/sharedStrings.xml");
+    shared=[...ss.matchAll(/<si>([\s\S]*?)<\/si>/g)].map(m=>[...m[1].matchAll(/<t[^>]*>([\s\S]*?)<\/t>/g)].map(x=>xmlUnesc(x[1])).join("")); }
+  const out={};
+  for(const m of wb.matchAll(/<sheet\b[^>]*>/g)){
+    const tag=m[0]; const name=xmlUnesc((/name="([^"]*)"/.exec(tag)||[])[1]||""); const rid=(/r:id="([^"]*)"/.exec(tag)||[])[1];
+    const rm=new RegExp('<Relationship\\b[^>]*Id="'+rid+'"[^>]*>').exec(rels); if(!rm) continue;
+    let target=(/Target="([^"]+)"/.exec(rm[0])||[])[1]; target="xl/"+target.replace(/^\//,"").replace(/^xl\//,""); if(!E[target]) continue;
+    const sheet=await zipText(u8,dv,E,target); const rows=[];
+    for(const rmx of sheet.matchAll(/<row[^>]*\sr="(\d+)"[^>]*>([\s\S]*?)<\/row>/g)){
+      const arr=[];
+      for(const cm of rmx[2].matchAll(/<c\s+r="([A-Z]+\d+)"([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g)){
+        const ci=colToIdx(cm[1]), inner=cm[3]; if(inner==null||inner==="") continue;
+        const t=(/t="([^"]+)"/.exec(cm[2])||[])[1]; let val=null;
+        if(t==="s"){ const v=(/<v>([\s\S]*?)<\/v>/.exec(inner)||[])[1]; val=v==null?null:shared[+v]; }
+        else if(t==="inlineStr"){ const v=(/<t[^>]*>([\s\S]*?)<\/t>/.exec(inner)||[])[1]; val=v==null?null:xmlUnesc(v); }
+        else if(t==="str"){ const v=(/<v>([\s\S]*?)<\/v>/.exec(inner)||[])[1]; val=v==null?null:xmlUnesc(v); }
+        else { const v=(/<v>([\s\S]*?)<\/v>/.exec(inner)||[])[1]; val=v==null?null:+v; }
+        arr[ci]=val;
+      }
+      rows[+rmx[1]-1]=arr;
+    }
+    out[name]=rows;
+  }
+  return out;
+}
+function wnum(v){ if(v==null||v==="") return null; if(typeof v==="number") return v; const n=parseFloat(String(v).replace("%","").replace(",",".").trim()); return isNaN(n)?null:n; }
+function colMap(headRow){ const m={}; (headRow||[]).forEach((h,i)=>{ if(h!=null) m[String(h).toLowerCase().replace(/[^a-z]/g,"")]=i; }); return m; }
+const WTIP=[{key:"F",label:"Fondi",rx:/^fond/i},{key:"E",label:"ETF",rx:/^etf|^etp/i},{key:"M",label:"Multi asset",rx:/multi/i}];
+function wTip(s){ s=String(s||"").trim(); return WTIP.find(t=>t.rx.test(s))||null; }
+const WCATS={liquidit:"Liquidità",obbligaz:"Obbligazionario",azionar:"Azionario",bilanc:"Bilanciato",altro:"Altro"};
+function wCat(v,nome){ const s=String(v||"").toLowerCase(); for(const k in WCATS) if(s.indexOf(k)===0) return {c:WCATS[k]};
+  return {c:/money market|cash|overnight|treasury short/i.test(nome)?"Liquidità":"Obbligazionario",inferred:true}; }
+async function parseXlsxWidiba(ab){
+  const sh=await readAllSheets(ab); const warns=[];
+  const sS=sh["Strategie"], sI=sh["Strumenti"]; if(!sS||!sI) throw new Error("fogli «Strategie» e «Strumenti» non trovati");
+  const cs=colMap(sS[0]), ci=colMap(sI[0]);
+  if(cs.strategia==null||ci.strategia==null||ci.tipologia==null||ci.nomestrumento==null) throw new Error("intestazioni delle colonne non riconosciute");
+  const strat=[], byName=new Map();
+  const mk=n=>{ const s={code:"S"+(strat.length+1),nome:n,descrizione:null,razionale:null,portafogli:[],_n:0}; byName.set(n.toLowerCase(),s); strat.push(s); return s; };
+  for(let r=1;r<sS.length;r++){ const row=sS[r]||[]; const n=row[cs.strategia]!=null?String(row[cs.strategia]).trim():""; if(!n) continue;
+    const s=mk(n); s.descrizione=cs.descrizionebreve!=null&&row[cs.descrizionebreve]?String(row[cs.descrizionebreve]).trim():null;
+    s.razionale=cs.razionale!=null&&row[cs.razionale]?String(row[cs.razionale]).trim():null; }
+  const items=new Map(); const sums={};
+  for(let r=1;r<sI.length;r++){ const row=sI[r]||[]; if(!row.length) continue;
+    const n=row[ci.strategia]!=null?String(row[ci.strategia]).trim():""; const nome=row[ci.nomestrumento]!=null?String(row[ci.nomestrumento]).replace(/\s+/g," ").trim():"";
+    if(!n&&!nome) continue; if(!n||!nome){ warns.push(`Riga ${r+1}: strategia o nome mancante, riga ignorata`); continue; }
+    let s=byName.get(n.toLowerCase()); if(!s){ s=mk(n); warns.push(`Strategia «${n}» presente in «Strumenti» ma non in «Strategie»: aggiunta senza razionale`); }
+    const tp=wTip(row[ci.tipologia]); if(!tp){ warns.push(`Riga ${r+1} (${nome}): tipologia non riconosciuta, riga ignorata`); continue; }
+    const code=s.code+"-"+tp.key;
+    if(!s.portafogli.find(p=>p.code===code)) s.portafogli.push({code,label:tp.label});
+    const isin=row[ci.isin]!=null?String(row[ci.isin]).replace(/\s/g,"").toUpperCase():null;
+    if(isin&&!/^[A-Z]{2}[A-Z0-9]{9}\d$/.test(isin)) warns.push(`Riga ${r+1} (${nome}): ISIN «${isin}» non valido`);
+    const peso=wnum(row[ci.peso]); if(peso==null){ warns.push(`Riga ${r+1} (${nome}): peso mancante, riga ignorata`); continue; }
+    const codice=ci.codiceinterno!=null&&row[ci.codiceinterno]!=null?String(row[ci.codiceinterno]).trim():null;
+    const cat=wCat(ci.categoria!=null?row[ci.categoria]:null,nome); if(cat.inferred) warns.push(`${nome}: categoria dedotta dal nome («${cat.c}»), controllare`);
+    const key=isin||nome.toLowerCase(); let it=items.get(key);
+    if(!it){ it={isin:isin||null,nome,catGroup:cat.c,msCat:null,codice:codice||null,pesi:{}}; items.set(key,it); }
+    it.pesi[code]=Math.round(peso*100)/10000; sums[code]=(sums[code]||0)+peso;
+  }
+  const ord={F:0,E:1,M:2};
+  const out=[];
+  for(const s of strat){
+    if(!s.portafogli.length){ warns.push(`Strategia «${s.nome}» senza strumenti: non inclusa`); continue; }
+    s.portafogli.sort((a,b)=>ord[a.code.slice(-1)]-ord[b.code.slice(-1)]);
+    for(const p of s.portafogli){ const t=Math.round(sums[p.code]*100)/100; if(Math.abs(t-100)>0.01) warns.push(`${s.nome} · ${p.label}: la somma dei pesi è ${t}, non 100`); }
+    if(!s.razionale) warns.push(`Strategia «${s.nome}» senza razionale`);
+    delete s._n; out.push(s);
+  }
+  if(!out.length) throw new Error("nessuna strategia con strumenti");
+  const used=new Set(out.flatMap(s=>s.portafogli.map(p=>p.code)));
+  const its=[...items.values()].filter(it=>Object.keys(it.pesi).some(c=>used.has(c)));
+  return {widiba:{label:"Banca Widiba",short:"Widiba",generato:null,strategie:out,items:its},warns};
+}
 </script>
 <script>
 /* ============ Widiba · Pubblica su GitHub (modulo condiviso) ============
