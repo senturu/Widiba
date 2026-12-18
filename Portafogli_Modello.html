@@ -689,7 +689,7 @@ const DATA_RAW={"generato": "2026-12-17", "profiles": [{"code": "BT01", "label":
 </script>
 <script>
 /* ============ Widiba · Portafogli Modello — data layer ============ */
-const APP_VER="2.6";
+const APP_VER="2.7";
 const APP_BUILD="2026-12-17";   // data di creazione della versione (mostrata in (i))
 const TOOL={ nameHtml:"Portafogli Modello", src:"advisory", itemsLabel:"Profili disponibili",
   xlsx:[{ file:"portafogli_modello_xlsx.json", fb:"Portafogli_Modello", label:"Portafogli Modello (MPS)" },{ file:"portafogli_widiba_xlsx.json", fb:"Portafogli_Widiba", label:"Strategie Banca Widiba" }] };
@@ -1281,7 +1281,7 @@ function portfolioCompositionHtml(bankKey,code){
       <div class="pinstr-catdot" style="background:${c}"></div>
       <div class="pinstr-main">
         <div class="pinstr-name">${esc(it.nome)}</div>
-        <div class="pinstr-sub">${it.isin?esc(it.isin):'<span class="tiny">senza ISIN (liquidità)</span>'} ${it.msCat?"· "+esc(it.msCat):""}${it.codice?" · cod. "+esc(it.codice):""}</div>
+        <div class="pinstr-sub">${it.isin?esc(it.isin):'<span class="tiny">senza ISIN (liquidità)</span>'} ${it.msCat?"· "+esc(it.msCat):""}</div>
       </div>
       <div class="pinstr-w">${pctFmt(w)}</div>
     </div>`;
