@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "updated": "2026-12-18T16:22:20",
+ "tags": [
+  {
+   "id": "obbligazioni",
+   "label": "Obbligazioni"
+  },
+  {
+   "id": "certificate",
+   "label": "Certificate"
+  },
+  {
+   "id": "fondi-finestra",
+   "label": "Fondi a finestra"
+  },
+  {
+   "id": "gp",
+   "label": "Gestioni patrimoniali"
+  },
+  {
+   "id": "mercati",
+   "label": "Scenario di mercato"
+  },
+  {
+   "id": "azionario",
+   "label": "Azionario"
+  },
+  {
+   "id": "esg",
+   "label": "ESG"
+  },
+  {
+   "id": "polizze",
+   "label": "Polizze"
+  },
+  {
+   "id": "fondi",
+   "label": "Fondi"
+  },
+  {
+   "id": "etf",
+   "label": "ETF"
+  },
+  {
+   "id": "private-markets",
+   "label": "Private markets"
+  },
+  {
+   "id": "prodotti",
+   "label": "Novità di prodotto"
+  }
+ ],
+ "case": {},
+ "episodes": []
+}
