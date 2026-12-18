@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18T16:25:30",
+ "updated": "2026-12-18T16:49:30",
  "tags": [
   {
    "id": "obbligazioni",
@@ -103,6 +103,56 @@
      "name": "Presentazione",
      "file": "allegati/ld-20261222/obbl-mb-fixfloaterfeb34-webinar-20261216.pdf",
      "size": 863239
+    }
+   ],
+   "cover": "",
+   "published": true
+  },
+  {
+   "id": "ld-20261222-2",
+   "series": "fgp",
+   "title": "Il bilancio di oggi, la visione di domani",
+   "date": "2026-12-10",
+   "time": "15:00",
+   "duration": 60,
+   "video": "https://widiba-my.sharepoint.com/personal/f_pizzolante_widiba_it/_layouts/15/stream.aspx?id=%2Fpersonal%2Ff%5Fpizzolante%5Fwidiba%5Fit%2FDocuments%2FFlash%20GP%2FFlash%20GP%2D20261210%5F150216%2DRegistrazione%20della%20riunione%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E5c2aafc0%2D0f7f%2D404b%2Dbe77%2D9efbd754f4b1",
+   "case": [],
+   "interna": true,
+   "tags": [],
+   "speakers": [
+    {
+     "name": "Stefania Galdi",
+     "role": "Investimenti & Trading",
+     "company": "Banca Widiba",
+     "g": "f"
+    },
+    {
+     "name": "Massimo Cenci",
+     "role": "Portfololio Advisory",
+     "company": "Banca Mps",
+     "g": "m"
+    },
+    {
+     "name": "Gianluca Sanna",
+     "role": "Market Strategy",
+     "company": "Banca Mps",
+     "g": "m"
+    }
+   ],
+   "moderators": [
+    {
+     "name": "Stefania Galdi",
+     "role": "Investimenti & Trading",
+     "company": "Banca Widiba",
+     "g": "f"
+    }
+   ],
+   "desc": "",
+   "attachments": [
+    {
+     "name": "101226 bilancio oggi, visione domani",
+     "file": "allegati/ld-20261222-2/101226-bilancio-oggi-visione-domani.pdf",
+     "size": 2281859
     }
    ],
    "cover": "",
