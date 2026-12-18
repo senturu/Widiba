@@ -694,7 +694,7 @@ const DATA_RAW={"generato": "2026-12-17", "profiles": [{"code": "BT01", "label":
 </script>
 <script>
 /* ============ Widiba · Portafogli Modello — data layer ============ */
-const APP_VER="2.5";
+const APP_VER="2.6";
 const APP_BUILD="2026-12-17";   // data di creazione della versione (mostrata in (i))
 const TOOL={ nameHtml:"Portafogli Modello", src:"advisory", itemsLabel:"Profili disponibili",
   xlsx:[{ file:"portafogli_modello_xlsx.json", fb:"Portafogli_Modello", label:"Portafogli Modello (MPS)" },{ file:"portafogli_widiba_xlsx.json", fb:"Portafogli_Widiba", label:"Strategie Banca Widiba" }] };
@@ -1595,6 +1595,7 @@ async function renderCompare(){
   const computed=await Promise.all(keys.map(k=>{ const m=S.cmpMeta[k]; return computePortfolioMetrics(m.bank,m.profile); }));
   if(!document.getElementById("cmpLoad")) return;
 
+  h=h.replace(/<div class="loadingline" id="cmpLoad">[\s\S]*?<\/div>/,"");   // a calcolo finito la riga "Calcolo…" sparisce
   h+=`<div class="cmpmetrics">`;
   h+=cmpBarsGeneric("Strumenti",computed,c=>c.items.length,v=>String(v),0);
   h+=cmpBarsGeneric("Copertura catalogo Widiba",computed,c=>c.totalW?Math.round(100*c.coveredW/c.totalW):0,v=>v+"%",1);
