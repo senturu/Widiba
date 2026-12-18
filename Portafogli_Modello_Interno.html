@@ -1093,7 +1093,7 @@ function renderHome(){
   h+=`<div class="pickrow-label first">Parti dalla banca</div>`;
   h+=`<div class="bankpickrow">`;
   banksAvail().forEach(([key,label])=>{
-    h+=`<button class="bankpick" onclick="selectBankFirst('${key}')">${logoImg(key)}<span>${esc(BANK_META[key].short)}</span></button>`;
+    h+=`<button class="bankpick" onclick="selectBankFirst('${key}')">${logoImg(key)}<span>${esc(key==="mps"?"Banca MPS":key==="widiba"?"Banca Widiba":BANK_META[key].short)}</span></button>`;
   });
   h+=`</div>`;
 
@@ -1739,7 +1739,10 @@ window.addEventListener("load",()=>{
 .bankcard.active{box-shadow:0 0 0 2px var(--magenta),var(--appsh)!important;background:#fff!important}
 .bankcard.na{box-shadow:none!important;border:1px dashed var(--hair)!important}
 .bankcard.dimmed::after{border-radius:10px!important}
-.bankpick{align-items:flex-start!important}
+.bankpick{align-items:center!important;text-align:center}
+.bankpick .logobox{width:100%;height:44px;justify-content:center}
+.bankpick .logobox svg.molla-l{height:24px;width:auto;max-width:none}
+.bankpick>span:last-child{text-align:center;width:100%}
 .profcard{padding:15px 16px!important}
 .profcard.sm{border-radius:10px!important;padding:10px 13px!important}
 .card.sel,.cmp-card.sel{box-shadow:0 0 0 2px var(--magenta),var(--appsh)!important}
