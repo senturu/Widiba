@@ -107,10 +107,11 @@ h1{font-family:WBold;font-weight:normal;font-size:34px;line-height:1.1;margin:0 
     <button class="nav" data-go="editor"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M9 7h6M9 11h6M9 15h3"/></svg>Editor CF HUB<i class="dot"></i></button>
     <button class="nav" data-go="toolcf"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Tool CF<i class="dot"></i></button>
     <button class="nav" data-go="evento"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.4" fill="currentColor" stroke="none"/></svg>Eventi<i class="dot"></i></button>
+    <button class="nav" data-go="regadmin"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="2.2"/><path d="M10 8.6v4.8l4.2-2.4z"/><path d="M8 21h8M12 17.5V21"/></svg>Admin Webinar<i class="dot"></i></button>
     <div class="grow"></div>
     <div class="navsep"></div>
     <button class="nav" id="ghBtn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>GitHub</button>
-    <div class="railfoot">v1.1 · 09/12/2026<br>Comunicazione Rete</div>
+    <div class="railfoot">v1.2 · 18/12/2026<br>Comunicazione Rete</div>
   </nav>
   <main id="main">
     <section class="view on" id="home"><div class="wrap">
@@ -122,6 +123,7 @@ h1{font-family:WBold;font-weight:normal;font-size:34px;line-height:1.1;margin:0 
         <button class="appcard" data-go="editor"><span class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></span><h3>Editor CF HUB</h3><p>Pagine e articoli dell'App CF HUB: blocchi, card, Strumenti in Focus, pacchetto per il backoffice.</p><span class="go">Apri ›</span></button>
         <button class="appcard" data-go="toolcf"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><h3>Tool CF</h3><p>L'elenco dei tool e dei converter, le loro icone e la pubblicazione su GitHub.</p><span class="go">Apri ›</span></button>
         <button class="appcard" data-go="evento"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.4" fill="currentColor" stroke="none"/></svg></span><h3>Evento calendario</h3><p>Incontri WAN, formatori, comodatari e altri eventi: file .ics, pagina con i pulsanti per il calendario e link da mettere nell'app.</p><span class="go">Apri ›</span></button>
+        <button class="appcard" data-go="regadmin"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="2.2"/><path d="M10 8.6v4.8l4.2-2.4z"/><path d="M8 21h8M12 17.5V21"/></svg></span><h3>Admin Webinar</h3><p>Il backend delle registrazioni di Linea Diretta e Flash GP: aggiungi, modifica e pubblica i link alle registrazioni.</p><span class="go">Apri ›</span></button>
       </div>
       <div class="sect">Come si parlano le app</div>
       <div class="flows">
@@ -140,12 +142,13 @@ h1{font-family:WBold;font-weight:normal;font-size:34px;line-height:1.1;margin:0 
 </div>
 <div id="toast"></div>
 <script>
-const VER="1.1";
+const VER="1.2";
 const APPS={
   vs:{name:"Visual Studio",file:"CF_HUB_Visual_Studio.html"},
   editor:{name:"Editor CF HUB",file:"Editor_CFHUB.html"},
   toolcf:{name:"Tool CF",file:"Tool_CF.html"},
-  evento:{name:"Evento calendario",file:"Evento_Calendario.html"}
+  evento:{name:"Evento calendario",file:"Evento_Calendario.html"},
+  regadmin:{name:"Admin Webinar",file:"Registrazioni_Admin.html"}
 };
 const KIND={"to-editor":"immagine","to-toolcf":"icone"};
 const F={}, READY={}, QUEUE={}; let CUR="home";
@@ -156,6 +159,7 @@ function frame(k){
   if(F[k]) return F[k];
   const sec=document.createElement("section"); sec.className="view"; sec.id="v_"+k;
   const f=document.createElement("iframe"); f.title=APPS[k].name; f.src=APPS[k].file; f.setAttribute("allow","clipboard-read; clipboard-write");
+  f.addEventListener("load",()=>{ const n=$(`.nav[data-go="${k}"]`); if(n) n.classList.add("loaded"); });
   sec.appendChild(f); $("#main").appendChild(sec); F[k]=f; return f;
 }
 function show(k){
