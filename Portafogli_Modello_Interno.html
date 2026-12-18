@@ -694,7 +694,7 @@ const DATA_RAW={"generato": "2026-12-17", "profiles": [{"code": "BT01", "label":
 </script>
 <script>
 /* ============ Widiba · Portafogli Modello — data layer ============ */
-const APP_VER="2.4";
+const APP_VER="2.5";
 const APP_BUILD="2026-12-17";   // data di creazione della versione (mostrata in (i))
 const TOOL={ nameHtml:"Portafogli Modello", src:"advisory", itemsLabel:"Profili disponibili",
   xlsx:[{ file:"portafogli_modello_xlsx.json", fb:"Portafogli_Modello", label:"Portafogli Modello (MPS)" },{ file:"portafogli_widiba_xlsx.json", fb:"Portafogli_Widiba", label:"Strategie Banca Widiba" }] };
@@ -1005,17 +1005,24 @@ const CATALOG_SOURCES=[
   {file:"catalogo_analitica.json",label:"Analitica Fondi e ETF"},
   {file:"catalogo.json",label:"Sinottica"},
 ];
-async function fetchCatalog(file){
-  if(CATALOG_CACHE[file]!==undefined) return CATALOG_CACHE[file];
-  try{
-    const url=new URL(file, document.baseURI);
-    const res=await fetch(url.href,{cache:"no-store"});
-    if(!res.ok){ CATALOG_CACHE[file]={_status:"http_error",_code:res.status}; return CATALOG_CACHE[file]; }
-    const j=await res.json();
-    CATALOG_CACHE[file]=j; return j;
-  }catch(e){ CATALOG_CACHE[file]={_status:"unreachable"}; return CATALOG_CACHE[file]; }
+const CATALOG_PENDING={};
+function fetchCatalog(file){   // una sola richiesta per catalogo, anche se chiamata in parallelo da decine di strumenti
+  if(CATALOG_CACHE[file]!==undefined) return Promise.resolve(CATALOG_CACHE[file]);
+  if(CATALOG_PENDING[file]) return CATALOG_PENDING[file];
+  CATALOG_PENDING[file]=(async()=>{
+    try{
+      const url=new URL(file, document.baseURI);
+      const res=await fetch(url.href,{cache:"no-store"});
+      if(!res.ok){ CATALOG_CACHE[file]={_status:"http_error",_code:res.status}; return CATALOG_CACHE[file]; }
+      const j=await res.json();
+      CATALOG_CACHE[file]=j; return j;
+    }catch(e){ CATALOG_CACHE[file]={_status:"unreachable"}; return CATALOG_CACHE[file]; }
+  })();
+  return CATALOG_PENDING[file];
 }
-async function lookupInstrument(isin){
+const LOOKUP_CACHE={};
+function lookupInstrument(isin){ const k=String(isin||"").toUpperCase(); if(!LOOKUP_CACHE[k]) LOOKUP_CACHE[k]=lookupInstrumentRaw(isin); return LOOKUP_CACHE[k]; }
+async function lookupInstrumentRaw(isin){
   const diag=[];
   if(!isin) return {found:false,diag:[{status:"no_isin"}]};
   for(const src of CATALOG_SOURCES){
