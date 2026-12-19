@@ -1,6 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-18T16:49:30",
+ "updated": "2026-12-19T18:36:38",
+ "settings": {
+  "tabSpeciale": false
+ },
  "tags": [
   {
    "id": "obbligazioni",
@@ -61,6 +64,39 @@
  },
  "episodes": [
   {
+   "id": "ld-20261222-3",
+   "series": "ld",
+   "title": "Prova Speciale Linea Diretta",
+   "date": "2026-12-22",
+   "time": "15:00",
+   "duration": 60,
+   "video": "https://www.widiba.it",
+   "case": [],
+   "interna": false,
+   "speciale": true,
+   "tags": [],
+   "speakers": [
+    {
+     "name": "Pizzo",
+     "role": "Genio",
+     "company": "Assoluto",
+     "g": "m"
+    }
+   ],
+   "moderators": [
+    {
+     "name": "Collini",
+     "role": "Grande",
+     "company": "campione",
+     "g": "m"
+    }
+   ],
+   "desc": "prova rppsknfskdfnljksdnfjsnfjksndf kalnfkljsdnfklsd fm",
+   "attachments": [],
+   "cover": "",
+   "published": true
+  },
+  {
    "id": "ld-20261222",
    "series": "ld",
    "title": "La prima Obbligazione strutturata in collocamento sul Mercato Primario",
@@ -72,6 +108,7 @@
     "mediobanca"
    ],
    "interna": false,
+   "speciale": false,
    "tags": [
     "obbligazioni"
    ],
@@ -118,6 +155,7 @@
    "video": "https://widiba-my.sharepoint.com/personal/f_pizzolante_widiba_it/_layouts/15/stream.aspx?id=%2Fpersonal%2Ff%5Fpizzolante%5Fwidiba%5Fit%2FDocuments%2FFlash%20GP%2FFlash%20GP%2D20261210%5F150216%2DRegistrazione%20della%20riunione%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E5c2aafc0%2D0f7f%2D404b%2Dbe77%2D9efbd754f4b1",
    "case": [],
    "interna": true,
+   "speciale": false,
    "tags": [],
    "speakers": [
     {
