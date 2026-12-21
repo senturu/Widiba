@@ -105,18 +105,22 @@ Rispondi SOLO con un oggetto JSON, senza testo prima o dopo, in questo formato:
  "rilievi":[{{"req":"ID","sez":"pagina o sezione","testo":"testo esatto rilevato","rischio":"alto|medio|basso","tipo":"obbligatoria|miglioramento","sost":"testo sostitutivo proposto","funz":"Comunicazione Rete|Compliance|Legale|Brand e Customer Experience|Tutela Privacy","ev":"URL della pagina"}}, … uno per ogni 'no' o 'parz' …],
  "sintesi":"valutazione complessiva in 2-4 frasi, distinguendo rilievi certi da quelli da approfondire",
  "richieste":"interventi da chiedere al consulente, uno per riga che inizia con •"}}"""
-    payload = {"model": MODEL, "max_tokens": 16000, "system": system, "messages": [{"role": "user", "content": user}],
-               "thinking": {"type": "disabled"}}
+    # Sonnet 5.5 ragiona di default (adaptive thinking) e il ragionamento consuma max_tokens:
+    # lo spegniamo ("between_tools" = risponde senza pensare prima) e teniamo l'effort basso.
+    payload = {"model": MODEL, "max_tokens": 24000, "system": system, "messages": [{"role": "user", "content": user}],
+               "thinking": {"type": "between_tools"}, "output_config": {"effort": "medium"}}
     last = ""
     for t in range(4):
         req = urllib.request.Request(API, data=json.dumps(payload).encode(), headers={"x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
         try:
-            with urllib.request.urlopen(req, timeout=300) as r:
+            with urllib.request.urlopen(req, timeout=600) as r:
                 j = json.loads(r.read().decode())
         except urllib.error.HTTPError as e:
             det = e.read().decode(errors="replace")[:400]
-            if e.code == 400 and "thinking" in payload and "thinking" in det:
-                payload.pop("thinking")
+            if e.code == 400 and ("thinking" in det or "effort" in det or "output_config" in det) and ("thinking" in payload or "output_config" in payload):
+                print("  Parametri non accettati dal modello, riprovo senza:", det[:150], flush=True)
+                payload.pop("thinking", None)
+                payload.pop("output_config", None)
                 continue
             if e.code in (429, 500, 502, 503, 529) and t < 3:
                 print(f"  API {e.code}, nuovo tentativo tra {20 * (t + 1)}s", flush=True)
@@ -127,8 +131,14 @@ Rispondi SOLO con un oggetto JSON, senza testo prima o dopo, in questo formato:
         res = parse_json(txt)
         if res is not None and isinstance(res, dict):
             return res, j.get("usage", {})
-        last = f"stop_reason={j.get('stop_reason')} tipi={[c.get('type') for c in j.get('content', [])]} testo={txt[:300]!r}"
+        last = f"stop_reason={j.get('stop_reason')} tipi={[c.get('type') for c in j.get('content', [])]} testo={txt[:200]!r}"
         print("  Risposta non leggibile come JSON:", last, flush=True)
+        if j.get("stop_reason") == "max_tokens":
+            payload["max_tokens"] = 48000
+            payload["thinking"] = {"type": "between_tools"}
+            payload["output_config"] = {"effort": "low"}
+        if t >= 1:
+            break
     raise RuntimeError("Risposta di Claude non leggibile: " + last)
 
 
