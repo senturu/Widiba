@@ -1,0 +1,487 @@
+{
+ "siteId": "a_c93bf19a",
+ "url": "www.costantinocutolo.com",
+ "at": "2026-12-21T15:03:41",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://www.costantinocutolo.com/",
+  "https://www.costantinocutolo.com/blog",
+  "https://www.costantinocutolo.com/servizi",
+  "https://www.costantinocutolo.com/chi-sono-1",
+  "https://www.costantinocutolo.com/contattami",
+  "https://www.costantinocutolo.com/post/quando-l-investimento-%C3%A8-smart-beta",
+  "https://www.costantinocutolo.com/post/quanto-rende-realmente-il-tuo-btp",
+  "https://www.costantinocutolo.com/post/contenere-la-volatilit%C3%A0-nell-investimento-azionario"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [
+   "XSRF-TOKEN",
+   "__cf_bm",
+   "bSession",
+   "hs",
+   "server-session-bind",
+   "ssr-caching",
+   "svSession"
+  ],
+  "tracker": [],
+  "cmp": false,
+  "iframe": [
+   "engage.wixapps.net"
+  ],
+  "immagini_marchi": [],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://www.costantinocutolo.com/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "L'autorizzazione formale di Comunicazione Rete non è verificabile dal sito: va cercata nell'archivio interno.",
+   "ev": "Home – nessun riferimento ad autorizzazione; verifica interna necessaria"
+  },
+  "A2": {
+   "v": "si",
+   "note": "Il sito è riferito a un solo consulente, nome e contatti personali.",
+   "ev": "Home – «Costantino Cutolo»; Chi sono – «Mi chiamo Costantino Cutolo e lavoro come Consulente finanziario dal 2016»"
+  },
+  "A3": {
+   "v": "parz",
+   "note": "Nessuna sottoscrizione o acquisto online. Però la pagina Servizi invita a inviare i dati del portafoglio per un'analisi gratuita e propone la «Consulenza di portafoglio» come servizio: va ricondotta a presentazione dell'attività e a un invito al contatto, senza offerta operativa.",
+   "ev": "Servizi – «Inviami i dati del tuo portafoglio e riceverai un'analisi gratuita dei tuoi investimenti»"
+  },
+  "B1": {
+   "v": "no",
+   "note": "Si qualifica solo «Consulente Finanziario» / «Consulenza Finanziaria». Manca la denominazione «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.» e il riferimento all'Albo OCF.",
+   "ev": "Home footer – «Costantino Cutolo – Consulenza Finanziaria»; titolo pagina «Consulente Finanziario»"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Banca Widiba compare solo nella sezione reclami e nel dominio email, non come intermediario preponente per cui il consulente opera. Il footer cita «Professionista soggetto alla vigilanza IVASS e Consob», formula ambigua che mescola qualifica CF, preponente e attività assicurativa.",
+   "ev": "Home footer – «Professionista soggetto alla vigilanza IVASS e Consob»; «Ufficio Reclami della Banca stessa»"
+  },
+  "B3": {
+   "v": "parz",
+   "note": "È riportata la matricola RUI E000546346 (coerente con i dati forniti), ma non il numero di iscrizione all'Albo OCF, che è la verifica pertinente per il CF abilitato.",
+   "ev": "Home footer – «numero di iscrizione E000546346»; nessun numero OCF"
+  },
+  "B4": {
+   "v": "si",
+   "note": "Non si presenta come indipendente o autonomo. Nota: «Consulenza di portafoglio» e «Pianificazione finanziaria» sono servizi da ricondurre ai servizi Widiba effettivamente prestati.",
+   "ev": "Chi sono – nessuna qualifica di indipendenza"
+  },
+  "B5": {
+   "v": "no",
+   "note": "La partita IVA non è riportata nella home page.",
+   "ev": "Home – footer senza partita IVA"
+  },
+  "C1": {
+   "v": "si",
+   "note": "Nessun logo Widiba rilevato nel testo né tra le immagini-marchio.",
+   "ev": "Segnali tecnici – immagini_marchi vuoto"
+  },
+  "C2": {
+   "v": "si",
+   "note": "Nessun logo di altri intermediari o emittenti rilevato. Da verificare visivamente le immagini dei grafici nei post.",
+   "ev": "Segnali tecnici – immagini_marchi vuoto"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Il sito è personale e non è confondibile con un sito ufficiale della Banca.",
+   "ev": "Home – «Costantino Cutolo | Consulente Finanziario»"
+  },
+  "C4": {
+   "v": "parz",
+   "note": "Nessun neologismo evidente sul modello Widiba. Da valutare la denominazione dei servizi (es. «Consulenza di portafoglio», «Dai valore ai tuoi risparmi») rispetto ai servizi effettivamente erogati dalla Banca.",
+   "ev": "Servizi – «Consulenza di portafoglio»"
+  },
+  "D1": {
+   "v": "parz",
+   "note": "Nessuna asset allocation vera e propria per il cliente, ma il post Smart Beta indica come usare le strategie (core/accessorio, mix multifattoriale) con grafici e tabelle di rendimento storico di ETF e indici: si avvicina a ipotesi di portafoglio con rendimenti.",
+   "ev": "Post «Quando l'investimento è SMART(beta)» – «sono pensate per rappresentare una componente accessoria di un portafoglio… oppure… un unico prodotto con un approccio multifattoriale»; tabelle di rendimento ETF"
+  },
+  "D2": {
+   "v": "no",
+   "note": "Il post sul BTP contiene una raccomandazione generalizzata a rivalutare/disfarsi dei titoli di Stato; il post sulla volatilità suggerisce l'uso di prodotti Minimum Volatility come «Entry Level» per chi si approccia all'azionario.",
+   "ev": "Post BTP – «è giunto forse il momento di fare delle valutazioni più approfondite su degli strumenti il cui rapporto rischio/rendimento è diventato tutt'altro che attraente»; Post volatilità – «Potrebbero essere considerati degli Entry Level nel mercato azionario per quelle persone che si approcciano per la prima volta…»"
+  },
+  "D3": {
+   "v": "parz",
+   "note": "Nel post sul BTP l'esempio invita implicitamente a vendere titoli con cedola alta («Detenerlo quindi comporta una perdita secca»), assimilabile a indicazione di operazione da effettuare.",
+   "ev": "Post BTP – «Detenerlo quindi comporta una perdita secca»; «Attualmente tutti i btp che hanno scadenza nel 2024… Detenerli è di fatto solo un costo»"
+  },
+  "D4": {
+   "v": "parz",
+   "note": "Nessuna offerta di prodotti, ma l'invito «Inviami i dati del tuo portafoglio» e il richiamo a strumenti specifici possono configurare sollecitazione se letti insieme ai post.",
+   "ev": "Servizi – «Inviami i dati del tuo portafoglio e riceverai un'analisi gratuita»"
+  },
+  "D5": {
+   "v": "no",
+   "note": "Claim che suggeriscono risultati o valore garantito: «Dai valore ai tuoi risparmi», «Cogli le opportunità dei mercati finanziari», «le migliori soluzioni d'investimento disponibili sul mercato», «Ciò che si può prevedere, si può pianificare». La dicitura di rischio, comunque assente, non neutralizzerebbe tali messaggi.",
+   "ev": "Servizi – «Dai valore ai tuoi risparmi»; Chi sono – «per offrire ai miei clienti le migliori soluzioni d'investimento disponibili sul mercato»"
+  },
+  "D6": {
+   "v": "no",
+   "note": "Il footer riporta dati e modalità di reclamo della Banca (indirizzo PEC, ufficio, sede). È informazione sulla Banca non prevista dal perimetro ammesso del sito personale.",
+   "ev": "Home footer – «Ufficio Reclami della Banca stessa… reclami@widipec.it… Banca Widiba SpA – Ufficio Legale»"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "I post commentano emittenti, strumenti e prodotti di terzi: titoli di Stato italiani con giudizio sul rapporto rischio/rendimento e sul debito pubblico, categorie di ETF e fondi con confronti di performance.",
+   "ev": "Post BTP – «le casse dello Stato stanno ulteriormente deteriorandosi a seguito di un debito pubblico che aumenta giorno dopo giorno»; Post Smart Beta – confronti fra strategie ETF"
+  },
+  "D8": {
+   "v": "parz",
+   "note": "Sono pubblicati dati di rendimento, volatilità e Sharpe Ratio di indici/ETF e prezzi/rendimenti di specifici BTP: informativa finanziaria con dati numerici non strettamente di notizia con fonte.",
+   "ev": "Post volatilità – tabella MSCI World vs Minimum Volatility; Post BTP – «cedola lorda annua pari allo 0,65%, prezzo 102.7»"
+  },
+  "E1": {
+   "v": "no",
+   "note": "Il blog contiene analisi e commenti su strumenti finanziari con valutazioni proprie, oltre il perimetro di profilo/CV/presentazione e notizie finanziarie con fonte.",
+   "ev": "Blog – tre post di analisi tecnica su ETF, BTP e volatilità"
+  },
+  "E2": {
+   "v": "parz",
+   "note": "Alcune fonti sono citate (Borsa Italiana, S&P, rendimentibtp.it) ma i grafici e le tabelle dei post non indicano fonte né data dei dati.",
+   "ev": "Post Smart Beta e volatilità – grafici/tabelle senza fonte; Post BTP – link a rendimentibtp.it"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "I riconoscimenti sono generici e non verificabili: manca ente assegnatario, anno e criterio. «Top 5 consulenti d'italia» e «Medaglia d'oro» rischiano di essere fuorvianti. I master sono indicati con denominazioni parziali (refuso «Pianficazione», «Mangament»).",
+   "ev": "Chi sono – «Top 5 consulenti d'italia; Medaglia d'oro consulenza finanziaria; Nomination 2018 categoria Junior»"
+  },
+  "E4": {
+   "v": "parz",
+   "note": "Grafici e tabelle nei post provengono verosimilmente da fonti terze (MSCI, S&P, ETF provider) senza attribuzione né titolo d'uso: da verificare.",
+   "ev": "Post Smart Beta e volatilità – grafici/tabelle senza fonte"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale, ordine pubblico o con legami politici/religiosi.",
+   "ev": "Tutte le pagine"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Nessun canale social collegato rilevato.",
+   "ev": "Tutte le pagine – nessun link social"
+  },
+  "F1": {
+   "v": "no",
+   "note": "Non è presente alcuna informativa privacy (titolare, finalità, basi giuridiche, conservazione, diritti), nemmeno collegata al modulo di contatto.",
+   "ev": "Home footer e Contattami – nessun link a privacy"
+  },
+  "F2": {
+   "v": "no",
+   "note": "Cookie non tecnici o di sessione impostati prima del consenso (XSRF-TOKEN, __cf_bm, bSession, hs, server-session-bind, ssr-caching, svSession) e nessun CMP/banner Accetta-Rifiuta. Sito su Wix; alcuni cookie possono essere tecnici ma manca il banner e l'informativa cookie.",
+   "ev": "Segnali tecnici – cmp: false; cookie_prima_del_consenso: 7 cookie"
+  },
+  "F3": {
+   "v": "parz",
+   "note": "Nessun dato di clienti pubblicato. Il form di contatto non ha informativa privacy né consenso. Le pagine blog mostrano contatori di visualizzazioni e Mi piace, non dati personali.",
+   "ev": "Contattami – «Scrivimi per fissare un appuntamento… Invia» senza informativa"
+  },
+  "G1": {
+   "v": "na",
+   "note": "Il sito non promuove polizze né distribuzione assicurativa in modo esplicito. Il dominio risulta comunque presente nel RUI.",
+   "ev": "Dati forniti – dominio presente nel RUI: sì"
+  },
+  "G2": {
+   "v": "parz",
+   "note": "Il footer contiene informazioni su reclami e strumenti di tutela del contraente tipiche dell'area assicurativa, pur senza promuovere prodotti assicurativi. Il riferimento «dalla polizza» e a IVASS suggerisce una sezione assicurativa non coerente con il perimetro del sito. Conferma che la sola pagina reclami non prova l'iscrizione al RUI.",
+   "ev": "Home footer – «consegna diretta presso l'ufficio di consulenza finanziaria di riferimento o che ha emesso la polizza»"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online, HTTP 200, HTTPS attivo.",
+   "ev": "Segnali tecnici – https: true; http: 200"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Sito su piattaforma Wix; incorporamento iframe engage.wixapps.net (funzioni social/blog) non dichiarato in alcuna informativa. Nessun tracker rilevato. Link non verificati singolarmente.",
+   "ev": "Segnali tecnici – iframe: engage.wixapps.net"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "B1",
+   "sez": "Home / footer",
+   "testo": "Costantino Cutolo – Consulenza Finanziaria; «Consulente Finanziario»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Costantino Cutolo – Consulente finanziario abilitato all'offerta fuori sede, iscritto all'Albo OCF (n. [numero OCF]), operante per conto di Banca Widiba S.p.A.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/"
+  },
+  {
+   "req": "B2",
+   "sez": "Home / footer",
+   "testo": "Professionista soggetto alla vigilanza IVASS e Consob",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Operante per conto di Banca Widiba S.p.A. (Gruppo Montepaschi). Iscritto al RUI n. E000546346 per l'attività di distribuzione assicurativa. [Separare in righe distinte qualifica, preponente e attività assicurativa]",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/"
+  },
+  {
+   "req": "B3",
+   "sez": "Home / footer",
+   "testo": "Intermediario iscritto al RUI con numero di iscrizione E000546346",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere il numero di iscrizione all'Albo OCF accanto alla matricola RUI, entrambi verificabili sui registri ufficiali.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/"
+  },
+  {
+   "req": "B5",
+   "sez": "Home",
+   "testo": "Partita IVA assente",
+   "rischio": "basso",
+   "tipo": "obbligatoria",
+   "sost": "Inserire nel footer della home: «P. IVA [numero]».",
+   "funz": "Legale",
+   "ev": "https://www.costantinocutolo.com/"
+  },
+  {
+   "req": "A3",
+   "sez": "Servizi",
+   "testo": "Inviami i dati del tuo portafoglio e riceverai un'analisi gratuita dei tuoi investimenti.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Per informazioni sulla mia attività puoi contattarmi per fissare un appuntamento. Non inviare dati personali o di portafoglio tramite il sito.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/servizi"
+  },
+  {
+   "req": "D5",
+   "sez": "Servizi",
+   "testo": "Dai valore ai tuoi risparmi / Cogli le opportunità dei mercati finanziari attraverso un portafoglio investimenti personalizzato sui tuoi obiettivi",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Servizi di consulenza finanziaria prestati per conto di Banca Widiba S.p.A., nel rispetto del profilo e degli obiettivi di ciascun cliente. Ogni investimento comporta rischi, compresa la possibile perdita del capitale.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/servizi"
+  },
+  {
+   "req": "D5",
+   "sez": "Chi sono",
+   "testo": "per offrire ai miei clienti le migliori soluzioni d'investimento disponibili sul mercato",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Mi aggiorno costantemente per offrire ai miei clienti un servizio di consulenza attento alle loro esigenze, nell'ambito dell'offerta di Banca Widiba S.p.A.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/chi-sono-1"
+  },
+  {
+   "req": "D5",
+   "sez": "Servizi",
+   "testo": "Ciò che si può prevedere, si può pianificare.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Informazioni generali sulla pianificazione successoria: contattami per valutare le tue esigenze.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/servizi"
+  },
+  {
+   "req": "D2",
+   "sez": "Blog – post BTP",
+   "testo": "Per chi ancora non lo ha fatto, è giunto forse il momento di fare delle valutazioni più approfondite su degli strumenti il cui rapporto rischio/rendimento è diventato tutt'altro che attraente.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere il paragrafo e, più in generale, l'intero post, o ridurlo a notizia con fonte senza valutazioni o inviti all'azione.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/post/quanto-rende-realmente-il-tuo-btp"
+  },
+  {
+   "req": "D2",
+   "sez": "Blog – post volatilità",
+   "testo": "Potrebbero essere considerati degli Entry Level nel mercato azionario per quelle persone che si approcciano per la prima volta all'investimento azionario… O meglio ancora, potrebbero essere usati come parte di una più ampia componente azionaria",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere la sezione «Come usare questa tipologia di prodotto?»: è un'indicazione di utilizzo di strumenti per categorie di investitori.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/post/contenere-la-volatilit%C3%A0-nell-investimento-azionario"
+  },
+  {
+   "req": "D1",
+   "sez": "Blog – post Smart Beta",
+   "testo": "sono pensate per rappresentare una componente accessoria di un portafoglio, a meno che non vengano opportunamente mixate tra di loro, oppure che non si opti per un unico prodotto con un approccio multifattoriale… componente core di un portafoglio",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere la sezione «Come usare queste strategie correttamente?» e le tabelle di rendimento comparato degli ETF.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/post/quando-l-investimento-%C3%A8-smart-beta"
+  },
+  {
+   "req": "D3",
+   "sez": "Blog – post BTP",
+   "testo": "Detenerlo quindi comporta una perdita secca… Detenerli è di fatto solo un costo.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere gli esempi con prezzi e calcoli su specifici BTP e le conclusioni operative.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/post/quanto-rende-realmente-il-tuo-btp"
+  },
+  {
+   "req": "D4",
+   "sez": "Servizi",
+   "testo": "Inviami i dati del tuo portafoglio e riceverai un'analisi gratuita",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "Sostituire con un invito generico al contatto per un colloquio informativo.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/servizi"
+  },
+  {
+   "req": "D6",
+   "sez": "Home / footer",
+   "testo": "Il contraente ha la facoltà di inoltrare reclamo per iscritto all'Ufficio Reclami della Banca stessa… reclami@widipec.it… Banca Widiba SpA – Ufficio Legale – Settore Reclami e Contenzioso",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "Sostituire con un semplice rinvio: «Informazioni sui reclami sono disponibili sul sito di Banca Widiba S.p.A.: [link]». Eliminare la trascrizione di indirizzi e modalità.",
+   "funz": "Legale",
+   "ev": "https://www.costantinocutolo.com/"
+  },
+  {
+   "req": "D7",
+   "sez": "Blog",
+   "testo": "Commenti su BTP, debito pubblico, ETF e strategie di fondi",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare giudizi su emittenti e strumenti (es. «le casse dello Stato stanno ulteriormente deteriorandosi»); consentite solo notizie finanziarie neutre con fonte.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/post/quanto-rende-realmente-il-tuo-btp"
+  },
+  {
+   "req": "D8",
+   "sez": "Blog",
+   "testo": "Tabelle con rendimenti, volatilità, Sharpe Ratio, cedole e prezzi di BTP e indici",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere tabelle e grafici di performance; mantenere eventualmente solo notizie con fonte e data.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/post/contenere-la-volatilit%C3%A0-nell-investimento-azionario"
+  },
+  {
+   "req": "E1",
+   "sez": "Blog",
+   "testo": "Intera sezione Blog: analisi tecniche su ETF, BTP e volatilità",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere o depubblicare il blog, oppure sostituirlo con sole notizie finanziarie con fonte, senza commenti, confronti o indicazioni operative.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/blog"
+  },
+  {
+   "req": "E2",
+   "sez": "Blog – post",
+   "testo": "Grafici e tabelle senza fonte e data",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Indicare sotto ogni grafico: «Fonte: [ente], dati al [data]».",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/post/quando-l-investimento-%C3%A8-smart-beta"
+  },
+  {
+   "req": "E3",
+   "sez": "Chi sono",
+   "testo": "Top 5 consulenti d'italia / Medaglia d'oro consulenza finanziaria / Nomination 2018 categoria Junior",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Indicare ente, anno e criterio (es. «Nomination 2018 – [ente], categoria Junior») oppure rimuovere i riconoscimenti non documentabili; correggere i refusi nei titoli dei master.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/chi-sono-1"
+  },
+  {
+   "req": "E4",
+   "sez": "Blog – post",
+   "testo": "Grafici e tabelle di terzi (MSCI, S&P, ETF) senza attribuzione",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Documentare la licenza d'uso o rimuovere le immagini di terzi.",
+   "funz": "Legale",
+   "ev": "https://www.costantinocutolo.com/post/contenere-la-volatilit%C3%A0-nell-investimento-azionario"
+  },
+  {
+   "req": "F1",
+   "sez": "Intero sito",
+   "testo": "Informativa privacy assente",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Pubblicare un'informativa privacy ex artt. 13-14 GDPR (titolare, finalità, basi giuridiche, conservazione, diritti, contatti) linkata nel footer e nel form.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.costantinocutolo.com/"
+  },
+  {
+   "req": "F2",
+   "sez": "Intero sito",
+   "testo": "Cookie impostati prima del consenso e assenza di banner",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Installare un CMP con pulsanti Accetta/Rifiuta di pari evidenza; pubblicare cookie policy; verificare con il fornitore Wix la classificazione dei cookie come tecnici.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.costantinocutolo.com/"
+  },
+  {
+   "req": "F3",
+   "sez": "Contattami",
+   "testo": "Scrivimi per fissare un appuntamento telefonico, via skype o di persona. [Invia]",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere sotto il form: «Ho letto l'informativa privacy» con link e casella di presa visione.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.costantinocutolo.com/contattami"
+  },
+  {
+   "req": "G2",
+   "sez": "Home / footer",
+   "testo": "Informazioni sugli strumenti di tutela del contraente… presso l'ufficio… che ha emesso la polizza",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Se il sito non promuove prodotti assicurativi, rimuovere la sezione; se li promuove, integrare con informazioni complete sull'intermediario assicurativo e sull'Arbitro assicurativo.",
+   "funz": "Compliance",
+   "ev": "https://www.costantinocutolo.com/"
+  },
+  {
+   "req": "H2",
+   "sez": "Intero sito",
+   "testo": "iframe engage.wixapps.net",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Dichiarare nell'informativa/cookie policy i servizi terzi Wix incorporati o disattivarli.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.costantinocutolo.com/"
+  },
+  {
+   "req": "C4",
+   "sez": "Servizi",
+   "testo": "Consulenza di portafoglio / Pianificazione finanziaria",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Allineare la denominazione dei servizi a quella del modello di consulenza Widiba, senza denominazioni proprie.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://www.costantinocutolo.com/servizi"
+  }
+ ],
+ "sintesi": "Rilievi certi: il blog (E1/D1-D3/D7/D8) esce dal perimetro ammesso con raccomandazioni generalizzate su BTP e ETF, indicazioni d'uso, confronti di rendimento e commenti su emittenti; i claim in Servizi e Chi sono (D5) suggeriscono risultati; mancano qualifica regolamentare e denominazione di Banca Widiba come preponente (B1, B2), partita IVA, informativa privacy e banner cookie, con cookie impostati prima del consenso (F1, F2). Da approfondire: autorizzazione A1 in archivio, numero Albo OCF (B3), fonti e diritti dei grafici (E2, E4), riconoscimenti (E3) e coerenza della sezione assicurativa del footer (G2).",
+ "richieste": "• Depubblicare il blog o ridurlo a notizie finanziarie con fonte, senza commenti, confronti, tabelle di rendimento né indicazioni d'uso degli strumenti.\n• Aggiungere la qualifica «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.», il numero Albo OCF e la partita IVA in home page; separare nel footer qualifica, preponente e attività assicurativa.\n• Riformulare i claim di Servizi e Chi sono con i testi sostitutivi proposti e togliere l'invito a inviare i dati del portafoglio.\n• Sostituire la sezione reclami con un rinvio al sito di Banca Widiba e valutare la rimozione dei riferimenti alla polizza.\n• Pubblicare informativa privacy e cookie policy, installare un banner Accetta/Rifiuta e collegare l'informativa al form di contatto.\n• Documentare o rimuovere i riconoscimenti (ente, anno, criterio) e correggere i refusi nei titoli di studio.\n• Fornire a Compliance la mail di autorizzazione di Comunicazione Rete per il sito (A1) o avviare l'iter se assente.",
+ "uso": {
+  "input_tokens": 13961,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 9771,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
