@@ -1,0 +1,27 @@
+name: Siti CF · lettura RUI IVASS
+on:
+  schedule:
+    - cron: "37 5 * * 1"     # ogni lunedì, dopo il controllo online
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: siti-cf
+  cancel-in-progress: false
+jobs:
+  rui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Legge il RUI pubblico
+        run: python scripts/siti_cf/rui.py
+      - name: Salva il risultato
+        run: |
+          git config user.name "siti-cf-bot"
+          git config user.email "siti-cf-bot@users.noreply.github.com"
+          git add siti_cf/rui_widiba.json
+          git diff --cached --quiet || git commit -m "Siti CF: RUI $(date -u +%F)"
+          git pull --rebase --autostash && git push

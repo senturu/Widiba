@@ -1,0 +1,34 @@
+name: Siti CF · verifica di conformità
+on:
+  workflow_dispatch:
+    inputs:
+      siti:
+        description: "Id dei siti separati da virgola, oppure da_fare"
+        required: true
+        default: "da_fare"
+permissions:
+  contents: write
+concurrency:
+  group: siti-cf-verifica
+  cancel-in-progress: false
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Verifica i siti con Claude
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          SITI: ${{ github.event.inputs.siti }}
+        run: python scripts/siti_cf/verifica.py
+      - name: Salva i risultati
+        run: |
+          git config user.name "siti-cf-bot"
+          git config user.email "siti-cf-bot@users.noreply.github.com"
+          git add siti_cf/verifiche
+          git diff --cached --quiet || git commit -m "Siti CF: verifiche $(date -u +%F)"
+          git pull --rebase --autostash && git push
