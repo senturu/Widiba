@@ -308,6 +308,23 @@ label.lb{display:block;font-family:var(--tMed);font-size:11.5px;color:var(--ink2
 }
 #printArea{display:none}
 
+/* ===== Avanzamento automazioni ===== */
+.runbox{position:fixed;right:20px;bottom:20px;width:340px;max-width:calc(100vw - 32px);background:#fff;border:1px solid var(--line,#E6DFD0);border-left:4px solid #4B778F;border-radius:12px;box-shadow:0 10px 30px rgba(44,46,57,.18);padding:12px 14px;z-index:250;font-size:13px}
+.runbox.ok{border-left-color:#3F7F6F}.runbox.ko{border-left-color:#A4475F}
+.runbox .rh{display:flex;align-items:center;gap:8px}.runbox .rh b{flex:1;font-family:var(--tMed);font-weight:normal}
+.runbox .x{border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:#74757F}
+.runbox .rs{width:18px;text-align:center;font-weight:bold}.runbox.ok .rs{color:#3F7F6F}.runbox.ko .rs{color:#A4475F}
+.runbox .rl{margin:6px 0 8px;color:#5b5d68}
+.runbox .rb{height:6px;background:#EFE9DA;border-radius:3px;overflow:hidden}.runbox .rb i{display:block;height:100%;background:#4B778F;transition:width .4s}
+.runbox.ok .rb i{background:#3F7F6F}.runbox.ko .rb i{background:#A4475F}
+.runbox .rb.ind i{width:30%;animation:rbind 1.4s ease-in-out infinite}
+@keyframes rbind{0%{margin-left:-30%}100%{margin-left:100%}}
+.runbox .ra{margin-top:8px;font-size:12px;color:#74757F}.runbox .ra a{color:#4B778F}
+.spin{display:inline-block;width:12px;height:12px;border:2px solid #CFE0E8;border-top-color:#4B778F;border-radius:50%;animation:spin .8s linear infinite;vertical-align:-2px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:980px){.runbox{bottom:76px;right:12px}}
+@media print{.runbox{display:none}}
+
 </style>
 </head>
 <body>
@@ -524,7 +541,7 @@ const MOLLA="M1187.1,1058.4c-75.7,0-146.2-41.9-185.1-110.6c-93.6-165.4,51.5-411,
    verifiche semestrali con report, dashboard ed export.
    Funzioni tutte globali (regola della suite). Nessuna dipendenza esterna.
    ===================================================================== */
-const APP_VER="1.1.1";
+const APP_VER="1.2";
 const APP_BUILD="2026-12-21";
 const APP_NAME="Siti CF · IVASS";
 const DATA_DIR="siti_cf/";
@@ -716,6 +733,7 @@ async function boot(){
   await loadMachine();
   applyMachine(true);
   hideSplash(); renderAll();
+  {const r=lsGet("run",null);if(r){showRun();if(r.status!=="completed"&&ghCfg().token)setTimeout(pollRun,1500)}}
   if(!userName()) setTimeout(()=>askUser(),400);
 }
 function hideSplash(){const s=$("splash");s.style.opacity=0;setTimeout(()=>s.remove(),380);$("app").classList.remove("hidden")}
@@ -1188,12 +1206,12 @@ function viewVer(){const rows=verRows().sort((a,b)=>{const o={todo:0,draft:1,ok:
   <div class="kpis"><div class="kpi" style="--kc:#3F7F6F"><div class="kl">Fatte</div><div class="kv">${done}<small>/ ${rows.length}</small></div><div class="bar"><i style="width:${pct(done,rows.length)}%"></i></div><div class="ks">Scadenza ${due}</div></div>
     <div class="kpi" style="--kc:#B7791F"><div class="kl">In bozza</div><div class="kv">${draft}</div></div><div class="kpi" style="--kc:#D03F65"><div class="kl">Da fare</div><div class="kv">${rows.length-done-draft}</div></div>
     <div class="kpi" style="--kc:${semaforo(avg,0)}"><div class="kl">Voto medio</div><div class="kv">${avg==null?"—":avg}<small>${avg==null?"":"/100"}</small></div></div></div>
-  <div class="resmeta"><span><b>${rows.length}</b> siti autofinanziati di CF in Rete</span><span class="r"><button class="btn sm dark" onclick="bulkClaude()">${ICO.bolt}Verifica automatica dei siti da fare</button><button class="btn sm ghost" onclick="dispatchSimple(WF_STATO,'Controllo online avviato')">Controlla se sono online</button></span></div>
+  <div class="resmeta"><span><b>${rows.length}</b> siti autofinanziati di CF in Rete</span><span class="r"><button class="btn sm dark" onclick="bulkClaude()">${ICO.bolt}Verifica automatica dei siti da fare</button><button class="btn sm ghost" onclick="dispatchSimple(WF_STATO,'Controllo online dei siti')">Controlla se sono online</button></span></div>
   <div class="tblwrap"><table class="tb cards"><thead><tr><th class="ns">Consulente</th><th class="ns">Sito</th><th class="ns">Online</th><th class="ns">Autorizzato</th><th class="ns">${esc(periodLabel(PER))}</th><th class="ns">Voto</th><th class="ns">Ultima verifica</th><th class="ns"></th></tr></thead><tbody>
   ${rows.map(s=>{const c=CFX[s.cf];const v=verStatus(s,PER);const lv=lastVer(s);const auto=machVerFor(s);
     return `<tr onclick="openSite('${s.id}')"><td><span class="nm">${esc(c.nome)}<small>${esc(c.dm||"")} · ${esc(c.am||"")}</small></span></td><td><a class="url" href="${esc(href(s.url))}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(s.url)}</a></td><td>${bON(s.online)}</td>
     <td class="tiny">${s.autorizzato?"Sì":s.autorizzato===false?'<b style="color:var(--neg)">No</b>':"Da verificare"}</td>
-    <td><span class="bd" style="color:${v.k==="ok"?"#3F7F6F":v.k==="draft"?"#B7791F":"#D03F65"}"><span class="d"></span>${v.l}</span>${auto?` <span class="bd" style="color:#4B778F" title="Esito automatico pronto da rivedere">automatica pronta</span>`:""}</td>
+    <td><span class="bd" style="color:${v.k==="ok"?"#3F7F6F":v.k==="draft"?"#B7791F":"#D03F65"}"><span class="d"></span>${v.l}</span>${auto?` <span class="bd" style="color:#4B778F" title="Esito automatico pronto da rivedere">automatica pronta</span>`:""}${MACH.ver&&MACH.ver[s.id]&&MACH.ver[s.id].errore?` <span class="bd" style="color:#A4475F" title="${esc(MACH.ver[s.id].errore)}">automatica non riuscita</span>`:""}</td>
     <td>${v.v?bScore(v.v):'<span class="tiny">—</span>'}</td><td class="tiny">${lv?esc(fmtD(lv.data))+" · "+lv.score:"—"}</td>
     <td onclick="event.stopPropagation()"><button class="btn sm ${v.k==="ok"?"ghost":"primary"}" onclick="openReport('${s.id}'${v.v?",'"+v.v.id+"'":""})">${v.k==="ok"?"Apri report":v.k==="draft"?"Continua":"Verifica"}</button></td></tr>`}).join("")}
   </tbody></table>${!rows.length?'<div class="empty">Nessun sito autofinanziato</div>':""}</div>`}
@@ -1333,19 +1351,47 @@ function mailReport(kind){const m=mailParts();const {siteId,rep}=REP;const s=SIT
   const r=(s.verifiche||[]).find(v=>v.id===rep.id);if(r){r.inviata=today();touch(s);logAdd(null,"Report inviato",s.url,{sito:siteId,cf:s.cf});markDirtyUI()}}
 
 /* ---------------- verifica automatica (GitHub Actions + Claude API) ---------------- */
-function machVerFor(s){const v=MACH.ver&&MACH.ver[s.id];if(!v)return null;const mine=(s.verifiche||[]).some(x=>x.autoAt===v.at);return mine?null:v}
+function machVerFor(s){const v=MACH.ver&&MACH.ver[s.id];if(!v||v.errore)return null;const mine=(s.verifiche||[]).some(x=>x.autoAt===v.at);return mine?null:v}
 async function loadMachVer(siteId){const s=SITX[siteId];const v=MACH.ver[siteId];try{const t=await loadText(DATA_DIR+"verifiche/"+(v.file||siteId+".json"));const j=JSON.parse(t.text);
   if(!REP||REP.siteId!==siteId) openReport(siteId);mergePrefill(REP.rep,Object.assign({metodo:"claude"},j));REP.rep.autoAt=v.at;renderReport();toast("Esito automatico caricato: rivedi le risposte prima di confermare",4500)}catch(e){toast("Esito automatico non leggibile")}}
 async function runClaude(siteId){if(!ghCfg().token){toast("La verifica automatica parte da GitHub: inserisci il token in Impostazioni",4500);return}
-  try{await ghDispatch(WF_VERIFICA,{siti:siteId});toast("Verifica avviata: il risultato arriva in qualche minuto",4500);pollVer([siteId])}catch(e){toast(e.message,6000)}}
-async function bulkClaude(){const ids=verRows().filter(s=>verStatus(s,PER).k==="todo"&&s.online!=="offline").map(s=>s.id);if(!ids.length){toast("Nessun sito da verificare");return}
-  if(!confirm("Avviare la verifica automatica di "+ids.length+" siti? Gli esiti arrivano come proposta da rivedere."))return;
-  try{await ghDispatch(WF_VERIFICA,{siti:ids.join(",")});toast("Verifica di "+ids.length+" siti avviata",4000);pollVer(ids)}catch(e){toast(e.message,6000)}}
-let POLL=null;
-function pollVer(ids){clearInterval(POLL);let n=0;const t0=nowIso();POLL=setInterval(async()=>{n++;try{const t=await loadText(VER_INDEX);if(t&&t.text){MACH.ver=JSON.parse(t.text);
-  const ready=ids.filter(id=>MACH.ver[id]&&MACH.ver[id].at>=t0.slice(0,16));if(ready.length){toast(ready.length+" esiti automatici pronti",4000);if(REP&&ready.includes(REP.siteId))renderReport();if(VIEW==="ver")renderView()}
-  if(ready.length===ids.length||n>40)clearInterval(POLL)}}catch(e){}},20000)}
-async function dispatchSimple(wf,msg){try{await ghDispatch(wf,{});toast(msg+": i risultati arrivano in qualche minuto",4500)}catch(e){toast(e.message,6000)}}
+  if(runBusy())return;try{await ghDispatch(WF_VERIFICA,{siti:siteId});startRun(WF_VERIFICA,"Verifica automatica di "+(CFX[SITX[siteId].cf]||{}).nome,[siteId])}catch(e){toast(e.message,6000)}}
+async function bulkClaude(){const ids=verRows().filter(s=>verStatus(s,PER).k==="todo"&&s.online!=="offline"&&!machVerFor(s)).map(s=>s.id);if(!ids.length){toast("Nessun sito da verificare");return}
+  if(runBusy())return;
+  if(!confirm("Avviare la verifica automatica di "+ids.length+" siti? Ci vuole circa un minuto a sito: puoi chiudere il tool, il lavoro continua su GitHub. Gli esiti arrivano come proposta da rivedere."))return;
+  try{await ghDispatch(WF_VERIFICA,{siti:ids.join(",")});startRun(WF_VERIFICA,"Verifica automatica di "+ids.length+" siti",ids)}catch(e){toast(e.message,6000)}}
+async function dispatchSimple(wf,msg){if(runBusy())return;try{await ghDispatch(wf,{});startRun(wf,msg,[])}catch(e){toast(e.message,6000)}}
+
+/* ---- avanzamento delle automazioni su GitHub ---- */
+let RUNT=null;
+function runBusy(){const r=lsGet("run",null);if(r&&r.status!=="completed"&&Date.now()-new Date(r.t0+"Z")<3*3600e3){toast("C'è già un'automazione in corso: aspetta che finisca",4000);showRun();return true}return false}
+function startRun(wf,label,ids){const r={wf,label,ids,t0:nowIso(),status:"queued",id:null,url:null,done:0,err:0};lsSet("run",r);showRun();setTimeout(pollRun,4000)}
+async function pollRun(){clearTimeout(RUNT);const r=lsGet("run",null);if(!r)return;const c=ghCfg();const base=`https://api.github.com/repos/${c.owner}/${c.repo}/actions`;
+  try{if(!r.id){const x=await fetch(`${base}/workflows/${r.wf}/runs?per_page=5&event=workflow_dispatch&t=${Date.now()}`,{headers:ghHdr(),cache:"no-store"});
+      if(x.ok){const run=((await x.json()).workflow_runs||[]).find(w=>new Date(w.created_at)>=new Date(new Date(r.t0+"Z")-120000));if(run){r.id=run.id;r.url=run.html_url}}}
+    if(r.id){const x=await fetch(`${base}/runs/${r.id}?t=${Date.now()}`,{headers:ghHdr(),cache:"no-store"});if(x.ok){const run=await x.json();r.status=run.status;r.conclusion=run.conclusion;r.url=run.html_url}}
+    if(r.ids.length){const t=await loadText(VER_INDEX);if(t&&t.text){const idx=JSON.parse(t.text);const fresh=r.ids.filter(id=>idx[id]&&idx[id].at>=r.t0);
+      const was=r.done+r.err;r.done=fresh.filter(id=>!idx[id].errore).length;r.err=fresh.filter(id=>idx[id].errore).length;
+      if(r.done+r.err!==was){MACH.ver=idx;if(VIEW==="ver")renderView();if(REP&&r.ids.includes(REP.siteId))renderReport()}}}
+  }catch(e){}
+  if(r.status==="completed"&&!r.notified){r.notified=1;const ok=r.conclusion==="success";
+    toast(ok?(r.ids.length?r.done+" esiti pronti da rivedere"+(r.err?", "+r.err+(r.err===1?" non riuscito":" non riusciti"):""):r.label+": completato"):r.label+": non riuscita",6000);
+    if(r.wf!==WF_VERIFICA&&ok)setTimeout(()=>reloadAll(),1500)}
+  lsSet("run",r);showRun();
+  if(r.status!=="completed"&&Date.now()-new Date(r.t0+"Z")<3*3600e3)RUNT=setTimeout(pollRun,15000)}
+function showRun(){let el=$("runbox");const r=lsGet("run",null);
+  if(!r||(r.status==="completed"&&r.closed)){if(el)el.remove();return}
+  if(!el){el=document.createElement("div");el.id="runbox";el.className="runbox";document.body.appendChild(el)}
+  const min=Math.max(0,Math.round((Date.now()-new Date(r.t0+"Z"))/60000));const tot=r.ids.length;const n=r.done+r.err;
+  const st=r.status==="completed"?(r.conclusion==="success"?"ok":"ko"):"run";
+  const lab=st==="ok"?"Completata":st==="ko"?"Non riuscita":r.status==="in_progress"?"In corso su GitHub":"In coda su GitHub";
+  const pct=tot?Math.round(n*100/tot):(st==="run"?null:100);
+  el.className="runbox "+st;
+  el.innerHTML=`<div class="rh"><span class="rs">${st==="run"?'<i class="spin"></i>':st==="ok"?"✓":"!"}</span><b>${esc(r.label)}</b>${st!=="run"?`<button class="x" onclick="closeRun()" title="Chiudi">×</button>`:""}</div>
+   <div class="rl">${lab} · ${min<1?"avviata ora":"da "+min+" min"}${tot?` · <b>${n}/${tot}</b> siti${r.err?` (${r.err} non ${r.err===1?"riuscito":"riusciti"})`:""}`:""}</div>
+   ${pct!=null?`<div class="rb"><i style="width:${pct}%"></i></div>`:`<div class="rb ind"><i></i></div>`}
+   <div class="ra">${st==="run"&&tot>1?"Puoi chiudere il tool: il lavoro continua. ":""}${st==="ko"?"Apri il dettaglio su GitHub per vedere l'errore. ":""}${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">Dettaglio su GitHub</a>`:""}${st==="ok"&&r.ids.length?` · <a href="#" onclick="closeRun();go('ver');return false">Vai alle verifiche</a>`:""}</div>`}
+function closeRun(){const r=lsGet("run",null);if(r){r.closed=1;lsSet("run",r)}showRun()}
 
 /* ---------------- ponte Copilot ---------------- */
 function copilotPrompt(){const {siteId}=REP;const s=SITX[siteId];const c=CFX[s.cf];
@@ -1388,7 +1434,7 @@ function viewImp(){const c=ghCfg();
    <div class="panel"><div class="pt">Leggere il RUI dal browser</div><div class="tiny">1) Trascina il pulsante qui sotto nella barra dei preferiti. 2) Apri <a href="${RUI_SCHEDA}" target="_blank" rel="noopener">ruipubblico.ivass.it</a>. 3) Clicca il preferito: scarica <b>rui_widiba.json</b> (circa un minuto). 4) Caricalo qui sopra. Legge solo matricola, nome e domini (niente codice fiscale o dati di nascita).</div>
      <div class="acts" style="margin-top:10px"><a class="btn primary" href="${esc(bookmarklet())}" onclick="toast('Trascinalo nella barra dei preferiti');return false">RUI → Siti CF</a><button class="btn sm ghost" onclick="copyText(bookmarklet())">${ICO.copy}Copia codice</button></div></div>
    <div class="panel"><div class="pt">Automazioni GitHub</div><div class="tiny">Girano sui server di GitHub (repo ${esc(c.owner)}/${esc(c.repo)}): controllo online dei siti e lettura del RUI ogni lunedì; verifica di conformità su richiesta (chiave Claude API nei Secrets della repo come <b>ANTHROPIC_API_KEY</b>).</div>
-     <div class="acts" style="margin-top:10px"><button class="btn sm ghost" onclick="dispatchSimple(WF_STATO,'Controllo online avviato')">Controlla ora i siti</button><button class="btn sm ghost" onclick="dispatchSimple(WF_RUI,'Lettura RUI avviata')">Leggi ora il RUI</button></div>
+     <div class="acts" style="margin-top:10px"><button class="btn sm ghost" onclick="dispatchSimple(WF_STATO,'Controllo online dei siti')">Controlla ora i siti</button><button class="btn sm ghost" onclick="dispatchSimple(WF_RUI,'Lettura del RUI IVASS')">Leggi ora il RUI</button></div>
      <div class="tiny" style="margin-top:8px">Ultimo controllo siti: <b>${MACH.stato?esc(fmtDT(MACH.stato.aggiornato)):"mai"}</b> · ultimo RUI: <b>${MACH.rui?esc(fmtDT(MACH.rui.aggiornato)):"mai"}</b></div></div>
    <div class="panel"><div class="pt">Destinatari in copia nelle mail</div><label class="lb" style="margin-top:0">Sempre in CC (oltre a DM e AM)</label><textarea class="inp" id="ccList">${esc((A.impostazioni.cc||DEFAULT_CC).join("\n"))}</textarea><div class="acts" style="margin-top:8px"><button class="btn sm primary" onclick="A.impostazioni.cc=$('ccList').value.split(/[\\s,;]+/).filter(Boolean);DIRTY.imp=true;markDirtyUI();toast('Aggiornato in bozza')">Aggiorna</button></div></div>
    <div class="panel"><div class="pt">Informazioni</div><div class="tiny">${esc(APP_NAME)} · ver. ${APP_VER} · ${fmtD(APP_BUILD)}<br>Checklist v${CHECK_VER} · ${CHECK_ITEMS.length} requisiti, ${CHECK_ITEMS.filter(i=>i.b).length} bloccanti<br>Archivio: ${A.cf.length} CF · ${A.siti.length} siti · aggiornato ${esc(fmtDT(A.aggiornato))} da ${esc(A.aggiornatoDa||"")}</div></div>
