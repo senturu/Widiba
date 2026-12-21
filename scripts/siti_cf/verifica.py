@@ -105,24 +105,61 @@ Rispondi SOLO con un oggetto JSON, senza testo prima o dopo, in questo formato:
  "rilievi":[{{"req":"ID","sez":"pagina o sezione","testo":"testo esatto rilevato","rischio":"alto|medio|basso","tipo":"obbligatoria|miglioramento","sost":"testo sostitutivo proposto","funz":"Comunicazione Rete|Compliance|Legale|Brand e Customer Experience|Tutela Privacy","ev":"URL della pagina"}}, … uno per ogni 'no' o 'parz' …],
  "sintesi":"valutazione complessiva in 2-4 frasi, distinguendo rilievi certi da quelli da approfondire",
  "richieste":"interventi da chiedere al consulente, uno per riga che inizia con •"}}"""
-    body = json.dumps({"model": MODEL, "max_tokens": 6000, "system": system, "messages": [{"role": "user", "content": user}]}).encode()
-    req = urllib.request.Request(API, data=body, headers={"x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+    payload = {"model": MODEL, "max_tokens": 16000, "system": system, "messages": [{"role": "user", "content": user}],
+               "thinking": {"type": "disabled"}}
+    last = ""
     for t in range(4):
+        req = urllib.request.Request(API, data=json.dumps(payload).encode(), headers={"x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
         try:
-            with urllib.request.urlopen(req, timeout=240) as r:
+            with urllib.request.urlopen(req, timeout=300) as r:
                 j = json.loads(r.read().decode())
-            txt = "".join(c.get("text", "") for c in j.get("content", []))
-            i, k = txt.find("{"), txt.rfind("}")
-            return json.loads(txt[i:k + 1]), j.get("usage", {})
         except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 529) and t < 3:
+            det = e.read().decode(errors="replace")[:400]
+            if e.code == 400 and "thinking" in payload and "thinking" in det:
+                payload.pop("thinking")
+                continue
+            if e.code in (429, 500, 502, 503, 529) and t < 3:
+                print(f"  API {e.code}, nuovo tentativo tra {20 * (t + 1)}s", flush=True)
                 time.sleep(20 * (t + 1))
                 continue
-            raise
+            raise RuntimeError(f"API Claude {e.code}: {det}")
+        txt = "".join(c.get("text", "") for c in j.get("content", []) if c.get("type") == "text")
+        res = parse_json(txt)
+        if res is not None and isinstance(res, dict):
+            return res, j.get("usage", {})
+        last = f"stop_reason={j.get('stop_reason')} tipi={[c.get('type') for c in j.get('content', [])]} testo={txt[:300]!r}"
+        print("  Risposta non leggibile come JSON:", last, flush=True)
+    raise RuntimeError("Risposta di Claude non leggibile: " + last)
+
+
+def parse_json(txt):
+    t = re.sub(r"```(?:json)?", "", txt or "")
+    i, k = t.find("{"), t.rfind("}")
+    if i < 0 or k < i:
+        return None
+    frag = t[i:k + 1]
+    for cand in (frag, re.sub(r",\s*([}\]])", r"\1", frag)):
+        try:
+            return json.loads(cand)
         except json.JSONDecodeError:
-            if t < 3:
-                continue
-            raise
+            pass
+    return None
+
+
+def git_push(msg):
+    """Salva subito i risultati del sito, così il tool li vede man mano."""
+    import subprocess
+    run = lambda *a: subprocess.run(a, capture_output=True, text=True)
+    run("git", "add", "siti_cf/verifiche")
+    if run("git", "diff", "--cached", "--quiet").returncode == 0:
+        return
+    run("git", "commit", "-m", msg)
+    for _ in range(3):
+        run("git", "pull", "--rebase", "--autostash")
+        if run("git", "push").returncode == 0:
+            return
+        time.sleep(5)
+    print("  Push non riuscito: i risultati verranno salvati alla fine", flush=True)
 
 
 def main():
@@ -139,6 +176,8 @@ def main():
     else:
         ids = [x.strip() for x in req.split(",") if x.strip()]
     index = load_json("verifiche/index.json", {}) or {}
+    errori = []
+    print(f"Siti da verificare: {len(ids)}", flush=True)
     sx = {s["id"]: s for s in arch["siti"]}
     for sid in ids:
         s = sx.get(sid)
@@ -146,22 +185,39 @@ def main():
             print("Sito non trovato:", sid)
             continue
         cf = cfx.get(s["cf"], {})
-        print("Verifico", s["url"], "·", cf.get("nome"))
-        pages, tech = crawl(s["url"])
+        print("Verifico", s["url"], "·", cf.get("nome"), flush=True)
+        try:
+            pages, tech = crawl(s["url"])
+        except Exception as e:
+            pages, tech = [], {"stato": "offline", "motivo": f"errore di lettura: {e}"}
         if not pages or tech.get("stato") in ("manutenzione", "offline"):
             st = "in manutenzione" if tech.get("stato") == "manutenzione" else "non raggiungibile"
             res = {"risposte": {"H1": {"v": "no", "note": f"Sito {st}: " + (tech.get("motivo") or "")}}, "sintesi": f"Il sito risulta {st}: verifica dei contenuti non eseguibile.", "richieste": "• Ripristinare il sito o comunicarne la chiusura a Comunicazione Rete"}
             usage = {}
         else:
-            res, usage = ask_claude(s, cf, pages, tech, checklist)
+            try:
+                res, usage = ask_claude(s, cf, pages, tech, checklist)
+            except Exception as e:
+                print("  ✗", e, flush=True)
+                errori.append(f'{s["url"]}: {e}')
+                index[sid] = {"at": now(), "url": s["url"], "errore": str(e)[:300]}
+                save_json("verifiche/index.json", index)
+                git_push(f"Siti CF: verifica non riuscita {host(s['url'])}")
+                continue
         at = now()
         out = {"siteId": sid, "url": s["url"], "at": at, "modello": MODEL, "checklist": checklist.get("versione"), "pagine": [p["url"] for p in pages],
                "tecnico": tech, "risposte": res.get("risposte", {}), "rilievi": res.get("rilievi", []), "sintesi": res.get("sintesi", ""), "richieste": res.get("richieste", ""), "uso": usage}
         save_json(f"verifiche/{sid}.json", out)
         index[sid] = {"at": at, "file": f"{sid}.json", "url": s["url"]}
         save_json("verifiche/index.json", index)
+        print("  ✓ esito salvato", flush=True)
+        git_push(f"Siti CF: verifica {host(s['url'])}")
         time.sleep(2)
-    print("Verifiche completate:", len(ids))
+    print(f"Verifiche completate: {len(ids) - len(errori)} su {len(ids)}", flush=True)
+    if errori:
+        print("Non riuscite:\n" + "\n".join(errori), flush=True)
+        if len(errori) == len(ids):
+            raise SystemExit(1)
 
 
 if __name__ == "__main__":
