@@ -1,0 +1,414 @@
+{
+ "siteId": "a_e57f1418",
+ "url": "www.antoniomilite.com",
+ "at": "2026-12-21T15:10:04",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://antoniomilite.com/",
+  "https://antoniomilite.com/chi-sono/",
+  "https://antoniomilite.com/prodotto/il-consulente-evoluto/",
+  "https://antoniomilite.com/blog/",
+  "https://antoniomilite.com/contatti/",
+  "https://antoniomilite.com/il-consulente-evoluto/",
+  "https://antoniomilite.com/video-presentazione-libro-consulente-evoluto/",
+  "https://antoniomilite.com/cookie-policy/"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [
+   "_ga",
+   "_ga_G0K39VGTYB",
+   "sbjs_current",
+   "sbjs_current_add",
+   "sbjs_first",
+   "sbjs_first_add",
+   "sbjs_migrations",
+   "sbjs_session",
+   "sbjs_udata"
+  ],
+  "tracker": [
+   "Google Ads",
+   "Google Analytics",
+   "Google Tag Manager",
+   "YouTube embed"
+  ],
+  "cmp": true,
+  "iframe": [
+   "youtube.com"
+  ],
+  "immagini_marchi": [],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://antoniomilite.com/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "L'autorizzazione di Comunicazione Rete non è verificabile dal sito; va cercata in archivio. Il sito è già online, quindi la verifica non è preliminare.",
+   "ev": "Home: nessun riferimento ad autorizzazioni"
+  },
+  "A2": {
+   "v": "si",
+   "note": "Il sito è riferito al solo Antonio Milite, senza altri consulenti o uffici.",
+   "ev": "Chi sono: «Ciao sono Antonio Milite e sono un Evolutional Trainer»"
+  },
+  "A3": {
+   "v": "parz",
+   "note": "Non risultano prodotti finanziari collocati, ma il sito vende libri (carrello, 14,90€) e sessioni di coaching: attività commerciale non finanziaria da valutare con la Banca.",
+   "ev": "/prodotto/il-consulente-evoluto/: «14,90€ … Aggiungi al carrello»; /contatti/: «ti risponderò entro 48 ore»"
+  },
+  "B1": {
+   "v": "no",
+   "note": "Non compare la qualifica regolamentare di consulente finanziario abilitato all'offerta fuori sede iscritto all'Albo OCF. L'unica menzione è «consulente finanziario Top club» e la presentazione è «Evolutional Trainer».",
+   "ev": "Chi sono: «sino a quello attuale come consulente finanziario Top club»; «sono un Evolutional Trainer»"
+  },
+  "B2": {
+   "v": "no",
+   "note": "Banca Widiba S.p.A. non è mai indicata come intermediario preponente; nessun footer con i dati regolamentari.",
+   "ev": "Footer: «Contatti|Privacy|Cookie Policy|Policy Commenti … Realizzato con il ♡ da 2idèe»"
+  },
+  "B3": {
+   "v": "no",
+   "note": "Sul sito non compaiono numero OCF né matricola RUI (E000136278), quindi l'iscrizione non è verificabile dal visitatore.",
+   "ev": "Tutte le pagine: nessun numero di iscrizione"
+  },
+  "B4": {
+   "v": "parz",
+   "note": "Non si dichiara indipendente, ma si presenta come «Evolutional Trainer» e «Top club» senza chiarire il ruolo di CF abilitato; titoli non verificabili possono trarre in inganno.",
+   "ev": "Chi sono: «sono un Evolutional Trainer»; «consulente finanziario Top club»"
+  },
+  "B5": {
+   "v": "no",
+   "note": "Partita IVA assente in home page e nel footer, pur con attività commerciale (libri, coaching).",
+   "ev": "Home: nessuna P.IVA"
+  },
+  "C1": {
+   "v": "si",
+   "note": "Il logo e il marchio Widiba non compaiono: nessuna immagine di marchi rilevata.",
+   "ev": "Segnali tecnici: immagini_marchi vuoto"
+  },
+  "C2": {
+   "v": "parz",
+   "note": "Non risultano loghi, ma si rimanda a Amazon, Feltrinelli, Mondadori e Albatros per l'acquisto del libro: riferimenti a terzi non finanziari. Da verificare l'eventuale uso di marchi grafici.",
+   "ev": "/il-consulente-evoluto/: «ACQUISTA SU AMAZON … SU FELTRINELLI … SU MONDADORI»"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Il sito è chiaramente personale e non può essere scambiato per sito della Banca.",
+   "ev": "Home: «Home - Antonio Milite»"
+  },
+  "C4": {
+   "v": "parz",
+   "note": "Usa denominazioni proprie di modello e servizi («Evolutional Trainer», «Consulente Evoluto», «Potenziale al Top», «Coaching Evoluto»). Non sono neologismi per i servizi Widiba, ma «Consulente Evoluto» può essere letto come nome di un modello di consulenza.",
+   "ev": "Home: «Il Consulente Evoluto … Coaching Evoluto … Potenziale al Top»"
+  },
+  "D1": {
+   "v": "si",
+   "note": "Nessuna ipotesi di asset allocation o rendimenti.",
+   "ev": "Tutte le pagine lette"
+  },
+  "D2": {
+   "v": "si",
+   "note": "Nessuna raccomandazione di investimento. I contenuti sono di crescita personale e coaching.",
+   "ev": "Blog: temi di crescita personale"
+  },
+  "D3": {
+   "v": "si",
+   "note": "Nessuna lista di operazioni.",
+   "ev": "Tutte le pagine lette"
+  },
+  "D4": {
+   "v": "si",
+   "note": "Nessuna sollecitazione del pubblico risparmio.",
+   "ev": "Tutte le pagine lette"
+  },
+  "D5": {
+   "v": "no",
+   "note": "Claim promozionali che suggeriscono risultati certi (trasformazione, successo, risultati importanti) senza contesto; da riformulare. Il sito non può trasmettere garanzie di risultato legate al ruolo di CF.",
+   "ev": "Chi sono: «Va bene per tutti e può portare risultati importanti… Anzi ad alcuni può arrivare a trasformare la Vita»; «ti possa essere utile e aiutare a realizzare i tuoi migliori sogni»"
+  },
+  "D6": {
+   "v": "si",
+   "note": "Nessun commento sulla Banca.",
+   "ev": "Tutte le pagine lette"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "Si cita un'esperienza in una multinazionale e si criticano consigli ricevuti da colleghi e capi; è un riferimento a terzi non nominati, non a intermediari finanziari. Contenuto da valutare.",
+   "ev": "Chi sono: «lavoravo come agente di commercio per una multinazionale … I consigli che ricevevo dai colleghi e dai capi erano sempre i soliti»"
+  },
+  "D8": {
+   "v": "si",
+   "note": "Nessuna informativa finanziaria o dato di bilancio.",
+   "ev": "Tutte le pagine lette"
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Il sito è prevalentemente un sito di personal coaching e vendita di libri/corsi, più che profilo/CV e notizie finanziarie. Esce dal perimetro ammesso (profilo, CV, notizie finanziarie con fonte).",
+   "ev": "Home: «COSA POSSO FARE PER TE – Coaching Evoluto … Potenziale al Top … Il Consulente Evoluto»"
+  },
+  "E2": {
+   "v": "parz",
+   "note": "Gli articoli del blog sono perlopiù contenuti propri; il post sulla personalità piacevole riporta «Appunti di Napoleon Hill» senza fonte precisa. Il blog ha 7 pagine di articoli non tutte lette.",
+   "ev": "/blog/: «Appunti di Napoleon Hill 1 – Attitudine mentale positiva»"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "«Consulente finanziario Top club» è una qualifica interna non spiegata; mancano certificazioni e abilitazioni verificabili.",
+   "ev": "Chi sono: «consulente finanziario Top club»"
+  },
+  "E4": {
+   "v": "na",
+   "note": "Non verificabile dal testo; sono incorporati video YouTube (presentazione libro) e immagini di cui non si conosce la titolarità.",
+   "ev": "Segnali tecnici: iframe youtube.com"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale o con legami politici/religiosi. Citazione di Sant'Agostino solo a scopo motivazionale.",
+   "ev": "Chi sono: «Sono tempi cattivi, dicono gli uomini…»"
+  },
+  "E6": {
+   "v": "parz",
+   "note": "Il Linkedin personale è collegato dal sito e la cookie policy cita pulsanti Facebook, Twitter e Google+; l'uso dei social per promozione non risulta autorizzato.",
+   "ev": "Chi sono: «Profilo Linkedin»; Cookie Policy: «Pulsante Mi Piace … Facebook … Tweet»"
+  },
+  "F1": {
+   "v": "parz",
+   "note": "Esiste un link «Privacy», ma la pagina non è stata letta. Nel form contatti il titolare e la finalità sono solo accennati: «Il conferimento dei dati è finalizzato unicamente all'espletamento del servizio richiesto».",
+   "ev": "/contatti/: «Per ulteriori dettagli leggi l'Informativa alla privacy completa»"
+  },
+  "F2": {
+   "v": "no",
+   "note": "Prima del consenso sono già presenti Google Analytics (_ga, _ga_G0K39VGTYB), sourcebuster (sbjs_*) e Google Tag Manager/Ads; il banner è solo «Ok, accetto» con consenso implicito alla navigazione, senza Rifiuta. La cookie policy afferma che non è usato alcuno strumento di conteggio visite, in contraddizione con i segnali tecnici.",
+   "ev": "Banner: «Continuando a navigare darai automaticamente il tuo consenso … Ok, accetto»; Cookie Policy: «Attualmente, per questo blog, non viene utilizzato alcuno strumento di conteggio visite»"
+  },
+  "F3": {
+   "v": "si",
+   "note": "Nessun dato personale di clienti. Il form contatti ha informativa sintetica e link alla privacy; il test «Personalità finanziaria» e le recensioni non mostrano dati.",
+   "ev": "/contatti/: «Il conferimento dei dati è finalizzato unicamente all'espletamento del servizio richiesto»"
+  },
+  "G1": {
+   "v": "na",
+   "note": "Il sito non promuove polizze né distribuzione assicurativa; il dominio risulta comunque presente nel RUI.",
+   "ev": "Dominio presente nel RUI: sì; nessuna pagina assicurativa"
+  },
+  "G2": {
+   "v": "na",
+   "note": "Non vengono promossi prodotti assicurativi.",
+   "ev": "Tutte le pagine lette"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online, HTTPS attivo, risposta HTTP 200.",
+   "ev": "Segnali tecnici: https true, http 200"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Analytics, GTM, Google Ads e YouTube non sono dichiarati correttamente nella cookie policy, che cita invece servizi obsoleti (Google+, Share This). Hosting/CMS non rilevati con certezza (probabile WordPress con tema di 2idèe).",
+   "ev": "Cookie Policy: «Pulsante Google+ … Share This»; segnali tecnici: Google Ads, Google Analytics, Google Tag Manager"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "B1",
+   "sez": "Chi sono / footer",
+   "testo": "«sono un Evolutional Trainer» … «consulente finanziario Top club»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Antonio Milite – Consulente finanziario abilitato all'offerta fuori sede, iscritto all'Albo OCF (n. [inserire]), operante per conto di Banca Widiba S.p.A.",
+   "funz": "Compliance",
+   "ev": "https://antoniomilite.com/chi-sono/"
+  },
+  {
+   "req": "B2",
+   "sez": "Footer",
+   "testo": "«Contatti|Privacy|Cookie Policy|Policy Commenti … Realizzato con il ♡ da 2idèe»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Inserire in footer: «Consulente finanziario abilitato all'offerta fuori sede operante per conto di Banca Widiba S.p.A.», separando eventuale attività assicurativa (RUI E000136278).",
+   "funz": "Compliance",
+   "ev": "https://antoniomilite.com/"
+  },
+  {
+   "req": "B3",
+   "sez": "Tutto il sito",
+   "testo": "Assenza di numero Albo OCF e matricola RUI",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Riportare in footer numero di iscrizione all'Albo OCF e matricola RUI E000136278, coerenti con i registri ufficiali.",
+   "funz": "Compliance",
+   "ev": "https://antoniomilite.com/"
+  },
+  {
+   "req": "B4",
+   "sez": "Chi sono",
+   "testo": "«sono un Evolutional Trainer»; «consulente finanziario Top club»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Presentarsi con la qualifica regolamentare e descrivere il coaching come attività distinta e non finanziaria; eliminare «Top club» o spiegarne il significato con fonte.",
+   "funz": "Compliance",
+   "ev": "https://antoniomilite.com/chi-sono/"
+  },
+  {
+   "req": "B5",
+   "sez": "Home / footer",
+   "testo": "Partita IVA assente",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Inserire in home o footer: «P.IVA [numero]».",
+   "funz": "Legale",
+   "ev": "https://antoniomilite.com/"
+  },
+  {
+   "req": "A3",
+   "sez": "Pagina prodotto libro",
+   "testo": "«14,90€ … Aggiungi al carrello»; «gratis la prima sessione di evolution coaching»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere carrello e vendita diretta (rinviare a rivenditori terzi) e sottoporre alla Banca la compatibilità di coaching e vendita libri con il mandato.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://antoniomilite.com/prodotto/il-consulente-evoluto/"
+  },
+  {
+   "req": "C2",
+   "sez": "Pagina libro",
+   "testo": "«ACQUISTA SU AMAZON … FELTRINELLI … MONDADORI … ALBATROS»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Limitare i rimandi a un testo neutro senza marchi grafici di terzi, previa verifica con Comunicazione Rete.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://antoniomilite.com/il-consulente-evoluto/"
+  },
+  {
+   "req": "C4",
+   "sez": "Home",
+   "testo": "«Il Consulente Evoluto … Coaching Evoluto … Potenziale al Top»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Chiarire che sono marchi/iniziative personali non legate al modello di consulenza Widiba.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://antoniomilite.com/"
+  },
+  {
+   "req": "D5",
+   "sez": "Chi sono",
+   "testo": "«Va bene per tutti e può portare risultati importanti… Anzi ad alcuni può arrivare a trasformare la Vita»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Il modello è un percorso di formazione personale; i risultati dipendono dall'impegno individuale e non sono garantiti.»",
+   "funz": "Compliance",
+   "ev": "https://antoniomilite.com/chi-sono/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home",
+   "testo": "«Non ti serve una bacchetta magica per fare una magia, il potere più grande è già dentro di te» / «Realizza te stesso»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "«Un percorso di coaching per riflettere sui propri obiettivi personali e professionali, senza promesse di risultato.»",
+   "funz": "Compliance",
+   "ev": "https://antoniomilite.com/"
+  },
+  {
+   "req": "D7",
+   "sez": "Chi sono",
+   "testo": "«I consigli che ricevevo dai colleghi e dai capi erano sempre i soliti … ho capito che non era quella la strada giusta!»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Eliminare il riferimento critico a colleghi e capi e descrivere l'esperienza in modo neutro.",
+   "funz": "Compliance",
+   "ev": "https://antoniomilite.com/chi-sono/"
+  },
+  {
+   "req": "E1",
+   "sez": "Home",
+   "testo": "Coaching, libri e formazione come contenuto principale",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Ricondurre il sito a profilo, CV e presentazione personale, con notizie finanziarie corredate di fonte.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://antoniomilite.com/"
+  },
+  {
+   "req": "E2",
+   "sez": "Blog",
+   "testo": "«Appunti di Napoleon Hill»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Indicare fonte completa (opera, autore, anno) per ogni contenuto non originale.",
+   "funz": "Legale",
+   "ev": "https://antoniomilite.com/blog/"
+  },
+  {
+   "req": "E3",
+   "sez": "Chi sono",
+   "testo": "«consulente finanziario Top club»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Specificare titoli e abilitazioni verificabili (Albo OCF, certificazioni) con data e fonte.",
+   "funz": "Compliance",
+   "ev": "https://antoniomilite.com/chi-sono/"
+  },
+  {
+   "req": "E6",
+   "sez": "Chi sono / Cookie policy",
+   "testo": "«Profilo Linkedin»; pulsanti Facebook, Twitter",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare con Comunicazione Rete l'autorizzazione dei canali social collegati o rimuovere i link.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://antoniomilite.com/chi-sono/"
+  },
+  {
+   "req": "F1",
+   "sez": "Form contatti / Privacy",
+   "testo": "«Il conferimento dei dati è finalizzato unicamente all'espletamento del servizio richiesto»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Informativa completa ex artt. 13-14 GDPR: titolare, finalità, base giuridica, conservazione, diritti; aggiornare il riferimento all'art. 7 D.Lgs. 196/2003.",
+   "funz": "Tutela Privacy",
+   "ev": "https://antoniomilite.com/contatti/"
+  },
+  {
+   "req": "F2",
+   "sez": "Banner cookie",
+   "testo": "«Continuando a navigare darai automaticamente il tuo consenso all'uso. Ok, accetto»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Banner con pulsanti «Accetta» e «Rifiuta» di pari evidenza; bloccare GA4, GTM, Google Ads e YouTube prima del consenso.",
+   "funz": "Tutela Privacy",
+   "ev": "https://antoniomilite.com/"
+  },
+  {
+   "req": "H2",
+   "sez": "Cookie Policy",
+   "testo": "«non viene utilizzato alcuno strumento di conteggio visite»; elenco con Google+ e Share This",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiornare la cookie policy con l'elenco reale di strumenti (Google Analytics, GTM, Google Ads, YouTube, Linkedin).",
+   "funz": "Tutela Privacy",
+   "ev": "https://antoniomilite.com/cookie-policy/"
+  }
+ ],
+ "sintesi": "Il sito non contiene asset allocation, consulenza, rendimenti o riferimenti a Banca e intermediari, e il dominio è nel RUI. I rilievi certi riguardano l'assenza di qualifica regolamentare, Banca Widiba, Albo OCF e P.IVA, i cookie e tracker caricati prima del consenso con banner privo di «Rifiuta» e il claim «può arrivare a trasformare la Vita». Da approfondire con la Banca: l'autorizzazione in archivio (A1), la compatibilità di coaching e vendita libri col mandato, i canali social e le pagine Privacy e blog non lette.",
+ "richieste": "• Inserire in footer e nella pagina «Chi sono» la qualifica regolamentare di consulente finanziario abilitato all'offerta fuori sede iscritto all'Albo OCF, con numero e matricola RUI.\n• Indicare Banca Widiba S.p.A. come intermediario per cui opera e la partita IVA in home page.\n• Sostituire «Evolutional Trainer» e «Top club» con titoli verificabili e separare chiaramente l'attività di coaching da quella di consulente finanziario.\n• Riformulare il claim «può arrivare a trasformare la Vita» e i messaggi su successo e trasformazione con il testo sostitutivo proposto.\n• Sostituire il banner cookie con uno con «Accetta» e «Rifiuta», bloccando GA4, GTM, Google Ads e YouTube fino al consenso.\n• Aggiornare cookie policy e informativa privacy ai sensi del GDPR con i servizi realmente usati.\n• Rimuovere il carrello e la vendita diretta di libri e sessioni, sottoponendo coaching e libri a Comunicazione Rete.\n• Eliminare i riferimenti critici a colleghi e capi nella pagina «Chi sono» e indicare le fonti degli articoli non originali.\n• Verificare in archivio l'autorizzazione di Comunicazione Rete e l'autorizzazione dei canali social collegati (Linkedin).",
+ "uso": {
+  "input_tokens": 19609,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 7242,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
