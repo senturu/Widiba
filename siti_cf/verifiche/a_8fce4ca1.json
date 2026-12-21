@@ -1,204 +1,410 @@
 {
  "siteId": "a_8fce4ca1",
  "url": "stefanodarin.it",
- "at": "2026-12-21T14:22:35",
+ "at": "2026-12-21T14:51:11",
  "modello": "claude-sonnet-5-5",
  "checklist": "1.1",
  "pagine": [
-  "https://stefanodarin.it"
+  "https://stefanodarin.it/",
+  "https://stefanodarin.it/blog"
  ],
  "tecnico": {
   "https": true,
-  "cookie_prima_del_consenso": [],
-  "tracker": [],
-  "cmp": false,
-  "iframe": [],
-  "immagini_marchi": [],
+  "cookie_prima_del_consenso": [
+   "PHPSESSID",
+   "_GRECAPTCHA",
+   "__cf_bm",
+   "ps_rettime",
+   "ps_returns"
+  ],
+  "tracker": [
+   "Google Maps"
+  ],
+  "cmp": true,
+  "iframe": [
+   "google.com"
+  ],
+  "immagini_marchi": [
+   "https://chart.apis.google.com/chart?cht=qr&chs=200x200&chld=L&choe=UTF-8&chl=BEGIN%3AVCARD%0AVERSION%3A3.0%0AN%3ADa+Rin%"
+  ],
+  "lettura": "browser",
   "stato": "online",
   "http": 200,
-  "motivo": ""
+  "motivo": "",
+  "url_finale": "https://stefanodarin.it/"
  },
  "risposte": {
   "A1": {
    "v": "na",
-   "note": "L'autorizzazione di Comunicazione Rete non è verificabile dal sito. Va cercata nell'archivio interno.",
-   "ev": "Home: «Un momento, per favore…»"
+   "note": "L'autorizzazione di Comunicazione Rete non è verificabile dal sito: va cercata in archivio. Fino al riscontro l'esito resta in sospeso.",
+   "ev": "Non verificabile da sito"
   },
   "A2": {
-   "v": "na",
-   "note": "Il contenuto reale non è stato letto, quindi non si può dire se il sito sia riferito a un solo consulente.",
-   "ev": "Home: «Attendi che la tua richiesta venga verificata…»"
+   "v": "parz",
+   "note": "Il sito è personale, ma il blog riporta due uffici (Venezia e Dolo) e un numero di telefono fisso per ciascuno. Da verificare che siano uffici dello stesso consulente e non di più CF.",
+   "ev": "/blog: «Ufficio 1 Via Mestrina… Ufficio 2 Via Mazzini, 50 – Dolo»"
   },
   "A3": {
-   "v": "na",
-   "note": "Nessun contenuto accessibile per valutare eventuali funzioni di collocamento.",
-   "ev": "Home: solo schermata di verifica"
+   "v": "si",
+   "note": "Nessuna sottoscrizione, acquisto o preventivo. È presente solo un form per richiedere un appuntamento.",
+   "ev": "/blog: «Per una prima consulenza, scrivimi! ti contatterò molto presto per concordare data e luogo dell'appuntamento»"
   },
   "B1": {
-   "v": "na",
-   "note": "Lo status di consulente abilitato all'offerta fuori sede non è verificabile. Il testo letto è solo un loader.",
-   "ev": "Home: «Un momento, per favore…Loader»"
+   "v": "no",
+   "note": "Si definisce «Consulente Finanziario Iscritto all'Albo» e «District Manager Banca Widiba SpA». Manca la dicitura regolamentare «abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.».",
+   "ev": "/blog: «Consulente Finanziario Iscritto all'Albo dei Consulenti Finanziari con Iscrizione Numero 9796 del 19/02/1996»; home: «District Manager Banca Widiba SpA»"
   },
   "B2": {
-   "v": "na",
-   "note": "Footer e denominazione dell'intermediario non visibili.",
-   "ev": "Home: schermata di verifica"
+   "v": "parz",
+   "note": "Widiba è citata solo nel titolo «District Manager Banca Widiba SpA» e nella sede legale a Milano. Nel footer manca una dicitura chiara del preponente, separata dall'attività assicurativa.",
+   "ev": "Home: «Stefano Da Rin - District Manager Banca Widiba SpA»; footer: «Sede legale Via Messina 38 Torre D - 20154 - Milano»"
   },
   "B3": {
-   "v": "na",
-   "note": "Nessun numero OCF o matricola RUI rilevato nel testo. Il controllo sull'Albo OCF resta da fare a parte.",
-   "ev": "Home: nessun dato anagrafico"
+   "v": "parz",
+   "note": "Sono indicati numero Albo (9796 del 19/02/1996) e matricola RUI. Vanno verificati sui registri ufficiali OCF e IVASS. «Consulta il Registro» non punta a un registro specifico.",
+   "ev": "/blog: «Iscrizione Numero 9796 del 19/02/1996… RUI con numero di iscrizione E000136124»"
   },
   "B4": {
-   "v": "na",
-   "note": "Nessun testo di presentazione accessibile, quindi non si può escludere né confermare l'uso di qualifiche non possedute.",
-   "ev": "Home: schermata di verifica"
+   "v": "parz",
+   "note": "Nessuna dicitura di indipendenza o autonomia. Il titolo «District Manager» è una qualifica interna da verificare. «Intermediario iscritto al RUI» e «Professionista soggetto alla vigilanza IVASS e Consob» sono formule ambigue.",
+   "ev": "Home: «District Manager Banca Widiba SpA»; /blog: «Professionista soggetto alla vigilanza IVASS e Consob»"
   },
   "B5": {
-   "v": "na",
-   "note": "Home reale non letta: non verificabile la presenza della partita IVA.",
-   "ev": "Home: «Un momento, per favore…»"
+   "v": "parz",
+   "note": "La P.IVA è riportata nella sezione contatti del blog ma non nella home page, come richiesto.",
+   "ev": "/blog: «P.Iva 02871860272»; assente in home"
   },
   "C1": {
-   "v": "na",
-   "note": "Non si sa se esista un logo Widiba. Le immagini/marchi rilevate sono vuote, ma il dato riguarda solo la schermata di verifica.",
-   "ev": "Segnali tecnici: immagini_marchi []"
+   "v": "parz",
+   "note": "Nel testo non si vede un logo Widiba, ma l'estrazione potrebbe non catturare elementi grafici. Il nome Widiba è usato nel titolo. Verificare l'autorizzazione per qualsiasi uso grafico o del marchio.",
+   "ev": "Home: «District Manager Banca Widiba SpA»; segnali tecnici: solo immagine QR vCard"
   },
   "C2": {
-   "v": "na",
-   "note": "Nessun marchio rilevato, ma solo sulla schermata di verifica. Non è prova di conformità.",
-   "ev": "Segnali tecnici: immagini_marchi []"
+   "v": "si",
+   "note": "Nessun logo o materiale di altri intermediari o emittenti. L'unica immagine rilevata è un QR code vCard.",
+   "ev": "Segnali tecnici: immagini_marchi solo chart.apis.google.com (QR)"
   },
   "C3": {
-   "v": "na",
-   "note": "Contenuto non accessibile.",
-   "ev": "Home: schermata di verifica"
+   "v": "si",
+   "note": "Il sito è chiaramente personale (dominio e intestazione a nome del consulente) e non imita il sito della Banca.",
+   "ev": "Home: «stefano da rin – Consulenza e Pianificazione Finanziaria»"
   },
   "C4": {
-   "v": "na",
-   "note": "Contenuto non accessibile.",
-   "ev": "Home: schermata di verifica"
+   "v": "parz",
+   "note": "«Consulenza e Pianificazione Finanziaria» e le sezioni «Servizi» e «Consulenza» non sono state lette. Servono verifiche per escludere nuovi nomi di servizi o del modello Widiba.",
+   "ev": "Menu: «SERVIZI», «CONSULENZA», «FINANZA LIVE»"
   },
   "D1": {
    "v": "na",
-   "note": "Nessun contenuto editoriale letto.",
-   "ev": "Home: schermata di verifica"
+   "note": "Nelle 2 pagine lette non ci sono ipotesi di portafoglio. Le altre sezioni (Servizi, Consulenza, Finanza Live, Curriculum) non sono state analizzate.",
+   "ev": "Pagine servizi non lette"
   },
   "D2": {
-   "v": "na",
-   "note": "Nessun contenuto editoriale letto.",
-   "ev": "Home: schermata di verifica"
+   "v": "parz",
+   "note": "Il consulente dichiara di «consigliare» i servizi «maggiormente profittevoli». È una proposta di consulenza generalizzata in un sito che deve limitarsi al profilo. La dicitura di non offerta in calce non la neutralizza.",
+   "ev": "Home: «mi porta a consigliarli i molteplici servizi che il mercato offre, evidenziando quali siano i maggiormente profittevoli»"
   },
   "D3": {
-   "v": "na",
-   "note": "Nessun contenuto editoriale letto.",
-   "ev": "Home: schermata di verifica"
+   "v": "si",
+   "note": "Nessuna lista di operazioni da fare o da non fare nelle pagine lette.",
+   "ev": "Home e /blog"
   },
   "D4": {
-   "v": "na",
-   "note": "Nessun contenuto editoriale letto.",
-   "ev": "Home: schermata di verifica"
+   "v": "si",
+   "note": "Nessuna sollecitazione al pubblico risparmio nelle pagine lette.",
+   "ev": "Home e /blog"
   },
   "D5": {
-   "v": "na",
-   "note": "Nessun claim valutabile.",
-   "ev": "Home: schermata di verifica"
+   "v": "no",
+   "note": "Claim che suggeriscono risultati certi: servizi «maggiormente profittevoli» e scelte che «hanno garantito» la corretta allocazione, protezione e ottimizzazione del patrimonio. La dicitura in calce non li neutralizza.",
+   "ev": "Home: «le tante scelte che, nel tempo, hanno garantito loro la corretta allocazione, protezione, ottimizzazione di tutto il patrimonio»"
   },
   "D6": {
-   "v": "na",
-   "note": "Contenuto non accessibile.",
-   "ev": "Home: schermata di verifica"
+   "v": "parz",
+   "note": "Ci sono riferimenti ai «team di professionisti che la Banca… mi mette a disposizione», una forma di commento promozionale sulla Banca. Il rilievo è lieve.",
+   "ev": "Home: «team di professionisti che la Banca con la quale collaboro mi mette a disposizione»"
   },
   "D7": {
-   "v": "na",
-   "note": "Contenuto non accessibile.",
-   "ev": "Home: schermata di verifica"
+   "v": "si",
+   "note": "Nessun commento su altri intermediari o confronto con prodotti altrui. Il riferimento a «i migliori strumenti tecnici disponibili» è generico.",
+   "ev": "Home: «i migliori strumenti tecnici disponibili»"
   },
   "D8": {
    "v": "na",
-   "note": "Contenuto non accessibile.",
-   "ev": "Home: schermata di verifica"
+   "note": "Nessuna informativa finanziaria nelle pagine lette.",
+   "ev": "Home e /blog"
   },
   "E1": {
-   "v": "na",
-   "note": "Il perimetro dei contenuti non è valutabile: è stata letta solo la pagina di attesa.",
-   "ev": "Home: «Attendi che la tua richiesta venga verificata…»"
+   "v": "parz",
+   "note": "Profilo e contatti sono nel perimetro. «I miei numeri» e «Alcune curiosità sulla mia attività professionale» possono nascondere dati o risultati: contenuto non estratto, da verificare. Non risulta letta la sezione «Finanza Live».",
+   "ev": "Home: «I MIEI NUMERI / ALCUNE CURIOSITÀ SULLA MIA ATTIVITÀ PROFESSIONALE»"
   },
   "E2": {
    "v": "na",
-   "note": "Nessuna notizia o articolo letto.",
-   "ev": "Home: schermata di verifica"
+   "note": "Il blog non ha articoli. Le notizie in «Finanza Live» non sono state lette.",
+   "ev": "/blog: «Sto elaborando il mio primo articolo, torna a trovarmi presto»"
   },
   "E3": {
-   "v": "na",
-   "note": "Certificazioni e abilitazioni non verificabili.",
-   "ev": "Home: schermata di verifica"
+   "v": "parz",
+   "note": "Il titolo «District Manager» e il CV non sono stati verificati. Il numero Albo 9796 e la data 19/02/1996 vanno confrontati con l'Albo OCF.",
+   "ev": "/blog: «Iscrizione Numero 9796 del 19/02/1996»; menu «CURRICULUM» non letto"
   },
   "E4": {
    "v": "na",
-   "note": "Nessun contenuto visibile.",
-   "ev": "Home: schermata di verifica"
+   "note": "Non verificabile: foto e contenuti non sono visibili nell'estrazione testuale.",
+   "ev": "Non verificabile da testo"
   },
   "E5": {
-   "v": "na",
-   "note": "Nessun contenuto visibile.",
-   "ev": "Home: schermata di verifica"
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale o ordine pubblico, né legami politici o religiosi.",
+   "ev": "Home e /blog"
   },
   "E6": {
    "v": "na",
-   "note": "Nessun canale social rilevato, ma il contenuto reale non è stato letto.",
-   "ev": "Home: schermata di verifica"
+   "note": "Nessun canale social collegato nelle pagine lette.",
+   "ev": "Home e /blog"
   },
   "F1": {
-   "v": "na",
-   "note": "Informativa privacy non verificabile: pagine e footer non accessibili.",
-   "ev": "Home: schermata di verifica"
+   "v": "parz",
+   "note": "Il form richiede il consenso: «Ho letto e compreso l'informativa sulla Privacy», ma il link e la completezza dell'informativa non sono verificabili (titolare, finalità, basi giuridiche, conservazione, diritti).",
+   "ev": "/blog: «Ho letto e compreso l'informativa sulla Privacy»"
   },
   "F2": {
-   "v": "na",
-   "note": "I segnali tecnici non mostrano cookie, tracker, CMP o iframe. Potrebbero però riferirsi alla sola schermata anti-bot, non al sito reale. Serve un nuovo controllo sul sito effettivo.",
-   "ev": "Segnali tecnici: cookie_prima_del_consenso [], tracker [], cmp false, iframe []"
+   "v": "no",
+   "note": "Prima del consenso risultano cookie non tecnici (ps_rettime, ps_returns, _GRECAPTCHA) e Google Maps. Il banner ha solo «OK», senza «Rifiuta».",
+   "ev": "Segnali tecnici: cookie_prima_del_consenso e tracker Google Maps; home: «La tua privacy è importante… OK»"
   },
   "F3": {
-   "v": "na",
-   "note": "Nessun form né dato personale di clienti visibile.",
-   "ev": "Home: schermata di verifica"
+   "v": "si",
+   "note": "Nessun dato personale di clienti pubblicato. Il form di contatto è accompagnato da una casella di accettazione dell'informativa.",
+   "ev": "/blog: «Ho letto e compreso l'informativa sulla Privacy»"
   },
   "G1": {
-   "v": "na",
-   "note": "Non è noto se il sito promuova attività assicurativa, quindi il requisito non è valutabile. Il dominio non risulta nel RUI (dato fornito). Se il sito tratta polizze non IBIP o distribuzione assicurativa, diventa un rilievo bloccante.",
-   "ev": "Dato esterno: «Dominio presente nel RUI IVASS: no»"
+   "v": "no",
+   "note": "Il sito parla di esigenze «assicurative e previdenziali» e riporta la matricola RUI E000136124. Il dominio stefanodarin.it NON risulta nel RUI IVASS.",
+   "ev": "Home: «ogni esigenza finanziaria, assicurativa e previdenziale»; segnali: «Dominio presente nel RUI IVASS: no»"
   },
   "G2": {
-   "v": "na",
-   "note": "Non è noto se il sito promuova prodotti assicurativi.",
-   "ev": "Home: schermata di verifica"
+   "v": "parz",
+   "note": "Sono presenti il numero RUI e un indirizzo per i reclami, ma non l'Arbitro assicurativo (ACF/IVASS) né le informazioni complete sull'intermediario e sui reclami assicurativi.",
+   "ev": "/blog: «Per la presentazione di eventuali reclami è possibile scrivere al seguente indirizzo: info@stefanodarin.it»"
   },
   "H1": {
    "v": "si",
-   "note": "Sito online, HTTPS attivo, HTTP 200. La pagina restituita è però una schermata di verifica anti-bot, quindi l'accessibilità per un utente normale va riconfermata.",
-   "ev": "Segnali tecnici: https true, stato online, http 200"
+   "note": "Sito online, HTTPS attivo, HTTP 200.",
+   "ev": "Segnali tecnici: https true, http 200, stato online"
   },
   "H2": {
-   "v": "na",
-   "note": "Link, analytics e incorporamenti non verificabili sul sito reale. Hosting e fornitori non identificati.",
-   "ev": "Segnali tecnici: tracker [], iframe [] (solo schermata di verifica)"
+   "v": "parz",
+   "note": "La mappa Google restituisce errore («impossibile determinare l'indirizzo»). La piattaforma risulta PromoBulls. Nessun GA o pixel rilevato, ma Google Maps è incorporato senza consenso.",
+   "ev": "Home: «Errore Google Map: impossibile determinare l'indirizzo»; «Powered by PromoBulls»"
   }
  },
- "rilievi": [],
- "sintesi": "Il sito non è valutabile nel merito. L'unica pagina letta è una schermata di verifica anti-bot («Un momento, per favore… Attendi che la tua richiesta venga verificata…») e non contiene alcun contenuto del consulente. L'assenza di rilievi non va letta come conformità. Risulta verificato solo H1 (sito online in HTTPS, HTTP 200). Da approfondire: il contenuto reale, l'autorizzazione A1 in archivio e il fatto che il dominio non sia nel RUI, che diventa bloccante se il sito promuove attività assicurativa.",
- "richieste": "• Consentire la lettura del sito agli strumenti di controllo (disattivare o allentare la protezione anti-bot) oppure fornire l'elenco degli URL e l'esportazione dei contenuti, per ripetere la verifica.\n• Comunicare se il sito promuove o descrive attività di distribuzione assicurativa. In tal caso il dominio va comunicato a IVASS e iscritto nel RUI (oggi risulta assente) e vanno inserite le informazioni su intermediario e reclami.\n• Inviare a Comunicazione Rete l'autorizzazione al sito e all'eventuale uso del logo Widiba, se non già in archivio.\n• Confermare che nel sito reale siano presenti status di consulente finanziario abilitato all'offerta fuori sede, denominazione di Banca Widiba S.p.A., numero OCF, partita IVA e informativa privacy completa.\n• Confermare l'assenza di cookie e tracker non tecnici prima del consenso sul sito reale, oppure l'adozione di un banner Accetta/Rifiuta.",
+ "rilievi": [
+  {
+   "req": "B1",
+   "sez": "Home e /blog – qualifica",
+   "testo": "District Manager Banca Widiba SpA / Consulente Finanziario Iscritto all'Albo dei Consulenti Finanziari con Iscrizione Numero 9796 del 19/02/1996",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Stefano Da Rin – Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A. – Iscritto all'Albo OCF n. 9796 del 19/02/1996.",
+   "funz": "Compliance",
+   "ev": "https://stefanodarin.it/blog"
+  },
+  {
+   "req": "B2",
+   "sez": "Footer / intestazione",
+   "testo": "Stefano Da Rin - District Manager Banca Widiba SpA",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Footer chiaro con tre blocchi distinti: 1) Qualifica: consulente finanziario abilitato all'offerta fuori sede, iscritto all'Albo OCF; 2) Intermediario preponente: Banca Widiba S.p.A.; 3) Attività assicurativa: dati RUI, se applicabile.",
+   "funz": "Compliance",
+   "ev": "https://stefanodarin.it/"
+  },
+  {
+   "req": "B3",
+   "sez": "/blog – contatti",
+   "testo": "Iscrizione Numero 9796 del 19/02/1996 … Consulta il Registro",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Inserire il link diretto all'Albo OCF e al RUI. Verificare la corrispondenza di numero e data con i registri.",
+   "funz": "Compliance",
+   "ev": "https://stefanodarin.it/blog"
+  },
+  {
+   "req": "B4",
+   "sez": "Home e /blog – qualifiche",
+   "testo": "District Manager Banca Widiba SpA / Intermediario iscritto al RUI / Professionista soggetto alla vigilanza IVASS e Consob",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare «District Manager», salvo verifica di coerenza con l'inquadramento in Banca, e le formule ambigue su vigilanza e RUI. Usare la dicitura regolamentare indicata sotto B1.",
+   "funz": "Compliance",
+   "ev": "https://stefanodarin.it/blog"
+  },
+  {
+   "req": "B5",
+   "sez": "Home",
+   "testo": "P.IVA assente in home (presente solo in /blog)",
+   "rischio": "basso",
+   "tipo": "obbligatoria",
+   "sost": "Riportare «P.IVA 02871860272» nel footer della home page.",
+   "funz": "Legale",
+   "ev": "https://stefanodarin.it/"
+  },
+  {
+   "req": "A2",
+   "sez": "/blog – contatti",
+   "testo": "Ufficio 1 Via Mestrina, 85 – Venezia / Ufficio 2 Via Mazzini, 50 – Dolo",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare che gli uffici siano riferiti al solo consulente e indicare i recapiti professionali personali, senza presentare il sito come sito di ufficio.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://stefanodarin.it/blog"
+  },
+  {
+   "req": "D2",
+   "sez": "Home – presentazione",
+   "testo": "la mia professione mi porta a consigliarli i molteplici servizi che il mercato offre, evidenziando quali siano i maggiormente profittevoli",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Ogni persona ha obiettivi ed esigenze proprie. Mi occupo di ascoltarle e di illustrare, nel corso di un colloquio, i servizi di consulenza e le soluzioni disponibili tramite la Banca per cui opero.",
+   "funz": "Compliance",
+   "ev": "https://stefanodarin.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home – presentazione",
+   "testo": "le tante scelte che, nel tempo, hanno garantito loro la corretta allocazione, protezione, ottimizzazione di tutto il patrimonio, finanziario e non solo",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Affianco i miei clienti nelle loro scelte finanziarie, assicurative e previdenziali, nel rispetto dei loro obiettivi e della loro situazione personale. Ogni investimento comporta rischi e non sono garantiti risultati.",
+   "funz": "Compliance",
+   "ev": "https://stefanodarin.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home – presentazione",
+   "testo": "Voglio essere… il punto di riferimento per ogni esigenza finanziaria, assicurativa e previdenziale, dalla più semplice alla più complessa / elevata personalizzazione… qualità impeccabile",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "Voglio essere un interlocutore attento e costante per chi desidera confrontarsi sulle proprie esigenze finanziarie, assicurative e previdenziali.",
+   "funz": "Compliance",
+   "ev": "https://stefanodarin.it/"
+  },
+  {
+   "req": "D6",
+   "sez": "Home – presentazione",
+   "testo": "team di professionisti che la Banca con la quale collaboro mi mette a disposizione",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Eliminare il riferimento alla Banca o limitarlo a una dicitura neutra sull'intermediario per cui opera.",
+   "funz": "Compliance",
+   "ev": "https://stefanodarin.it/"
+  },
+  {
+   "req": "C1",
+   "sez": "Home – intestazione e grafica",
+   "testo": "District Manager Banca Widiba SpA",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Confermare con Comunicazione Rete l'autorizzazione scritta per l'uso del nome e di eventuali loghi Widiba. In assenza, rimuovere ogni uso grafico del marchio.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://stefanodarin.it/"
+  },
+  {
+   "req": "C4",
+   "sez": "Menu – Servizi/Consulenza",
+   "testo": "SERVIZI / CONSULENZA / FINANZA LIVE (contenuti non letti)",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare che le sezioni non contengano nomi o modelli di servizio propri diversi da quelli della Banca.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://stefanodarin.it/"
+  },
+  {
+   "req": "E1",
+   "sez": "Home – «I miei numeri»",
+   "testo": "I MIEI NUMERI / ALCUNE CURIOSITÀ SULLA MIA ATTIVITÀ PROFESSIONALE",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Verificare i contenuti di «I miei numeri» ed escludere asset gestiti, risultati o rendimenti. Mantenere solo informazioni di profilo professionale verificabili.",
+   "funz": "Compliance",
+   "ev": "https://stefanodarin.it/"
+  },
+  {
+   "req": "E3",
+   "sez": "Menu – Curriculum",
+   "testo": "CURRICULUM (contenuto non letto) / titolo District Manager",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare che certificazioni, abilitazioni e titoli nel CV siano corretti e aggiornati.",
+   "funz": "Compliance",
+   "ev": "https://stefanodarin.it/"
+  },
+  {
+   "req": "F1",
+   "sez": "Form di contatto",
+   "testo": "Ho letto e compreso l'informativa sulla Privacy",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Collegare un'informativa completa: titolare, finalità, basi giuridiche, conservazione, diritti dell'interessato e contatti.",
+   "funz": "Tutela Privacy",
+   "ev": "https://stefanodarin.it/blog"
+  },
+  {
+   "req": "F2",
+   "sez": "Cookie banner",
+   "testo": "La tua privacy è importante… OK (cookie ps_rettime, ps_returns, _GRECAPTCHA, Google Maps prima del consenso)",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Introdurre un banner con «Accetta» e «Rifiuta» di pari evidenza. Bloccare Google Maps e i cookie non tecnici fino al consenso e aggiornare la cookie policy.",
+   "funz": "Tutela Privacy",
+   "ev": "https://stefanodarin.it/"
+  },
+  {
+   "req": "G1",
+   "sez": "Home e /blog – attività assicurativa",
+   "testo": "ogni esigenza finanziaria, assicurativa e previdenziale / RUI E000136124 (dominio non presente nel RUI IVASS)",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Comunicare il dominio a IVASS per l'iscrizione nel RUI, oppure rimuovere ogni riferimento all'attività assicurativa. La sola matricola RUI non prova la comunicazione del dominio.",
+   "funz": "Legale",
+   "ev": "https://stefanodarin.it/"
+  },
+  {
+   "req": "G2",
+   "sez": "Footer – reclami",
+   "testo": "Per la presentazione di eventuali reclami è possibile scrivere al seguente indirizzo: info@stefanodarin.it",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Se si promuove attività assicurativa, aggiungere le informazioni sull'intermediario, sulla procedura di reclamo e sull'Arbitro assicurativo (IVASS). I reclami vanno indirizzati alla Banca, non solo al consulente.",
+   "funz": "Legale",
+   "ev": "https://stefanodarin.it/blog"
+  },
+  {
+   "req": "H2",
+   "sez": "Home – mappa",
+   "testo": "Errore Google Map: impossibile determinare l'indirizzo «Via Mestrina , 85 ang. Corso del Popolo, VENEZIA»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Correggere o rimuovere la mappa incorporata e dichiarare i servizi terzi nell'informativa. Caricare la mappa solo dopo il consenso.",
+   "funz": "Tutela Privacy",
+   "ev": "https://stefanodarin.it/"
+  }
+ ],
+ "sintesi": "Rilievi certi: dicitura di qualifica non conforme (manca «abilitato all'offerta fuori sede, operante per conto di Banca Widiba»), claim che suggeriscono risultati («maggiormente profittevoli», «hanno garantito… allocazione, protezione, ottimizzazione»), cookie non tecnici e Google Maps prima del consenso senza «Rifiuta», e dominio non presente nel RUI a fronte di riferimenti all'attività assicurativa. Da approfondire: autorizzazione di Comunicazione Rete (A1), uso di loghi Widiba, contenuti non letti (Servizi, Consulenza, Finanza Live, Curriculum, «I miei numeri»), titolo «District Manager» e coerenza dei due uffici. Esito complessivo: non conforme, con almeno quattro punti bloccanti aperti (B1, D5, G1 e, se confermati dall'autorizzazione mancante, A1).",
+ "richieste": "• Sostituire la qualifica con «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.» e verificare il titolo «District Manager».\n• Riscrivere le frasi su «servizi maggiormente profittevoli» e su scelte che «hanno garantito» allocazione, protezione e ottimizzazione del patrimonio, con i testi sostitutivi proposti.\n• Comunicare il dominio a IVASS per l'iscrizione nel RUI oppure eliminare ogni riferimento all'attività assicurativa; se rimane, completare le informazioni su reclami e Arbitro assicurativo.\n• Adeguare il banner cookie con «Accetta» e «Rifiuta», bloccare Google Maps e i cookie non tecnici fino al consenso, correggere o rimuovere la mappa in errore.\n• Collegare un'informativa privacy completa al form di contatto.\n• Riportare la P.IVA nella home page e il link diretto ad Albo OCF e RUI.\n• Fornire l'autorizzazione scritta di Comunicazione Rete e confermare se si usano loghi o marchi Widiba.\n• Inviare i contenuti di Servizi, Consulenza, Finanza Live, Curriculum e «I miei numeri» per completare la verifica (asset gestiti, rendimenti, nomi di servizi propri, fonti delle notizie).\n• Eliminare il riferimento ai «team di professionisti che la Banca… mi mette a disposizione» e chiarire che i due uffici (Venezia e Dolo) fanno capo al solo consulente.",
  "uso": {
-  "input_tokens": 3982,
+  "input_tokens": 6441,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 0,
   "cache_creation": {
    "ephemeral_5m_input_tokens": 0,
    "ephemeral_1h_input_tokens": 0
   },
-  "output_tokens": 3605,
+  "output_tokens": 8192,
   "output_tokens_details": {
-   "thinking_tokens": 826
+   "thinking_tokens": 0
   },
   "service_tier": "standard",
   "inference_geo": "global",
