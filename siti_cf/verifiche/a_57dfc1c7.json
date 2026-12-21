@@ -1,9 +1,9 @@
 {
  "siteId": "a_57dfc1c7",
  "url": "stefanobenedettini.it",
- "at": "2026-12-21T14:49:27",
+ "at": "2026-12-21T17:53:08",
  "modello": "claude-sonnet-5-5",
- "checklist": "1.1",
+ "checklist": "1.3",
  "pagine": [
   "https://stefanobenedettini.it/",
   "https://stefanobenedettini.it/servizi-bancari/",
@@ -42,473 +42,478 @@
  "risposte": {
   "A1": {
    "v": "na",
-   "note": "Autorizzazione interna di Comunicazione Rete non verificabile dal sito. Verificare in archivio: il sito è già online e usa logo/immagini Widiba.",
-   "ev": "Non verificabile dal sito"
+   "note": "Autorizzazione interna di Comunicazione Rete non verificabile dal sito; da cercare in archivio.",
+   "ev": "Home: nessun riferimento all'autorizzazione"
   },
   "A2": {
    "v": "si",
-   "note": "Sito riferito a un solo consulente, senza indicazioni di ufficio o altri CF.",
-   "ev": "Home: 'STEFANO BENEDETTINI – Consulente Finanziario'; 'Chi sono'"
+   "note": "Sito riferito al solo Stefano Benedettini.",
+   "ev": "Home: «STEFANO BENEDETTINI Consulente Finanziario»"
   },
   "A3": {
-   "v": "si",
-   "note": "Nessuna sottoscrizione o acquisto online. Presenti solo form di contatto.",
-   "ev": "Home: 'CONTATTAMI … Contattami ora'; /servizi-bancari/: form 'Prova a spiegarmi la tua situazione'"
+   "v": "parz",
+   "note": "Nessun collocamento diretto, ma i form di contatto nelle pagine Servizi raccolgono la situazione del cliente per proporre servizi; da verificare che non sia uno strumento di preventivo/adesione.",
+   "ev": "Servizi Bancari: «Prova a spiegarmi la tua situazione» + form Invia"
   },
   "B1": {
    "v": "parz",
-   "note": "Si presenta come 'Consulente Finanziario' e cita l'iscrizione all'Albo (1997) e Banca Widiba, ma manca la denominazione regolamentare 'Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.'. La qualifica non è distinta dall'attività assicurativa.",
-   "ev": "Home: 'nel 1997 mi iscrivo all'Albo dei consulenti finanziari … ora Banca Widiba dove attualmente svolgo la mia attività'; footer: 'Professionista soggetto alla vigilanza IVASS e Consob'"
+   "note": "Si qualifica solo «Consulente Finanziario» e dice di essere iscritto all'Albo dal 1997, senza la dicitura regolamentare di consulente abilitato all'offerta fuori sede.",
+   "ev": "Home, Chi sono: «nel 1997 mi iscrivo all'Albo dei consulenti finanziari»"
   },
   "B2": {
    "v": "parz",
-   "note": "Banca Widiba è citata solo nella biografia ('ora Banca Widiba') e in un link del footer, non come intermediario preponente con denominazione completa (Banca Widiba S.p.A.). Nel footer la dicitura RUI/IVASS/Consob è ambigua.",
-   "ev": "Home, Chi sono: 'ed ora Banca Widiba dove attualmente svolgo la mia attività professionale'; footer: 'Intermediario iscritto al RUI … Professionista soggetto alla vigilanza IVASS e Consob'"
+   "note": "Banca Widiba compare solo nella storia professionale, non come intermediario preponente in qualifica/footer. Footer ambiguo: «Professionista soggetto alla vigilanza IVASS e Consob».",
+   "ev": "Home: «ora Banca Widiba dove attualmente svolgo la mia attività professionale»; footer «Professionista soggetto alla vigilanza IVASS e Consob»"
   },
   "B3": {
-   "v": "parz",
-   "note": "Non risulta indicato il numero di iscrizione all'Albo OCF; è riportata solo la matricola RUI E000558949, coerente con i dati forniti. Il dominio non è nel RUI. Da verificare sull'Albo OCF.",
-   "ev": "Footer: 'numero di iscrizione E000558949'; assente numero OCF"
+   "v": "no",
+   "note": "Nessun numero di delibera OCF indicato.",
+   "ev": "Home e footer: assente la delibera OCF"
   },
   "B4": {
    "v": "parz",
-   "note": "Non si dichiara 'indipendente', ma 'Libero professionista' e i tag 'Fee only'/'Commission only' (pagina News) possono far percepire autonomia dalla Banca. Sono inoltre presenti certificazioni (ISO-WISE, UNI ISO 22222) da verificare e aggiornare.",
-   "ev": "Home: 'inizio una nuova carriera come libero professionista'; tag in footer: 'Commission only … Fee only'"
+   "note": "Non si dichiara indipendente, ma i tag del sito includono «Fee only» e «Commission only», incompatibili con il modello monomandatario; inoltre «Consulente personale».",
+   "ev": "Tag footer: «Commission only … Fee only … Consulente personale»"
   },
   "B5": {
    "v": "no",
-   "note": "Partita IVA non rilevata nella home page.",
-   "ev": "Home: assente 'P.IVA' sia nel corpo sia nel footer"
+   "note": "Partita IVA non presente nella home.",
+   "ev": "Home: sezione Contattami e footer senza P.IVA"
+  },
+  "B6": {
+   "v": "no",
+   "note": "Nessuna dichiarazione dei requisiti di onorabilità e professionalità D.M. 472/1998.",
+   "ev": "Home e footer: assente"
+  },
+  "B7": {
+   "v": "parz",
+   "note": "Numero E000558949 e abilitazione riportati e coerenti con la matricola, ma il dominio non risulta nel RUI.",
+   "ev": "Footer: «Intermediario iscritto al RUI con numero di iscrizione E000558949 e abilitazione all'esercizio dell'attività in Italia»"
+  },
+  "B8": {
+   "v": "no",
+   "note": "Non risultano sede legale di Banca Widiba né link alla pagina reclami.",
+   "ev": "Home e footer: assenti"
   },
   "C1": {
    "v": "parz",
-   "note": "Il sito mostra marchio/immagini Widiba (immagine 'Banca-Widiba-post', link 'Banca Widiba' nel footer, post sulla Banca). Autorizzazione scritta all'uso del logo non verificabile dal sito, da riscontrare in archivio.",
-   "ev": "Segnali tecnici: 'Banca-Widiba-post-319x142.jpg'; footer: 'Banca Widiba'"
+   "note": "Nessun logo Widiba nel testo, ma le immagini degli articoli (Banca-Widiba-post...) richiamano il marchio/campagna Widiba; da verificare se contengono il logo e se è autorizzato.",
+   "ev": "Segnali tecnici: «Banca-Widiba-post-319x142.jpg | Banca Widiba lancia la campagna»; footer link «Banca Widiba»"
   },
   "C2": {
    "v": "parz",
-   "note": "Presenti immagini/materiali di Citywire (premi) nell'articolo 'Consulenza finanziaria awards 2023' e link a testate; da verificare l'eventuale uso di loghi/materiali di terzi nelle immagini. Non rilevati loghi di emittenti o case prodotto nel testo.",
-   "ev": "/consulenza-finanziaria-awards-2023/: 'Citywire Italia … Awards'; immagine 'consulenza-programmata-post'"
+   "note": "Immagine e premio Citywire riguardano altri soggetti; da verificare che le immagini non riportino loghi di Citywire o altri emittenti. Citata anche SCM Group.",
+   "ev": "Consulenza finanziaria awards 2023: «Citywire Italia Consulenza Finanziaria Awards»"
   },
   "C3": {
    "v": "si",
-   "note": "Il sito è chiaramente personale e non è confondibile con il sito ufficiale della Banca.",
-   "ev": "Home: 'STEFANO BENEDETTINI Consulente Finanziario'; 'Copyright © 2026 Stefano Benedettini'"
+   "note": "Dominio personale e contenuti chiaramente riferiti al consulente; non scambiabile per sito Widiba.",
+   "ev": "Home: «STEFANO BENEDETTINI Consulente Finanziario»"
   },
   "C4": {
    "v": "si",
-   "note": "Non rilevati neologismi per il modello di consulenza Widiba. 'Partiamo da te' è slogan personale, non denominazione di servizio Widiba.",
-   "ev": "Home: 'PARTIAMO DA TE'"
+   "note": "Nessun neologismo per servizi Widiba; «Consulenza programmata» è il nome ufficiale citato in news con fonte.",
+   "ev": "News: «nuovo servizio digitale di consulenza programmata»"
   },
   "D1": {
-   "v": "parz",
-   "note": "Nessuna asset allocation con rendimenti, ma video 'Diversificare il portafoglio … quali strategie mettere in campo?' e 'Quando investire' da verificare nel contenuto (video non visionabile dal testo). Il video 'In pillole' potrebbe contenere indicazioni di portafoglio.",
-   "ev": "/category/news/: 'Sei sicuro di avere un portafoglio ben diversificato? … quali strategie mettere in campo?'"
+   "v": "si",
+   "note": "Nessuna asset allocation o rendimenti di portafoglio.",
+   "ev": "Pagine lette: nessun portafoglio modello"
   },
   "D2": {
    "v": "parz",
-   "note": "Gli inviti a contattare il CF su temi specifici (successioni, inflazione) e i claim sul valore del consulente rasentano la promozione di servizio/raccomandazione generalizzata. Il testo sul 'servizio programmato' promuove un servizio della Banca.",
-   "ev": "/category/news/ (Italia vecchia…): 'iniziare a pianificare le successioni … Se vuoi un aiuto a pianificare … contattami'; 'Perchè non farci aiutare da un professionista come un Consulente finanziario a scoprire le soluzioni più adatte?'"
+   "note": "Alcuni testi spingono a rivolgersi al consulente con indicazioni generalizzate (pianificare successioni, difendersi dall'inflazione) e il video sul portafoglio diversificato suggerisce strategie. Non sono raccomandazioni su strumenti ma sono al limite.",
+   "ev": "News: «ci sono solo due soluzioni, far finta di niente oppure iniziare a pianificare le successioni»; «Perchè non farci aiutare da un professionista … a scoprire le soluzioni più adatte?»"
   },
   "D3": {
    "v": "si",
-   "note": "Nessuna lista di operazioni da fare o non fare nel testo letto (i video non sono verificabili).",
-   "ev": "Testo delle pagine lette"
+   "note": "Nessuna lista di operazioni da fare o non fare.",
+   "ev": "Pagine lette: assente"
   },
   "D4": {
    "v": "parz",
-   "note": "Nessuna offerta diretta di prodotti, ma i testi dei servizi invitano a contattare il CF per strumenti di risparmio assicurativo e bancari, con tono promozionale ('Saprò indirizzarti verso le più complete innovazioni').",
-   "ev": "/servizi-bancari/: 'Saprò indirizzarti verso le più complete innovazioni sul mercato'; /servizi-assicurativi/: 'La mia consulenza può aiutarti'"
+   "note": "Inviti diretti al contatto e a quando investire; nessuna offerta di prodotti ma tono promozionale da presidiare.",
+   "ev": "News: «Se vuoi un aiuto a pianificare o approfondire l'argomento contattami»; video «Quando investire»"
   },
   "D5": {
    "v": "no",
-   "note": "Claim che suggeriscono risultati certi o sicurezza assoluta; la dicitura di rischio non li neutralizza. Anche il dato '157 clienti soddisfatti' e il rendimento '3 volte' sono non contestualizzati.",
-   "ev": "Home: 'CON LA MASSIMA SICUREZZA'; /servizi-assicurativi/: 'Elimina il rischio senza pensieri'; News: 'il lavoro del Consulente, in media, fa crescere di 3 volte il rendimento'; Home: '157 Clienti soddisfatti'"
+   "note": "Claim che suggeriscono risultati certi o garantiti; la dicitura di rischio non li neutralizzerebbe.",
+   "ev": "Servizi Assicurativi: «Elimina il rischio senza pensieri»; Home: «CON LA MASSIMA SICUREZZA»; News: «il lavoro del Consulente, in media, fa crescere di 3 volte il rendimento»"
   },
   "D6": {
    "v": "no",
-   "note": "Contenuti e notizie sulla Banca (nuovo servizio, premio piattaforma) e tag promozionali, vietati dalle regole Widiba.",
-   "ev": "/banca-widiba-lancia-un-nuovo-servizio-digitale-di-consulenza-programmata/: 'Con il nuovo servizio, si può fare! Che piacere stare al passo coi tempi'; /consulenza-finanziaria-awards-2023/: 'Banca Widiba ha ricevuto il premio Miglior piattaforma online dell'anno!'"
+   "note": "Contiene notizie e commenti sulla Banca (nuovo servizio, premio Miglior piattaforma online).",
+   "ev": "News: «Banca Widiba ha ricevuto il premio Miglior piattaforma online dell'anno!»; «Che piacere stare al passo coi tempi»"
   },
   "D7": {
    "v": "parz",
-   "note": "Commenti su aziende/emittenti (SCM Group) e testate; tag 'Fee only'/'Commission only' implicano confronto con altri modelli di consulenza.",
-   "ev": "/category/news/: 'Oggi voglio evidenziare un altra azienda fiore all'occhiello della Romagna … SCM Group che continua a crescere e ad investire'"
+   "note": "Commento positivo su un emittente/azienda terza (SCM Group) e riferimenti a Citywire; i dati sono sulla performance dei clienti delle Reti in generale.",
+   "ev": "News: «un altra azienda fiore all'occhiello della Romagna … SCM Group che continua a crescere»"
   },
   "D8": {
-   "v": "parz",
-   "note": "Notizia con dati di bilancio/fatturato di un'azienda (SCM Group, 'fatturato record a 850 milioni'), informativa finanziaria non prevista.",
-   "ev": "/category/news/: 'Scm Group, nuove nomine nel CdA e fatturato record a 850 milioni'"
+   "v": "no",
+   "note": "Riporta dati di bilancio/fatturato di una società.",
+   "ev": "News: «Scm Group, nuove nomine nel CdA e fatturato record a 850 milioni»"
   },
   "E1": {
    "v": "parz",
-   "note": "Prevalgono profilo e notizie, ma sono presenti contenuti promozionali su Banca Widiba, commenti su aziende e calcolatori/strumenti non rientranti nel perimetro.",
-   "ev": "Home: 'Link Utili: Calcola Rata Mutuo / Prestito, Interesse composto'; News: articoli su Banca Widiba e SCM Group"
+   "note": "Oltre al profilo, ci sono notizie su Banca Widiba, aziende e commenti, oltre il perimetro ammesso; i dati «157 clienti soddisfatti» sono autocelebrativi.",
+   "ev": "Home: «157 Clienti soddisfatti»; News su Widiba e SCM Group"
   },
   "E2": {
    "v": "parz",
-   "note": "La maggior parte delle notizie riporta il link alla fonte, ma 'Consulenza finanziaria awards 2023' e 'Banca Widiba lancia…' hanno link generico o assente; l'articolo focusrisparmio ha URL troncato.",
-   "ev": "/consulenza-finanziaria-awards-2023/: nessun link alla fonte; /category/news/: 'https://www.focusrisparmio.com/news/ricchezza-finanziaria-clienti-italiani-reti?t'"
+   "note": "Molte news citano il link alla fonte, ma il link di Focus Risparmio è troncato e la fonte non è nominata in testo; la news su Widiba rimanda a Citywire senza testata esplicita.",
+   "ev": "News: «https://www.focusrisparmio.com/news/ricchezza-finanziaria-clienti-italiani-reti?t»"
   },
   "E3": {
    "v": "parz",
-   "note": "Certificazioni ISO-WISE/UNI ISO 22222 e '1587 ore di formazione', '9000 tazze di caffè' non documentate; da verificare validità e aggiornamento. Il tono scherzoso su 'tazze di caffè' è fuori perimetro professionale.",
-   "ev": "Footer: 'Certificazione ISO-WISE … UNI ISO 22222:2008'; Home: '1587 Ore di formazione svolte'"
+   "note": "Certificazioni ISO/UNI dichiarate ma senza ente certificatore, numero o data; «Citywire … Consulente personale» non comprovato; «Oltre 38 anni» vs iscrizione albo 1997 da chiarire.",
+   "ev": "Footer: «Certificazione ISO-WISE … UNI ISO 22222:2008»"
   },
   "E4": {
    "v": "parz",
-   "note": "Immagini e contenuti di terzi (Citywire, articoli) usati nei post; titolo a usare non verificabile. Da verificare diritti d'uso.",
-   "ev": "Immagini 'Banca-Widiba-post', 'consulenza-programmata-post'; articoli Citywire/Il Giornale"
+   "note": "Immagini di campagna Widiba/Citywire e articoli di terzi potrebbero essere coperti da diritti; titolo d'uso non verificabile.",
+   "ev": "Immagini «Banca-Widiba-post-781x400.jpg»"
   },
   "E5": {
-   "v": "parz",
-   "note": "Articolo su tassa Ue sull'eredità con taglio politico ('Arriva la tassa Ue'), da valutare. Nessun legame politico/religioso esplicito.",
-   "ev": "/category/news/: 'Italia vecchia e senza redditi. Arriva la tassa Ue sull'eredità'"
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale, politica o religione.",
+   "ev": "Pagine lette"
   },
   "E6": {
    "v": "parz",
-   "note": "Collegati Facebook, LinkedIn, Instagram, YouTube, Quora, Visitaly e un iframe Instagram; autorizzazione all'uso promozionale non verificabile.",
-   "ev": "Home: 'Seguimi su Instagram'; footer: 'Facebook Linkedin Instagram YouTube Visitaly Quora'; iframe instagram.com"
+   "note": "Canali social collegati (Instagram, LinkedIn, YouTube, Facebook, Quora, Telegram, WhatsApp); autorizzazione non verificabile e ne emerge uso promozionale.",
+   "ev": "Home: «Seguimi su Instagram»; footer: Facebook, Linkedin, YouTube, Quora"
   },
   "F1": {
    "v": "no",
-   "note": "Nessuna informativa privacy rilevata, né link nel footer né nei form.",
-   "ev": "Home e footer: assente link 'Privacy'/'Informativa'"
+   "note": "Nessuna informativa privacy né link visibile, pur con form di contatto.",
+   "ev": "Home e footer: assenza di Privacy Policy"
   },
   "F2": {
    "v": "no",
-   "note": "Cookie di terze parti (YouTube/Google) impostati prima del consenso e nessun CMP/banner Accetta/Rifiuta.",
-   "ev": "Segnali tecnici: cookie_prima_del_consenso ['VISITOR_INFO1_LIVE','YSC','__Secure-YNID', …]; cmp: false"
+   "note": "Cookie di terze parti (YouTube) presenti prima del consenso e assenza di CMP/banner Accetta/Rifiuta.",
+   "ev": "Segnali tecnici: cmp false; cookie VISITOR_INFO1_LIVE, YSC, __Secure-YNID prima del consenso"
   },
   "F3": {
    "v": "parz",
-   "note": "Nessun dato di clienti pubblicato, ma i form di contatto non hanno informativa privacy né checkbox di consenso.",
-   "ev": "Home e /servizi-bancari/: form 'Nome * Email * Telefono Message * Submit' senza informativa"
+   "note": "Nessun dato di clienti pubblicato, ma i form raccolgono dati personali senza informativa.",
+   "ev": "Home: form Nome, Email, Telefono, Message; Servizi: «Prova a spiegarmi la tua situazione»"
   },
   "G1": {
    "v": "no",
-   "note": "Il sito promuove servizi assicurativi ('Servizi assicurativi') e riporta RUI, ma il dominio non risulta presente nel RUI IVASS.",
-   "ev": "/servizi-assicurativi/: 'scelta giusta degli strumenti di risparmio assicurativo'; segnale: Dominio presente nel RUI IVASS: no"
+   "note": "Il sito promuove servizi assicurativi, ma il dominio non risulta nel RUI IVASS; la pagina con il numero RUI non prova l'adempimento.",
+   "ev": "Servizi assicurativi; segnale: dominio presente nel RUI = no"
   },
   "G2": {
    "v": "parz",
-   "note": "Indicata iscrizione RUI e vigilanza IVASS, ma mancano informazioni sui reclami e sull'Arbitro assicurativo (IVASS).",
-   "ev": "Footer: 'Intermediario iscritto al RUI con numero di iscrizione E000558949 … Consulta il registro'; assenza sezione reclami"
+   "note": "Indicato il numero RUI ma mancano informazioni su reclami e Arbitro assicurativo (ACF/IVASS).",
+   "ev": "Footer: «Consulta il registro»; nessuna pagina reclami"
   },
   "H1": {
    "v": "si",
-   "note": "Sito online in HTTPS, risposta 200.",
-   "ev": "Segnali tecnici: https true, http 200, stato online"
+   "note": "Sito online, HTTP 200 e HTTPS attivo.",
+   "ev": "Segnali tecnici: https true, stato online, http 200"
   },
   "H2": {
    "v": "parz",
-   "note": "Sito WordPress con incorporamenti YouTube/Instagram privi di informativa; un link troncato (focusrisparmio) risulta potenzialmente non funzionante. Link generico 'Credits' e voci footer non verificati.",
-   "ev": "Segnali tecnici: iframe instagram.com, cookie YouTube; link 'focusrisparmio.com/...?t'"
+   "note": "Iframe YouTube/Instagram incorporati e cookie terzi non dichiarati in informativa; sito su WordPress (percorsi wp-content).",
+   "ev": "Segnali tecnici: iframe instagram.com; cookie YouTube; immagini in wp-content"
   }
  },
  "rilievi": [
   {
-   "req": "F1",
-   "sez": "Home e footer, tutte le pagine",
-   "testo": "Assente informativa privacy",
+   "req": "D5",
+   "sez": "Servizi Assicurativi / Home / News",
+   "testo": "«Elimina il rischio senza pensieri»; «CON LA MASSIMA SICUREZZA»; «il lavoro del Consulente, in media, fa crescere di 3 volte il rendimento»",
    "rischio": "alto",
    "tipo": "obbligatoria",
-   "sost": "Inserire nel footer un link 'Informativa privacy' con pagina completa (titolare, finalità, basi giuridiche, conservazione, diritti ex artt. 13-14 GDPR) e richiamarla nei form di contatto.",
-   "funz": "Tutela Privacy",
-   "ev": "https://stefanobenedettini.it/"
-  },
-  {
-   "req": "F2",
-   "sez": "Home (video YouTube) e incorporamenti",
-   "testo": "Cookie VISITOR_INFO1_LIVE, YSC, __Secure-YNID impostati prima del consenso; cmp: false",
-   "rischio": "alto",
-   "tipo": "obbligatoria",
-   "sost": "Installare un banner con Accetta/Rifiuta e bloccare YouTube/Instagram fino al consenso (o usare youtube-nocookie con click-to-load); aggiornare cookie policy.",
-   "funz": "Tutela Privacy",
-   "ev": "https://stefanobenedettini.it/"
-  },
-  {
-   "req": "F3",
-   "sez": "Home e /servizi-bancari/",
-   "testo": "Form 'Nome * Email * Telefono Message * Submit'",
-   "rischio": "medio",
-   "tipo": "obbligatoria",
-   "sost": "Aggiungere sotto il form: 'Ho letto l'informativa privacy' con link e checkbox obbligatoria.",
-   "funz": "Tutela Privacy",
-   "ev": "https://stefanobenedettini.it/servizi-bancari/"
-  },
-  {
-   "req": "G1",
-   "sez": "/servizi-assicurativi/ e footer",
-   "testo": "Servizi assicurativi promossi; dominio non presente nel RUI",
-   "rischio": "alto",
-   "tipo": "obbligatoria",
-   "sost": "Comunicare il dominio a IVASS per l'inserimento nel RUI oppure rimuovere la pagina 'Servizi assicurativi' e i riferimenti assicurativi fino alla regolarizzazione.",
+   "sost": "«Una consulenza attenta può aiutarti a valutare i rischi e a individuare soluzioni coerenti con le tue esigenze. Ogni scelta comporta rischi e non esistono risultati garantiti.» Per il claim sul rendimento: rimuovere l'affermazione, oppure citare lo studio integralmente con fonte, contesto e periodo senza attribuirla al proprio operato.",
    "funz": "Compliance",
    "ev": "https://stefanobenedettini.it/servizi-assicurativi/"
-  },
-  {
-   "req": "G2",
-   "sez": "Footer",
-   "testo": "'Intermediario iscritto al RUI … Professionista soggetto alla vigilanza IVASS e Consob'",
-   "rischio": "medio",
-   "tipo": "obbligatoria",
-   "sost": "Separare le informazioni: qualifica CF, preponente e attività assicurativa; aggiungere informazioni su reclami e Arbitro assicurativo (IVASS).",
-   "funz": "Compliance",
-   "ev": "https://stefanobenedettini.it/"
-  },
-  {
-   "req": "D5",
-   "sez": "Home, sezione Servizi",
-   "testo": "CON LA MASSIMA SICUREZZA",
-   "rischio": "alto",
-   "tipo": "obbligatoria",
-   "sost": "Rimuovere; sostituire con: 'Servizi di consulenza finanziaria prestati nel rispetto della normativa vigente'.",
-   "funz": "Compliance",
-   "ev": "https://stefanobenedettini.it/"
-  },
-  {
-   "req": "D5",
-   "sez": "/servizi-assicurativi/",
-   "testo": "Elimina il rischio senza pensieri. … annullare lo spettro degli imprevisti … mantenere invariato nel tempo il tuo tenore di vita",
-   "rischio": "alto",
-   "tipo": "obbligatoria",
-   "sost": "Rimuovere o riformulare: 'Valutiamo insieme le tue esigenze di protezione rispetto agli imprevisti, in base alla tua situazione personale e familiare.'",
-   "funz": "Compliance",
-   "ev": "https://stefanobenedettini.it/servizi-assicurativi/"
-  },
-  {
-   "req": "D5",
-   "sez": "/category/news/ (La ricchezza finanziaria…)",
-   "testo": "il lavoro del Consulente, in media, fa crescere di 3 volte il rendimento",
-   "rischio": "alto",
-   "tipo": "obbligatoria",
-   "sost": "Eliminare il commento e mantenere solo titolo e fonte; oppure: 'Articolo di focusrisparmio.com sulla ricchezza finanziaria delle famiglie italiane. Fonte: [link completo]'.",
-   "funz": "Compliance",
-   "ev": "https://stefanobenedettini.it/category/news/"
-  },
-  {
-   "req": "D5",
-   "sez": "Home, 'La mia storia professionale'",
-   "testo": "157 Clienti soddisfatti; 9000 Tazze di caffe",
-   "rischio": "medio",
-   "tipo": "miglioramento",
-   "sost": "Rimuovere 'Clienti soddisfatti' (non documentabile) e le 'Tazze di caffè'; mantenere solo anni di esperienza e formazione documentata.",
-   "funz": "Compliance",
-   "ev": "https://stefanobenedettini.it/"
   },
   {
    "req": "D6",
-   "sez": "/banca-widiba-lancia-un-nuovo-servizio-digitale-di-consulenza-programmata/ e /consulenza-finanziaria-awards-2023/",
-   "testo": "Con il nuovo servizio, si può fare! Che piacere stare al passo coi tempi. / Banca Widiba ha ricevuto il premio Miglior piattaforma online dell'anno!",
+   "sez": "News",
+   "testo": "«Banca Widiba ha ricevuto il premio Miglior piattaforma online dell'anno!»; «Banca Widiba lancia un nuovo servizio digitale di consulenza programmata … Che piacere stare al passo coi tempi»",
    "rischio": "alto",
    "tipo": "obbligatoria",
-   "sost": "Rimuovere i due articoli e i relativi tag e immagini; sono vietati dati, notizie e commenti sulla Banca.",
-   "funz": "Comunicazione Rete",
-   "ev": "https://stefanobenedettini.it/banca-widiba-lancia-un-nuovo-servizio-digitale-di-consulenza-programmata/"
-  },
-  {
-   "req": "C1",
-   "sez": "Immagini articoli e footer",
-   "testo": "Banca-Widiba-post-319x142.jpg; link 'Banca Widiba' nel footer",
-   "rischio": "alto",
-   "tipo": "obbligatoria",
-   "sost": "Rimuovere marchi e immagini Widiba o produrre l'autorizzazione scritta di Comunicazione Rete/Brand all'uso.",
-   "funz": "Brand e Customer Experience",
-   "ev": "https://stefanobenedettini.it/category/news/"
-  },
-  {
-   "req": "C2",
-   "sez": "/consulenza-finanziaria-awards-2023/",
-   "testo": "Citywire Italia … Awards (immagini e materiali di terzi)",
-   "rischio": "medio",
-   "tipo": "obbligatoria",
-   "sost": "Rimuovere l'articolo e le immagini di Citywire; non riportare loghi/materiali di altri intermediari o testate senza titolo.",
+   "sost": "Rimuovere gli articoli e le relative immagini. Eventuali comunicazioni sulla Banca solo se diffuse dalla Banca o previa autorizzazione di Comunicazione Rete.",
    "funz": "Comunicazione Rete",
    "ev": "https://stefanobenedettini.it/consulenza-finanziaria-awards-2023/"
   },
   {
-   "req": "D7",
-   "sez": "/category/news/ (SCM Group) e tag footer",
-   "testo": "Oggi voglio evidenziare un altra azienda fiore all'occhiello della Romagna … SCM Group; tag 'Commission only', 'Fee only'",
-   "rischio": "medio",
-   "tipo": "obbligatoria",
-   "sost": "Rimuovere il post su SCM Group e i tag 'Fee only/Commission only'; non commentare emittenti né modelli di consulenza altrui.",
-   "funz": "Compliance",
-   "ev": "https://stefanobenedettini.it/category/news/"
-  },
-  {
    "req": "D8",
-   "sez": "/category/news/ (SCM Group)",
-   "testo": "nuove nomine nel CdA e fatturato record a 850 milioni",
+   "sez": "News",
+   "testo": "«Scm Group, nuove nomine nel CdA e fatturato record a 850 milioni»",
    "rischio": "medio",
    "tipo": "obbligatoria",
-   "sost": "Rimuovere la notizia con dati di bilancio di una società; sostituire con contenuti di educazione finanziaria generale con fonte.",
+   "sost": "Rimuovere la news: contiene dati di bilancio di un emittente e un commento positivo non ammessi.",
    "funz": "Compliance",
    "ev": "https://stefanobenedettini.it/category/news/"
   },
   {
-   "req": "D2",
-   "sez": "/category/news/ (Italia vecchia…, inflazione)",
-   "testo": "iniziare a pianificare le successioni … Se vuoi un aiuto a pianificare o approfondire l'argomento contattami; Perchè non farci aiutare da un professionista … a scoprire le soluzioni più adatte?",
-   "rischio": "medio",
+   "req": "F2",
+   "sez": "Tecnico / Home",
+   "testo": "Cookie VISITOR_INFO1_LIVE, YSC, __Secure-YNID caricati prima del consenso; nessuna CMP",
+   "rischio": "alto",
    "tipo": "obbligatoria",
-   "sost": "Eliminare gli inviti all'azione e i consigli generalizzati; limitare il post a titolo, fonte e breve sintesi informativa.",
-   "funz": "Compliance",
-   "ev": "https://stefanobenedettini.it/category/news/"
+   "sost": "Installare un banner con Accetta/Rifiuta, bloccare YouTube/Instagram fino al consenso (o usare youtube-nocookie con caricamento on click) e aggiornare la cookie policy.",
+   "funz": "Tutela Privacy",
+   "ev": "https://stefanobenedettini.it/"
   },
   {
-   "req": "D2",
-   "sez": "/servizi-bancari/",
-   "testo": "Saprò indirizzarti verso le più complete innovazioni sul mercato, insieme a strumenti in grado di gestire al meglio la tua quotidianità",
-   "rischio": "medio",
-   "tipo": "miglioramento",
-   "sost": "Riformulare: 'Offro consulenza sull'operatività bancaria nell'ambito dell'offerta di Banca Widiba S.p.A., in base alle tue esigenze.'",
-   "funz": "Compliance",
-   "ev": "https://stefanobenedettini.it/servizi-bancari/"
+   "req": "F1",
+   "sez": "Home / footer",
+   "testo": "Assente informativa privacy accanto ai form di contatto",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Pubblicare informativa ex artt. 13-14 GDPR (titolare, finalità, basi giuridiche, conservazione, diritti) e linkarla nel footer e sotto ogni form con checkbox di presa visione.",
+   "funz": "Tutela Privacy",
+   "ev": "https://stefanobenedettini.it/"
   },
   {
-   "req": "D1",
-   "sez": "/category/news/ (video)",
-   "testo": "Diversificare il portafoglio: quali strategie mettere in campo?; Quando investire",
+   "req": "G1",
+   "sez": "Servizi Assicurativi",
+   "testo": "Promozione di strumenti di risparmio assicurativo; dominio non presente nel RUI",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Verificare e, se necessario, far comunicare a IVASS il dominio. Fino alla regolarizzazione limitare o rimuovere i contenuti assicurativi.",
+   "funz": "Legale",
+   "ev": "https://stefanobenedettini.it/servizi-assicurativi/"
+  },
+  {
+   "req": "B3",
+   "sez": "Home / footer",
+   "testo": "Estremi di iscrizione all'Albo OCF non indicati",
    "rischio": "medio",
    "tipo": "obbligatoria",
-   "sost": "Rimuovere o verificare i video: non devono contenere strategie, ipotesi di portafoglio o indicazioni su quando investire.",
+   "sost": "«Iscritto all'Albo unico dei consulenti finanziari con delibera n. [numero OCF].»",
    "funz": "Compliance",
-   "ev": "https://stefanobenedettini.it/category/news/video-in-pillole/"
+   "ev": "https://stefanobenedettini.it/"
   },
   {
    "req": "B1",
-   "sez": "Home, Chi sono / footer",
-   "testo": "Consulente Finanziario … Professionista soggetto alla vigilanza IVASS e Consob",
+   "sez": "Home / header",
+   "testo": "«Consulente Finanziario»",
    "rischio": "alto",
    "tipo": "obbligatoria",
-   "sost": "Inserire in testata e footer: 'Stefano Benedettini – Consulente finanziario abilitato all'offerta fuori sede, iscritto all'Albo OCF (n. [•]), operante per conto di Banca Widiba S.p.A.'",
+   "sost": "«Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.»",
    "funz": "Compliance",
    "ev": "https://stefanobenedettini.it/"
   },
   {
    "req": "B2",
    "sez": "Footer",
-   "testo": "Intermediario iscritto al RUI … Professionista soggetto alla vigilanza IVASS e Consob",
+   "testo": "«Professionista soggetto alla vigilanza IVASS e Consob»",
    "rischio": "medio",
    "tipo": "obbligatoria",
-   "sost": "Aggiungere: 'Opero per conto di Banca Widiba S.p.A., Gruppo Montepaschi' e riformulare la dicitura RUI separandola dalla qualifica di CF.",
-   "funz": "Compliance",
-   "ev": "https://stefanobenedettini.it/"
-  },
-  {
-   "req": "B3",
-   "sez": "Footer",
-   "testo": "numero di iscrizione E000558949 (assente numero OCF)",
-   "rischio": "medio",
-   "tipo": "obbligatoria",
-   "sost": "Indicare numero e data di iscrizione all'Albo OCF e verificarli sui registri ufficiali.",
+   "sost": "Separare: «Consulente finanziario abilitato all'offerta fuori sede, incaricato da Banca Widiba S.p.A.» e, a parte, l'indicazione RUI per l'attività assicurativa.",
    "funz": "Compliance",
    "ev": "https://stefanobenedettini.it/"
   },
   {
    "req": "B4",
-   "sez": "Home e tag",
-   "testo": "inizio una nuova carriera come libero professionista; Fee only / Commission only",
+   "sez": "Tag / footer",
+   "testo": "Tag «Fee only», «Commission only», «Consulente personale»",
    "rischio": "medio",
    "tipo": "obbligatoria",
-   "sost": "Eliminare 'libero professionista' e i tag Fee/Commission only; usare la denominazione regolamentare di consulente abilitato all'offerta fuori sede.",
+   "sost": "Eliminare i tag che suggeriscono modelli di remunerazione/indipendenza non propri del mandato Widiba.",
    "funz": "Compliance",
-   "ev": "https://stefanobenedettini.it/"
+   "ev": "https://stefanobenedettini.it/category/news/"
   },
   {
    "req": "B5",
    "sez": "Home",
-   "testo": "Assente partita IVA",
+   "testo": "Partita IVA non riportata",
    "rischio": "basso",
    "tipo": "obbligatoria",
-   "sost": "Inserire in home/footer: 'P.IVA [•]'.",
+   "sost": "Aggiungere «P.IVA [numero]» nella home/footer.",
+   "funz": "Compliance",
+   "ev": "https://stefanobenedettini.it/"
+  },
+  {
+   "req": "B6",
+   "sez": "Home / footer",
+   "testo": "Requisiti di onorabilità e professionalità non dichiarati",
+   "rischio": "basso",
+   "tipo": "obbligatoria",
+   "sost": "«In possesso dei requisiti di onorabilità e professionalità (D.M. 472 del 11/11/1998).»",
+   "funz": "Compliance",
+   "ev": "https://stefanobenedettini.it/"
+  },
+  {
+   "req": "B8",
+   "sez": "Footer",
+   "testo": "Sede legale Widiba e pagina reclami assenti",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Sede legale: Banca Widiba S.p.A., Via Messina 38, Torre D, Milano. Per eventuali reclami: https://www.widiba.it/banca/online/it/reclami»",
+   "funz": "Compliance",
+   "ev": "https://stefanobenedettini.it/"
+  },
+  {
+   "req": "C1",
+   "sez": "News",
+   "testo": "Immagini «Banca-Widiba-post…» (campagna Widiba)",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere le immagini con marchio/campagna Widiba o produrre l'autorizzazione scritta della Banca.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://stefanobenedettini.it/banca-widiba-lancia-un-nuovo-servizio-digitale-di-consulenza-programmata/"
+  },
+  {
+   "req": "C2",
+   "sez": "News",
+   "testo": "Articolo sul premio Citywire e immagini correlate; news su SCM Group",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere contenuti e immagini con marchi di terzi (Citywire, SCM Group).",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://stefanobenedettini.it/consulenza-finanziaria-awards-2023/"
+  },
+  {
+   "req": "D2",
+   "sez": "News",
+   "testo": "«ci sono solo due soluzioni, far finta di niente oppure iniziare a pianificare le successioni»; «Perchè non farci aiutare da un professionista … a scoprire le soluzioni più adatte?»",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "«La pianificazione successoria è un tema che molte famiglie valutano. Per approfondire puoi contattarmi per un confronto, senza impegno.»",
+   "funz": "Compliance",
+   "ev": "https://stefanobenedettini.it/category/news/"
+  },
+  {
+   "req": "D7",
+   "sez": "News",
+   "testo": "«un altra azienda fiore all'occhiello della Romagna … SCM Group che continua a crescere»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere il commento su emittenti terzi.",
+   "funz": "Compliance",
+   "ev": "https://stefanobenedettini.it/category/news/"
+  },
+  {
+   "req": "E1",
+   "sez": "Home",
+   "testo": "«157 Clienti soddisfatti»; news su Banca e aziende",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Rimuovere il dato non verificabile; mantenere profilo, CV e notizie finanziarie con fonte.",
    "funz": "Compliance",
    "ev": "https://stefanobenedettini.it/"
   },
   {
    "req": "E2",
-   "sez": "/consulenza-finanziaria-awards-2023/ e news",
-   "testo": "Articoli senza link di fonte o con URL troncato (focusrisparmio …?t)",
+   "sez": "News",
+   "testo": "Link troncato a Focus Risparmio e articoli senza testata indicata",
    "rischio": "basso",
    "tipo": "miglioramento",
-   "sost": "Aggiungere per ogni notizia: 'Fonte: [testata], [data], [link completo]' e correggere l'URL troncato.",
-   "funz": "Comunicazione Rete",
+   "sost": "Indicare per ogni articolo testata, data e link completo funzionante.",
+   "funz": "Compliance",
    "ev": "https://stefanobenedettini.it/category/news/"
   },
   {
    "req": "E3",
-   "sez": "Footer e Home",
-   "testo": "Certificazione ISO-WISE … UNI ISO 22222:2008; 1587 ore di formazione",
+   "sez": "Footer",
+   "testo": "«Certificazione ISO-WISE … UNI ISO 22222:2008»",
    "rischio": "basso",
    "tipo": "miglioramento",
-   "sost": "Documentare e aggiornare le certificazioni (indicare ente e validità) o rimuoverle; eliminare la voce 'Tazze di caffè'.",
+   "sost": "Indicare ente certificatore, numero e scadenza, oppure rimuovere.",
    "funz": "Compliance",
    "ev": "https://stefanobenedettini.it/"
   },
   {
    "req": "E4",
-   "sez": "Articoli news",
-   "testo": "Immagini e articoli di terzi (Citywire, Il Giornale, SanMarino RTV)",
+   "sez": "News",
+   "testo": "Immagini di campagna e articoli di terzi",
    "rischio": "basso",
    "tipo": "miglioramento",
-   "sost": "Usare solo titolo, breve sintesi originale e link alla fonte; rimuovere immagini di terzi senza licenza.",
+   "sost": "Usare solo immagini proprie o con licenza; evitare riproduzioni di articoli.",
    "funz": "Legale",
-   "ev": "https://stefanobenedettini.it/category/news/"
-  },
-  {
-   "req": "E5",
-   "sez": "/category/news/",
-   "testo": "Italia vecchia e senza redditi. Arriva la tassa Ue sull'eredità",
-   "rischio": "basso",
-   "tipo": "miglioramento",
-   "sost": "Evitare commenti su temi di politica fiscale/politica; preferire contenuti di educazione finanziaria neutrali.",
-   "funz": "Compliance",
-   "ev": "https://stefanobenedettini.it/category/news/"
+   "ev": "https://stefanobenedettini.it/blog/"
   },
   {
    "req": "E6",
-   "sez": "Footer e Home",
-   "testo": "Facebook Linkedin Instagram YouTube Visitaly Quora; iframe Instagram",
-   "rischio": "medio",
-   "tipo": "obbligatoria",
-   "sost": "Mantenere solo i canali autorizzati da Comunicazione Rete e rimuovere gli altri; incorporare i feed solo dopo il consenso.",
-   "funz": "Comunicazione Rete",
-   "ev": "https://stefanobenedettini.it/"
-  },
-  {
-   "req": "E1",
-   "sez": "Home, Link utili",
-   "testo": "Calcola Rata Mutuo / Prestito; Interesse composto; Calcolo il tuo bilancio",
+   "sez": "Home / footer",
+   "testo": "«Seguimi su Instagram»; link a Facebook, LinkedIn, YouTube, Quora",
    "rischio": "basso",
    "tipo": "miglioramento",
-   "sost": "Verificare che i calcolatori siano strumenti educativi privi di raccomandazioni; altrimenti rimuoverli.",
-   "funz": "Compliance",
+   "sost": "Verificare l'autorizzazione dei canali social usati per promozione e rimuovere i non autorizzati.",
+   "funz": "Comunicazione Rete",
    "ev": "https://stefanobenedettini.it/"
   },
   {
-   "req": "A1",
-   "sez": "Intero sito",
-   "testo": "Autorizzazione di Comunicazione Rete non verificabile",
+   "req": "F3",
+   "sez": "Home / Servizi",
+   "testo": "Form di contatto senza informativa",
    "rischio": "alto",
    "tipo": "obbligatoria",
-   "sost": "Verificare in archivio la mail di autorizzazione; in assenza, sospendere la pubblicazione fino all'ottenimento.",
-   "funz": "Comunicazione Rete",
+   "sost": "Aggiungere informativa breve con link alla privacy policy e checkbox di consenso sotto ogni form.",
+   "funz": "Tutela Privacy",
+   "ev": "https://stefanobenedettini.it/servizi-bancari/"
+  },
+  {
+   "req": "A3",
+   "sez": "Servizi",
+   "testo": "«Prova a spiegarmi la tua situazione» + form Invia",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "«Per essere ricontattato scrivi qui: il form serve solo a fissare un appuntamento e non costituisce richiesta di adesione a prodotti o servizi.»",
+   "funz": "Compliance",
+   "ev": "https://stefanobenedettini.it/servizi-bancari/"
+  },
+  {
+   "req": "D4",
+   "sez": "News / Home",
+   "testo": "Inviti al contatto in contesti su investimenti",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Mantenere solo contenuti informativi e un invito neutro: «Per un confronto puoi contattarmi».",
+   "funz": "Compliance",
+   "ev": "https://stefanobenedettini.it/category/news/video-in-pillole/"
+  },
+  {
+   "req": "B7",
+   "sez": "Footer",
+   "testo": "Numero RUI presente ma dominio non risulta nel RUI",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Provvedere alla comunicazione del dominio a IVASS e verificarne la presenza nel RUI.",
+   "funz": "Legale",
+   "ev": "https://stefanobenedettini.it/"
+  },
+  {
+   "req": "G2",
+   "sez": "Servizi Assicurativi / footer",
+   "testo": "Informazioni su reclami/Arbitro assicurativo assenti",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere una pagina «IVASS e reclami» con indicazione dell'intermediario, modalità di reclamo e rinvio all'IVASS e all'Arbitro assicurativo.",
+   "funz": "Legale",
+   "ev": "https://stefanobenedettini.it/servizi-assicurativi/"
+  },
+  {
+   "req": "H2",
+   "sez": "Tecnico",
+   "testo": "Iframe YouTube/Instagram e cookie terzi non dichiarati",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Elencare i servizi terzi nell'informativa cookie e incorporarli solo dopo consenso.",
+   "funz": "Tutela Privacy",
    "ev": "https://stefanobenedettini.it/"
   }
  ],
- "sintesi": "Il sito è online in HTTPS e riferito a un solo consulente, ma presenta rilievi certi e gravi: notizie e immagini sulla Banca Widiba (nuovo servizio, premio Citywire), marchi/immagini Widiba senza autorizzazione verificata, claim non ammessi ('Con la massima sicurezza', 'Elimina il rischio senza pensieri', 'fa crescere di 3 volte il rendimento'), servizi assicurativi promossi con dominio assente dal RUI, cookie di terze parti prima del consenso e assenza di informativa privacy. Da approfondire: contenuto dei video (diversificazione, quando investire), diritti sulle immagini, autorizzazione dei social, numero OCF e validità delle certificazioni. Valutazione complessiva: non conforme, serve una bonifica sostanziale prima di una nuova verifica.",
- "richieste": "• Verificare in archivio l'autorizzazione di Comunicazione Rete; in assenza, sospendere il sito fino all'ottenimento.\n• Rimuovere gli articoli su Banca Widiba (servizio 'consulenza programmata', premio Citywire), le immagini collegate e ogni logo/marchio Widiba non autorizzato.\n• Rimuovere o riformulare i claim: 'Con la massima sicurezza', 'Elimina il rischio senza pensieri', 'fa crescere di 3 volte il rendimento', '157 Clienti soddisfatti'.\n• Regolarizzare l'attività assicurativa: comunicare il dominio a IVASS per l'inserimento nel RUI, altrimenti rimuovere la pagina 'Servizi assicurativi'; aggiungere informazioni su reclami e Arbitro assicurativo.\n• Inserire la denominazione regolamentare 'Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.', il numero OCF e la partita IVA; riformulare il footer separando qualifica, preponente e attività assicurativa.\n• Eliminare 'libero professionista' e i tag 'Fee only/Commission only'.\n• Pubblicare l'informativa privacy, aggiungerla ai form di contatto e installare un banner cookie con Accetta/Rifiuta, bloccando YouTube/Instagram fino al consenso.\n• Rimuovere il post su SCM Group (commento su emittente e dati di fatturato/CdA) e gli inviti all'azione nei post su successioni e inflazione; indicare la fonte completa per ogni notizia e correggere l'URL troncato.\n• Fornire i video 'In pillole' (diversificazione, quando investire, mutuo) per verifica; rimuovere i contenuti con strategie o indicazioni operative.\n• Documentare certificazioni ISO-WISE/UNI ISO 22222 e rimuovere la voce 'Tazze di caffè'.\n• Confermare con Comunicazione Rete l'autorizzazione dei canali social (Facebook, LinkedIn, Instagram, YouTube, Quora, Visitaly) e rimuovere quelli non autorizzati.",
+ "sintesi": "Il sito è online in HTTPS, riferito a un solo consulente e distinguibile dalla Banca, ma presenta rilievi certi su contenuti non ammessi (news su Banca Widiba, premi e società terze con dati di bilancio, claim come «Elimina il rischio senza pensieri» e «fa crescere di 3 volte il rendimento»), su privacy/cookie (nessuna informativa né CMP, cookie YouTube prima del consenso) e sull'attività assicurativa (dominio non nel RUI). Mancano inoltre diversi elementi identificativi (delibera OCF, P.IVA, requisiti D.M. 472, sede e reclami Widiba, qualifica regolamentare). Da approfondire: autorizzazione A1, uso del logo/immagini Widiba e Citywire, autorizzazione dei social e titolo d'uso delle immagini.",
+ "richieste": "• Rimuovere le news su Banca Widiba, premio Citywire e SCM Group (comprese le immagini con marchi/campagne).\n• Sostituire i claim «Elimina il rischio senza pensieri», «CON LA MASSIMA SICUREZZA» e il riferimento al rendimento «3 volte» con testi neutri e non promissivi.\n• Adottare la qualifica «Consulente finanziario abilitato all'offerta fuori sede, incaricato da Banca Widiba S.p.A.» e correggere il footer separando la parte assicurativa.\n• Aggiungere delibera OCF, P.IVA, dichiarazione dei requisiti D.M. 472/1998, sede legale Widiba e link ai reclami.\n• Eliminare i tag «Fee only», «Commission only», «Consulente personale».\n• Pubblicare informativa privacy, collegarla ai form e installare un banner cookie Accetta/Rifiuta con blocco preventivo di YouTube/Instagram.\n• Verificare e comunicare a IVASS il dominio per l'attività assicurativa, aggiungendo informazioni su reclami e Arbitro assicurativo; in caso contrario rimuovere i contenuti assicurativi.\n• Documentare l'autorizzazione di Comunicazione Rete (A1), quella sull'uso di immagini/marchio Widiba e quella sui canali social collegati.",
  "uso": {
-  "input_tokens": 17540,
+  "input_tokens": 18358,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 0,
   "cache_creation": {
    "ephemeral_5m_input_tokens": 0,
    "ephemeral_1h_input_tokens": 0
   },
-  "output_tokens": 10854,
+  "output_tokens": 8946,
   "output_tokens_details": {
    "thinking_tokens": 0
   },
