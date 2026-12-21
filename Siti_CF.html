@@ -541,7 +541,7 @@ const MOLLA="M1187.1,1058.4c-75.7,0-146.2-41.9-185.1-110.6c-93.6-165.4,51.5-411,
    verifiche semestrali con report, dashboard ed export.
    Funzioni tutte globali (regola della suite). Nessuna dipendenza esterna.
    ===================================================================== */
-const APP_VER="1.5";
+const APP_VER="1.6";
 const APP_BUILD="2026-12-21";
 const APP_NAME="Siti CF · IVASS";
 const DATA_DIR="siti_cf/";
@@ -575,7 +575,7 @@ const ON={online:{l:"Online",c:"#3F7F6F"},manutenzione:{l:"Manutenzione",c:"#B77
 const TIPO={widiba:"Minisito Widiba",auto:"Autofinanziato"};
 
 /* ---------------- checklist verifica siti autofinanziati (v1.0 · 21/12/2026) ---------------- */
-const CHECK_VER="1.1";
+const CHECK_VER="1.2";
 const CHECK=[
  {a:"A",t:"Autorizzazione e perimetro",it:[
   {id:"A1",t:"Il sito è stato autorizzato formalmente da Comunicazione Rete (autorizzazione presente in archivio)",s:"Guida CF 9247D00044 §6.7.4 e §6.8 p.1",b:1,w:6,m:1,h:"Cerca la mail di autorizzazione di Comunicazione Rete. Per un sito nuovo la verifica è preliminare: non vale come autorizzazione."},
@@ -590,7 +590,7 @@ const CHECK=[
   {id:"B5",t:"Riporta la partita IVA nella home page",s:"Art. 35 c.1 DPR 633/1972 (Ris. AdE 60/E/2006)",b:0,w:3}
  ]},
  {a:"C",t:"Marchi e riconoscibilità",it:[
-  {id:"C1",t:"Logo e marchio Widiba usati solo con autorizzazione scritta della Banca",s:"Guida CF §5.1, §6.7.4; contratto di agenzia art. 2 c.5",b:1,w:5},
+  {id:"C1",t:"Logo e marchio Widiba non usati senza autorizzazione scritta della Banca (se il sito non li usa: Sì)",s:"Guida CF §5.1, §6.7.4; contratto di agenzia art. 2 c.5",b:1,w:5,h:"Se il logo Widiba non compare, la risposta è Sì: non usarlo è corretto. È No solo se il logo o il marchio compaiono senza autorizzazione scritta; se compaiono con autorizzazione, Sì."},
   {id:"C2",t:"Nessun logo o materiale di altri intermediari o emittenti (case prodotto, compagnie…)",s:"Guida CF §6.7",b:1,w:5},
   {id:"C3",t:"Il sito non può essere scambiato per un sito ufficiale della Banca",s:"Assoreti art. 8 iii)",b:0,w:4},
   {id:"C4",t:"Nessun neologismo o nuovo nome per il modello di consulenza o i servizi Widiba",s:"Guida CF §6.7",b:0,w:3}
@@ -1432,7 +1432,7 @@ function closeRun(){const r=lsGet("run",null);if(r){r.closed=1;lsSet("run",r)}sh
 /* ---------------- ponte Copilot ---------------- */
 function copilotPrompt(){const {siteId}=REP;const s=SITX[siteId];const c=CFX[s.cf];
   const items=CHECK_ITEMS.map(i=>`${i.id}${i.b?" [BLOCCANTE]":""}${i.c?" [SE APPLICABILE]":""}: ${i.t} (fonte: ${i.s})`).join("\n");
-  const t=`Sei un analista di Compliance di Banca Widiba. Verifica il sito personale del consulente finanziario ${c.nome} (consulente finanziario abilitato all'offerta fuori sede di Banca Widiba${c.rui?", RUI "+c.rui:""}):\n${href(s.url)}\n\nApri e leggi tutte le pagine del sito (home, chi sono, contatti, articoli/news, privacy e cookie policy, footer) e valuta ogni requisito della checklist. Usa anche le normative interne Widiba che conosci (Guida del Consulente Finanziario 9247D00044, decalogo comunicazioni) e le linee guida Assoreti.\n\nCHECKLIST\n${items}\n\nPer ogni requisito rispondi con: "si" (rispettato), "parz" (parzialmente), "no" (non rispettato) oppure "na" (non applicabile), una nota breve e, se possibile, l'evidenza (pagina e frase). Distingui i rilievi certi da quelli da approfondire nella nota.\n\nRispondi SOLO con un JSON in questo formato, senza testo prima o dopo:\n{"risposte":{"A1":{"v":"si|parz|no|na","note":"…","ev":"…"}, … tutti gli ID …},"rilievi":[{"req":"ID requisito","sez":"pagina o sezione","testo":"testo esatto rilevato","rischio":"alto|medio|basso","tipo":"obbligatoria|miglioramento","sost":"testo sostitutivo proposto","funz":"Comunicazione Rete|Compliance|Legale|Brand e Customer Experience|Tutela Privacy","ev":"URL della pagina"}],"sintesi":"valutazione complessiva in 2-4 frasi","richieste":"interventi da chiedere al consulente, uno per riga"}\n\nRegole: per A1 (autorizzazione interna) rispondi "na" se non hai informazioni. Se il sito non è accessibile non dare un parere: scrivi H1 "no" con il motivo e lascia gli altri "na". La dicitura di rischio non neutralizza un claim fuorviante: proponi sempre un testo sostitutivo. Verifica la versione online, non solo il materiale inviato.`;
+  const t=`Sei un analista di Compliance di Banca Widiba. Verifica il sito personale del consulente finanziario ${c.nome} (consulente finanziario abilitato all'offerta fuori sede di Banca Widiba${c.rui?", RUI "+c.rui:""}):\n${href(s.url)}\n\nApri e leggi tutte le pagine del sito (home, chi sono, contatti, articoli/news, privacy e cookie policy, footer) e valuta ogni requisito della checklist. Usa anche le normative interne Widiba che conosci (Guida del Consulente Finanziario 9247D00044, decalogo comunicazioni) e le linee guida Assoreti.\n\nCHECKLIST\n${items}\n\nPer ogni requisito rispondi con: "si" (rispettato), "parz" (parzialmente), "no" (non rispettato) oppure "na" (non applicabile), una nota breve e, se possibile, l'evidenza (pagina e frase). Distingui i rilievi certi da quelli da approfondire nella nota.\n\nRispondi SOLO con un JSON in questo formato, senza testo prima o dopo:\n{"risposte":{"A1":{"v":"si|parz|no|na","note":"…","ev":"…"}, … tutti gli ID …},"rilievi":[{"req":"ID requisito","sez":"pagina o sezione","testo":"testo esatto rilevato","rischio":"alto|medio|basso","tipo":"obbligatoria|miglioramento","sost":"testo sostitutivo proposto","funz":"Comunicazione Rete|Compliance|Legale|Brand e Customer Experience|Tutela Privacy","ev":"URL della pagina"}],"sintesi":"valutazione complessiva in 2-4 frasi","richieste":"interventi da chiedere al consulente, uno per riga"}\n\nRegole: per A1 (autorizzazione interna) rispondi "na" se non hai informazioni. I requisiti scritti come divieto (es. "non usati", "nessun logo", "niente rendimenti") sono rispettati quando la cosa vietata non c'è: in quel caso la risposta è "si", non "no" né "na". Se il sito non è accessibile non dare un parere: scrivi H1 "no" con il motivo e lascia gli altri "na". La dicitura di rischio non neutralizza un claim fuorviante: proponi sempre un testo sostitutivo. Verifica la versione online, non solo il materiale inviato.`;
   copyText(t,"Richiesta copiata: incollala in Copilot, poi copia la sua risposta e premi «Incolla risposta Copilot»")}
 function copilotPaste(){modal("Incolla la risposta di Copilot",`<div class="tiny" style="margin-bottom:8px">Incolla qui tutto il testo della risposta: il tool cerca il JSON con le risposte.</div><textarea class="inp" id="mCop" style="min-height:220px;font-family:ui-monospace,Menlo,monospace;font-size:12px"></textarea>`,
   [["Annulla","ghost",closeModal],["Importa","primary",()=>{const t=$("mCop").value;const j=parseLooseJson(t);if(!j||!j.risposte){toast("Non trovo il JSON con le risposte",4000);return}
