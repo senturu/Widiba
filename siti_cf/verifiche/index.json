@@ -38,5 +38,10 @@
   "at": "2026-12-21T14:29:29",
   "url": "www.zadropaolo.it",
   "errore": "Risposta di Claude non leggibile: stop_reason=max_tokens tipi=['thinking', 'text'] testo='{\"risposte\":{\\n\"A1\":{\"v\":\"na\",\"note\":\"L\\'autorizzazione di Comunicazione Rete non è verificabile dal sito. Da controllare in archivio. Non vale come autorizzazione.\",\"ev\":\"Intero sito: nessun riferimento ad aut"
+ },
+ "a_27c6920e": {
+  "at": "2026-12-21T14:35:02",
+  "url": "antonioannunziata.it",
+  "errore": "Risposta di Claude non leggibile: stop_reason=max_tokens tipi=['thinking', 'text'] testo='{\"risposte\":{\\n\"A1\":{\"v\":\"na\",\"note\":\"L\\'autorizzazione di Comunicazione Rete non è verificabile dal sito. Va cercata in archivio. Il contenuto letto è su un sottodominio consulente.widiba.it con impianto da te"
  }
 }
