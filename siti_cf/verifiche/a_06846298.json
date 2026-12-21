@@ -1,0 +1,439 @@
+{
+ "siteId": "a_06846298",
+ "url": "www.massimofantin.it",
+ "at": "2026-12-21T15:05:03",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://www.massimofantin.it/",
+  "https://www.massimofantin.it/servizi/",
+  "https://www.massimofantin.it/contatti/",
+  "https://www.massimofantin.it/privacy/",
+  "https://www.massimofantin.it/mission/",
+  "https://www.massimofantin.it/competenze/",
+  "https://www.massimofantin.it/certificazioni-di-qualita/",
+  "https://www.massimofantin.it/category/aggiornamento-continuo/"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [
+   "_ga",
+   "_ga_XKXHE0NMTL",
+   "_gat_UA-166030293-1",
+   "_gid"
+  ],
+  "tracker": [
+   "Google Analytics",
+   "Google Maps",
+   "Google Tag Manager"
+  ],
+  "cmp": false,
+  "iframe": [
+   "google.com",
+   "googletagmanager.com"
+  ],
+  "immagini_marchi": [],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://www.massimofantin.it/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "L'autorizzazione di Comunicazione Rete non è verificabile dal sito: occorre controllare l'archivio interno. Il sito risulta pubblicato dal 2020 e cita Widiba, quindi va richiesta evidenza dell'autorizzazione.",
+   "ev": "Non verificabile dal sito; home: «© 2020 Massimo Fantin P.I. 03075840276»"
+  },
+  "A2": {
+   "v": "si",
+   "note": "Il sito è riferito a un solo consulente, con dati e contatti personali.",
+   "ev": "/contatti/: «MASSIMO FANTIN – European Financial Advisor EFPA – Piazza Indipendenza, 40, Latisana (UD)»"
+  },
+  "A3": {
+   "v": "parz",
+   "note": "Non ci sono moduli di sottoscrizione o acquisto, ma la pagina Servizi descrive consulenza personalizzata di investimento e soluzioni «più adatte» e «consigli efficaci», con tono di offerta di servizio. Esiste inoltre una sezione 'Partner' e un invito a evento tramite società terza.",
+   "ev": "/servizi/: «consulenza personalizzata di investimento… individuare le soluzioni più adatte»"
+  },
+  "B1": {
+   "v": "no",
+   "note": "Il sito non indica mai la qualifica regolamentare di consulente finanziario abilitato all'offerta fuori sede iscritto all'Albo OCF. Si presenta come «Consulente Finanziario Indipendente» e cita solo l'Albo dei Promotori Finanziari (APF) e la certificazione EFPA, entrambi riferimenti superati/non equivalenti.",
+   "ev": "/certificazioni-di-qualita/: «sono iscritto all'APF – Albo dei Promotori Finanziari»; home title: «Consulente Finanziario Indipendente»"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Banca Widiba è citata solo nel CV come datore di lavoro attuale, con link a sito Widiba, ma non come intermediario preponente in modo chiaro, e non c'è un footer che separi qualifica, preponente e attività assicurativa. Nella Mission si parla genericamente di «società mandante».",
+   "ev": "/competenze/: «Attualmente svolgo l'attività di Consulente Finanziario per i miei clienti con Banca Widiba»"
+  },
+  "B3": {
+   "v": "no",
+   "note": "Non è indicato alcun numero di iscrizione all'Albo OCF né la matricola RUI. Viene riportata solo l'iscrizione all'Albo dei Promotori Finanziari del 1999 (delibera Consob 12060), non più aggiornata e non verificabile come iscrizione OCF.",
+   "ev": "/competenze/: «Iscritto all'albo dei Promotori Finanziari dal 13 luglio 1999 delibera Consob n. 12060 (www.albopf.it)»"
+  },
+  "B4": {
+   "v": "no",
+   "note": "Il sito si qualifica ripetutamente come consulente «indipendente» e rivendica indipendenza da politiche di vendita e dalla mandante. Qualifica non posseduta da un consulente abilitato all'offerta fuori sede monomandatario.",
+   "ev": "Home title: «Consulente Finanziario Indipendente»; /servizi/: «Come consulente finanziario indipendente, presto consulenza…»; /mission/: «Questo significa indipendenza da qualsiasi politica di vendita di prodotti finanziari»"
+  },
+  "B5": {
+   "v": "si",
+   "note": "La partita IVA è riportata nel footer della home page e delle altre pagine.",
+   "ev": "Home: «© 2020 Massimo Fantin P.I. 03075840276»"
+  },
+  "C1": {
+   "v": "parz",
+   "note": "Non sono rilevate immagini di marchi né logo Widiba tra i segnali tecnici (immagini_marchi vuoto), ma l'elenco non è esaustivo e il sito rinvia a un sito Widiba. Da verificare visivamente header/footer e sezione Partner.",
+   "ev": "Segnali tecnici: immagini_marchi []; /competenze/: link http://massimofantin.widiba.it/"
+  },
+  "C2": {
+   "v": "parz",
+   "note": "Non risultano loghi nei segnali tecnici, ma il menu include una sezione «PARTNER» e «COLLABORAZIONI» (non lette) e si citano società terze (Kleros, Candriam, Anima, ETF Academy) che potrebbero esporre loghi o materiali di terzi. Da verificare.",
+   "ev": "Menu: «COLLABORAZIONI», «PARTNER»; /category/aggiornamento-continuo/: «in collaborazione con Kleros… Anima è previdente… Candriam Accademy»"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Il sito si presenta come sito personale del consulente e non può essere scambiato per un sito ufficiale della Banca.",
+   "ev": "Home: «IL TUO CONSULENTE FINANZIARIO»; footer con P.I. personale"
+  },
+  "C4": {
+   "v": "si",
+   "note": "Non si rilevano neologismi per servizi o modello di consulenza Widiba.",
+   "ev": "/servizi/: «METODOLOGIA OPERATIVA, SERVIZI INVESTIMENTO, SERVIZI PREVIDENZIALI…»"
+  },
+  "D1": {
+   "v": "na",
+   "note": "Nelle pagine lette non compaiono ipotesi di asset allocation o rendimenti. Non sono state lette le sottopagine Servizi investimento, Casi di studio e Progetti, da verificare.",
+   "ev": "Pagine lette: nessuna asset allocation; /servizi/ elenca «CASI DI STUDIO» non letto"
+  },
+  "D2": {
+   "v": "parz",
+   "note": "Il sito offre in modo generalizzato «consulenza personalizzata di investimento» e promette di individuare «le soluzioni più adatte» e consigliare «solo gli strumenti di cui ha effettivamente bisogno»: configura una proposta di consulenza non ammessa sul sito. Presenza di newsletter/eventi con inviti.",
+   "ev": "/servizi/: «consulenza personalizzata di investimento… dare consigli efficaci ed individuare le soluzioni più adatte»; /mission/: «Il consulente consiglia al cliente solo gli strumenti di cui ha effettivamente bisogno»"
+  },
+  "D3": {
+   "v": "na",
+   "note": "Nessuna lista di operazioni da fare o non fare nelle pagine lette. La news in home («Lasciare una liquidità eccessiva sul conto corrente può sembrare la scelta più sicura…») è troncata: da verificare l'articolo completo.",
+   "ev": "Home, box News: «Lasciare una liquidità eccessiva sul conto corrente può sembrare la scelta più sicura,…»"
+  },
+  "D4": {
+   "v": "parz",
+   "note": "L'invito a un webinar gratuito sulla progettazione patrimoniale con registrazione via richiesta al consulente ha carattere promozionale/di sollecitazione verso il pubblico. Non è una sollecitazione di prodotti, ma richiede valutazione e autorizzazione.",
+   "ev": "/category/aggiornamento-continuo/: «L'evento è gratuito: per la registrazione, scrivimi.» e «Vista l'importanza dei temi trattati, avete la possibilità di invitare un vostro conoscente.»"
+  },
+  "D5": {
+   "v": "no",
+   "note": "Il sito contiene claim che suggeriscono risultati certi e la tutela del patrimonio: «protegge e rende efficienti le risorse», «Il tuo patrimonio nelle mani di un professionista fidato», «ha in mano la serenità presente e futura dei propri clienti», «scegliere liberamente solo il meglio», «Non accetto compromessi con false proposte». Messaggi fuorvianti, anche in assenza di dicitura di rischio.",
+   "ev": "/mission/: «protegge e rende efficienti le risorse economiche…»; /certificazioni-di-qualita/: «ha in mano la serenità presente e futura dei propri clienti»; /mission/: «poter scegliere liberamente solo il meglio: il meglio per il mio cliente»"
+  },
+  "D6": {
+   "v": "no",
+   "note": "Il sito commenta il rapporto con la Banca/mandante: afferma di non vendere prodotti della mandante, di estraniarsi dal brand della società mandante e di eliminare i conflitti d'interesse con essa. Equivale a un commento sulla Banca e sul suo modello distributivo.",
+   "ev": "/mission/: «ho fatto da molti anni una scelta radicale: non vendere prodotti della mia mandante»; «il consulente deve estraniarsi il più possibile dal Brand della società mandante»"
+  },
+  "D7": {
+   "v": "no",
+   "note": "Si confrontano implicitamente i prodotti della mandante con quelli di «società terze di ottima qualità», svalutando l'offerta della Banca. Si commentano inoltre altri soggetti e istituzioni (Kleros, Candriam, ecc.) nelle attività di formazione.",
+   "ev": "/mission/: «consigliando ai clienti solo prodotti attentamente analizzati di società terze e di ottima qualità, che non sono necessariamente quelli proposti dalla società mandante»"
+  },
+  "D8": {
+   "v": "na",
+   "note": "Nelle pagine lette non compaiono dati di bilancio o informativa finanziaria impropria. Le news sono solo in anteprima, da verificare.",
+   "ev": "Home, box News (anteprime troncate)"
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Gran parte dei contenuti è profilo, CV e presentazione, ma la pagina Servizi, la Mission con approccio alla professione e la sezione Eventi/Aggiornamento con inviti a webinar con terzi eccedono il perimetro ammesso.",
+   "ev": "/servizi/: «METODOLOGIA OPERATIVA»; /category/aggiornamento-continuo/: «INVITO 25 settembre… WEBINAR»"
+  },
+  "E2": {
+   "v": "parz",
+   "note": "Le news in home sono mostrate in anteprima senza indicazione evidente della fonte; non è verificabile se gli articoli completi riportino fonte e provenienza.",
+   "ev": "Home, News: «A oltre ottant'anni il pianista Arthur Rubinstein incantava ancora i teatri di tutto… more...»"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "Le informazioni professionali sono datate o non corrette: iscrizione all'Albo dei Promotori Finanziari anziché OCF, certificazioni del 2000-2013, qualifica di «indipendente»; la scritta «European Financial Advisor EFPA» in contatti non indica l'attuale status regolamentare. Footer fermo al 2020.",
+   "ev": "/competenze/: «Iscritto all'albo dei Promotori Finanziari dal 13 luglio 1999»; footer: «© 2020»"
+  },
+  "E4": {
+   "v": "na",
+   "note": "Non verificabile dal testo: la pagina Mission e Certificazioni riportano testi molto vicini a quelli istituzionali di APF ed EFPA; da verificare eventuale riproduzione di contenuti di terzi e immagini.",
+   "ev": "/certificazioni-di-qualita/: descrizione APF e Codice Etico EFPA"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale o ordine pubblico, né legami politici o religiosi nelle pagine lette.",
+   "ev": "Pagine lette: nessun rilievo"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Non emergono link a canali social nelle pagine lette; il requisito non risulta applicabile.",
+   "ev": "Nessun riferimento a social nel testo letto"
+  },
+  "F1": {
+   "v": "parz",
+   "note": "L'informativa fa riferimento al solo D.Lgs. 196/2003 (art. 13 versione pre-GDPR), senza basi giuridiche, tempi di conservazione, diritti dell'interessato, destinatari. Il titolare ha sede fiscale diversa da quella dei contatti. Non menziona newsletter e form di contatto in dettaglio.",
+   "ev": "/privacy/: «ai sensi dell'art 13 del D.Lgs. 196/2003»; «Il titolare del trattamento dei dati è Massimo Fantin, con sede fiscale in San Michele al Tagliamento (VE)»"
+  },
+  "F2": {
+   "v": "no",
+   "note": "Prima del consenso sono impostati cookie analitici (_ga, _ga_XKXHE0NMTL, _gat_UA, _gid), con Google Analytics, Google Tag Manager e Google Maps, senza CMP né banner Accetta/Rifiuto. L'informativa dichiara invece solo cookie tecnici: incoerenza.",
+   "ev": "Segnali tecnici: cmp false; cookie_prima_del_consenso [_ga, _ga_XKXHE0NMTL, _gat_UA-166030293-1, _gid]; /privacy/: «non utilizza cookie di profilazione ma solo cookie tecnici»"
+  },
+  "F3": {
+   "v": "parz",
+   "note": "Non risultano dati personali di clienti nelle pagine lette; il form di contatto ha checkbox «Dichiaro di aver letto ed accettato l'informativa sulla privacy», ma l'informativa è carente e il campo 'Iscrizione alla newsletter' non ha consenso separato evidente.",
+   "ev": "/contatti/: «Iscrizione alla newsletter:» e «Dichiaro di aver letto ed accettato l'informativa sulla privacy»"
+  },
+  "G1": {
+   "v": "si",
+   "note": "Il sito promuove la copertura dei rischi assicurativi e la sezione Tutela patrimoniale; il dominio risulta presente nel RUI IVASS secondo il dato fornito. La presenza nel RUI è confermata, ma non risultano le informazioni IVASS sul sito.",
+   "ev": "Dato fornito: dominio presente nel RUI sì; /servizi/: «copertura dei rischi assicurativi»"
+  },
+  "G2": {
+   "v": "no",
+   "note": "Pur promuovendo attività di copertura assicurativa e tutela patrimoniale, nelle pagine lette non sono presenti informazioni sull'intermediario assicurativo (RUI, sezione, preponente), né sui reclami né sull'Arbitro assicurativo.",
+   "ev": "/servizi/: «copertura dei rischi assicurativi»; footer: solo «Disclaimer - Privacy - Credits»"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Il sito è online, risponde 200 e usa HTTPS.",
+   "ev": "Segnali tecnici: https true, stato online, http 200"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Sono presenti analytics e incorporamenti (Google Analytics, Google Tag Manager, Google Maps via iframe) non dichiarati nell'informativa. Hosting/CMS non identificati (struttura compatibile con WordPress). Link a sito Widiba esterno da verificare.",
+   "ev": "Segnali tecnici: tracker [Google Analytics, Google Maps, Google Tag Manager]; iframe [google.com, googletagmanager.com]"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "B4",
+   "sez": "Titolo home, /servizi/, /mission/",
+   "testo": "«Consulente Finanziario Indipendente»; «Come consulente finanziario indipendente, presto consulenza…»; «indipendenza da qualsiasi politica di vendita di prodotti finanziari»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "«Massimo Fantin – Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.». Rimuovere ogni riferimento a «indipendente/indipendenza».",
+   "funz": "Compliance",
+   "ev": "https://www.massimofantin.it/mission/"
+  },
+  {
+   "req": "B1",
+   "sez": "Tutto il sito / footer",
+   "testo": "Assenza della qualifica regolamentare; «sono iscritto all'APF – Albo dei Promotori Finanziari»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "«Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A., iscritto all'Albo OCF n. [numero]».",
+   "funz": "Compliance",
+   "ev": "https://www.massimofantin.it/certificazioni-di-qualita/"
+  },
+  {
+   "req": "B2",
+   "sez": "Footer e /competenze/",
+   "testo": "«Attualmente svolgo l'attività di Consulente Finanziario per i miei clienti con Banca Widiba»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Inserire nel footer: «Consulente finanziario abilitato all'offerta fuori sede per conto di Banca Widiba S.p.A.», separando attività assicurativa e indicando matricola RUI E000232164.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofantin.it/competenze/"
+  },
+  {
+   "req": "B3",
+   "sez": "/competenze/, /certificazioni-di-qualita/",
+   "testo": "«Iscritto all'albo dei Promotori Finanziari dal 13 luglio 1999 delibera Consob n. 12060»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Iscritto all'Albo unico dei consulenti finanziari (OCF) n. [numero], dal [data]; www.organismo-ocf.it». Rimuovere i riferimenti all'APF come iscrizione attuale.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofantin.it/competenze/"
+  },
+  {
+   "req": "D6",
+   "sez": "/mission/",
+   "testo": "«non vendere prodotti della mia mandante»; «il consulente deve estraniarsi il più possibile dal Brand della società mandante»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare i paragrafi. Eventuale testo neutro: «Metto al centro il cliente e i suoi obiettivi, operando nel rispetto delle regole di correttezza, trasparenza e gestione dei conflitti di interesse.»",
+   "funz": "Compliance",
+   "ev": "https://www.massimofantin.it/mission/"
+  },
+  {
+   "req": "D7",
+   "sez": "/mission/",
+   "testo": "«consigliando ai clienti solo prodotti attentamente analizzati di società terze e di ottima qualità, che non sono necessariamente quelli proposti dalla società mandante»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare il passaggio; nessun confronto o giudizio su prodotti/emittenti propri o altrui.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofantin.it/mission/"
+  },
+  {
+   "req": "D5",
+   "sez": "/mission/, /certificazioni-di-qualita/",
+   "testo": "«protegge e rende efficienti le risorse economiche di una famiglia e di un'azienda»; «ha in mano la serenità presente e futura dei propri clienti»; «poter scegliere liberamente solo il meglio»; «Non accetto compromessi con false proposte»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "«Il consulente finanziario affianca famiglie e imprese nella pianificazione delle proprie esigenze finanziarie, nel rispetto di obblighi di correttezza e trasparenza. Ogni investimento comporta rischi, incluso quello di perdita del capitale.»",
+   "funz": "Compliance",
+   "ev": "https://www.massimofantin.it/certificazioni-di-qualita/"
+  },
+  {
+   "req": "D2",
+   "sez": "/servizi/",
+   "testo": "«consulenza personalizzata di investimento»; «individuare le soluzioni più adatte»; «dare consigli efficaci»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "«Sono consulente finanziario abilitato all'offerta fuori sede per conto di Banca Widiba S.p.A. Per informazioni sui servizi offerti dalla Banca, contattami o consulta il sito ufficiale della Banca.» Rimuovere descrizione di consulenza personalizzata e di soluzioni su misura.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofantin.it/servizi/"
+  },
+  {
+   "req": "A3",
+   "sez": "/servizi/",
+   "testo": "«METODOLOGIA OPERATIVA… SERVIZI INVESTIMENTO… consulenza personalizzata di investimento… assistenza periodica»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Ridurre la pagina a una presentazione dell'attività del consulente senza descrizione di servizi di investimento, previdenza e tutela come offerta.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofantin.it/servizi/"
+  },
+  {
+   "req": "D4",
+   "sez": "/category/aggiornamento-continuo/",
+   "testo": "«L'evento è gratuito: per la registrazione, scrivimi.»; «avete la possibilità di invitare un vostro conoscente»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere l'invito o sottoporlo ad autorizzazione preventiva di Comunicazione Rete; non pubblicare inviti a eventi promozionali organizzati con società terze.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.massimofantin.it/category/aggiornamento-continuo/"
+  },
+  {
+   "req": "C1",
+   "sez": "Header/footer, /competenze/",
+   "testo": "Link a «http://massimofantin.widiba.it/»; verificare eventuale logo Widiba",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Usare logo/marchio Widiba solo dopo autorizzazione scritta; allegare l'autorizzazione di Comunicazione Rete.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://www.massimofantin.it/competenze/"
+  },
+  {
+   "req": "C2",
+   "sez": "Menu: Partner, Collaborazioni; Aggiornamento continuo",
+   "testo": "Sezioni «PARTNER» e «COLLABORAZIONI»; riferimenti a Kleros, Candriam, Anima, ETF Academy",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Verificare e rimuovere loghi e materiali di intermediari/emittenti/società terze; eliminare o rivedere le sezioni Partner e Collaborazioni.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofantin.it/category/aggiornamento-continuo/"
+  },
+  {
+   "req": "A1",
+   "sez": "Intero sito",
+   "testo": "Autorizzazione non verificabile dal sito",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Verificare in archivio la mail di autorizzazione di Comunicazione Rete; in assenza, sospendere il sito fino a regolarizzazione.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.massimofantin.it/"
+  },
+  {
+   "req": "E1",
+   "sez": "Intero sito",
+   "testo": "Sezioni Servizi, Progetti, Eventi, Casi di studio",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Ricondurre i contenuti al perimetro ammesso: profilo, CV, presentazione e notizie finanziarie con fonte.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofantin.it/servizi/"
+  },
+  {
+   "req": "E2",
+   "sez": "Home, sezione News",
+   "testo": "Anteprime di articoli senza fonte: «A oltre ottant'anni il pianista Arthur Rubinstein…»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Indicare per ogni notizia la fonte e la data, es. «Fonte: [testata/autore], [data]».",
+   "funz": "Compliance",
+   "ev": "https://www.massimofantin.it/"
+  },
+  {
+   "req": "E3",
+   "sez": "/competenze/, footer",
+   "testo": "«Iscritto all'albo dei Promotori Finanziari dal 13 luglio 1999»; «© 2020»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiornare qualifiche, albo e certificazioni; sostituire il footer con anno corrente e denominazione regolamentare.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofantin.it/competenze/"
+  },
+  {
+   "req": "F1",
+   "sez": "/privacy/",
+   "testo": "«ai sensi dell'art 13 del D.Lgs. 196/2003»; «Il sito… non utilizza cookie di profilazione ma solo cookie tecnici»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Riscrivere l'informativa ex artt. 13-14 GDPR: titolare e contatti, finalità (contatto, newsletter), basi giuridiche, destinatari, tempi di conservazione, diritti, reclamo al Garante, cookie e servizi terzi effettivamente usati.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.massimofantin.it/privacy/"
+  },
+  {
+   "req": "F2",
+   "sez": "Intero sito",
+   "testo": "Cookie _ga, _ga_XKXHE0NMTL, _gat_UA-166030293-1, _gid prima del consenso; Google Analytics, GTM e Maps; nessuna CMP",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Installare un banner con pulsanti Accetta/Rifiuta di pari evidenza e bloccare analytics e mappe fino al consenso; aggiornare la cookie policy.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.massimofantin.it/"
+  },
+  {
+   "req": "F3",
+   "sez": "/contatti/",
+   "testo": "«Iscrizione alla newsletter:» e «Dichiaro di aver letto ed accettato l'informativa sulla privacy»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Collegare l'informativa aggiornata al form e inserire un consenso separato e facoltativo per la newsletter.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.massimofantin.it/contatti/"
+  },
+  {
+   "req": "G2",
+   "sez": "Footer, /servizi/",
+   "testo": "Assenza di informazioni IVASS: footer solo «Disclaimer - Privacy - Credits»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere pagina/footer con dati RUI (matricola E000232164), preponente, modalità di reclamo all'intermediario e all'IVASS e informazioni sull'Arbitro assicurativo; oppure rimuovere ogni riferimento a copertura rischi assicurativi.",
+   "funz": "Legale",
+   "ev": "https://www.massimofantin.it/servizi/"
+  },
+  {
+   "req": "H2",
+   "sez": "Intero sito",
+   "testo": "Google Analytics, Google Tag Manager, Google Maps (iframe) non dichiarati",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Allineare informativa e cookie policy ai servizi terzi effettivamente incorporati; indicare hosting e CMS; verificare i link, incluso quello al sito Widiba.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.massimofantin.it/"
+  }
+ ],
+ "sintesi": "Rilievi certi e gravi: il sito si presenta come «consulente indipendente» e commenta la Banca e il suo modello (non vendere prodotti della mandante, estraniarsi dal brand), confrontando implicitamente i prodotti; manca la qualifica di consulente abilitato all'offerta fuori sede e l'iscrizione all'Albo OCF (cita solo l'APF); la pagina Servizi propone consulenza personalizzata di investimento; mancano CMP e informativa GDPR (tracciamento prima del consenso). Da approfondire: autorizzazione A1, loghi (Widiba/terzi), contenuti delle sottopagine non lette (Servizi investimento, Casi di studio, Partner, Collaborazioni, Progetti, Eventi) e articoli completi delle News. Esito complessivo non conforme, con necessità di intervento prima di una nuova valutazione.",
+ "richieste": "• Fornire l'autorizzazione di Comunicazione Rete oppure sospendere il sito fino alla regolarizzazione.\n• Eliminare ogni riferimento a «indipendente/indipendenza» e adottare la denominazione regolamentare «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.» con numero Albo OCF e matricola RUI E000232164.\n• Rimuovere dalla pagina Mission i passaggi su non vendere prodotti della mandante, estraniarsi dal brand e confronto con prodotti di società terze.\n• Riscrivere la pagina Servizi eliminando la descrizione di consulenza personalizzata e di «soluzioni più adatte»; ridurla a presentazione dell'attività.\n• Sostituire i claim su protezione del patrimonio, serenità e «solo il meglio» con i testi proposti.\n• Rimuovere l'invito al webinar e verificare le sezioni Partner, Collaborazioni, Progetti, Eventi e Casi di studio, eliminando loghi e riferimenti a terzi.\n• Aggiornare qualifiche e certificazioni (rimozione del riferimento all'APF come iscrizione attuale) e il footer (anno, qualifica, preponente).\n• Riscrivere l'informativa privacy ai sensi del GDPR e implementare un banner cookie con Accetta/Rifiuta, bloccando Google Analytics, GTM e Maps prima del consenso.\n• Aggiungere nel form consenso separato per la newsletter e collegare l'informativa aggiornata.\n• Inserire le informazioni IVASS (RUI, reclami, Arbitro assicurativo) oppure togliere i riferimenti all'attività assicurativa.\n• Indicare fonte e data per ogni notizia e comunicare hosting/CMS e servizi terzi utilizzati.",
+ "uso": {
+  "input_tokens": 12874,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 10425,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
