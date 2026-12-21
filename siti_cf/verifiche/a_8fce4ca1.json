@@ -1,0 +1,207 @@
+{
+ "siteId": "a_8fce4ca1",
+ "url": "stefanodarin.it",
+ "at": "2026-12-21T14:22:35",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://stefanodarin.it"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [],
+  "tracker": [],
+  "cmp": false,
+  "iframe": [],
+  "immagini_marchi": [],
+  "stato": "online",
+  "http": 200,
+  "motivo": ""
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "L'autorizzazione di Comunicazione Rete non è verificabile dal sito. Va cercata nell'archivio interno.",
+   "ev": "Home: «Un momento, per favore…»"
+  },
+  "A2": {
+   "v": "na",
+   "note": "Il contenuto reale non è stato letto, quindi non si può dire se il sito sia riferito a un solo consulente.",
+   "ev": "Home: «Attendi che la tua richiesta venga verificata…»"
+  },
+  "A3": {
+   "v": "na",
+   "note": "Nessun contenuto accessibile per valutare eventuali funzioni di collocamento.",
+   "ev": "Home: solo schermata di verifica"
+  },
+  "B1": {
+   "v": "na",
+   "note": "Lo status di consulente abilitato all'offerta fuori sede non è verificabile. Il testo letto è solo un loader.",
+   "ev": "Home: «Un momento, per favore…Loader»"
+  },
+  "B2": {
+   "v": "na",
+   "note": "Footer e denominazione dell'intermediario non visibili.",
+   "ev": "Home: schermata di verifica"
+  },
+  "B3": {
+   "v": "na",
+   "note": "Nessun numero OCF o matricola RUI rilevato nel testo. Il controllo sull'Albo OCF resta da fare a parte.",
+   "ev": "Home: nessun dato anagrafico"
+  },
+  "B4": {
+   "v": "na",
+   "note": "Nessun testo di presentazione accessibile, quindi non si può escludere né confermare l'uso di qualifiche non possedute.",
+   "ev": "Home: schermata di verifica"
+  },
+  "B5": {
+   "v": "na",
+   "note": "Home reale non letta: non verificabile la presenza della partita IVA.",
+   "ev": "Home: «Un momento, per favore…»"
+  },
+  "C1": {
+   "v": "na",
+   "note": "Non si sa se esista un logo Widiba. Le immagini/marchi rilevate sono vuote, ma il dato riguarda solo la schermata di verifica.",
+   "ev": "Segnali tecnici: immagini_marchi []"
+  },
+  "C2": {
+   "v": "na",
+   "note": "Nessun marchio rilevato, ma solo sulla schermata di verifica. Non è prova di conformità.",
+   "ev": "Segnali tecnici: immagini_marchi []"
+  },
+  "C3": {
+   "v": "na",
+   "note": "Contenuto non accessibile.",
+   "ev": "Home: schermata di verifica"
+  },
+  "C4": {
+   "v": "na",
+   "note": "Contenuto non accessibile.",
+   "ev": "Home: schermata di verifica"
+  },
+  "D1": {
+   "v": "na",
+   "note": "Nessun contenuto editoriale letto.",
+   "ev": "Home: schermata di verifica"
+  },
+  "D2": {
+   "v": "na",
+   "note": "Nessun contenuto editoriale letto.",
+   "ev": "Home: schermata di verifica"
+  },
+  "D3": {
+   "v": "na",
+   "note": "Nessun contenuto editoriale letto.",
+   "ev": "Home: schermata di verifica"
+  },
+  "D4": {
+   "v": "na",
+   "note": "Nessun contenuto editoriale letto.",
+   "ev": "Home: schermata di verifica"
+  },
+  "D5": {
+   "v": "na",
+   "note": "Nessun claim valutabile.",
+   "ev": "Home: schermata di verifica"
+  },
+  "D6": {
+   "v": "na",
+   "note": "Contenuto non accessibile.",
+   "ev": "Home: schermata di verifica"
+  },
+  "D7": {
+   "v": "na",
+   "note": "Contenuto non accessibile.",
+   "ev": "Home: schermata di verifica"
+  },
+  "D8": {
+   "v": "na",
+   "note": "Contenuto non accessibile.",
+   "ev": "Home: schermata di verifica"
+  },
+  "E1": {
+   "v": "na",
+   "note": "Il perimetro dei contenuti non è valutabile: è stata letta solo la pagina di attesa.",
+   "ev": "Home: «Attendi che la tua richiesta venga verificata…»"
+  },
+  "E2": {
+   "v": "na",
+   "note": "Nessuna notizia o articolo letto.",
+   "ev": "Home: schermata di verifica"
+  },
+  "E3": {
+   "v": "na",
+   "note": "Certificazioni e abilitazioni non verificabili.",
+   "ev": "Home: schermata di verifica"
+  },
+  "E4": {
+   "v": "na",
+   "note": "Nessun contenuto visibile.",
+   "ev": "Home: schermata di verifica"
+  },
+  "E5": {
+   "v": "na",
+   "note": "Nessun contenuto visibile.",
+   "ev": "Home: schermata di verifica"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Nessun canale social rilevato, ma il contenuto reale non è stato letto.",
+   "ev": "Home: schermata di verifica"
+  },
+  "F1": {
+   "v": "na",
+   "note": "Informativa privacy non verificabile: pagine e footer non accessibili.",
+   "ev": "Home: schermata di verifica"
+  },
+  "F2": {
+   "v": "na",
+   "note": "I segnali tecnici non mostrano cookie, tracker, CMP o iframe. Potrebbero però riferirsi alla sola schermata anti-bot, non al sito reale. Serve un nuovo controllo sul sito effettivo.",
+   "ev": "Segnali tecnici: cookie_prima_del_consenso [], tracker [], cmp false, iframe []"
+  },
+  "F3": {
+   "v": "na",
+   "note": "Nessun form né dato personale di clienti visibile.",
+   "ev": "Home: schermata di verifica"
+  },
+  "G1": {
+   "v": "na",
+   "note": "Non è noto se il sito promuova attività assicurativa, quindi il requisito non è valutabile. Il dominio non risulta nel RUI (dato fornito). Se il sito tratta polizze non IBIP o distribuzione assicurativa, diventa un rilievo bloccante.",
+   "ev": "Dato esterno: «Dominio presente nel RUI IVASS: no»"
+  },
+  "G2": {
+   "v": "na",
+   "note": "Non è noto se il sito promuova prodotti assicurativi.",
+   "ev": "Home: schermata di verifica"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online, HTTPS attivo, HTTP 200. La pagina restituita è però una schermata di verifica anti-bot, quindi l'accessibilità per un utente normale va riconfermata.",
+   "ev": "Segnali tecnici: https true, stato online, http 200"
+  },
+  "H2": {
+   "v": "na",
+   "note": "Link, analytics e incorporamenti non verificabili sul sito reale. Hosting e fornitori non identificati.",
+   "ev": "Segnali tecnici: tracker [], iframe [] (solo schermata di verifica)"
+  }
+ },
+ "rilievi": [],
+ "sintesi": "Il sito non è valutabile nel merito. L'unica pagina letta è una schermata di verifica anti-bot («Un momento, per favore… Attendi che la tua richiesta venga verificata…») e non contiene alcun contenuto del consulente. L'assenza di rilievi non va letta come conformità. Risulta verificato solo H1 (sito online in HTTPS, HTTP 200). Da approfondire: il contenuto reale, l'autorizzazione A1 in archivio e il fatto che il dominio non sia nel RUI, che diventa bloccante se il sito promuove attività assicurativa.",
+ "richieste": "• Consentire la lettura del sito agli strumenti di controllo (disattivare o allentare la protezione anti-bot) oppure fornire l'elenco degli URL e l'esportazione dei contenuti, per ripetere la verifica.\n• Comunicare se il sito promuove o descrive attività di distribuzione assicurativa. In tal caso il dominio va comunicato a IVASS e iscritto nel RUI (oggi risulta assente) e vanno inserite le informazioni su intermediario e reclami.\n• Inviare a Comunicazione Rete l'autorizzazione al sito e all'eventuale uso del logo Widiba, se non già in archivio.\n• Confermare che nel sito reale siano presenti status di consulente finanziario abilitato all'offerta fuori sede, denominazione di Banca Widiba S.p.A., numero OCF, partita IVA e informativa privacy completa.\n• Confermare l'assenza di cookie e tracker non tecnici prima del consenso sul sito reale, oppure l'adozione di un banner Accetta/Rifiuta.",
+ "uso": {
+  "input_tokens": 3982,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3605,
+  "output_tokens_details": {
+   "thinking_tokens": 826
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
