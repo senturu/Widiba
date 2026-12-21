@@ -76,7 +76,7 @@ def ask_claude(site, cf, pages, tech, checklist):
     items = []
     for a in checklist["aree"]:
         for i in a["it"]:
-            items.append(f'{i["id"]}{" [BLOCCANTE]" if i.get("b") else ""}{" [SE APPLICABILE]" if i.get("c") else ""}: {i["t"]} (fonte: {i["s"]})')
+            items.append(f'{i["id"]}{" [BLOCCANTE]" if i.get("b") else ""}{" [SE APPLICABILE]" if i.get("c") else ""}: {i["t"]} (fonte: {i["s"]}){" — cosa guardare: " + i["h"] if i.get("h") else ""}')
     corpo = "\n\n".join(f'### {p["url"]} — {p["titolo"]}\n{p["testo"]}' for p in pages)[:90000]
     system = ("Sei un analista di Compliance di Banca Widiba. Valuti i siti personali autofinanziati dei consulenti finanziari "
               "abilitati all'offerta fuori sede rispetto alla checklist interna. Sei rigoroso ma equo: segnali come 'no' solo ciò che "
@@ -84,7 +84,9 @@ def ask_claude(site, cf, pages, tech, checklist):
               "o non è verificabile dal sito (es. autorizzazione interna A1). Ogni nota è breve, in italiano, e cita pagina e frase come evidenza. "
               "Ricorda le regole Widiba: sul sito sono ammessi solo profilo/CV/presentazione e notizie finanziarie con fonte; vietati asset allocation "
               "e rendimenti, proposte di consulenza o collocamento, liste di operazioni, sollecitazione del risparmio, commenti sulla Banca o su altri "
-              "intermediari/emittenti, loghi di altri intermediari o emittenti, logo Widiba senza autorizzazione.")
+              "intermediari/emittenti, loghi di altri intermediari o emittenti, logo Widiba senza autorizzazione. La dicitura di rischio da sola non neutralizza un claim che suggerisce risultati certi: "
+              "per ogni claim critico proponi un testo sostitutivo. Un target professionale (es. avvocati) è ammesso come posizionamento, "
+              "ma l'adeguatezza non può discendere dall'appartenenza professionale. Una pagina 'IVASS e reclami' non prova l'iscrizione al RUI.")
     user = f"""Consulente: {cf.get('nome')} · {cf.get('ruolo','')} · matricola RUI {cf.get('rui') or 'n.d.'} · Banca Widiba
 Sito: {href(site['url'])}
 Dominio presente nel RUI IVASS: {'sì' if site.get('inRui') else 'no'}
@@ -100,6 +102,7 @@ CONTENUTO DEL SITO ({len(pages)} pagine lette)
 
 Rispondi SOLO con un oggetto JSON, senza testo prima o dopo, in questo formato:
 {{"risposte":{{"A1":{{"v":"si|parz|no|na","note":"…","ev":"pagina e frase"}}, … un elemento per OGNI ID della checklist …}},
+ "rilievi":[{{"req":"ID","sez":"pagina o sezione","testo":"testo esatto rilevato","rischio":"alto|medio|basso","tipo":"obbligatoria|miglioramento","sost":"testo sostitutivo proposto","funz":"Comunicazione Rete|Compliance|Legale|Brand e Customer Experience|Tutela Privacy","ev":"URL della pagina"}}, … uno per ogni 'no' o 'parz' …],
  "sintesi":"valutazione complessiva in 2-4 frasi, distinguendo rilievi certi da quelli da approfondire",
  "richieste":"interventi da chiedere al consulente, uno per riga che inizia con •"}}"""
     body = json.dumps({"model": MODEL, "max_tokens": 6000, "system": system, "messages": [{"role": "user", "content": user}]}).encode()
@@ -153,7 +156,7 @@ def main():
             res, usage = ask_claude(s, cf, pages, tech, checklist)
         at = now()
         out = {"siteId": sid, "url": s["url"], "at": at, "modello": MODEL, "checklist": checklist.get("versione"), "pagine": [p["url"] for p in pages],
-               "tecnico": tech, "risposte": res.get("risposte", {}), "sintesi": res.get("sintesi", ""), "richieste": res.get("richieste", ""), "uso": usage}
+               "tecnico": tech, "risposte": res.get("risposte", {}), "rilievi": res.get("rilievi", []), "sintesi": res.get("sintesi", ""), "richieste": res.get("richieste", ""), "uso": usage}
         save_json(f"verifiche/{sid}.json", out)
         index[sid] = {"at": at, "file": f"{sid}.json", "url": s["url"]}
         save_json("verifiche/index.json", index)

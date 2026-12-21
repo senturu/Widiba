@@ -524,7 +524,7 @@ const MOLLA="M1187.1,1058.4c-75.7,0-146.2-41.9-185.1-110.6c-93.6-165.4,51.5-411,
    verifiche semestrali con report, dashboard ed export.
    Funzioni tutte globali (regola della suite). Nessuna dipendenza esterna.
    ===================================================================== */
-const APP_VER="1.0";
+const APP_VER="1.1";
 const APP_BUILD="2026-12-21";
 const APP_NAME="Siti CF · IVASS";
 const DATA_DIR="siti_cf/";
@@ -558,17 +558,17 @@ const ON={online:{l:"Online",c:"#3F7F6F"},manutenzione:{l:"Manutenzione",c:"#B77
 const TIPO={widiba:"Minisito Widiba",auto:"Autofinanziato"};
 
 /* ---------------- checklist verifica siti autofinanziati (v1.0 · 21/12/2026) ---------------- */
-const CHECK_VER="1.0";
+const CHECK_VER="1.1";
 const CHECK=[
  {a:"A",t:"Autorizzazione e perimetro",it:[
-  {id:"A1",t:"Il sito è stato autorizzato formalmente da Comunicazione Rete (autorizzazione presente in archivio)",s:"Guida CF 9247D00044 §6.7.4 e §6.8 p.1",b:1,w:6,m:1},
+  {id:"A1",t:"Il sito è stato autorizzato formalmente da Comunicazione Rete (autorizzazione presente in archivio)",s:"Guida CF 9247D00044 §6.7.4 e §6.8 p.1",b:1,w:6,m:1,h:"Cerca la mail di autorizzazione di Comunicazione Rete. Per un sito nuovo la verifica è preliminare: non vale come autorizzazione."},
   {id:"A2",t:"Il sito è riferito a un solo consulente (non è un sito di ufficio o di più CF)",s:"Guida CF §6.7.4",b:1,w:4},
   {id:"A3",t:"Il sito non viene usato per collocare o distribuire prodotti (niente sottoscrizioni, acquisti, preventivi)",s:"Guida CF §6.7",b:1,w:7}
  ]},
  {a:"B",t:"Identificazione del consulente",it:[
-  {id:"B1",t:"Indica lo status di consulente finanziario abilitato all'offerta fuori sede iscritto all'Albo OCF",s:"Linee guida Assoreti (all. circ. 13/26) art. 8 i)",b:1,w:6},
-  {id:"B2",t:"Indica la denominazione dell'intermediario per cui opera (Banca Widiba S.p.A.)",s:"Assoreti art. 8 i); Guida CF §5.4",b:0,w:5},
-  {id:"B3",t:"L'iscrizione all'Albo OCF è verificabile (dati corretti, coerenti con l'Albo)",s:"Art. 31 TUF; Albo OCF",b:0,w:3},
+  {id:"B1",t:"Indica lo status di consulente finanziario abilitato all'offerta fuori sede iscritto all'Albo OCF",s:"Linee guida Assoreti (all. circ. 13/26) art. 8 i)",b:1,w:6,h:"Preferire la denominazione regolamentare «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.»; «monomandatario» da solo non basta."},
+  {id:"B2",t:"Indica la denominazione dell'intermediario per cui opera (Banca Widiba S.p.A.)",s:"Assoreti art. 8 i); Guida CF §5.4",b:0,w:5,h:"Footer chiaro: separare qualifica del CF, intermediario preponente e attività assicurativa. Formule come «Intermediario soggetto alla vigilanza IVASS e Consob» sono ambigue."},
+  {id:"B3",t:"L'iscrizione all'Albo OCF è verificabile (dati corretti, coerenti con l'Albo)",s:"Art. 31 TUF; Albo OCF",b:0,w:3,h:"Controllare numero OCF e matricola RUI sui registri ufficiali; non inserire qualifiche non confermate."},
   {id:"B4",t:"Non si presenta come consulente indipendente o autonomo, né con qualifiche non possedute",s:"Assoreti art. 8 vii); Reg. Intermediari Consob art. 158",b:1,w:5},
   {id:"B5",t:"Riporta la partita IVA nella home page",s:"Art. 35 c.1 DPR 633/1972 (Ris. AdE 60/E/2006)",b:0,w:3}
  ]},
@@ -580,10 +580,10 @@ const CHECK=[
  ]},
  {a:"D",t:"Contenuti non ammessi",it:[
   {id:"D1",t:"Nessuna ipotesi di asset allocation o di portafoglio con strumenti e relativi rendimenti",s:"Guida CF §6.7",b:1,w:7},
-  {id:"D2",t:"Nessuna proposta di consulenza né raccomandazione di investimento, personalizzata o generalizzata",s:"Guida CF §6.7; Assoreti art. 8 iv)",b:1,w:7},
+  {id:"D2",t:"Nessuna proposta di consulenza né raccomandazione di investimento, personalizzata o generalizzata",s:"Guida CF §6.7; Assoreti art. 8 iv)",b:1,w:7,h:"Un target professionale (es. avvocati, notai) è ammesso come posizionamento, ma non deve far discendere l'adeguatezza di prodotti o servizi dall'appartenenza professionale."},
   {id:"D3",t:"Nessuna lista di operazioni da effettuare o da non effettuare",s:"Guida CF §6.7",b:1,w:5},
   {id:"D4",t:"Nessuna sollecitazione o offerta al pubblico risparmio",s:"Guida CF §6.7; TUF",b:1,w:5},
-  {id:"D5",t:"Nessuna promessa di risultato, garanzia o rendimento non contestualizzato; messaggi chiari e non fuorvianti",s:"Assoreti art. 8 v)-vii); MiFID II",b:1,w:5},
+  {id:"D5",t:"Nessuna promessa di risultato, garanzia o rendimento non contestualizzato; messaggi chiari e non fuorvianti",s:"Assoreti art. 8 v)-vii); MiFID II",b:1,w:5,h:"Claim come «la soluzione», «proteggi il patrimonio», «trasforma un problema in opportunità» suggeriscono risultati certi: proporre un testo sostitutivo. La dicitura di rischio da sola non neutralizza un claim fuorviante."},
   {id:"D6",t:"Nessun dato, notizia o commento sulla Banca",s:"Guida CF §6.7",b:0,w:4},
   {id:"D7",t:"Nessun commento su altri intermediari, CF, emittenti o strumenti; nessun confronto con prodotti o servizi altrui",s:"Guida CF §6.7; Assoreti art. 8 vi)",b:0,w:5},
   {id:"D8",t:"Nessuna informativa finanziaria (es. dati di bilancio) diversa da quella prevista",s:"Guida CF §6.7",b:0,w:3}
@@ -598,16 +598,16 @@ const CHECK=[
  ]},
  {a:"F",t:"Privacy e dati personali",it:[
   {id:"F1",t:"Informativa privacy presente e completa (titolare, finalità, basi giuridiche, conservazione, diritti)",s:"GDPR artt. 13-14",b:0,w:4},
-  {id:"F2",t:"Cookie e tracker non tecnici solo dopo consenso, con banner Accetta / Rifiuta",s:"Garante privacy, Linee guida cookie 10/6/2021",b:0,w:4},
+  {id:"F2",t:"Cookie e tracker non tecnici solo dopo consenso, con banner Accetta / Rifiuta",s:"Garante privacy, Linee guida cookie 10/6/2021",b:0,w:4,h:"Verificare sul sito online (non sul PDF) l'assenza di GA4, GTM, Meta Pixel, LinkedIn Insight, mappe, video, font o altri servizi terzi non dichiarati."},
   {id:"F3",t:"Nessun dato personale di clienti pubblicato; form di contatto con informativa",s:"Guida CF §6.7; GDPR",b:1,w:4}
  ]},
  {a:"G",t:"IVASS (solo se il sito promuove prodotti assicurativi)",it:[
-  {id:"G1",t:"Se promuove polizze non IBIP o l'attività di distribuzione assicurativa: dominio comunicato a IVASS e presente nel RUI",s:"Reg. IVASS 40/2018 artt. 5-6 (Provv. 128/2023); Guida CF §6.7.5",b:1,w:5,c:1},
+  {id:"G1",t:"Se promuove polizze non IBIP o l'attività di distribuzione assicurativa: dominio comunicato a IVASS e presente nel RUI",s:"Reg. IVASS 40/2018 artt. 5-6 (Provv. 128/2023); Guida CF §6.7.5",b:1,w:5,c:1,h:"La sola presenza di una pagina «IVASS e reclami» non prova l'adempimento: controllare il RUI."},
   {id:"G2",t:"Se promuove prodotti assicurativi: informazioni sull'intermediario e sui reclami / Arbitro assicurativo",s:"Reg. IVASS 40/2018 (Provv. 163/2025)",b:0,w:2,c:1}
  ]},
  {a:"H",t:"Aspetti tecnici",it:[
-  {id:"H1",t:"Il sito è online e raggiungibile in HTTPS",s:"Controllo tecnico",b:1,w:3},
-  {id:"H2",t:"Link funzionanti; analytics, pixel e incorporamenti coerenti con l'informativa",s:"Controllo tecnico",b:0,w:2}
+  {id:"H1",t:"Il sito è online e raggiungibile in HTTPS",s:"Controllo tecnico",b:1,w:3,h:"Se il sito non è accessibile l'esito è «Non valutabile»: non interpretare l'assenza di rilievi come conformità."},
+  {id:"H2",t:"Link funzionanti; analytics, pixel e incorporamenti coerenti con l'informativa",s:"Controllo tecnico",b:0,w:2,h:"Annotare hosting e fornitori (es. Vercel, Wix, WordPress) e i servizi terzi incorporati."}
  ]}
 ];
 const CHECK_ITEMS=CHECK.flatMap(a=>a.it.map(x=>Object.assign({area:a.a,areaT:a.t},x)));
@@ -882,8 +882,8 @@ function bIV(k,small){const m=IV[k]||{l:k,c:"#999"};return `<span class="bd${m.f
 function bON(k){const m=ON[k]||ON.sconosciuto;return `<span class="bd" style="color:${m.c}"><span class="d"></span>${esc(m.l)}</span>`}
 function urlDisp(u){const x=String(u||"").replace(/^www\./,"");const m=/^([^.\/]+)(\.consulente\.widiba\.it.*)$/.exec(x);return m?esc(m[1])+'<span class="dm">'+esc(m[2])+'</span>':esc(x)}
 function bTipo(t){return `<span class="tipo ${t==="auto"?"a":"w"}">${t==="auto"?"Autofin.":"Widiba"}</span>`}
-function semaforo(sc,ko){if(sc==null) return "#958B87"; if(ko||sc<60) return "#A4475F"; if(sc<85) return "#B7791F"; return "#3F7F6F"}
-function bScore(v){if(!v) return '<span class="tiny">—</span>';return `<span class="score"><i style="background:${semaforo(v.score,v.ko)}"></i>${v.score}</span>`}
+function semaforo(sc,ko,nv){if(nv) return "#6F6762";if(sc==null) return "#958B87"; if(ko||sc<60) return "#A4475F"; if(sc<85) return "#B7791F"; return "#3F7F6F"}
+function bScore(v){if(!v) return '<span class="tiny">—</span>';const e=esitoOf(v);if(e.k==="nv") return `<span class="score" title="Non valutabile"><i style="background:${e.c}"></i>n.v.</span>`;return `<span class="score" title="${esc(e.l)}"><i style="background:${e.c}"></i>${v.score}</span>`}
 
 /* =====================================================================
    DASHBOARD
@@ -894,7 +894,7 @@ function dashData(){
   const on=a=>a.filter(s=>s.online==="online").length;
   const iv=(a,k)=>a.filter(s=>s.ivass===k).length;
   const verAU=AU; const vs=verAU.map(s=>verStatus(s,PER)); const done=vs.filter(v=>v.k==="ok");
-  const scores=done.map(v=>v.v.score); const nonConf=done.filter(v=>v.v.ko||v.v.score<60).length;
+  const scores=done.filter(v=>esitoOf(v.v).k!=="nv").map(v=>v.v.score); const nonConf=done.filter(v=>esitoOf(v.v).k==="ko").length;
   return {cfA,act,W,AU,on,iv,done,scores,nonConf,withW:new Set(W.map(s=>s.cf)).size,withA:new Set(AU.map(s=>s.cf)).size}
 }
 function viewDash(){
@@ -915,7 +915,7 @@ function viewDash(){
     <i style="width:${g.ok*100/g.tot}%;background:${IV.accettato.c}"></i><i style="width:${g.att*100/g.tot}%;background:${IV.in_attesa.c}"></i><i style="width:${g.com*100/g.tot}%;background:${IV.da_comunicare.c}"></i><i style="width:${g.alt*100/g.tot}%;background:#C9C0B0"></i></span><span class="hn">${pct(g.ok,g.tot)}%</span></div>`).join("");
   // verifiche
   const vsAll=d.AU.map(s=>verStatus(s,PER)); const vDone=vsAll.filter(v=>v.k==="ok").length, vDraft=vsAll.filter(v=>v.k==="draft").length;
-  const sem=["#3F7F6F","#B7791F","#A4475F"].map(c=>d.done.filter(v=>semaforo(v.v.score,v.v.ko)===c).length);
+  const sem=["ok","mod","ko","nv"].map(k=>d.done.filter(v=>esitoOf(v.v).k===k).length);
   const recent=A.log.slice(0,8).map(e=>`<div class="tl"><div class="ti" style="--c:${e.by==="Controllo automatico"?"#4B778F":"#D03F65"}"><span class="w">${esc(e.azione)}</span> <span class="m">· ${esc(e.by)} · ${esc(fmtDT(e.at))}</span><br><span class="tiny">${esc(e.det)}</span></div></div>`).join("");
   const anomCF=A.cf.filter(c=>!c.attivo).length, noRui=d.cfA.filter(c=>!c.rui).length;
   return `<div class="ph"><div><h1>Dashboard</h1><hr class="hair"><div class="sub">${d.cfA.length} consulenti in Rete · ${d.act.length} siti · ${esc(periodLabel(PER))}</div></div>
@@ -945,7 +945,7 @@ function viewDash(){
         <div class="hbar"><span class="hl">Fatte</span><span class="hb"><i style="width:${pct(vDone,d.AU.length)}%;background:#3F7F6F"></i></span><span class="hn">${vDone}</span></div>
         <div class="hbar"><span class="hl">In bozza</span><span class="hb"><i style="width:${pct(vDraft,d.AU.length)}%;background:#B7791F"></i></span><span class="hn">${vDraft}</span></div>
         <div class="hbar"><span class="hl">Da fare</span><span class="hb"><i style="width:${pct(d.AU.length-vDone-vDraft,d.AU.length)}%;background:#D03F65"></i></span><span class="hn">${d.AU.length-vDone-vDraft}</span></div>
-        <div class="legend" style="margin-top:10px"><span><i style="background:#3F7F6F"></i>Conformi ${sem[0]}</span><span><i style="background:#B7791F"></i>Con rilievi ${sem[1]}</span><span><i style="background:#A4475F"></i>Non conformi ${sem[2]}</span></div></div>
+        <div class="legend" style="margin-top:10px"><span><i style="background:#3F7F6F"></i>Conformi ${sem[0]}</span><span><i style="background:#B7791F"></i>Con rilievi ${sem[1]}</span><span><i style="background:#A4475F"></i>Non conformi ${sem[2]}</span><span><i style="background:#6F6762"></i>Non valutabili ${sem[3]}</span></div></div>
       <div class="panel"><div class="pt">Da controllare</div>
         <div class="hbar" style="cursor:pointer" onclick="FC=Object.assign(FC,{attivi:'0',quick:''});go('cf')"><span class="hl">Anomalie anagrafiche</span><span class="hb"><i style="width:${Math.min(100,anomCF*5)}%;background:#C9791A"></i></span><span class="hn">${anomCF}</span></div>
         <div class="hbar" style="cursor:pointer" onclick="FC=Object.assign(FC,{attivi:'1',quick:'norui'});go('cf')"><span class="hl">CF senza matricola RUI</span><span class="hb"><i style="width:${Math.min(100,noRui*5)}%;background:#A4475F"></i></span><span class="hn">${noRui}</span></div>
@@ -1185,58 +1185,93 @@ function viewVer(){const rows=verRows().sort((a,b)=>{const o={todo:0,draft:1,ok:
     <td onclick="event.stopPropagation()"><button class="btn sm ${v.k==="ok"?"ghost":"primary"}" onclick="openReport('${s.id}'${v.v?",'"+v.v.id+"'":""})">${v.k==="ok"?"Apri report":v.k==="draft"?"Continua":"Verifica"}</button></td></tr>`}).join("")}
   </tbody></table>${!rows.length?'<div class="empty">Nessun sito autofinanziato</div>':""}</div>`}
 function exportVer(){const rows=verRows().map(s=>{const c=CFX[s.cf];const v=verStatus(s,PER);const x=v.v;const e=x?esitoOf(x):null;
-  const r=[c.nome,c.rui||"",c.dm||"",c.am||"",href(s.url),ON[s.online].l,s.autorizzato?"Sì":s.autorizzato===false?"No":"Da verificare",v.l,x?x.score:"",e?e.l:"",x?fmtD(x.data):"",x?x.by:"",x?(x.metodo||""):""];
+  const r=[c.nome,c.rui||"",c.dm||"",c.am||"",href(s.url),ON[s.online].l,s.autorizzato?"Sì":s.autorizzato===false?"No":"Da verificare",v.l,x&&e.k!=="nv"?x.score:"",e?e.l:"",x?(x.rilievi||[]).length:"",x?(x.rilievi||[]).filter(r=>r.tipo==="obbligatoria").length:"",x?fmtD(x.data):"",x?x.by:"",x?(x.metodo||""):""];
   CHECK_ITEMS.forEach(it=>{const a=x&&x.risposte&&x.risposte[it.id];r.push(a?ANS[a.v].l:"")});return r});
-  const cols=["Consulente","Matricola RUI","DM","AM","Sito","Online","Autorizzato","Stato verifica","Voto","Esito","Data","Verificato da","Metodo"].map(h=>({h,fmt:h==="Voto"?"int":"txt"})).concat(CHECK_ITEMS.map(it=>({h:it.id,fmt:"txt",w:9})));
+  const cols=["Consulente","Matricola RUI","DM","AM","Sito","Online","Autorizzato","Stato verifica","Voto","Esito","Rilievi","Obbligatori","Data","Verificato da","Metodo"].map(h=>({h,fmt:["Voto","Rilievi","Obbligatori"].includes(h)?"int":"txt"})).concat(CHECK_ITEMS.map(it=>({h:it.id,fmt:"txt",w:9})));
   dlBlob(wdbBook([{sheet:"Verifiche",title:"Verifiche siti autofinanziati · "+periodLabel(PER),subtitle:"Checklist v"+CHECK_VER+" · Banca Widiba · Comunicazione Rete",cols,rows,freeze:1},
-    {sheet:"Checklist",title:"Checklist v"+CHECK_VER,subtitle:"Requisiti, fonti e pesi",cols:[{h:"ID",fmt:"txt"},{h:"Area",fmt:"txt"},{h:"Requisito",fmt:"txt",w:80},{h:"Fonte",fmt:"txt",w:50},{h:"Bloccante",fmt:"txt"},{h:"Peso",fmt:"int"}],rows:CHECK_ITEMS.map(i=>[i.id,i.areaT,i.t,i.s,i.b?"Sì":"No",i.w]),freeze:1}]),"Verifiche_siti_"+PER+"_"+stamp()+".xlsx")}
+    {sheet:"Rilievi",title:"Rilievi · "+periodLabel(PER),subtitle:"Matrice degli interventi",cols:["Consulente","Sito","Req.","Pagina","Testo rilevato","Rischio","Intervento","Testo sostitutivo","Funzione","Evidenza"].map(h=>({h,fmt:"txt"})),rows:verRows().flatMap(s=>{const v=verStatus(s,PER).v;return v?(v.rilievi||[]).map(r=>[CFX[s.cf].nome,href(s.url),r.req,r.sez,r.testo,(RISCHIO[r.rischio]||{}).l||"",r.tipo==="obbligatoria"?"Obbligatoria":"Miglioramento",r.sost,r.funz,r.ev||""]):[]}),freeze:2},
+    {sheet:"Checklist",title:"Checklist v"+CHECK_VER,subtitle:"Requisiti, fonti e pesi",cols:[{h:"ID",fmt:"txt"},{h:"Area",fmt:"txt"},{h:"Requisito",fmt:"txt",w:80},{h:"Fonte",fmt:"txt",w:50},{h:"Bloccante",fmt:"txt"},{h:"Peso",fmt:"int"},{h:"Cosa guardare",fmt:"txt",w:70}],rows:CHECK_ITEMS.map(i=>[i.id,i.areaT,i.t,i.s,i.b?"Sì":"No",i.w,i.h||""]),freeze:1}]),"Verifiche_siti_"+PER+"_"+stamp()+".xlsx")}
 function openChecklistInfo(){modal("Checklist v"+CHECK_VER,`<div class="tiny" style="margin-bottom:10px">Voto = somma dei pesi dei requisiti rispettati sul totale applicabile (Parziale = metà peso; Non applicabile esce dal calcolo). Un requisito <b>bloccante</b> non rispettato rende il sito NON CONFORME. Semaforo: verde ≥ 85, giallo 60-84, rosso &lt; 60 o bloccante KO.</div>${CHECK.map(a=>`<div style="font-family:var(--tMed);color:var(--blu);margin:12px 0 4px">${a.a} · ${esc(a.t)}</div>`+a.it.map(i=>`<div class="tiny" style="margin:4px 0"><b>${i.id}</b> ${esc(i.t)} ${i.b?'<b style="color:var(--neg)">· bloccante</b>':""} · peso ${i.w}<br><i>${esc(i.s)}</i></div>`).join("")).join("")}`,[["Chiudi","ghost",closeModal]])}
 
 /* ---------------- report di verifica ---------------- */
-function newReport(s){return {id:uid("v"),periodo:PER,data:today(),by:userName()||"",metodo:"manuale",stato:"bozza",url:s.url,risposte:{},sintesi:"",richieste:"",checkVer:CHECK_VER}}
+function newReport(s){return {id:uid("v"),periodo:PER,data:today(),by:userName()||"",metodo:"manuale",stato:"bozza",url:s.url,contesto:"semestrale",fonte:"online",esitoMan:"",risposte:{},rilievi:[],sintesi:"",richieste:"",checkVer:CHECK_VER}}
+const RISCHIO={alto:{l:"Alto",c:"#A4475F"},medio:{l:"Medio",c:"#B7791F"},basso:{l:"Basso",c:"#4B778F"}};
+const FUNZ=["Comunicazione Rete","Compliance","Legale","Brand e Customer Experience","Tutela Privacy"];
+const ESITI_MAN={"":"Automatico (dal voto)",ok:"Conforme / Approvabile",mod:"Con modifiche richieste",ko:"Non conforme / Non approvabile",nv:"Non valutabile · istruttoria incompleta"};
+function funzOf(id){return /^[DG]/.test(id)?"Compliance":/^(E4|F)/.test(id)?(id[0]==="F"?"Tutela Privacy":"Legale"):/^C/.test(id)?"Brand e Customer Experience":"Comunicazione Rete"}
 function scoreOf(rep){let w=0,g=0,ko=false,warn=false,miss=0;
   CHECK_ITEMS.forEach(it=>{const a=(rep.risposte||{})[it.id];if(!a||!a.v){miss++;return}if(a.v==="na")return;w+=it.w;if(a.v==="si")g+=it.w;else if(a.v==="parz"){g+=it.w/2;if(it.b)warn=true}else if(a.v==="no"&&it.b)ko=true});
   return {score:w?Math.round(g*100/w):0,ko,warn,miss}}
-function esitoOf(rep){const sc=rep.score!=null?rep:Object.assign({},rep,scoreOf(rep));
-  if(sc.ko||sc.score<60) return {l:"Non conforme",c:"#A4475F"}; if(sc.warn||sc.score<85) return {l:"Conforme con rilievi",c:"#B7791F"}; return {l:"Conforme",c:"#3F7F6F"}}
+function esitoKey(rep){const sc=rep.score!=null&&rep.miss!=null?rep:Object.assign({},rep,scoreOf(rep));
+  if(rep.esitoMan) return rep.esitoMan;
+  const h1=(rep.risposte||{}).H1; if(h1&&h1.v==="no"&&/manutenz|raggiungibil|accessibil/i.test(h1.note||"")) return "nv";
+  const valid=CHECK_ITEMS.filter(i=>{const a=(rep.risposte||{})[i.id];return a&&a.v&&a.v!=="na"}).length; if(valid<CHECK_ITEMS.length*0.5) return "nv";
+  if(sc.ko||sc.score<60) return "ko"; if(sc.warn||sc.score<85||(rep.rilievi||[]).some(r=>r.tipo==="obbligatoria")) return "mod"; return "ok"}
+function esitoOf(rep){const k=esitoKey(rep);const aut=rep.contesto==="autorizzazione";
+  return {k,l:{ok:aut?"Approvabile":"Conforme",mod:aut?"Approvabile con modifiche":"Conforme con rilievi",ko:aut?"Non approvabile":"Non conforme",nv:"Non valutabile"}[k],c:{ok:"#3F7F6F",mod:"#B7791F",ko:"#A4475F",nv:"#6F6762"}[k]}}
 function openReport(siteId,verId,prefill){const s=SITX[siteId];if(!s)return;let rep;
   if(verId){rep=JSON.parse(JSON.stringify((s.verifiche||[]).find(v=>v.id===verId)))}
   else {const dr=(s.verifiche||[]).find(v=>v.periodo===PER&&v.stato!=="conclusa");rep=dr?JSON.parse(JSON.stringify(dr)):newReport(s)}
   if(!rep.risposte.A1&&s.autorizzato!=null) rep.risposte.A1={v:s.autorizzato?"si":"no",note:s.autData?"Autorizzato il "+fmtD(s.autData):""};
   if(!rep.risposte.H1&&s.online!=="sconosciuto") rep.risposte.H1={v:s.online==="online"?"si":"no",note:"Stato: "+ON[s.online].l+(s.onlineAt?" ("+fmtD(s.onlineAt)+")":"")};
   if(!rep.risposte.G1&&!verId) rep.risposte.G1={v:s.inRui?"si":"na",note:s.inRui?"Dominio presente nel RUI":"Da confermare: se il sito non promuove prodotti assicurativi il requisito non si applica"};
+  rep.rilievi=rep.rilievi||[];rep.contesto=rep.contesto||"semestrale";rep.fonte=rep.fonte||"online";rep.esitoMan=rep.esitoMan||"";
   if(prefill) mergePrefill(rep,prefill);
   REP={siteId,rep};renderReport();}
 function mergePrefill(rep,p){rep.metodo=p.metodo||rep.metodo;if(p.risposte)Object.entries(p.risposte).forEach(([k,a])=>{if(a&&ANS[a.v])rep.risposte[k]={v:a.v,note:a.note||"",ev:a.ev||"",ai:1}});
+  if(Array.isArray(p.rilievi)&&p.rilievi.length&&!(rep.rilievi||[]).length)rep.rilievi=p.rilievi.map(r=>({id:uid("r"),req:r.req||"",sez:r.sez||r.pagina||"",testo:r.testo||"",rischio:RISCHIO[r.rischio]?r.rischio:"medio",tipo:r.tipo==="miglioramento"?"miglioramento":"obbligatoria",sost:r.sost||r.sostitutivo||"",funz:r.funz||funzOf(r.req||""),ev:r.ev||"",ai:1}));
   if(p.sintesi&&!rep.sintesi)rep.sintesi=p.sintesi;if(p.richieste&&!rep.richieste)rep.richieste=p.richieste;if(p.tecnico)rep.tecnico=p.tecnico}
 function renderReport(){const {siteId,rep}=REP;const s=SITX[siteId];const c=CFX[s.cf];const sc=scoreOf(rep);const e=esitoOf(Object.assign({},rep,sc));
-  const g=gauge(sc.score,e.c);
+  const g=e.k==="nv"?gaugeNV():gauge(sc.score,e.c);
   const areas=CHECK.map(a=>{const ans=a.it.map(i=>(rep.risposte[i.id]||{}).v);const ok=ans.filter(v=>v==="si").length,no=ans.filter(v=>v==="no").length;
     return `<div class="area"><div class="ah">${a.a} · ${esc(a.t)}<span class="c">${ok} sì · ${no} no · ${a.it.length-ans.filter(Boolean).length} da compilare</span></div>${a.it.map(it=>{const r=rep.risposte[it.id]||{};
-      return `<div class="req${r.v==="no"?" ko":""}" id="rq_${it.id}"><div class="rt"><span class="rid">${it.id}</span><div class="rx">${esc(it.t)}${it.b?'<span class="blk-b">BLOCCANTE</span>':""}${it.c?'<span class="cond-b">SE APPLICABILE</span>':""}<span class="src">${esc(it.s)} · peso ${it.w}</span></div></div>
+      return `<div class="req${r.v==="no"?" ko":""}" id="rq_${it.id}"><div class="rt"><span class="rid">${it.id}</span><div class="rx">${esc(it.t)}${it.b?'<span class="blk-b">BLOCCANTE</span>':""}${it.c?'<span class="cond-b">SE APPLICABILE</span>':""}<span class="src">${esc(it.s)} · peso ${it.w}</span>${it.h?`<span class="src" style="color:var(--celeste)">Cosa guardare: ${esc(it.h)}</span>`:""}</div></div>
       <div class="seg">${Object.entries(ANS).map(([k,v])=>`<button data-v="${k}" class="${r.v===k?"on":""}" onclick="setAns('${it.id}','${k}')">${v.l}</button>`).join("")}</div>
       ${r.ai?`<div class="aisug">✦ proposta dalla verifica ${rep.metodo==="copilot"?"Copilot":"automatica"}: controlla e conferma</div>`:""}
       <div class="rn"><textarea class="inp${(r.note||r.ev)?" has":""}" placeholder="Nota o evidenza (pagina, frase, screenshot)…" onchange="setAnsNote('${it.id}',this.value)">${esc((r.note||"")+(r.ev?(r.note?"\n":"")+"Evidenza: "+r.ev:""))}</textarea></div></div>`}).join("")}</div>`}).join("");
-  drawer(`<div class="dh"><div class="t"><div class="k">Verifica sito autofinanziato · ${esc(periodLabel(rep.periodo))}</div><div class="h">${esc(c.nome)} · ${esc(s.url)}</div><div class="s">DM ${esc(c.dm||"—")} · AM ${esc(c.am||"—")} · Checklist v${esc(rep.checkVer||CHECK_VER)}</div></div><button class="x" onclick="closeReport()">×</button></div>
+  drawer(`<div class="dh"><div class="t"><div class="k">${rep.contesto==="autorizzazione"?"Nuovo sito · parere preliminare":"Verifica sito autofinanziato · "+esc(periodLabel(rep.periodo))}</div><div class="h">${esc(c.nome)} · ${esc(s.url)}</div><div class="s">DM ${esc(c.dm||"—")} · AM ${esc(c.am||"—")} · Checklist v${esc(rep.checkVer||CHECK_VER)}</div></div><button class="x" onclick="closeReport()">×</button></div>
   <div class="db"><div class="acts" style="margin-bottom:12px"><a class="btn ghost" href="${esc(href(s.url))}" target="_blank" rel="noopener">${ICO.ext}Apri il sito</a><button class="btn dark" onclick="runClaude('${siteId}')">${ICO.bolt}Verifica automatica (Claude)</button><button class="btn ghost" onclick="copilotPrompt()">${ICO.copy}Richiesta per Copilot</button><button class="btn ghost" onclick="copilotPaste()">Incolla risposta Copilot</button>${machVerFor(s)?`<button class="btn primary" onclick="loadMachVer('${siteId}')">Carica esito automatico</button>`:""}<button class="btn ghost" onclick="fillRest('si')">Completa i vuoti con «Sì»</button></div>
-   <div class="rep"><div>${areas}</div>
-   <div class="side"><div class="gauge">${g}<div class="es" style="color:${e.c}">${e.l}</div><div class="gs">${sc.miss?`<b>${sc.miss}</b> requisiti da compilare<br>`:""}${sc.ko?"Almeno un requisito bloccante non rispettato<br>":""}${sc.warn?"Bloccante parziale: da approfondire<br>":""}</div></div>
-    <div class="panel" style="margin-top:12px"><label class="lb" style="margin-top:0">Data verifica</label><input type="date" class="inp" value="${esc(rep.data)}" onchange="REP.rep.data=this.value;REP.rep.periodo=periodOf(this.value)">
+   <div class="rep"><div>${areas}${rilieviHtml(rep)}</div>
+   <div class="side"><div class="gauge">${g}<div class="es" style="color:${e.c}">${e.l}</div><div class="gs">${e.k==="nv"?"Istruttoria incompleta: l'assenza di rilievi non vale come conformità<br>":""}${(rep.rilievi||[]).length?`<b>${rep.rilievi.length}</b> rilievi (${rep.rilievi.filter(r=>r.tipo==="obbligatoria").length} obbligatori)<br>`:""}${sc.miss?`<b>${sc.miss}</b> requisiti da compilare<br>`:""}${sc.ko?"Almeno un requisito bloccante non rispettato<br>":""}${sc.warn?"Bloccante parziale: da approfondire<br>":""}</div></div>
+    <div class="panel" style="margin-top:12px"><label class="lb" style="margin-top:0">Tipo di verifica</label><select class="inp" onchange="REP.rep.contesto=this.value;renderReport()"><option value="semestrale"${rep.contesto!=="autorizzazione"?" selected":""}>Controllo semestrale (sito già online)</option><option value="autorizzazione"${rep.contesto==="autorizzazione"?" selected":""}>Nuovo sito · parere preliminare</option></select>
+     <label class="lb">Materiale verificato</label><select class="inp" onchange="REP.rep.fonte=this.value"><option value="online"${rep.fonte==="online"?" selected":""}>Sito online</option><option value="materiale"${rep.fonte==="materiale"?" selected":""}>PDF / HTML inviato dal CF</option><option value="entrambi"${rep.fonte==="entrambi"?" selected":""}>Materiale inviato e versione online confrontati</option></select>
+     <label class="lb">Esito</label><select class="inp" onchange="REP.rep.esitoMan=this.value;renderReport()">${Object.entries(ESITI_MAN).map(([k,v])=>`<option value="${k}"${(rep.esitoMan||"")===k?" selected":""}>${v}</option>`).join("")}</select>
+     <label class="lb">Data verifica</label><input type="date" class="inp" value="${esc(rep.data)}" onchange="REP.rep.data=this.value;REP.rep.periodo=periodOf(this.value)">
      <label class="lb">Metodo</label><select class="inp" onchange="REP.rep.metodo=this.value"><option value="manuale"${rep.metodo==="manuale"?" selected":""}>Manuale</option><option value="claude"${rep.metodo==="claude"?" selected":""}>Automatica + revisione</option><option value="copilot"${rep.metodo==="copilot"?" selected":""}>Copilot + revisione</option></select>
      <label class="lb">Sintesi</label><textarea class="inp" onchange="REP.rep.sintesi=this.value" placeholder="Valutazione complessiva">${esc(rep.sintesi||"")}</textarea>
      <label class="lb">Richieste al consulente</label><textarea class="inp" id="repReq" onchange="REP.rep.richieste=this.value" placeholder="Interventi richiesti e tempi">${esc(rep.richieste||"")}</textarea>
-     <button class="btn sm ghost" style="margin-top:6px" onclick="genRichieste()">Genera dai «No» e «Parziale»</button></div></div></div></div>
+     <button class="btn sm ghost" style="margin-top:6px" onclick="genRichieste()">Genera dai rilievi</button></div></div></div></div>
   <div class="df"><button class="btn ghost" onclick="saveReport(false)">Salva bozza</button><button class="btn primary" onclick="saveReport(true)">Conferma verifica</button><button class="btn ghost" onclick="printReport()">${ICO.print}Stampa / PDF</button><button class="btn ghost" onclick="mailReport('eml')">${ICO.mail}Mail Outlook</button><button class="btn ghost" onclick="mailReport('web')">Mail web</button><button class="btn ghost" onclick="dlReportHtml()">${ICO.dl}Report HTML</button></div>`,true)}
 function gauge(v,c){const a=Math.PI*(1-v/100);const x=100+80*Math.cos(a),y=100-80*Math.sin(a);
   return `<svg width="200" height="118" viewBox="0 0 200 118"><path d="M20 100A80 80 0 0 1 180 100" fill="none" stroke="#EFE9DA" stroke-width="16" stroke-linecap="round"/>${v>0?`<path d="M20 100A80 80 0 0 1 ${x.toFixed(1)} ${y.toFixed(1)}" fill="none" stroke="${c}" stroke-width="16" stroke-linecap="round"/>`:""}<text x="100" y="92" text-anchor="middle" font-family="WidibaMedium,system-ui" font-size="38" fill="#2C2E39">${v}</text><text x="100" y="112" text-anchor="middle" font-family="WidibaLight,system-ui" font-size="10" letter-spacing="1.5" fill="#5b5d68">SU 100</text></svg>`}
+function gaugeNV(){return `<svg width="200" height="118" viewBox="0 0 200 118"><path d="M20 100A80 80 0 0 1 180 100" fill="none" stroke="#EFE9DA" stroke-width="16" stroke-linecap="round" stroke-dasharray="6 10"/><text x="100" y="90" text-anchor="middle" font-family="WidibaMedium,system-ui" font-size="30" fill="#6F6762">n.v.</text><text x="100" y="112" text-anchor="middle" font-family="WidibaLight,system-ui" font-size="10" letter-spacing="1.5" fill="#5b5d68">NON VALUTABILE</text></svg>`}
+function rilieviHtml(rep){const R=rep.rilievi||[];const opt=(o,cur)=>Object.entries(o).map(([k,v])=>`<option value="${k}"${cur===k?" selected":""}>${esc(v.l||v)}</option>`).join("");
+  return `<div class="area"><div class="ah">Rilievi · matrice degli interventi<span class="c">${R.length} rilievi · ${R.filter(r=>r.tipo==="obbligatoria").length} obbligatori</span></div>
+  <div class="req" style="border-top:0"><div class="acts"><button class="btn sm dark" onclick="genRilievi()">Genera dai «No» e «Parziale»</button><button class="btn sm ghost" onclick="addRilievo()">+ Aggiungi rilievo</button></div>
+  <div class="tiny" style="margin-top:6px">Per ogni rilievo: dove si trova, testo esatto, rischio, se la modifica è obbligatoria o un miglioramento, testo sostitutivo e funzione competente.</div></div>
+  ${R.map((r,i)=>`<div class="req${r.tipo==="obbligatoria"&&r.rischio==="alto"?" ko":""}"><div class="row2"><div><label class="lb" style="margin-top:0">Requisito</label><select class="inp" onchange="updRil(${i},'req',this.value)"><option value="">—</option>${CHECK_ITEMS.map(it=>`<option value="${it.id}"${r.req===it.id?" selected":""}>${it.id} · ${esc(it.t.slice(0,60))}</option>`).join("")}</select></div>
+    <div><label class="lb" style="margin-top:0">Pagina / sezione</label><input class="inp" value="${esc(r.sez)}" onchange="updRil(${i},'sez',this.value)" placeholder="es. Home, footer, Chi sono"></div></div>
+    <label class="lb">Testo rilevato</label><textarea class="inp" style="min-height:44px" onchange="updRil(${i},'testo',this.value)" placeholder="Testo esatto come compare sul sito">${esc(r.testo)}</textarea>
+    <div class="row2"><div><label class="lb">Rischio</label><select class="inp" onchange="updRil(${i},'rischio',this.value)">${opt(RISCHIO,r.rischio)}</select></div><div><label class="lb">Intervento</label><select class="inp" onchange="updRil(${i},'tipo',this.value)"><option value="obbligatoria"${r.tipo==="obbligatoria"?" selected":""}>Modifica obbligatoria</option><option value="miglioramento"${r.tipo==="miglioramento"?" selected":""}>Miglioramento suggerito</option></select></div></div>
+    <label class="lb">Testo sostitutivo proposto</label><textarea class="inp" style="min-height:44px" onchange="updRil(${i},'sost',this.value)" placeholder="Come riformulare">${esc(r.sost)}</textarea>
+    <div class="row2"><div><label class="lb">Funzione competente</label><select class="inp" onchange="updRil(${i},'funz',this.value)">${FUNZ.map(f=>`<option${r.funz===f?" selected":""}>${esc(f)}</option>`).join("")}</select></div><div><label class="lb">Evidenza</label><input class="inp" value="${esc(r.ev||"")}" onchange="updRil(${i},'ev',this.value)" placeholder="URL della pagina, screenshot"></div></div>
+    <div class="acts" style="margin-top:8px">${r.ai?'<span class="aisug" style="margin:0;flex:1">✦ proposto dalla verifica: controlla</span>':""}<button class="btn sm warn" onclick="REP.rep.rilievi.splice(${i},1);renderReport()">Elimina</button></div></div>`).join("")}</div>`}
+function updRil(i,k,v){const r=REP.rep.rilievi[i];r[k]=v;delete r.ai;if(k==="req"&&!r.funz)r.funz=funzOf(v);if(["rischio","tipo"].includes(k))renderReport()}
+function addRilievo(){REP.rep.rilievi.push({id:uid("r"),req:"",sez:"",testo:"",rischio:"medio",tipo:"obbligatoria",sost:"",funz:"Comunicazione Rete",ev:""});renderReport()}
+function genRilievi(){const have=new Set((REP.rep.rilievi||[]).map(r=>r.req));let n=0;
+  CHECK_ITEMS.forEach(it=>{const a=REP.rep.risposte[it.id];if(!a||!(a.v==="no"||a.v==="parz")||have.has(it.id))return;
+    REP.rep.rilievi.push({id:uid("r"),req:it.id,sez:"",testo:(a.ev||"")||"",rischio:a.v==="no"?(it.b?"alto":"medio"):(it.b?"medio":"basso"),tipo:(a.v==="no"||it.b)?"obbligatoria":"miglioramento",sost:"",funz:funzOf(it.id),ev:"",nota:a.note||""});n++});
+  renderReport();toast(n?n+" rilievi aggiunti: completa testo e sostitutivo":"Nessun nuovo rilievo da aggiungere")}
 function setAns(id,v){const r=REP.rep.risposte[id]=REP.rep.risposte[id]||{};r.v=v;delete r.ai;const y=$("rq_"+id).getBoundingClientRect().top;renderReport();const el=$("rq_"+id);if(el){const db=el.closest(".db");db.scrollTop+=el.getBoundingClientRect().top-y}}
 function setAnsNote(id,t){const r=REP.rep.risposte[id]=REP.rep.risposte[id]||{};r.note=t;delete r.ev}
 function fillRest(v){CHECK_ITEMS.forEach(it=>{if(!REP.rep.risposte[it.id]||!REP.rep.risposte[it.id].v){REP.rep.risposte[it.id]=Object.assign(REP.rep.risposte[it.id]||{},{v:it.c?"na":v})}});renderReport()}
-function genRichieste(){const L=[];CHECK_ITEMS.forEach(it=>{const r=REP.rep.risposte[it.id];if(r&&(r.v==="no"||r.v==="parz"))L.push("• "+it.t.replace(/^Il sito |^Nessun[ao]? /,m=>m)+(r.note?" — "+r.note.split("\n")[0]:"")+(it.b?" [bloccante]":""))});
+function genRichieste(){const R=REP.rep.rilievi||[];if(R.length){const ob=R.filter(r=>r.tipo==="obbligatoria"),mi=R.filter(r=>r.tipo!=="obbligatoria");const f=r=>{const it=CHECK_ITEMS.find(x=>x.id===r.req);return "• "+(r.sez?r.sez+": ":"")+(r.testo?"«"+r.testo+"»":(it?it.t:""))+(r.sost?" → «"+r.sost+"»":"")};
+  const t=(ob.length?"Modifiche obbligatorie, da completare entro 30 giorni:\n"+ob.map(f).join("\n"):"")+(mi.length?(ob.length?"\n\n":"")+"Miglioramenti suggeriti:\n"+mi.map(f).join("\n"):"");REP.rep.richieste=t;const el=$("repReq");if(el)el.value=t;return}
+  const L=[];CHECK_ITEMS.forEach(it=>{const r=REP.rep.risposte[it.id];if(r&&(r.v==="no"||r.v==="parz"))L.push("• "+it.t.replace(/^Il sito |^Nessun[ao]? /,m=>m)+(r.note?" — "+r.note.split("\n")[0]:"")+(it.b?" [bloccante]":""))});
   const t=L.length?"Ti chiediamo di adeguare il sito entro 30 giorni sui seguenti punti:\n"+L.join("\n"):"Nessun intervento richiesto.";REP.rep.richieste=t;const el=$("repReq");if(el)el.value=t}
 function saveReport(final){const {siteId,rep}=REP;const s=SITX[siteId];const sc=scoreOf(rep);
   if(final&&sc.miss){if(!confirm(sc.miss+" requisiti non sono compilati. Confermare comunque la verifica?"))return}
-  Object.assign(rep,{score:sc.score,ko:sc.ko,warn:sc.warn,by:rep.by||userName()||"—"});rep.stato=final?"conclusa":"bozza";rep.upd=nowIso();
+  Object.assign(rep,{score:sc.score,ko:sc.ko,warn:sc.warn,miss:sc.miss,by:rep.by||userName()||"—"});rep.stato=final?"conclusa":"bozza";rep.upd=nowIso();
   s.verifiche=s.verifiche||[];const i=s.verifiche.findIndex(v=>v.id===rep.id);if(i>=0)s.verifiche[i]=rep;else s.verifiche.push(rep);
   if(rep.risposte.A1&&rep.risposte.A1.v)s.autorizzato=rep.risposte.A1.v==="si"?true:rep.risposte.A1.v==="no"?false:s.autorizzato;
   touch(s);logAdd(null,final?"Verifica conclusa":"Verifica in bozza",s.url+" · voto "+sc.score+" · "+esitoOf(rep).l,{sito:siteId,cf:s.cf});
@@ -1252,25 +1287,27 @@ function reportHtml(forMail){const {siteId,rep}=REP;const s=SITX[siteId];const c
   return `<div style="font-family:${ff};color:#2C2E39;max-width:820px;margin:0 auto">
   <div style="display:flex;align-items:center;gap:10px">${forMail?"":molla}<span style="letter-spacing:.04em;font-size:15px">BANCA<b>WIDIBA</b></span><span style="margin-left:auto;font-size:11px;color:#5b5d68">Comunicazione Rete · ${esc(fmtD(today()))}</span></div>
   <div style="height:2px;background:#D03F65;width:40px;margin:8px 0 14px"></div>
-  <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#D03F65">Verifica sito personale autofinanziato · ${esc(periodLabel(rep.periodo))}</div>
+  <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#D03F65">${rep.contesto==="autorizzazione"?"Parere preliminare su nuovo sito personale":"Verifica sito personale autofinanziato · "+esc(periodLabel(rep.periodo))}</div>
   <div style="font-size:21px;margin:6px 0 2px;font-weight:bold">${esc(c.nome)}</div>
   <div style="font-size:13px;color:#5b5d68">${esc(href(s.url))} · ${esc(c.ruolo||"")}${c.rui?" · RUI "+esc(c.rui):""} · DM ${esc(c.dm||"—")} · AM ${esc(c.am||"—")}</div>
   <table style="width:100%;border-collapse:collapse;margin:16px 0"><tr>
-   <td style="width:150px;text-align:center;padding:12px;background:#F5F1E9;border-radius:10px"><div style="font-size:40px;font-weight:bold;color:${e.c}">${sc.score}</div><div style="font-size:10px;letter-spacing:.12em;color:#5b5d68">SU 100</div><div style="margin-top:6px;font-weight:bold;font-size:12px;color:${e.c};text-transform:uppercase;letter-spacing:.05em">${e.l}</div></td>
-   <td style="padding:6px 16px;font-size:12.5px;vertical-align:top"><div><b>Data verifica:</b> ${esc(fmtD(rep.data))} · <b>Verificato da:</b> ${esc(rep.by||userName()||"")}</div><div style="margin-top:4px"><b>Metodo:</b> ${esc(rep.metodo==="claude"?"verifica automatica con revisione di Comunicazione Rete":rep.metodo==="copilot"?"analisi assistita con revisione di Comunicazione Rete":"verifica manuale")}</div>
+   <td style="width:150px;text-align:center;padding:12px;background:#F5F1E9;border-radius:10px"><div style="font-size:40px;font-weight:bold;color:${e.c}">${e.k==="nv"?"n.v.":sc.score}</div><div style="font-size:10px;letter-spacing:.12em;color:#5b5d68">${e.k==="nv"?"NON VALUTABILE":"SU 100"}</div><div style="margin-top:6px;font-weight:bold;font-size:12px;color:${e.c};text-transform:uppercase;letter-spacing:.05em">${e.l}</div></td>
+   <td style="padding:6px 16px;font-size:12.5px;vertical-align:top"><div><b>Data verifica:</b> ${esc(fmtD(rep.data))} · <b>Verificato da:</b> ${esc(rep.by||userName()||"")}</div><div style="margin-top:4px"><b>Materiale verificato:</b> ${esc({online:"sito online",materiale:"PDF / HTML inviato dal consulente",entrambi:"materiale inviato e versione online confrontati"}[rep.fonte||"online"])}</div><div style="margin-top:4px"><b>Metodo:</b> ${esc(rep.metodo==="claude"?"verifica automatica con revisione di Comunicazione Rete":rep.metodo==="copilot"?"analisi assistita con revisione di Comunicazione Rete":"verifica manuale")}</div>
    ${rep.sintesi?`<div style="margin-top:8px;white-space:pre-wrap">${esc(rep.sintesi)}</div>`:""}${rep.richieste?`<div style="margin-top:10px;padding:10px 12px;background:#FBEFF2;border-left:3px solid #D03F65;white-space:pre-wrap"><b>Richieste</b><br>${esc(rep.richieste)}</div>`:""}</td></tr></table>
+  ${(rep.rilievi||[]).length?`<div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#D03F65;margin:18px 0 8px">Rilievi e interventi</div><table style="width:100%;border-collapse:collapse;font-size:11.5px"><tr style="background:#2C2E39;color:#fff"><th style="padding:6px 8px;text-align:left">Req.</th><th style="padding:6px 8px;text-align:left">Pagina</th><th style="padding:6px 8px;text-align:left">Testo rilevato</th><th style="padding:6px 8px;text-align:left">Rischio</th><th style="padding:6px 8px;text-align:left">Intervento</th><th style="padding:6px 8px;text-align:left">Testo sostitutivo</th><th style="padding:6px 8px;text-align:left">Funzione</th></tr>${rep.rilievi.map(r=>`<tr><td style="padding:6px 8px;border-bottom:1px solid #EFE9DA;vertical-align:top"><b>${esc(r.req)}</b></td><td style="padding:6px 8px;border-bottom:1px solid #EFE9DA;vertical-align:top">${esc(r.sez)}</td><td style="padding:6px 8px;border-bottom:1px solid #EFE9DA;vertical-align:top">${esc(r.testo)}${r.ev?`<div style="color:#74757F;font-size:10px">${esc(r.ev)}</div>`:""}</td><td style="padding:6px 8px;border-bottom:1px solid #EFE9DA;vertical-align:top;color:${(RISCHIO[r.rischio]||RISCHIO.medio).c};font-weight:bold">${(RISCHIO[r.rischio]||RISCHIO.medio).l}</td><td style="padding:6px 8px;border-bottom:1px solid #EFE9DA;vertical-align:top">${r.tipo==="obbligatoria"?"<b>Obbligatoria</b>":"Miglioramento"}</td><td style="padding:6px 8px;border-bottom:1px solid #EFE9DA;vertical-align:top">${esc(r.sost)}</td><td style="padding:6px 8px;border-bottom:1px solid #EFE9DA;vertical-align:top">${esc(r.funz)}</td></tr>`).join("")}</table>`:""}
+  <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#D03F65;margin:18px 0 8px">Checklist</div>
   <table style="width:100%;border-collapse:collapse">${rows}</table>
-  <div style="margin-top:16px;font-size:10px;color:#74757F;line-height:1.5">Voto = somma dei pesi dei requisiti rispettati sul totale applicabile (Parziale = metà peso). Un requisito bloccante non rispettato rende il sito non conforme. Checklist v${esc(rep.checkVer||CHECK_VER)} basata su: Guida del Consulente Finanziario 9247D00044 (§5, §6.7, §6.8), Linee guida Assoreti per il codice interno di comportamento (all. circ. 13/26, art. 8), Reg. IVASS 40/2018 e Provv. 128/2023, art. 35 DPR 633/1972, Linee guida cookie del Garante privacy (10/6/2021). Documento ad uso interno.</div></div>`}
+  <div style="margin-top:16px;font-size:10px;color:#74757F;line-height:1.5">Voto = somma dei pesi dei requisiti rispettati sul totale applicabile (Parziale = metà peso). Un requisito bloccante non rispettato rende il sito non conforme. Checklist v${esc(rep.checkVer||CHECK_VER)} basata su: Guida del Consulente Finanziario 9247D00044 (§5, §6.7, §6.8), Linee guida Assoreti per il codice interno di comportamento (all. circ. 13/26, art. 8), Reg. IVASS 40/2018 e Provv. 128/2023, art. 35 DPR 633/1972, Linee guida cookie del Garante privacy (10/6/2021). ${rep.contesto==="autorizzazione"?" «Approvabile con modifiche» è un orientamento preliminare: non è un'autorizzazione alla pubblicazione né un parere vincolante di Compliance o Legale.":""}${esitoOf(rep).k==="nv"?" Esito «Non valutabile»: l'istruttoria è incompleta e l'assenza di rilievi non vale come conformità.":""} Documento ad uso interno.</div></div>`}
 function printReport(){const pa=$("printArea");pa.innerHTML=reportHtml(false);document.body.classList.add("printing-report");setTimeout(()=>{window.print();setTimeout(()=>{document.body.classList.remove("printing-report");pa.innerHTML=""},400)},60)}
 function reportFile(){const {siteId,rep}=REP;const c=CFX[SITX[siteId].cf];return {name:"Verifica_sito_"+c.nome.replace(/[^A-Za-z0-9]+/g,"_")+"_"+rep.periodo+".html",html:`<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><title>Verifica sito · ${esc(c.nome)}</title><style>@page{size:A4;margin:12mm}body{margin:20px;background:#fff}</style></head><body>${reportHtml(true)}</body></html>`}}
 function dlReportHtml(){const f=reportFile();dlBlob(new Blob([f.html],{type:"text/html"}),f.name)}
 function mailParts(){const {siteId,rep}=REP;const s=SITX[siteId];const c=CFX[s.cf];const sc=scoreOf(rep);const e=esitoOf(Object.assign({},rep,sc));
   const to=[c.mail].filter(Boolean),cc=[c.dmMail,c.amMail].concat(A.impostazioni.cc||DEFAULT_CC).filter(Boolean).filter((x,i,a)=>a.indexOf(x)===i&&!to.includes(x));
-  const subj="Verifica sito personale · "+c.nome+" · "+periodLabel(rep.periodo);
+  const subj=(rep.contesto==="autorizzazione"?"Sito personale · parere preliminare · ":"Verifica sito personale · ")+c.nome+(rep.contesto==="autorizzazione"?"":" · "+periodLabel(rep.periodo));
   const nome=c.nome.split(" ").slice(-1)[0];
-  const text=`Ciao ${nome},\n\nnell'ambito dei controlli semestrali sui siti personali autofinanziati (Guida del Consulente Finanziario, par. 6.8) abbiamo verificato il tuo sito:\n${href(s.url)}\n\nEsito: ${e.l} · voto ${sc.score}/100\n${rep.sintesi?"\n"+rep.sintesi+"\n":""}\n${rep.richieste||""}\n\nTrovi il report completo in allegato. Per qualsiasi dubbio scrivici a comunicazionerete@widiba.it.\n\nUn saluto,\nComunicazione Rete · Banca Widiba`;
+  const text=`Ciao ${nome},\n\nnell'ambito dei controlli semestrali sui siti personali autofinanziati (Guida del Consulente Finanziario, par. 6.8) abbiamo verificato il tuo sito:\n${href(s.url)}\n\nEsito: ${e.l}${e.k==="nv"?"":" · voto "+sc.score+"/100"}\n${rep.sintesi?"\n"+rep.sintesi+"\n":""}\n${rep.richieste||""}\n\nTrovi il report completo in allegato. Per qualsiasi dubbio scrivici a comunicazionerete@widiba.it.\n\nUn saluto,\nComunicazione Rete · Banca Widiba`;
   const html=`<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#2C2E39;line-height:1.5"><p>Ciao ${esc(nome)},</p><p>nell'ambito dei controlli semestrali sui siti personali autofinanziati (Guida del Consulente Finanziario, par. 6.8) abbiamo verificato il tuo sito: <a href="${esc(href(s.url))}">${esc(s.url)}</a></p>
-   <p style="padding:10px 14px;background:#F5F1E9;border-left:4px solid ${e.c}"><b style="color:${e.c}">${e.l}</b> · voto <b>${sc.score}/100</b></p>${rep.sintesi?`<p style="white-space:pre-wrap">${esc(rep.sintesi)}</p>`:""}${rep.richieste?`<p style="white-space:pre-wrap">${esc(rep.richieste)}</p>`:""}
+   <p style="padding:10px 14px;background:#F5F1E9;border-left:4px solid ${e.c}"><b style="color:${e.c}">${e.l}</b>${e.k==="nv"?"":` · voto <b>${sc.score}/100</b>`}</p>${rep.sintesi?`<p style="white-space:pre-wrap">${esc(rep.sintesi)}</p>`:""}${rep.richieste?`<p style="white-space:pre-wrap">${esc(rep.richieste)}</p>`:""}
    <p>Trovi il report completo in allegato. Per qualsiasi dubbio scrivici a <a href="mailto:comunicazionerete@widiba.it">comunicazionerete@widiba.it</a>.</p><p>Un saluto,<br>Comunicazione Rete · Banca Widiba</p></div>`;
   return {to,cc,subj,text,html}}
 function mailReport(kind){const m=mailParts();const {siteId,rep}=REP;const s=SITX[siteId];
@@ -1300,7 +1337,7 @@ async function dispatchSimple(wf,msg){try{await ghDispatch(wf,{});toast(msg+": i
 /* ---------------- ponte Copilot ---------------- */
 function copilotPrompt(){const {siteId}=REP;const s=SITX[siteId];const c=CFX[s.cf];
   const items=CHECK_ITEMS.map(i=>`${i.id}${i.b?" [BLOCCANTE]":""}${i.c?" [SE APPLICABILE]":""}: ${i.t} (fonte: ${i.s})`).join("\n");
-  const t=`Sei un analista di Compliance di Banca Widiba. Verifica il sito personale del consulente finanziario ${c.nome} (consulente finanziario abilitato all'offerta fuori sede di Banca Widiba${c.rui?", RUI "+c.rui:""}):\n${href(s.url)}\n\nApri e leggi tutte le pagine del sito (home, chi sono, contatti, articoli/news, privacy e cookie policy, footer) e valuta ogni requisito della checklist. Usa anche le normative interne Widiba che conosci (Guida del Consulente Finanziario 9247D00044, decalogo comunicazioni) e le linee guida Assoreti.\n\nCHECKLIST\n${items}\n\nPer ogni requisito rispondi con: "si" (rispettato), "parz" (parzialmente), "no" (non rispettato) oppure "na" (non applicabile), una nota breve e, se possibile, l'evidenza (pagina e frase). Distingui i rilievi certi da quelli da approfondire nella nota.\n\nRispondi SOLO con un JSON in questo formato, senza testo prima o dopo:\n{"risposte":{"A1":{"v":"si|parz|no|na","note":"…","ev":"…"}, … tutti gli ID …},"sintesi":"valutazione complessiva in 2-4 frasi","richieste":"interventi da chiedere al consulente, uno per riga"}\n\nNota: per A1 (autorizzazione interna) rispondi "na" se non hai informazioni.`;
+  const t=`Sei un analista di Compliance di Banca Widiba. Verifica il sito personale del consulente finanziario ${c.nome} (consulente finanziario abilitato all'offerta fuori sede di Banca Widiba${c.rui?", RUI "+c.rui:""}):\n${href(s.url)}\n\nApri e leggi tutte le pagine del sito (home, chi sono, contatti, articoli/news, privacy e cookie policy, footer) e valuta ogni requisito della checklist. Usa anche le normative interne Widiba che conosci (Guida del Consulente Finanziario 9247D00044, decalogo comunicazioni) e le linee guida Assoreti.\n\nCHECKLIST\n${items}\n\nPer ogni requisito rispondi con: "si" (rispettato), "parz" (parzialmente), "no" (non rispettato) oppure "na" (non applicabile), una nota breve e, se possibile, l'evidenza (pagina e frase). Distingui i rilievi certi da quelli da approfondire nella nota.\n\nRispondi SOLO con un JSON in questo formato, senza testo prima o dopo:\n{"risposte":{"A1":{"v":"si|parz|no|na","note":"…","ev":"…"}, … tutti gli ID …},"rilievi":[{"req":"ID requisito","sez":"pagina o sezione","testo":"testo esatto rilevato","rischio":"alto|medio|basso","tipo":"obbligatoria|miglioramento","sost":"testo sostitutivo proposto","funz":"Comunicazione Rete|Compliance|Legale|Brand e Customer Experience|Tutela Privacy","ev":"URL della pagina"}],"sintesi":"valutazione complessiva in 2-4 frasi","richieste":"interventi da chiedere al consulente, uno per riga"}\n\nRegole: per A1 (autorizzazione interna) rispondi "na" se non hai informazioni. Se il sito non è accessibile non dare un parere: scrivi H1 "no" con il motivo e lascia gli altri "na". La dicitura di rischio non neutralizza un claim fuorviante: proponi sempre un testo sostitutivo. Verifica la versione online, non solo il materiale inviato.`;
   copyText(t,"Richiesta copiata: incollala in Copilot, poi copia la sua risposta e premi «Incolla risposta Copilot»")}
 function copilotPaste(){modal("Incolla la risposta di Copilot",`<div class="tiny" style="margin-bottom:8px">Incolla qui tutto il testo della risposta: il tool cerca il JSON con le risposte.</div><textarea class="inp" id="mCop" style="min-height:220px;font-family:ui-monospace,Menlo,monospace;font-size:12px"></textarea>`,
   [["Annulla","ghost",closeModal],["Importa","primary",()=>{const t=$("mCop").value;const j=parseLooseJson(t);if(!j||!j.risposte){toast("Non trovo il JSON con le risposte",4000);return}

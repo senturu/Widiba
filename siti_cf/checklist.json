@@ -1,5 +1,5 @@
 {
- "versione": "1.0",
+ "versione": "1.1",
  "aree": [
   {
    "a": "A",
@@ -11,7 +11,8 @@
      "s": "Guida CF 9247D00044 §6.7.4 e §6.8 p.1",
      "b": 1,
      "w": 6,
-     "m": 1
+     "m": 1,
+     "h": "Cerca la mail di autorizzazione di Comunicazione Rete. Per un sito nuovo la verifica è preliminare: non vale come autorizzazione."
     },
     {
      "id": "A2",
@@ -38,21 +39,24 @@
      "t": "Indica lo status di consulente finanziario abilitato all'offerta fuori sede iscritto all'Albo OCF",
      "s": "Linee guida Assoreti (all. circ. 13/26) art. 8 i)",
      "b": 1,
-     "w": 6
+     "w": 6,
+     "h": "Preferire la denominazione regolamentare «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.»; «monomandatario» da solo non basta."
     },
     {
      "id": "B2",
      "t": "Indica la denominazione dell'intermediario per cui opera (Banca Widiba S.p.A.)",
      "s": "Assoreti art. 8 i); Guida CF §5.4",
      "b": 0,
-     "w": 5
+     "w": 5,
+     "h": "Footer chiaro: separare qualifica del CF, intermediario preponente e attività assicurativa. Formule come «Intermediario soggetto alla vigilanza IVASS e Consob» sono ambigue."
     },
     {
      "id": "B3",
      "t": "L'iscrizione all'Albo OCF è verificabile (dati corretti, coerenti con l'Albo)",
      "s": "Art. 31 TUF; Albo OCF",
      "b": 0,
-     "w": 3
+     "w": 3,
+     "h": "Controllare numero OCF e matricola RUI sui registri ufficiali; non inserire qualifiche non confermate."
     },
     {
      "id": "B4",
@@ -120,7 +124,8 @@
      "t": "Nessuna proposta di consulenza né raccomandazione di investimento, personalizzata o generalizzata",
      "s": "Guida CF §6.7; Assoreti art. 8 iv)",
      "b": 1,
-     "w": 7
+     "w": 7,
+     "h": "Un target professionale (es. avvocati, notai) è ammesso come posizionamento, ma non deve far discendere l'adeguatezza di prodotti o servizi dall'appartenenza professionale."
     },
     {
      "id": "D3",
@@ -141,7 +146,8 @@
      "t": "Nessuna promessa di risultato, garanzia o rendimento non contestualizzato; messaggi chiari e non fuorvianti",
      "s": "Assoreti art. 8 v)-vii); MiFID II",
      "b": 1,
-     "w": 5
+     "w": 5,
+     "h": "Claim come «la soluzione», «proteggi il patrimonio», «trasforma un problema in opportunità» suggeriscono risultati certi: proporre un testo sostitutivo. La dicitura di rischio da sola non neutralizza un claim fuorviante."
     },
     {
      "id": "D6",
@@ -231,7 +237,8 @@
      "t": "Cookie e tracker non tecnici solo dopo consenso, con banner Accetta / Rifiuta",
      "s": "Garante privacy, Linee guida cookie 10/6/2021",
      "b": 0,
-     "w": 4
+     "w": 4,
+     "h": "Verificare sul sito online (non sul PDF) l'assenza di GA4, GTM, Meta Pixel, LinkedIn Insight, mappe, video, font o altri servizi terzi non dichiarati."
     },
     {
      "id": "F3",
@@ -252,7 +259,8 @@
      "s": "Reg. IVASS 40/2018 artt. 5-6 (Provv. 128/2023); Guida CF §6.7.5",
      "b": 1,
      "w": 5,
-     "c": 1
+     "c": 1,
+     "h": "La sola presenza di una pagina «IVASS e reclami» non prova l'adempimento: controllare il RUI."
     },
     {
      "id": "G2",
@@ -273,14 +281,16 @@
      "t": "Il sito è online e raggiungibile in HTTPS",
      "s": "Controllo tecnico",
      "b": 1,
-     "w": 3
+     "w": 3,
+     "h": "Se il sito non è accessibile l'esito è «Non valutabile»: non interpretare l'assenza di rilievi come conformità."
     },
     {
      "id": "H2",
      "t": "Link funzionanti; analytics, pixel e incorporamenti coerenti con l'informativa",
      "s": "Controllo tecnico",
      "b": 0,
-     "w": 2
+     "w": 2,
+     "h": "Annotare hosting e fornitori (es. Vercel, Wix, WordPress) e i servizi terzi incorporati."
     }
    ]
   }
