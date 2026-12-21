@@ -1,0 +1,4238 @@
+{
+ "aggiornato": "2026-12-21T14:07:32",
+ "n": 529,
+ "siti": {
+  "abramoromanelli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Abramo Romanelli | Chi sono",
+   "why": "",
+   "final": "https://abramoromanelli.consulente.widiba.it",
+   "at": "2026-12-21T14:05:47"
+  },
+  "adolfoscandurra.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Adolfo Scandurra | Chi sono",
+   "why": "",
+   "final": "https://adolfoscandurra.consulente.widiba.it",
+   "at": "2026-12-21T14:05:47"
+  },
+  "agostinofortunato.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Agostino Stefano Fortunato | Chi sono",
+   "why": "",
+   "final": "https://agostinofortunato.consulente.widiba.it",
+   "at": "2026-12-21T14:05:47"
+  },
+  "albertorita.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Alberto Rita | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://albertorita.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:05:48"
+  },
+  "aldograsso.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Aldo Grasso | Chi sono",
+   "why": "",
+   "final": "https://aldograsso.consulente.widiba.it",
+   "at": "2026-12-21T14:05:47"
+  },
+  "alessandrabianchi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alessandra Bianchi | Chi sono",
+   "why": "",
+   "final": "https://alessandrabianchi.consulente.widiba.it",
+   "at": "2026-12-21T14:05:47"
+  },
+  "alessandrabianchifinanzapersonale.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "final": "https://alessandrabianchifinanzapersonale.it",
+   "at": "2026-12-21T14:05:46"
+  },
+  "alessandracapparella.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alessandra Capparella | Chi sono",
+   "why": "",
+   "final": "https://alessandracapparella.consulente.widiba.it",
+   "at": "2026-12-21T14:05:47"
+  },
+  "alessandrapodda.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alessandra Podda | Chi sono",
+   "why": "",
+   "final": "https://alessandrapodda.consulente.widiba.it",
+   "at": "2026-12-21T14:05:47"
+  },
+  "alessandroalbanese.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alessandro Albanese | Chi sono",
+   "why": "",
+   "final": "https://alessandroalbanese.consulente.widiba.it",
+   "at": "2026-12-21T14:05:47"
+  },
+  "alessandrocapaccioli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alessandro Capaccioli | Chi sono",
+   "why": "",
+   "final": "https://alessandrocapaccioli.consulente.widiba.it",
+   "at": "2026-12-21T14:05:47"
+  },
+  "alessandrocaserta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alessandro Caserta | Chi sono",
+   "why": "",
+   "final": "https://alessandrocaserta.consulente.widiba.it",
+   "at": "2026-12-21T14:05:48"
+  },
+  "alessandrodalessandro.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Alessandro D'Alessandro | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://alessandrodalessandro.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:05:48"
+  },
+  "alessandroferrari.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alessandro Ferrari | Chi sono",
+   "why": "",
+   "final": "https://alessandroferrari.consulente.widiba.it",
+   "at": "2026-12-21T14:05:48"
+  },
+  "alessandropazienti.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Alessandro Pazienti | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://alessandropazienti.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:05:49"
+  },
+  "alessandropiazza.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alessandro Piazza | Chi sono",
+   "why": "",
+   "final": "https://alessandropiazza.consulente.widiba.it",
+   "at": "2026-12-21T14:05:48"
+  },
+  "alessandrorobertobreda.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alessandro Roberto Breda | Chi sono",
+   "why": "",
+   "final": "https://alessandrorobertobreda.consulente.widiba.it",
+   "at": "2026-12-21T14:05:48"
+  },
+  "alessiobianco.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alessio Bianco | Chi sono",
+   "why": "",
+   "final": "https://alessiobianco.consulente.widiba.it",
+   "at": "2026-12-21T14:05:48"
+  },
+  "alessiomandrillo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alessio Mandrillo | Chi sono",
+   "why": "",
+   "final": "https://alessiomandrillo.consulente.widiba.it",
+   "at": "2026-12-21T14:05:48"
+  },
+  "alessiosacchitello.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Alessio Sacchitello | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://alessiosacchitello.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:05:49"
+  },
+  "alfonsopicaro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alfonso Picaro | Chi sono",
+   "why": "",
+   "final": "https://alfonsopicaro.consulente.widiba.it",
+   "at": "2026-12-21T14:05:49"
+  },
+  "alfredogoracci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alfredo Goracci | Chi sono",
+   "why": "",
+   "final": "https://alfredogoracci.consulente.widiba.it",
+   "at": "2026-12-21T14:05:49"
+  },
+  "alfredomagrini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alfredo Magrini | Chi sono",
+   "why": "",
+   "final": "https://alfredomagrini.consulente.widiba.it",
+   "at": "2026-12-21T14:05:49"
+  },
+  "alfredviti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alfred Viti | Chi sono",
+   "why": "",
+   "final": "https://alfredviti.consulente.widiba.it",
+   "at": "2026-12-21T14:05:49"
+  },
+  "alonsoalcaro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alonso Alcaro | Chi sono",
+   "why": "",
+   "final": "https://alonsoalcaro.consulente.widiba.it",
+   "at": "2026-12-21T14:05:49"
+  },
+  "alvarodigiuseppe.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Alvaro Di Giuseppe | Chi sono",
+   "why": "",
+   "final": "https://alvarodigiuseppe.consulente.widiba.it",
+   "at": "2026-12-21T14:05:49"
+  },
+  "amatosantantonio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Amato Santantonio | Chi sono",
+   "why": "",
+   "final": "https://amatosantantonio.consulente.widiba.it",
+   "at": "2026-12-21T14:05:50"
+  },
+  "andreaberti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea Berti | Chi sono",
+   "why": "",
+   "final": "https://andreaberti.consulente.widiba.it",
+   "at": "2026-12-21T14:05:50"
+  },
+  "andreadiberto.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea Di Berto | Chi sono",
+   "why": "",
+   "final": "https://andreadiberto.consulente.widiba.it",
+   "at": "2026-12-21T14:05:50"
+  },
+  "andreadicristofaro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea di Cristofaro | Chi sono",
+   "why": "",
+   "final": "https://andreadicristofaro.consulente.widiba.it",
+   "at": "2026-12-21T14:05:50"
+  },
+  "andreadragone.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea Dragone | Chi sono",
+   "why": "",
+   "final": "https://andreadragone.consulente.widiba.it",
+   "at": "2026-12-21T14:05:50"
+  },
+  "andreaferrari.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea Ferrari | Chi sono",
+   "why": "",
+   "final": "https://andreaferrari.consulente.widiba.it",
+   "at": "2026-12-21T14:05:50"
+  },
+  "andreagalleri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea Galleri | Chi sono",
+   "why": "",
+   "final": "https://andreagalleri.consulente.widiba.it",
+   "at": "2026-12-21T14:05:50"
+  },
+  "andreagualdi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea Gualdi | Chi sono",
+   "why": "",
+   "final": "https://andreagualdi.consulente.widiba.it",
+   "at": "2026-12-21T14:05:50"
+  },
+  "andreainvernizziangelini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea Invernizzi Angelini | Chi sono",
+   "why": "",
+   "final": "https://andreainvernizziangelini.consulente.widiba.it",
+   "at": "2026-12-21T14:05:50"
+  },
+  "andreamantoan.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea Mantoan | Chi sono",
+   "why": "",
+   "final": "https://andreamantoan.consulente.widiba.it",
+   "at": "2026-12-21T14:05:50"
+  },
+  "andreamasino.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea Masino | Chi sono",
+   "why": "",
+   "final": "https://andreamasino.consulente.widiba.it",
+   "at": "2026-12-21T14:05:51"
+  },
+  "andreamattioli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea Mattioli | Chi sono",
+   "why": "",
+   "final": "https://andreamattioli.consulente.widiba.it",
+   "at": "2026-12-21T14:05:51"
+  },
+  "andrearossetti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea Rossetti | Chi sono",
+   "why": "",
+   "final": "https://andrearossetti.consulente.widiba.it",
+   "at": "2026-12-21T14:05:51"
+  },
+  "andreascardovelli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea Scardovelli | Chi sono",
+   "why": "",
+   "final": "https://andreascardovelli.consulente.widiba.it",
+   "at": "2026-12-21T14:05:51"
+  },
+  "andreasellini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Andrea Sellini | Chi sono",
+   "why": "",
+   "final": "https://andreasellini.consulente.widiba.it",
+   "at": "2026-12-21T14:05:51"
+  },
+  "angeladigiacomo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Angela Di Giacomo | Chi sono",
+   "why": "",
+   "final": "https://angeladigiacomo.consulente.widiba.it",
+   "at": "2026-12-21T14:05:51"
+  },
+  "angelaninivaggi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Angela Ninivaggi | Chi sono",
+   "why": "",
+   "final": "https://angelaninivaggi.consulente.widiba.it",
+   "at": "2026-12-21T14:05:51"
+  },
+  "angelopellegrini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Angelo Pellegrini | Chi sono",
+   "why": "",
+   "final": "https://angelopellegrini.consulente.widiba.it",
+   "at": "2026-12-21T14:05:51"
+  },
+  "annaiacuvelle.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Anna Iacuvelle | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://annaiacuvelle.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:05:52"
+  },
+  "annamariavozza.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Anna Maria Vozza | Chi sono",
+   "why": "",
+   "final": "https://annamariavozza.consulente.widiba.it",
+   "at": "2026-12-21T14:05:51"
+  },
+  "annaminciotti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Anna Minciotti | Chi sono",
+   "why": "",
+   "final": "https://annaminciotti.consulente.widiba.it",
+   "at": "2026-12-21T14:05:52"
+  },
+  "antonellaaugello.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonella Augello | Chi sono",
+   "why": "",
+   "final": "https://antonellaaugello.consulente.widiba.it",
+   "at": "2026-12-21T14:05:52"
+  },
+  "antonellamagri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonella Magrì | Chi sono",
+   "why": "",
+   "final": "https://antonellamagri.consulente.widiba.it",
+   "at": "2026-12-21T14:05:52"
+  },
+  "antonellapirone.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonella Pirone | Chi sono",
+   "why": "",
+   "final": "https://antonellapirone.consulente.widiba.it",
+   "at": "2026-12-21T14:05:52"
+  },
+  "antonellapulzone.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonietta Pulzone | Chi sono",
+   "why": "",
+   "final": "https://antonellapulzone.consulente.widiba.it",
+   "at": "2026-12-21T14:05:52"
+  },
+  "antonioannunziata.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonio Annunziata | Chi sono",
+   "why": "",
+   "final": "https://antonioannunziata.consulente.widiba.it",
+   "at": "2026-12-21T14:05:52"
+  },
+  "antonioannunziata.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonio Annunziata | Chi sono",
+   "why": "",
+   "final": "https://antonioannunziata.consulente.widiba.it/",
+   "at": "2026-12-21T14:05:53"
+  },
+  "antoniobarone.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonio Barone | Chi sono",
+   "why": "",
+   "final": "https://antoniobarone.consulente.widiba.it",
+   "at": "2026-12-21T14:05:52"
+  },
+  "antoniolosito.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonio Losito | Chi sono",
+   "why": "",
+   "final": "https://antoniolosito.consulente.widiba.it",
+   "at": "2026-12-21T14:05:52"
+  },
+  "antoniomarinaccio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonio Marinaccio | Chi sono",
+   "why": "",
+   "final": "https://antoniomarinaccio.consulente.widiba.it",
+   "at": "2026-12-21T14:05:53"
+  },
+  "antoniomilite.com": {
+   "s": "online",
+   "http": 200,
+   "t": "Home - Antonio Milite",
+   "why": "",
+   "final": "https://antoniomilite.com",
+   "at": "2026-12-21T14:05:57"
+  },
+  "antoniomilite.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonio Milite | Chi sono",
+   "why": "",
+   "final": "https://antoniomilite.consulente.widiba.it",
+   "at": "2026-12-21T14:05:53"
+  },
+  "antoniominieri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonio Minieri | Chi sono",
+   "why": "",
+   "final": "https://antoniominieri.consulente.widiba.it",
+   "at": "2026-12-21T14:05:53"
+  },
+  "antoniopirozzi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonio Pirozzi | Chi sono",
+   "why": "",
+   "final": "https://antoniopirozzi.consulente.widiba.it",
+   "at": "2026-12-21T14:05:53"
+  },
+  "antonioscarpato.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonio Scarpato | Chi sono",
+   "why": "",
+   "final": "https://antonioscarpato.consulente.widiba.it",
+   "at": "2026-12-21T14:05:53"
+  },
+  "antonioscicchitano.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Antonio Scicchitano | Chi sono",
+   "why": "",
+   "final": "https://antonioscicchitano.consulente.widiba.it",
+   "at": "2026-12-21T14:05:53"
+  },
+  "ariannamingolla.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Arianna Mingolla | Chi sono",
+   "why": "",
+   "final": "https://ariannamingolla.consulente.widiba.it",
+   "at": "2026-12-21T14:05:53"
+  },
+  "armandocapuano.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Armando Capuano | Chi sono",
+   "why": "",
+   "final": "https://armandocapuano.consulente.widiba.it",
+   "at": "2026-12-21T14:05:53"
+  },
+  "arturocangialosi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Arturo Cangialosi | Chi sono",
+   "why": "",
+   "final": "https://arturocangialosi.consulente.widiba.it",
+   "at": "2026-12-21T14:05:54"
+  },
+  "asiaazzolini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Asia Azzolini | Chi sono",
+   "why": "",
+   "final": "https://asiaazzolini.consulente.widiba.it",
+   "at": "2026-12-21T14:05:54"
+  },
+  "barbarabrollo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Barbara Brollo | Chi sono",
+   "why": "",
+   "final": "https://barbarabrollo.consulente.widiba.it",
+   "at": "2026-12-21T14:05:54"
+  },
+  "barbaracipriani.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Barbara Cipriani | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://barbaracipriani.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:05:54"
+  },
+  "barbarastrapazzini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Barbara Strapazzini | Chi sono",
+   "why": "",
+   "final": "https://barbarastrapazzini.consulente.widiba.it",
+   "at": "2026-12-21T14:05:54"
+  },
+  "barbarastrapazzini.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "final": "https://barbarastrapazzini.it",
+   "at": "2026-12-21T14:05:54"
+  },
+  "berti-investments.com": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesco Berti - Consulente finanziario",
+   "why": "",
+   "final": "https://www.berti-investments.com/",
+   "at": "2026-12-21T14:05:57"
+  },
+  "biagioreina.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Biagio Reina | Chi sono",
+   "why": "",
+   "final": "https://biagioreina.consulente.widiba.it",
+   "at": "2026-12-21T14:05:54"
+  },
+  "biagioreina.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "final": "https://biagioreina.it",
+   "at": "2026-12-21T14:05:54"
+  },
+  "biagiorita.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Biagio Rita | Chi sono",
+   "why": "",
+   "final": "https://biagiorita.consulente.widiba.it",
+   "at": "2026-12-21T14:05:55"
+  },
+  "biagioschiattino.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Biagio Schiattino | Chi sono",
+   "why": "",
+   "final": "https://biagioschiattino.consulente.widiba.it",
+   "at": "2026-12-21T14:05:55"
+  },
+  "brunopolo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Bruno Polo | Chi sono",
+   "why": "",
+   "final": "https://brunopolo.consulente.widiba.it",
+   "at": "2026-12-21T14:05:55"
+  },
+  "brunosalvatelli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Bruno Salvatelli | Chi sono",
+   "why": "",
+   "final": "https://brunosalvatelli.consulente.widiba.it",
+   "at": "2026-12-21T14:05:55"
+  },
+  "camillogastaldi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Camillo Gastaldi | Chi sono",
+   "why": "",
+   "final": "https://camillogastaldi.consulente.widiba.it",
+   "at": "2026-12-21T14:05:55"
+  },
+  "carlatriacca.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Carla Triacca | Chi sono",
+   "why": "",
+   "final": "https://carlatriacca.consulente.widiba.it",
+   "at": "2026-12-21T14:05:55"
+  },
+  "carlocastagnoli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Carlo Castagnoli | Chi sono",
+   "why": "",
+   "final": "https://carlocastagnoli.consulente.widiba.it",
+   "at": "2026-12-21T14:05:55"
+  },
+  "carmelaperrucci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Carmela Perrucci | Chi sono",
+   "why": "",
+   "final": "https://carmelaperrucci.consulente.widiba.it",
+   "at": "2026-12-21T14:05:55"
+  },
+  "carmelobarbiero.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Carmelo Barbiero | Chi sono",
+   "why": "",
+   "final": "https://carmelobarbiero.consulente.widiba.it",
+   "at": "2026-12-21T14:05:56"
+  },
+  "carmelomoscato.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Carmelo Moscato | Chi sono",
+   "why": "",
+   "final": "https://carmelomoscato.consulente.widiba.it",
+   "at": "2026-12-21T14:05:56"
+  },
+  "carminamorettacoviello.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Carmina Moretta Coviello | Chi sono",
+   "why": "",
+   "final": "https://carminamorettacoviello.consulente.widiba.it",
+   "at": "2026-12-21T14:05:56"
+  },
+  "carminebussone.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Carmine Bussone | Chi sono",
+   "why": "",
+   "final": "https://carminebussone.consulente.widiba.it",
+   "at": "2026-12-21T14:05:56"
+  },
+  "caterinadevecchi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Caterina De Vecchi | Chi sono",
+   "why": "",
+   "final": "https://caterinadevecchi.consulente.widiba.it",
+   "at": "2026-12-21T14:05:56"
+  },
+  "catiafinocchio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Catia Finocchio | Chi sono",
+   "why": "",
+   "final": "https://catiafinocchio.consulente.widiba.it",
+   "at": "2026-12-21T14:05:56"
+  },
+  "cfmarcorizzo.net": {
+   "s": "online",
+   "http": 200,
+   "t": "Marco Rizzo | Consulente Finanziario a Treviso – Widiba",
+   "why": "",
+   "final": "https://www.cfmarcorizzo.it/",
+   "at": "2026-12-21T14:05:57"
+  },
+  "cherindogargiulo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Cherindo Gargiulo | Chi sono",
+   "why": "",
+   "final": "https://cherindogargiulo.consulente.widiba.it",
+   "at": "2026-12-21T14:05:56"
+  },
+  "chiaracalovi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Chiara Calovi | Chi sono",
+   "why": "",
+   "final": "https://chiaracalovi.consulente.widiba.it",
+   "at": "2026-12-21T14:05:57"
+  },
+  "christianspampinato.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Christian Spampinato | Chi sono",
+   "why": "",
+   "final": "https://christianspampinato.consulente.widiba.it",
+   "at": "2026-12-21T14:05:57"
+  },
+  "cinziasarpa.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Cinzia Sarpa | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://cinziasarpa.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:05:57"
+  },
+  "claudiabellini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Claudia Bellini | Chi sono",
+   "why": "",
+   "final": "https://claudiabellini.consulente.widiba.it",
+   "at": "2026-12-21T14:05:57"
+  },
+  "claudiocandotti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Claudio Candotti | Chi sono",
+   "why": "",
+   "final": "https://claudiocandotti.consulente.widiba.it",
+   "at": "2026-12-21T14:05:57"
+  },
+  "claudiofestuccia.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Claudio Festuccia | Chi sono",
+   "why": "",
+   "final": "https://claudiofestuccia.consulente.widiba.it",
+   "at": "2026-12-21T14:05:57"
+  },
+  "claudiosaccucci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Claudio Saccucci | Chi sono",
+   "why": "",
+   "final": "https://claudiosaccucci.consulente.widiba.it",
+   "at": "2026-12-21T14:05:57"
+  },
+  "cletomeneghello.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Cleto Meneghello | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://cletomeneghello.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:05:58"
+  },
+  "concettinarinaldi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Concettina Rinaldi | Chi sono",
+   "why": "",
+   "final": "https://concettinarinaldi.consulente.widiba.it",
+   "at": "2026-12-21T14:05:58"
+  },
+  "consulenzafinanziariapersonale.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "final": "https://consulenzafinanziariapersonale.it",
+   "at": "2026-12-21T14:05:57"
+  },
+  "cosimosolimeo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Cosimo Solimeo | Chi sono",
+   "why": "",
+   "final": "https://cosimosolimeo.consulente.widiba.it",
+   "at": "2026-12-21T14:05:58"
+  },
+  "costantinocutolo.com": {
+   "s": "online",
+   "http": 200,
+   "t": "Costantino Cutolo | Consulente Finanziario",
+   "why": "",
+   "final": "https://www.costantinocutolo.com/",
+   "at": "2026-12-21T14:05:57"
+  },
+  "costantinocutolo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Costantino Cutolo | Chi sono",
+   "why": "",
+   "final": "https://costantinocutolo.consulente.widiba.it",
+   "at": "2026-12-21T14:05:58"
+  },
+  "cristianfontana.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Cristian Fontana | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://cristianfontana.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:05:59"
+  },
+  "cristianmattiazzi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Cristian Mattiazzi | Chi sono",
+   "why": "",
+   "final": "https://cristianmattiazzi.consulente.widiba.it",
+   "at": "2026-12-21T14:05:58"
+  },
+  "cristianorascazzo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Cristiano Rascazzo | Chi sono",
+   "why": "",
+   "final": "https://cristianorascazzo.consulente.widiba.it",
+   "at": "2026-12-21T14:05:59"
+  },
+  "cristinabergamini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Cristina Bergamini | Chi sono",
+   "why": "",
+   "final": "https://cristinabergamini.consulente.widiba.it",
+   "at": "2026-12-21T14:05:59"
+  },
+  "da-rin.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
+   "final": "https://da-rin.it",
+   "at": "2026-12-21T14:05:58"
+  },
+  "daigomastelli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Daigo Mastelli | Chi sono",
+   "why": "",
+   "final": "https://daigomastelli.consulente.widiba.it",
+   "at": "2026-12-21T14:05:59"
+  },
+  "danielabencardino.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Daniela Bencardino | Chi sono",
+   "why": "",
+   "final": "https://danielabencardino.consulente.widiba.it",
+   "at": "2026-12-21T14:05:59"
+  },
+  "danielaceci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Daniela Ceci | Chi sono",
+   "why": "",
+   "final": "https://danielaceci.consulente.widiba.it",
+   "at": "2026-12-21T14:05:59"
+  },
+  "danielamanoni.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Daniela Manoni | Chi sono",
+   "why": "",
+   "final": "https://danielamanoni.consulente.widiba.it",
+   "at": "2026-12-21T14:05:59"
+  },
+  "danieleangeloni.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Daniele Angeloni | Chi sono",
+   "why": "",
+   "final": "https://danieleangeloni.consulente.widiba.it",
+   "at": "2026-12-21T14:05:59"
+  },
+  "danieledambrosio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Daniele D'ambrosio | Chi sono",
+   "why": "",
+   "final": "https://danieledambrosio.consulente.widiba.it",
+   "at": "2026-12-21T14:05:59"
+  },
+  "danielevarriale.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Daniele Varriale | Chi sono",
+   "why": "",
+   "final": "https://danielevarriale.consulente.widiba.it",
+   "at": "2026-12-21T14:05:59"
+  },
+  "danielzecchinel.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Daniel Zecchinel | Chi sono",
+   "why": "",
+   "final": "https://danielzecchinel.consulente.widiba.it",
+   "at": "2026-12-21T14:06:00"
+  },
+  "danilobergamaschi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Danilo Bergamaschi | Chi sono",
+   "why": "",
+   "final": "https://danilobergamaschi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:00"
+  },
+  "danilofacelli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Danilo Facelli | Chi sono",
+   "why": "",
+   "final": "https://danilofacelli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:00"
+  },
+  "danilopapadia.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Danilo Papadia | Chi sono",
+   "why": "",
+   "final": "https://danilopapadia.consulente.widiba.it",
+   "at": "2026-12-21T14:06:00"
+  },
+  "dariacattaneo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Daria Cattaneo | Chi sono",
+   "why": "",
+   "final": "https://dariacattaneo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:00"
+  },
+  "dariocastagna.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Dario Castagna | Chi sono",
+   "why": "",
+   "final": "https://dariocastagna.consulente.widiba.it",
+   "at": "2026-12-21T14:06:00"
+  },
+  "davidelodirizzini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Davide Lodi Rizzini | Chi sono",
+   "why": "",
+   "final": "https://davidelodirizzini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:00"
+  },
+  "diegocappuccio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Diego Cappuccio | Chi sono",
+   "why": "",
+   "final": "https://diegocappuccio.consulente.widiba.it",
+   "at": "2026-12-21T14:06:00"
+  },
+  "domenicoantoniocartieri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Domenico Antonio Cartieri | Chi sono",
+   "why": "",
+   "final": "https://domenicoantoniocartieri.consulente.widiba.it",
+   "at": "2026-12-21T14:06:00"
+  },
+  "domenicodimaria.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Domenico Di Maria | Chi sono",
+   "why": "",
+   "final": "https://domenicodimaria.consulente.widiba.it",
+   "at": "2026-12-21T14:06:00"
+  },
+  "domenicograssia.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Domenico Grassia | Chi sono",
+   "why": "",
+   "final": "https://domenicograssia.consulente.widiba.it",
+   "at": "2026-12-21T14:06:01"
+  },
+  "domenicomilani.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Domenico Milani | Chi sono",
+   "why": "",
+   "final": "https://domenicomilani.consulente.widiba.it",
+   "at": "2026-12-21T14:06:01"
+  },
+  "domenicopolicriti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Domenico Policriti | Chi sono",
+   "why": "",
+   "final": "https://domenicopolicriti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:01"
+  },
+  "domenicosabatino.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Domenico Sabatino | Chi sono",
+   "why": "",
+   "final": "https://domenicosabatino.consulente.widiba.it",
+   "at": "2026-12-21T14:06:01"
+  },
+  "donatelloceccotti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Donatello Ceccotti | Chi sono",
+   "why": "",
+   "final": "https://donatelloceccotti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:01"
+  },
+  "donatelloceccotti.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Donatello Ceccotti - Consulente Finanziario dal 1998",
+   "why": "",
+   "final": "https://www.donatelloceccotti.it/",
+   "at": "2026-12-21T14:06:01"
+  },
+  "donatopalantone.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Donato Palantone | Chi sono",
+   "why": "",
+   "final": "https://donatopalantone.consulente.widiba.it",
+   "at": "2026-12-21T14:06:01"
+  },
+  "edigrzunov.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Edi Grzunov | Chi sono",
+   "why": "",
+   "final": "https://edigrzunov.consulente.widiba.it",
+   "at": "2026-12-21T14:06:01"
+  },
+  "edoardomarandola.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Edoardo Marandola | Chi sono",
+   "why": "",
+   "final": "https://edoardomarandola.consulente.widiba.it",
+   "at": "2026-12-21T14:06:02"
+  },
+  "edoardosalvi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Edoardo Salvi | Chi sono",
+   "why": "",
+   "final": "https://edoardosalvi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:02"
+  },
+  "elenabersani.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Elena Bersani | Chi sono",
+   "why": "",
+   "final": "https://elenabersani.consulente.widiba.it",
+   "at": "2026-12-21T14:06:02"
+  },
+  "eliasantosuosso.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Elia Santosuosso | Chi sono",
+   "why": "",
+   "final": "https://eliasantosuosso.consulente.widiba.it",
+   "at": "2026-12-21T14:06:02"
+  },
+  "elisabettastrufaldi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Elisabetta Strufaldi | Chi sono",
+   "why": "",
+   "final": "https://elisabettastrufaldi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:02"
+  },
+  "emanuelazanella.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Emanuela Zanella | Chi sono",
+   "why": "",
+   "final": "https://emanuelazanella.consulente.widiba.it",
+   "at": "2026-12-21T14:06:02"
+  },
+  "emanuelebacchieri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Emanuele Bacchieri | Chi sono",
+   "why": "",
+   "final": "https://emanuelebacchieri.consulente.widiba.it",
+   "at": "2026-12-21T14:06:02"
+  },
+  "emanueleguiducci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Emanuele Guiducci | Chi sono",
+   "why": "",
+   "final": "https://emanueleguiducci.consulente.widiba.it",
+   "at": "2026-12-21T14:06:02"
+  },
+  "emilianoangelucci.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "final": "https://emilianoangelucci.it",
+   "at": "2026-12-21T14:06:02"
+  },
+  "emilianovalleriani.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Emiliano Valleriani | Chi sono",
+   "why": "",
+   "final": "https://emilianovalleriani.consulente.widiba.it",
+   "at": "2026-12-21T14:06:02"
+  },
+  "emiliopalluotto.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Emilio Palluotto | Chi sono",
+   "why": "",
+   "final": "https://emiliopalluotto.consulente.widiba.it",
+   "at": "2026-12-21T14:06:03"
+  },
+  "emmanuelnobili.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Emmanuel Nobili | Chi sono",
+   "why": "",
+   "final": "https://emmanuelnobili.consulente.widiba.it",
+   "at": "2026-12-21T14:06:03"
+  },
+  "enricoforassiepi.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Enrico Forassiepi | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://enricoforassiepi.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:03"
+  },
+  "enricomagri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Enrico Magri | Chi sono",
+   "why": "",
+   "final": "https://enricomagri.consulente.widiba.it",
+   "at": "2026-12-21T14:06:03"
+  },
+  "enricotempra.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Enrico Tempra | Chi sono",
+   "why": "",
+   "final": "https://enricotempra.consulente.widiba.it",
+   "at": "2026-12-21T14:06:03"
+  },
+  "enzobove.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Enzo Bove | Chi sono",
+   "why": "",
+   "final": "https://enzobove.consulente.widiba.it",
+   "at": "2026-12-21T14:06:03"
+  },
+  "ernestogionta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Ernesto Gionta | Chi sono",
+   "why": "",
+   "final": "https://ernestogionta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:03"
+  },
+  "ernestoleoni.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Ernesto Leoni | Chi sono",
+   "why": "",
+   "final": "https://ernestoleoni.consulente.widiba.it",
+   "at": "2026-12-21T14:06:03"
+  },
+  "ettoremorsiani.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Ettore Denis Morsiani | Chi sono",
+   "why": "",
+   "final": "https://ettoremorsiani.consulente.widiba.it",
+   "at": "2026-12-21T14:06:03"
+  },
+  "eugeniotaricone.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Eugenio Taricone | Chi sono",
+   "why": "",
+   "final": "https://eugeniotaricone.consulente.widiba.it",
+   "at": "2026-12-21T14:06:03"
+  },
+  "evamiccoli.consulente.widiba.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "final": "https://evamiccoli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:03"
+  },
+  "fabiodauria.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fabio D'auria | Chi sono",
+   "why": "",
+   "final": "https://fabiodauria.consulente.widiba.it",
+   "at": "2026-12-21T14:06:04"
+  },
+  "fabiodesantis.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Fabio Desantis | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://fabiodesantis.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:05"
+  },
+  "fabiolofranco.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fabio Lo Franco | Chi sono",
+   "why": "",
+   "final": "https://fabiolofranco.consulente.widiba.it",
+   "at": "2026-12-21T14:06:04"
+  },
+  "fabiopulcini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fabio Pulcini | Chi sono",
+   "why": "",
+   "final": "https://fabiopulcini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:04"
+  },
+  "fabioulissetommasi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fabio Ulisse Tommasi | Chi sono",
+   "why": "",
+   "final": "https://fabioulissetommasi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:05"
+  },
+  "fabioviani.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fabio Viani | Chi sono",
+   "why": "",
+   "final": "https://fabioviani.consulente.widiba.it",
+   "at": "2026-12-21T14:06:05"
+  },
+  "fabrizioandreozzi.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Fabrizio Andreozzi | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://fabrizioandreozzi.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:05"
+  },
+  "fabriziobello.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fabrizio Bello | Chi sono",
+   "why": "",
+   "final": "https://fabriziobello.consulente.widiba.it",
+   "at": "2026-12-21T14:06:05"
+  },
+  "fabrizioferri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fabrizio Ferri | Chi sono",
+   "why": "",
+   "final": "https://fabrizioferri.consulente.widiba.it",
+   "at": "2026-12-21T14:06:05"
+  },
+  "fabriziogrisolia.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fabrizio Grisolia | Chi sono",
+   "why": "",
+   "final": "https://fabriziogrisolia.consulente.widiba.it",
+   "at": "2026-12-21T14:06:05"
+  },
+  "faustoaugustobortolus.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fausto Augusto Bortolus | Chi sono",
+   "why": "",
+   "final": "https://faustoaugustobortolus.consulente.widiba.it",
+   "at": "2026-12-21T14:06:05"
+  },
+  "faustopaduano.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fausto Paduano | Chi sono",
+   "why": "",
+   "final": "https://faustopaduano.consulente.widiba.it",
+   "at": "2026-12-21T14:06:05"
+  },
+  "faustovianelli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fausto Vianelli | Chi sono",
+   "why": "",
+   "final": "https://faustovianelli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:05"
+  },
+  "federicabattenti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Federica Battenti | Chi sono",
+   "why": "",
+   "final": "https://federicabattenti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:05"
+  },
+  "federicamanzo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Federica Manzo | Chi sono",
+   "why": "",
+   "final": "https://federicamanzo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:06"
+  },
+  "federicocamelin.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Federico Camelin | Chi sono",
+   "why": "",
+   "final": "https://federicocamelin.consulente.widiba.it",
+   "at": "2026-12-21T14:06:06"
+  },
+  "federicodellagatta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Federico Della Gatta | Chi sono",
+   "why": "",
+   "final": "https://federicodellagatta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:06"
+  },
+  "federicoferro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Federico Ferro | Chi sono",
+   "why": "",
+   "final": "https://federicoferro.consulente.widiba.it",
+   "at": "2026-12-21T14:06:06"
+  },
+  "federicoferro.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "RemoteDisconnected: Remote end closed connection without response",
+   "final": "https://federicoferro.it",
+   "at": "2026-12-21T14:06:07"
+  },
+  "federicogigli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Federico Gigli | Chi sono",
+   "why": "",
+   "final": "https://federicogigli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:06"
+  },
+  "federicozappa.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Federico Zappa | Chi sono",
+   "why": "",
+   "final": "https://federicozappa.consulente.widiba.it",
+   "at": "2026-12-21T14:06:06"
+  },
+  "feliceruotolo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Felice Ruotolo | Chi sono",
+   "why": "",
+   "final": "https://feliceruotolo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:06"
+  },
+  "fernandofranciosi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fernando Franciosi | Chi sono",
+   "why": "",
+   "final": "https://fernandofranciosi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:06"
+  },
+  "fernandomattii.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fernando Mattii | Chi sono",
+   "why": "",
+   "final": "https://fernandomattii.consulente.widiba.it",
+   "at": "2026-12-21T14:06:07"
+  },
+  "fernandovalletta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fernando Valletta | Chi sono",
+   "why": "",
+   "final": "https://fernandovalletta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:07"
+  },
+  "filippoabbate.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Filippo Abbate | Chi sono",
+   "why": "",
+   "final": "https://filippoabbate.consulente.widiba.it",
+   "at": "2026-12-21T14:06:07"
+  },
+  "filippobanti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Filippo Banti | Chi sono",
+   "why": "",
+   "final": "https://filippobanti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:07"
+  },
+  "filipposoldatini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Filippo Soldatini | Chi sono",
+   "why": "",
+   "final": "https://filipposoldatini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:07"
+  },
+  "fiorenzafrazzitta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Fiorenza Frazzitta | Chi sono",
+   "why": "",
+   "final": "https://fiorenzafrazzitta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:07"
+  },
+  "flaviasavaris.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Flavia Savaris | Chi sono",
+   "why": "",
+   "final": "https://flaviasavaris.consulente.widiba.it",
+   "at": "2026-12-21T14:06:07"
+  },
+  "flaviorebonato.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Flavio Rebonato | Chi sono",
+   "why": "",
+   "final": "https://flaviorebonato.consulente.widiba.it",
+   "at": "2026-12-21T14:06:07"
+  },
+  "francescabologna.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesca Bologna | Chi sono",
+   "why": "",
+   "final": "https://francescabologna.consulente.widiba.it",
+   "at": "2026-12-21T14:06:07"
+  },
+  "francescacorsi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesca Corsi | Chi sono",
+   "why": "",
+   "final": "https://francescacorsi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:08"
+  },
+  "francescavalentini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesca Valentini | Chi sono",
+   "why": "",
+   "final": "https://francescavalentini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:08"
+  },
+  "francescoartini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesco Artini | Chi sono",
+   "why": "",
+   "final": "https://francescoartini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:08"
+  },
+  "francescocastro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesco Castro | Chi sono",
+   "why": "",
+   "final": "https://francescocastro.consulente.widiba.it",
+   "at": "2026-12-21T14:06:08"
+  },
+  "francescocottini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesco Cottini | Chi sono",
+   "why": "",
+   "final": "https://francescocottini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:08"
+  },
+  "francescodepascalis.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesco De Pascalis | Chi sono",
+   "why": "",
+   "final": "https://francescodepascalis.consulente.widiba.it",
+   "at": "2026-12-21T14:06:08"
+  },
+  "francescogiuliano.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesco Giuliano | Chi sono",
+   "why": "",
+   "final": "https://francescogiuliano.consulente.widiba.it",
+   "at": "2026-12-21T14:06:08"
+  },
+  "francescomarino.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesco Marino | Chi sono",
+   "why": "",
+   "final": "https://francescomarino.consulente.widiba.it",
+   "at": "2026-12-21T14:06:08"
+  },
+  "francescopaci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesco Paci | Chi sono",
+   "why": "",
+   "final": "https://francescopaci.consulente.widiba.it",
+   "at": "2026-12-21T14:06:08"
+  },
+  "francescopesaro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesco Pesaro | Chi sono",
+   "why": "",
+   "final": "https://francescopesaro.consulente.widiba.it",
+   "at": "2026-12-21T14:06:08"
+  },
+  "francescoruggieri.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Francesco Ruggieri | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://francescoruggieri.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:09"
+  },
+  "francescoruscio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesco Ruscio | Chi sono",
+   "why": "",
+   "final": "https://francescoruscio.consulente.widiba.it",
+   "at": "2026-12-21T14:06:09"
+  },
+  "francescorusso.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Francesco Russo | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://francescorusso.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:09"
+  },
+  "francescosolmi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesco Solmi | Chi sono",
+   "why": "",
+   "final": "https://francescosolmi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:09"
+  },
+  "francescosumma.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesco Saverio Summa | Chi sono",
+   "why": "",
+   "final": "https://francescosumma.consulente.widiba.it",
+   "at": "2026-12-21T14:06:09"
+  },
+  "francescotolli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Francesco Tolli | Chi sono",
+   "why": "",
+   "final": "https://francescotolli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:09"
+  },
+  "francocammilli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Franco Cammilli | Chi sono",
+   "why": "",
+   "final": "https://francocammilli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:09"
+  },
+  "francogironimo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Franco Gironimo | Chi sono",
+   "why": "",
+   "final": "https://francogironimo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:09"
+  },
+  "francogironimo.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "final": "https://francogironimo.it",
+   "at": "2026-12-21T14:06:09"
+  },
+  "francolandolfi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Franco Landolfi | Chi sono",
+   "why": "",
+   "final": "https://francolandolfi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:09"
+  },
+  "francopiantoni.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Franco Piantoni | Chi sono",
+   "why": "",
+   "final": "https://francopiantoni.consulente.widiba.it",
+   "at": "2026-12-21T14:06:10"
+  },
+  "gabrielechiappa.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gabriele Chiappa | Chi sono",
+   "why": "",
+   "final": "https://gabrielechiappa.consulente.widiba.it",
+   "at": "2026-12-21T14:06:10"
+  },
+  "gabrielegalantini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gabriele Galantini | Chi sono",
+   "why": "",
+   "final": "https://gabrielegalantini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:10"
+  },
+  "gabrielelisandro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gabriele Lisandro | Chi sono",
+   "why": "",
+   "final": "https://gabrielelisandro.consulente.widiba.it",
+   "at": "2026-12-21T14:06:10"
+  },
+  "gabrielezampatti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gabriele Zampatti | Chi sono",
+   "why": "",
+   "final": "https://gabrielezampatti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:10"
+  },
+  "gabriellalizzio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gabriella Lizzio | Chi sono",
+   "why": "",
+   "final": "https://gabriellalizzio.consulente.widiba.it",
+   "at": "2026-12-21T14:06:10"
+  },
+  "gaetanoborghese.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gaetano Francesco Borghese | Chi sono",
+   "why": "",
+   "final": "https://gaetanoborghese.consulente.widiba.it",
+   "at": "2026-12-21T14:06:10"
+  },
+  "gaetanoderosa.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gaetano De Rosa | Chi sono",
+   "why": "",
+   "final": "https://gaetanoderosa.consulente.widiba.it",
+   "at": "2026-12-21T14:06:10"
+  },
+  "gaetanosaporito.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gaetano Saporito | Chi sono",
+   "why": "",
+   "final": "https://gaetanosaporito.consulente.widiba.it",
+   "at": "2026-12-21T14:06:10"
+  },
+  "galileofrustaci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Galileo Frustaci | Chi sono",
+   "why": "",
+   "final": "https://galileofrustaci.consulente.widiba.it",
+   "at": "2026-12-21T14:06:10"
+  },
+  "gerardoepifani.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gerardo Epifani | Chi sono",
+   "why": "",
+   "final": "https://gerardoepifani.consulente.widiba.it",
+   "at": "2026-12-21T14:06:11"
+  },
+  "gerardorusso.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gerardo Russo | Chi sono",
+   "why": "",
+   "final": "https://gerardorusso.consulente.widiba.it",
+   "at": "2026-12-21T14:06:11"
+  },
+  "giacomocalamai.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giacomo Calamai | Chi sono",
+   "why": "",
+   "final": "https://giacomocalamai.consulente.widiba.it",
+   "at": "2026-12-21T14:06:11"
+  },
+  "giacomoguarneri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giacomo Guarneri | Chi sono",
+   "why": "",
+   "final": "https://giacomoguarneri.consulente.widiba.it",
+   "at": "2026-12-21T14:06:11"
+  },
+  "gianbattistathiella.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gian Battista Thiella | Chi sono",
+   "why": "",
+   "final": "https://gianbattistathiella.consulente.widiba.it",
+   "at": "2026-12-21T14:06:11"
+  },
+  "giancarlosfondrini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giancarlo Sfondrini | Chi sono",
+   "why": "",
+   "final": "https://giancarlosfondrini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:11"
+  },
+  "gianfrancobosi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gianfranco Bosi | Chi sono",
+   "why": "",
+   "final": "https://gianfrancobosi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:11"
+  },
+  "gianfrancoinvernizziangelini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gianfranco Invernizzi Angelini | Chi sono",
+   "why": "",
+   "final": "https://gianfrancoinvernizziangelini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:11"
+  },
+  "gianfrancosalvi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gianfranco Salvi | Chi sono",
+   "why": "",
+   "final": "https://gianfrancosalvi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:11"
+  },
+  "gianlucabenedetti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gianluca Benedetti | Chi sono",
+   "why": "",
+   "final": "https://gianlucabenedetti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:11"
+  },
+  "gianlucabove.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gianluca Bove | Chi sono",
+   "why": "",
+   "final": "https://gianlucabove.consulente.widiba.it",
+   "at": "2026-12-21T14:06:12"
+  },
+  "gianlucademaestri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gianluca De Maestri | Chi sono",
+   "why": "",
+   "final": "https://gianlucademaestri.consulente.widiba.it",
+   "at": "2026-12-21T14:06:12"
+  },
+  "gianlucaparziale.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gianluca Parziale | Chi sono",
+   "why": "",
+   "final": "https://gianlucaparziale.consulente.widiba.it",
+   "at": "2026-12-21T14:06:12"
+  },
+  "gianluigigoffi.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Gianluigi Goffi | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://gianluigigoffi.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:12"
+  },
+  "giannimugnaini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gianni Mugnaini | Chi sono",
+   "why": "",
+   "final": "https://giannimugnaini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:12"
+  },
+  "giannitariciotti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gianni Tariciotti | Chi sono",
+   "why": "",
+   "final": "https://giannitariciotti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:12"
+  },
+  "gianpaolobonsignori.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gian Paolo Bonsignori | Chi sono",
+   "why": "",
+   "final": "https://gianpaolobonsignori.consulente.widiba.it",
+   "at": "2026-12-21T14:06:12"
+  },
+  "gianpierorasador.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gianpiero Rasador | Chi sono",
+   "why": "",
+   "final": "https://gianpierorasador.consulente.widiba.it",
+   "at": "2026-12-21T14:06:12"
+  },
+  "gioacchinodalia.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Gioacchino Dalia | Chi sono",
+   "why": "",
+   "final": "https://gioacchinodalia.consulente.widiba.it",
+   "at": "2026-12-21T14:06:12"
+  },
+  "giorgiafabbro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giorgia Fabbro | Chi sono",
+   "why": "",
+   "final": "https://giorgiafabbro.consulente.widiba.it",
+   "at": "2026-12-21T14:06:12"
+  },
+  "giorgioarcolesse.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giorgio Arcolesse | Chi sono",
+   "why": "",
+   "final": "https://giorgioarcolesse.consulente.widiba.it",
+   "at": "2026-12-21T14:06:13"
+  },
+  "giorgiobiasini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giorgio Biasini | Chi sono",
+   "why": "",
+   "final": "https://giorgiobiasini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:13"
+  },
+  "giorgiodegiorgis.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giorgio Degiorgis | Chi sono",
+   "why": "",
+   "final": "https://giorgiodegiorgis.consulente.widiba.it",
+   "at": "2026-12-21T14:06:13"
+  },
+  "giovannibadiello.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giovanni Badiello | Chi sono",
+   "why": "",
+   "final": "https://giovannibadiello.consulente.widiba.it",
+   "at": "2026-12-21T14:06:13"
+  },
+  "giovannibattistalobosco.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giovanni Battista Lo Bosco | Chi sono",
+   "why": "",
+   "final": "https://giovannibattistalobosco.consulente.widiba.it",
+   "at": "2026-12-21T14:06:13"
+  },
+  "giovannibernasconi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giovanni Bernasconi | Chi sono",
+   "why": "",
+   "final": "https://giovannibernasconi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:13"
+  },
+  "giovannibisogno.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giovanni Bisogno | Chi sono",
+   "why": "",
+   "final": "https://giovannibisogno.consulente.widiba.it",
+   "at": "2026-12-21T14:06:13"
+  },
+  "giovannicarlobasanisi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giovanni Carlo Basanisi | Chi sono",
+   "why": "",
+   "final": "https://giovannicarlobasanisi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:13"
+  },
+  "giovannifloccari.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giovanni Floccari | Chi sono",
+   "why": "",
+   "final": "https://giovannifloccari.consulente.widiba.it",
+   "at": "2026-12-21T14:06:13"
+  },
+  "giovannilimongi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giovanni Limongi | Chi sono",
+   "why": "",
+   "final": "https://giovannilimongi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:13"
+  },
+  "giovannimaio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giovanni Maio | Chi sono",
+   "why": "",
+   "final": "https://giovannimaio.consulente.widiba.it",
+   "at": "2026-12-21T14:06:14"
+  },
+  "giovannimiale.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giovanni Miale | Chi sono",
+   "why": "",
+   "final": "https://giovannimiale.consulente.widiba.it",
+   "at": "2026-12-21T14:06:14"
+  },
+  "giovannimiserrafiti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giovanni Bruno Miserrafiti | Chi sono",
+   "why": "",
+   "final": "https://giovannimiserrafiti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:14"
+  },
+  "giovanninicodemo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giovanni Nicodemo | Chi sono",
+   "why": "",
+   "final": "https://giovanninicodemo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:14"
+  },
+  "giovannoliconsulenzefinanziarie.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "final": "https://giovannoliconsulenzefinanziarie.it",
+   "at": "2026-12-21T14:06:14"
+  },
+  "giulioalessioraia.com": {
+   "s": "online",
+   "http": 200,
+   "t": "GIULIO ALESSIO RAIA - CONSULENTE FINANZIARIO - Chi Sono",
+   "why": "",
+   "final": "https://www.giulioalessioraia.com/",
+   "at": "2026-12-21T14:06:14"
+  },
+  "giulioalessioraia.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giulio Alessio Raia | Chi sono",
+   "why": "",
+   "final": "https://giulioalessioraia.consulente.widiba.it",
+   "at": "2026-12-21T14:06:14"
+  },
+  "giuseppeabbatangelo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Abbatangelo | Chi sono",
+   "why": "",
+   "final": "https://giuseppeabbatangelo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:14"
+  },
+  "giuseppebarresi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Barresi | Chi sono",
+   "why": "",
+   "final": "https://giuseppebarresi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:14"
+  },
+  "giuseppecarcelli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Carcelli | Chi sono",
+   "why": "",
+   "final": "https://giuseppecarcelli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:14"
+  },
+  "giuseppedenaro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Denaro | Chi sono",
+   "why": "",
+   "final": "https://giuseppedenaro.consulente.widiba.it",
+   "at": "2026-12-21T14:06:15"
+  },
+  "giuseppegarzoni.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Garzoni Di Adorgnano | Chi sono",
+   "why": "",
+   "final": "https://giuseppegarzoni.consulente.widiba.it",
+   "at": "2026-12-21T14:06:15"
+  },
+  "giuseppegenco.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Genco | Chi sono",
+   "why": "",
+   "final": "https://giuseppegenco.consulente.widiba.it",
+   "at": "2026-12-21T14:06:15"
+  },
+  "giuseppegenco.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Genco - Consulenza e Pianificazione Finanziaria - Como",
+   "why": "",
+   "final": "https://giuseppegenco.it",
+   "at": "2026-12-21T14:06:15"
+  },
+  "giuseppeminonne.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Minonne | Chi sono",
+   "why": "",
+   "final": "https://giuseppeminonne.consulente.widiba.it",
+   "at": "2026-12-21T14:06:15"
+  },
+  "giuseppenigro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Nigro | Chi sono",
+   "why": "",
+   "final": "https://giuseppenigro.consulente.widiba.it",
+   "at": "2026-12-21T14:06:15"
+  },
+  "giusepperusso.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Russo | Chi sono",
+   "why": "",
+   "final": "https://giusepperusso.consulente.widiba.it",
+   "at": "2026-12-21T14:06:15"
+  },
+  "giuseppesacchitello.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Sacchitello | Chi sono",
+   "why": "",
+   "final": "https://giuseppesacchitello.consulente.widiba.it",
+   "at": "2026-12-21T14:06:15"
+  },
+  "giuseppesalatino.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Salatino | Chi sono",
+   "why": "",
+   "final": "https://giuseppesalatino.consulente.widiba.it",
+   "at": "2026-12-21T14:06:15"
+  },
+  "giuseppesergi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Sergi | Chi sono",
+   "why": "",
+   "final": "https://giuseppesergi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:15"
+  },
+  "giuseppespano.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Giuseppe Spanò | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://giuseppespano.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:16"
+  },
+  "giuseppetrenchi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppe Trenchi | Chi sono",
+   "why": "",
+   "final": "https://giuseppetrenchi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:16"
+  },
+  "giuseppinaserio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Giuseppina Serio | Chi sono",
+   "why": "",
+   "final": "https://giuseppinaserio.consulente.widiba.it",
+   "at": "2026-12-21T14:06:16"
+  },
+  "graziellalattanzi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Graziella Lattanzi | Chi sono",
+   "why": "",
+   "final": "https://graziellalattanzi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:16"
+  },
+  "guglielmomasiello.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Guglielmo Masiello | Chi sono",
+   "why": "",
+   "final": "https://guglielmomasiello.consulente.widiba.it",
+   "at": "2026-12-21T14:06:16"
+  },
+  "guidocerchia.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Guido Cerchia | Chi sono",
+   "why": "",
+   "final": "https://guidocerchia.consulente.widiba.it",
+   "at": "2026-12-21T14:06:16"
+  },
+  "guidopoggi.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Guido Poggi | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://guidopoggi.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:17"
+  },
+  "guidorolla.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Guido Rolla | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://guidorolla.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:17"
+  },
+  "idanobili.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Ida Nobili | Chi sono",
+   "why": "",
+   "final": "https://idanobili.consulente.widiba.it",
+   "at": "2026-12-21T14:06:16"
+  },
+  "isabellaalfarano.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Isabella Alfarano | Chi sono",
+   "why": "",
+   "final": "https://isabellaalfarano.consulente.widiba.it",
+   "at": "2026-12-21T14:06:16"
+  },
+  "isaccoizzo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Isacco Izzo | Chi sono",
+   "why": "",
+   "final": "https://isaccoizzo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:17"
+  },
+  "jacopogiovannoli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Jacopo Giovannoli | Chi sono",
+   "why": "",
+   "final": "https://jacopogiovannoli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:17"
+  },
+  "katiapavoni.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Katia Pavoni | Chi sono",
+   "why": "",
+   "final": "https://katiapavoni.consulente.widiba.it",
+   "at": "2026-12-21T14:06:17"
+  },
+  "kenzaboga.com": {
+   "s": "offline",
+   "http": 404,
+   "t": "ConnectYourDomain Error | Wix.com",
+   "why": "HTTP 404",
+   "final": "https://kenzaboga.com",
+   "at": "2026-12-21T14:06:16"
+  },
+  "kenzabogachougara.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Kenza Boga Chougara | Chi sono",
+   "why": "",
+   "final": "https://kenzabogachougara.consulente.widiba.it",
+   "at": "2026-12-21T14:06:17"
+  },
+  "lamiaconsulenza.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error timed out>",
+   "final": "https://lamiaconsulenza.it",
+   "at": "2026-12-21T14:07:32"
+  },
+  "leonardonistri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Leonardo Nistri | Chi sono",
+   "why": "",
+   "final": "https://leonardonistri.consulente.widiba.it",
+   "at": "2026-12-21T14:06:17"
+  },
+  "letteriodonato.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Letterio Donato | Chi sono",
+   "why": "",
+   "final": "https://letteriodonato.consulente.widiba.it",
+   "at": "2026-12-21T14:06:17"
+  },
+  "lionelloloda.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Lionello Loda | Chi sono",
+   "why": "",
+   "final": "https://lionelloloda.consulente.widiba.it",
+   "at": "2026-12-21T14:06:17"
+  },
+  "lisaangelini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Lisa Angelini | Chi sono",
+   "why": "",
+   "final": "https://lisaangelini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:18"
+  },
+  "lorenageri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Lorena Geri | Chi sono",
+   "why": "",
+   "final": "https://lorenageri.consulente.widiba.it",
+   "at": "2026-12-21T14:06:18"
+  },
+  "lorenzoberti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Lorenzo Berti | Chi sono",
+   "why": "",
+   "final": "https://lorenzoberti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:18"
+  },
+  "lorenzoimbimbo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Lorenzo Imbimbo | Chi sono",
+   "why": "",
+   "final": "https://lorenzoimbimbo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:18"
+  },
+  "loretanageraci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Loretana Geraci | Chi sono",
+   "why": "",
+   "final": "https://loretanageraci.consulente.widiba.it",
+   "at": "2026-12-21T14:06:18"
+  },
+  "lorisferrara.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Loris Ferrara | Chi sono",
+   "why": "",
+   "final": "https://lorisferrara.consulente.widiba.it",
+   "at": "2026-12-21T14:06:18"
+  },
+  "lucaalessi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luca Alessi | Chi sono",
+   "why": "",
+   "final": "https://lucaalessi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:18"
+  },
+  "lucaaletta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luca Aletta | Chi sono",
+   "why": "",
+   "final": "https://lucaaletta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:19"
+  },
+  "lucabertone.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luca Bertone | Chi sono",
+   "why": "",
+   "final": "https://lucabertone.consulente.widiba.it",
+   "at": "2026-12-21T14:06:18"
+  },
+  "lucabonifacio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luca Bonifacio | Chi sono",
+   "why": "",
+   "final": "https://lucabonifacio.consulente.widiba.it",
+   "at": "2026-12-21T14:06:19"
+  },
+  "lucacargnelutti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luca Cargnelutti | Chi sono",
+   "why": "",
+   "final": "https://lucacargnelutti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:19"
+  },
+  "lucagianolio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luca Gianolio | Chi sono",
+   "why": "",
+   "final": "https://lucagianolio.consulente.widiba.it",
+   "at": "2026-12-21T14:06:19"
+  },
+  "lucagiuseppegentili.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luca Giuseppe Gentili | Chi sono",
+   "why": "",
+   "final": "https://lucagiuseppegentili.consulente.widiba.it",
+   "at": "2026-12-21T14:06:24"
+  },
+  "lucagiusti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luca Giusti | Chi sono",
+   "why": "",
+   "final": "https://lucagiusti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:19"
+  },
+  "lucamarchini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luca Marchini | Chi sono",
+   "why": "",
+   "final": "https://lucamarchini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:19"
+  },
+  "lucamariafrigerio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luca Maria Frigerio | Chi sono",
+   "why": "",
+   "final": "https://lucamariafrigerio.consulente.widiba.it",
+   "at": "2026-12-21T14:06:19"
+  },
+  "lucapanetta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luca Panetta | Chi sono",
+   "why": "",
+   "final": "https://lucapanetta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:19"
+  },
+  "lucarodari.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luca Rodari | Chi sono",
+   "why": "",
+   "final": "https://lucarodari.consulente.widiba.it",
+   "at": "2026-12-21T14:06:20"
+  },
+  "lucavinella.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luca Vinella | Chi sono",
+   "why": "",
+   "final": "https://lucavinella.consulente.widiba.it",
+   "at": "2026-12-21T14:06:20"
+  },
+  "luciabalsamo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Lucia Balsamo | Chi sono",
+   "why": "",
+   "final": "https://luciabalsamo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:20"
+  },
+  "lucianoliguori.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luciano Liguori | Chi sono",
+   "why": "",
+   "final": "https://lucianoliguori.consulente.widiba.it",
+   "at": "2026-12-21T14:06:20"
+  },
+  "lucianoliguori.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luciano Liguori - Consulente Finanziario a Genova",
+   "why": "",
+   "final": "https://www.lucianoliguori.it/",
+   "at": "2026-12-21T14:06:25"
+  },
+  "luigidegennaro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luigi De Gennaro | Chi sono",
+   "why": "",
+   "final": "https://luigidegennaro.consulente.widiba.it",
+   "at": "2026-12-21T14:06:20"
+  },
+  "luigideprisco.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luigi De Prisco | Chi sono",
+   "why": "",
+   "final": "https://luigideprisco.consulente.widiba.it",
+   "at": "2026-12-21T14:06:20"
+  },
+  "luigiscarano.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luigi Scarano | Chi sono",
+   "why": "",
+   "final": "https://luigiscarano.consulente.widiba.it",
+   "at": "2026-12-21T14:06:20"
+  },
+  "luisamariacozzio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Luisa Maria Cozzio | Chi sono",
+   "why": "",
+   "final": "https://luisamariacozzio.consulente.widiba.it",
+   "at": "2026-12-21T14:06:20"
+  },
+  "maiogiovanni.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "final": "https://maiogiovanni.it",
+   "at": "2026-12-21T14:06:20"
+  },
+  "manliozuliani.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Manlio Zuliani | Chi sono",
+   "why": "",
+   "final": "https://manliozuliani.consulente.widiba.it",
+   "at": "2026-12-21T14:06:21"
+  },
+  "manuelcifone.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Manuel Cifone | Chi sono",
+   "why": "",
+   "final": "https://manuelcifone.consulente.widiba.it",
+   "at": "2026-12-21T14:06:21"
+  },
+  "marcellopedone.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marcello Pedone | Chi sono",
+   "why": "",
+   "final": "https://marcellopedone.consulente.widiba.it",
+   "at": "2026-12-21T14:06:21"
+  },
+  "marcocarlet.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marco Carlet | Chi sono",
+   "why": "",
+   "final": "https://marcocarlet.consulente.widiba.it",
+   "at": "2026-12-21T14:06:21"
+  },
+  "marcocarraretto.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marco Carraretto | Chi sono",
+   "why": "",
+   "final": "https://marcocarraretto.consulente.widiba.it",
+   "at": "2026-12-21T14:06:21"
+  },
+  "marcoconti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marco Conti | Chi sono",
+   "why": "",
+   "final": "https://marcoconti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:21"
+  },
+  "marcoferrari.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marco Ferrari | Chi sono",
+   "why": "",
+   "final": "https://marcoferrari.consulente.widiba.it",
+   "at": "2026-12-21T14:06:21"
+  },
+  "marcogiorgetti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marco Giorgetti | Chi sono",
+   "why": "",
+   "final": "https://marcogiorgetti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:22"
+  },
+  "marcomensi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marco Mensi | Chi sono",
+   "why": "",
+   "final": "https://marcomensi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:22"
+  },
+  "marcorizzo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marco Rizzo | Chi sono",
+   "why": "",
+   "final": "https://marcorizzo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:22"
+  },
+  "marcoroman.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marco Roman | Chi sono",
+   "why": "",
+   "final": "https://marcoroman.consulente.widiba.it",
+   "at": "2026-12-21T14:06:22"
+  },
+  "marcoroman.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "final": "https://marcoroman.it",
+   "at": "2026-12-21T14:06:22"
+  },
+  "marcosestilli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marco Sestilli | Chi sono",
+   "why": "",
+   "final": "https://marcosestilli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:22"
+  },
+  "mariaassuntapezzuto.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maria Assunta Pezzuto | Chi sono",
+   "why": "",
+   "final": "https://mariaassuntapezzuto.consulente.widiba.it",
+   "at": "2026-12-21T14:06:22"
+  },
+  "mariafiore.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maria Fiore | Chi sono",
+   "why": "",
+   "final": "https://mariafiore.consulente.widiba.it",
+   "at": "2026-12-21T14:06:23"
+  },
+  "mariafioreconsulentefinanziario.com": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "final": "https://mariafioreconsulentefinanziario.com",
+   "at": "2026-12-21T14:06:22"
+  },
+  "mariagraziapigni.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maria Grazia Pigni | Chi sono",
+   "why": "",
+   "final": "https://mariagraziapigni.consulente.widiba.it",
+   "at": "2026-12-21T14:06:23"
+  },
+  "marialuisavisione.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maria Luisa Visione | Chi sono",
+   "why": "",
+   "final": "https://marialuisavisione.consulente.widiba.it",
+   "at": "2026-12-21T14:06:23"
+  },
+  "marialuisavisione.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maria Luisa Visione - Maria Luisa Visione",
+   "why": "",
+   "final": "https://marialuisavisione.it",
+   "at": "2026-12-21T14:06:24"
+  },
+  "mariangelanesta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maria Angela Nesta | Chi sono",
+   "why": "",
+   "final": "https://mariangelanesta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:23"
+  },
+  "mariaranieri.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Maria Ranieri | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://mariaranieri.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:24"
+  },
+  "mariarosarialongobardi.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Maria Rosaria Longobardi | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://mariarosarialongobardi.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:24"
+  },
+  "mariasoniadesouza.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maria Sonia De Souza | Chi sono",
+   "why": "",
+   "final": "https://mariasoniadesouza.consulente.widiba.it",
+   "at": "2026-12-21T14:06:24"
+  },
+  "marilenademarzo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marilena De Marzo | Chi sono",
+   "why": "",
+   "final": "https://marilenademarzo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:24"
+  },
+  "marilisamagro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marilisa Magro | Chi sono",
+   "why": "",
+   "final": "https://marilisamagro.consulente.widiba.it",
+   "at": "2026-12-21T14:06:24"
+  },
+  "marilisasmeragliuolo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marilisa Smeragliuolo | Chi sono",
+   "why": "",
+   "final": "https://marilisasmeragliuolo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:24"
+  },
+  "marinamarano.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marina Marano | Chi sono",
+   "why": "",
+   "final": "https://marinamarano.consulente.widiba.it",
+   "at": "2026-12-21T14:06:25"
+  },
+  "marinazugnoni.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marina Zugnoni | Chi sono",
+   "why": "",
+   "final": "https://marinazugnoni.consulente.widiba.it",
+   "at": "2026-12-21T14:06:25"
+  },
+  "mariocompagnucci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Mario Compagnucci | Chi sono",
+   "why": "",
+   "final": "https://mariocompagnucci.consulente.widiba.it",
+   "at": "2026-12-21T14:06:25"
+  },
+  "mariodavino.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Mario D'avino | Chi sono",
+   "why": "",
+   "final": "https://mariodavino.consulente.widiba.it",
+   "at": "2026-12-21T14:06:25"
+  },
+  "mariovuolo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Mario Vuolo | Chi sono",
+   "why": "",
+   "final": "https://mariovuolo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:25"
+  },
+  "martinacannizzaro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Martina Cannizzaro | Chi sono",
+   "why": "",
+   "final": "https://martinacannizzaro.consulente.widiba.it",
+   "at": "2026-12-21T14:06:25"
+  },
+  "martinofranco.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Martino Franco | Chi sono",
+   "why": "",
+   "final": "https://martinofranco.consulente.widiba.it",
+   "at": "2026-12-21T14:06:25"
+  },
+  "martinotursi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Martino Tursi | Chi sono",
+   "why": "",
+   "final": "https://martinotursi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:25"
+  },
+  "marzioabbondanza-consulente.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "",
+   "why": "Pagina quasi vuota",
+   "final": "https://marzioabbondanza-consulente.it",
+   "at": "2026-12-21T14:06:25"
+  },
+  "marzioabbondanza.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Marzio Abbondanza | Chi sono",
+   "why": "",
+   "final": "https://marzioabbondanza.consulente.widiba.it",
+   "at": "2026-12-21T14:06:26"
+  },
+  "massimilianocorsi.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Massimiliano Corsi | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://massimilianocorsi.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:26"
+  },
+  "massimilianosutera.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Massimiliano Sutera | Chi sono",
+   "why": "",
+   "final": "https://massimilianosutera.consulente.widiba.it",
+   "at": "2026-12-21T14:06:26"
+  },
+  "massimilianozilio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Massimiliano Zilio | Chi sono",
+   "why": "",
+   "final": "https://massimilianozilio.consulente.widiba.it",
+   "at": "2026-12-21T14:06:26"
+  },
+  "massimobarblan.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Massimo Barblan | Chi sono",
+   "why": "",
+   "final": "https://massimobarblan.consulente.widiba.it",
+   "at": "2026-12-21T14:06:26"
+  },
+  "massimobianchi.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Massimo Bianchi | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://massimobianchi.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:27"
+  },
+  "massimobottoni.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Massimo Bottoni | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://massimobottoni.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:27"
+  },
+  "massimocatino.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Massimo Catino | Chi sono",
+   "why": "",
+   "final": "https://massimocatino.consulente.widiba.it",
+   "at": "2026-12-21T14:06:26"
+  },
+  "massimocrocetti.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Massimo Crocetti | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://massimocrocetti.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:27"
+  },
+  "massimofantin.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Massimo Fantin | Chi sono",
+   "why": "",
+   "final": "https://massimofantin.consulente.widiba.it",
+   "at": "2026-12-21T14:06:27"
+  },
+  "massimofantin.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Massimo Fantin - Consulente Finanziario Indipendente",
+   "why": "",
+   "final": "https://www.massimofantin.it/",
+   "at": "2026-12-21T14:06:28"
+  },
+  "massimofiorella.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Massimo Fiorella | Chi sono",
+   "why": "",
+   "final": "https://massimofiorella.consulente.widiba.it",
+   "at": "2026-12-21T14:06:27"
+  },
+  "massimofiorella.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Massimo Fiorella — Consulente finanziario Banca Widiba, Roma",
+   "why": "",
+   "final": "https://www.massimofiorella.it/",
+   "at": "2026-12-21T14:06:27"
+  },
+  "massimogonella.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Massimo Gonella | Chi sono",
+   "why": "",
+   "final": "https://massimogonella.consulente.widiba.it",
+   "at": "2026-12-21T14:06:27"
+  },
+  "massimominichiello.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Massimo Minichiello | Chi sono",
+   "why": "",
+   "final": "https://massimominichiello.consulente.widiba.it",
+   "at": "2026-12-21T14:06:27"
+  },
+  "matteocoppola.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Matteo Coppola | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://matteocoppola.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:28"
+  },
+  "matteomostarda.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Matteo Mostarda | Chi sono",
+   "why": "",
+   "final": "https://matteomostarda.consulente.widiba.it",
+   "at": "2026-12-21T14:06:28"
+  },
+  "matteosetti.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Matteo Setti | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://matteosetti.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:28"
+  },
+  "matteospalierno.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Matteo Spalierno | Chi sono",
+   "why": "",
+   "final": "https://matteospalierno.consulente.widiba.it",
+   "at": "2026-12-21T14:06:28"
+  },
+  "matteotesta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Matteo Testa | Chi sono",
+   "why": "",
+   "final": "https://matteotesta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:28"
+  },
+  "mattiabottalico.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Mattia Bottalico | Chi sono",
+   "why": "",
+   "final": "https://mattiabottalico.consulente.widiba.it",
+   "at": "2026-12-21T14:06:28"
+  },
+  "mattiaguiducci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Mattia Guiducci | Chi sono",
+   "why": "",
+   "final": "https://mattiaguiducci.consulente.widiba.it",
+   "at": "2026-12-21T14:06:28"
+  },
+  "maurizioagrippa.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maurizio Agrippa | Chi sono",
+   "why": "",
+   "final": "https://maurizioagrippa.consulente.widiba.it",
+   "at": "2026-12-21T14:06:28"
+  },
+  "mauriziofarinetti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maurizio Farinetti | Chi sono",
+   "why": "",
+   "final": "https://mauriziofarinetti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:29"
+  },
+  "mauriziofustinoni.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maurizio Fustinoni | Chi sono",
+   "why": "",
+   "final": "https://mauriziofustinoni.consulente.widiba.it",
+   "at": "2026-12-21T14:06:29"
+  },
+  "mauriziomattei.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maurizio Mattei | Chi sono",
+   "why": "",
+   "final": "https://mauriziomattei.consulente.widiba.it",
+   "at": "2026-12-21T14:06:29"
+  },
+  "mauriziomattei.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maurizio Mattei - Consulenza e Pianificazione Finanziaria - Medicina",
+   "why": "",
+   "final": "https://mauriziomattei.it",
+   "at": "2026-12-21T14:06:29"
+  },
+  "maurizionicosia.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maurizio Paolo Nicosia | Chi sono",
+   "why": "",
+   "final": "https://maurizionicosia.consulente.widiba.it",
+   "at": "2026-12-21T14:06:29"
+  },
+  "mauriziosiano.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maurizio Siano | Chi sono",
+   "why": "",
+   "final": "https://mauriziosiano.consulente.widiba.it",
+   "at": "2026-12-21T14:06:29"
+  },
+  "mauriziozuppiroli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Maurizio Zuppiroli | Chi sono",
+   "why": "",
+   "final": "https://mauriziozuppiroli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:29"
+  },
+  "mauroauseretti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Mauro Auseretti | Chi sono",
+   "why": "",
+   "final": "https://mauroauseretti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:29"
+  },
+  "maurocalovi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Mauro Calovi | Chi sono",
+   "why": "",
+   "final": "https://maurocalovi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:30"
+  },
+  "mauromessulam.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Mauro Messulam | Chi sono",
+   "why": "",
+   "final": "https://mauromessulam.consulente.widiba.it",
+   "at": "2026-12-21T14:06:30"
+  },
+  "mauropresicce.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Mauro Presicce | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://mauropresicce.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:30"
+  },
+  "mauroromito.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Mauro Romito | Chi sono",
+   "why": "",
+   "final": "https://mauroromito.consulente.widiba.it",
+   "at": "2026-12-21T14:06:30"
+  },
+  "maurosimonazzi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Mauro Simonazzi | Chi sono",
+   "why": "",
+   "final": "https://maurosimonazzi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:30"
+  },
+  "michelecalabro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Michele Calabro' | Chi sono",
+   "why": "",
+   "final": "https://michelecalabro.consulente.widiba.it",
+   "at": "2026-12-21T14:06:30"
+  },
+  "michelefiorella.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Michele Fiorella | Chi sono",
+   "why": "",
+   "final": "https://michelefiorella.consulente.widiba.it",
+   "at": "2026-12-21T14:06:30"
+  },
+  "michelegardi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Michele Gardi | Chi sono",
+   "why": "",
+   "final": "https://michelegardi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:30"
+  },
+  "michelelatorraca.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Michele Latorraca | Chi sono",
+   "why": "",
+   "final": "https://michelelatorraca.consulente.widiba.it",
+   "at": "2026-12-21T14:06:30"
+  },
+  "michelelenoci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Michele Lenoci | Chi sono",
+   "why": "",
+   "final": "https://michelelenoci.consulente.widiba.it",
+   "at": "2026-12-21T14:06:31"
+  },
+  "michelemoretti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Michele Moretti | Chi sono",
+   "why": "",
+   "final": "https://michelemoretti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:31"
+  },
+  "michelepoveromo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Michele Poveromo | Chi sono",
+   "why": "",
+   "final": "https://michelepoveromo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:31"
+  },
+  "michelezanon.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Michele Zanon | Chi sono",
+   "why": "",
+   "final": "https://michelezanon.consulente.widiba.it",
+   "at": "2026-12-21T14:06:31"
+  },
+  "monicagiusti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Monica Giusti | Chi sono",
+   "why": "",
+   "final": "https://monicagiusti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:31"
+  },
+  "mpentangelo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Mariarosaria Pentangelo | Chi sono",
+   "why": "",
+   "final": "https://mpentangelo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:31"
+  },
+  "niccolocalabrese.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Niccolò Calabrese | Chi sono",
+   "why": "",
+   "final": "https://niccolocalabrese.consulente.widiba.it",
+   "at": "2026-12-21T14:06:31"
+  },
+  "nicolabizzotto.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Nicola Bizzotto | Chi sono",
+   "why": "",
+   "final": "https://nicolabizzotto.consulente.widiba.it",
+   "at": "2026-12-21T14:06:31"
+  },
+  "nicoladistasio.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Nicola Di Stasio | Chi sono",
+   "why": "",
+   "final": "https://nicoladistasio.consulente.widiba.it",
+   "at": "2026-12-21T14:06:31"
+  },
+  "nicolalodi.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Nicola Lodi | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://nicolalodi.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:32"
+  },
+  "nicolapetruzzelli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Nicola Petruzzelli | Chi sono",
+   "why": "",
+   "final": "https://nicolapetruzzelli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:32"
+  },
+  "nicolarusso.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Nicola Russo | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://nicolarusso.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:32"
+  },
+  "nicolavasiento.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Nicola Vasiento | Chi sono",
+   "why": "",
+   "final": "https://nicolavasiento.consulente.widiba.it",
+   "at": "2026-12-21T14:06:32"
+  },
+  "nicolinafloriano.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Nicolina Floriano | Chi sono",
+   "why": "",
+   "final": "https://nicolinafloriano.consulente.widiba.it",
+   "at": "2026-12-21T14:06:32"
+  },
+  "nunziatoresta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Nunziato Resta | Chi sono",
+   "why": "",
+   "final": "https://nunziatoresta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:32"
+  },
+  "nunzioravazza.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Nunzio Ravazza | Chi sono",
+   "why": "",
+   "final": "https://nunzioravazza.consulente.widiba.it",
+   "at": "2026-12-21T14:06:32"
+  },
+  "orfeobronzi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Orfeo Bronzi | Chi sono",
+   "why": "",
+   "final": "https://orfeobronzi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:32"
+  },
+  "ottavioagretti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Ottavio Agretti | Chi sono",
+   "why": "",
+   "final": "https://ottavioagretti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:32"
+  },
+  "paolaferrante.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Paola Ferrante | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://paolaferrante.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:33"
+  },
+  "paolanovarese.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paola Novarese | Chi sono",
+   "why": "",
+   "final": "https://paolanovarese.consulente.widiba.it",
+   "at": "2026-12-21T14:06:33"
+  },
+  "paolocampagnucci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Campagnucci | Chi sono",
+   "why": "",
+   "final": "https://paolocampagnucci.consulente.widiba.it",
+   "at": "2026-12-21T14:06:33"
+  },
+  "paolocortellessa.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Cortellessa | Chi sono",
+   "why": "",
+   "final": "https://paolocortellessa.consulente.widiba.it",
+   "at": "2026-12-21T14:06:33"
+  },
+  "paologiacomardo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Giacomardo | Chi sono",
+   "why": "",
+   "final": "https://paologiacomardo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:33"
+  },
+  "paologigli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Gigli | Chi sono",
+   "why": "",
+   "final": "https://paologigli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:33"
+  },
+  "paololepore.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Lepore | Chi sono",
+   "why": "",
+   "final": "https://paololepore.consulente.widiba.it",
+   "at": "2026-12-21T14:06:33"
+  },
+  "paolomanzotti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Manzotti | Chi sono",
+   "why": "",
+   "final": "https://paolomanzotti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:33"
+  },
+  "paolomarrapodi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Marrapodi | Chi sono",
+   "why": "",
+   "final": "https://paolomarrapodi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:33"
+  },
+  "paolomatteucci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Matteucci | Chi sono",
+   "why": "",
+   "final": "https://paolomatteucci.consulente.widiba.it",
+   "at": "2026-12-21T14:06:34"
+  },
+  "paolonavacchia.com": {
+   "s": "online",
+   "http": 200,
+   "t": "Consulenza finanziaria su misura - Navacchia Paolo | Ravenna",
+   "why": "",
+   "final": "https://paolonavacchia.com",
+   "at": "2026-12-21T14:06:35"
+  },
+  "paolonavacchia.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Navacchia | Chi sono",
+   "why": "",
+   "final": "https://paolonavacchia.consulente.widiba.it",
+   "at": "2026-12-21T14:06:34"
+  },
+  "paolopagliaroli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Pagliaroli | Chi sono",
+   "why": "",
+   "final": "https://paolopagliaroli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:34"
+  },
+  "paolopavani.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Pavani | Chi sono",
+   "why": "",
+   "final": "https://paolopavani.consulente.widiba.it",
+   "at": "2026-12-21T14:06:34"
+  },
+  "paolopezzotti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Pezzotti | Chi sono",
+   "why": "",
+   "final": "https://paolopezzotti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:34"
+  },
+  "paolorigamonti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Maria Rigamonti | Chi sono",
+   "why": "",
+   "final": "https://paolorigamonti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:34"
+  },
+  "paolorossi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Rossi | Chi sono",
+   "why": "",
+   "final": "https://paolorossi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:34"
+  },
+  "paolozadro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Zadro | Chi sono",
+   "why": "",
+   "final": "https://paolozadro.consulente.widiba.it",
+   "at": "2026-12-21T14:06:34"
+  },
+  "pasqualebarone.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Pasquale Barone | Chi sono",
+   "why": "",
+   "final": "https://pasqualebarone.consulente.widiba.it",
+   "at": "2026-12-21T14:06:35"
+  },
+  "pasqualebarone.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Pasquale Barone | Chi sono",
+   "why": "",
+   "final": "https://pasqualebarone.consulente.widiba.it/",
+   "at": "2026-12-21T14:06:36"
+  },
+  "pasqualefrese.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Pasquale Frese | Chi sono",
+   "why": "",
+   "final": "https://pasqualefrese.consulente.widiba.it",
+   "at": "2026-12-21T14:06:35"
+  },
+  "patriziamarangoni.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Patrizia Marangoni | Chi sono",
+   "why": "",
+   "final": "https://patriziamarangoni.consulente.widiba.it",
+   "at": "2026-12-21T14:06:35"
+  },
+  "patriziobertaggia.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Patrizio Bertaggia | Chi sono",
+   "why": "",
+   "final": "https://patriziobertaggia.consulente.widiba.it",
+   "at": "2026-12-21T14:06:35"
+  },
+  "patrizioderosso.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Patrizio De Rosso | Chi sono",
+   "why": "",
+   "final": "https://patrizioderosso.consulente.widiba.it",
+   "at": "2026-12-21T14:06:35"
+  },
+  "pianificareilfuturo.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "http://pianificareilfuturo.it",
+   "at": "2026-12-21T14:06:37"
+  },
+  "pierfrancescocompagnucci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Pierfrancesco Compagnucci | Chi sono",
+   "why": "",
+   "final": "https://pierfrancescocompagnucci.consulente.widiba.it",
+   "at": "2026-12-21T14:06:36"
+  },
+  "pierluigiguanella.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Pierluigi Guanella | Chi sono",
+   "why": "",
+   "final": "https://pierluigiguanella.consulente.widiba.it",
+   "at": "2026-12-21T14:06:36"
+  },
+  "pierluigisilani.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Pierluigi Silani | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://pierluigisilani.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:36"
+  },
+  "pietroarienzo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Pietro Arienzo | Chi sono",
+   "why": "",
+   "final": "https://pietroarienzo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:36"
+  },
+  "pietrobadiello.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Pietro Badiello | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://pietrobadiello.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:37"
+  },
+  "pietrocattani.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Pietro Cattani | Chi sono",
+   "why": "",
+   "final": "https://pietrocattani.consulente.widiba.it",
+   "at": "2026-12-21T14:06:36"
+  },
+  "pietrorescigno.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Pietro Rescigno | Chi sono",
+   "why": "",
+   "final": "https://pietrorescigno.consulente.widiba.it",
+   "at": "2026-12-21T14:06:36"
+  },
+  "racheleliotta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Rachele Liotta | Chi sono",
+   "why": "",
+   "final": "https://racheleliotta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:37"
+  },
+  "raffaelavaleri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Raffaela Valeri | Chi sono",
+   "why": "",
+   "final": "https://raffaelavaleri.consulente.widiba.it",
+   "at": "2026-12-21T14:06:37"
+  },
+  "raffaelecorrado.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Raffaele Corrado | Chi sono",
+   "why": "",
+   "final": "https://raffaelecorrado.consulente.widiba.it",
+   "at": "2026-12-21T14:06:37"
+  },
+  "raffaelenardella.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Raffaele Nardella | Chi sono",
+   "why": "",
+   "final": "https://raffaelenardella.consulente.widiba.it",
+   "at": "2026-12-21T14:06:37"
+  },
+  "raffaelerescina.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Raffaele Rescina | Chi sono",
+   "why": "",
+   "final": "https://raffaelerescina.consulente.widiba.it",
+   "at": "2026-12-21T14:06:37"
+  },
+  "riccardoasselta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Riccardo Asselta | Chi sono",
+   "why": "",
+   "final": "https://riccardoasselta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:38"
+  },
+  "riccardobattaglini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Riccardo Battaglini | Chi sono",
+   "why": "",
+   "final": "https://riccardobattaglini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:38"
+  },
+  "riccardobollini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Riccardo Bollini | Chi sono",
+   "why": "",
+   "final": "https://riccardobollini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:38"
+  },
+  "riccardobrasolin.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Riccardo Brasolin | Chi sono",
+   "why": "",
+   "final": "https://riccardobrasolin.consulente.widiba.it",
+   "at": "2026-12-21T14:06:38"
+  },
+  "riccardodamiani.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Riccardo Damiani | Chi sono",
+   "why": "",
+   "final": "https://riccardodamiani.consulente.widiba.it",
+   "at": "2026-12-21T14:06:38"
+  },
+  "riccardofasoli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Riccardo Fasoli | Chi sono",
+   "why": "",
+   "final": "https://riccardofasoli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:38"
+  },
+  "riccardostrobelt.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Riccardo Strobelt | Chi sono",
+   "why": "",
+   "final": "https://riccardostrobelt.consulente.widiba.it",
+   "at": "2026-12-21T14:06:38"
+  },
+  "ritacorraducci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Rita Corraducci | Chi sono",
+   "why": "",
+   "final": "https://ritacorraducci.consulente.widiba.it",
+   "at": "2026-12-21T14:06:39"
+  },
+  "robertociolli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Roberto Ciolli | Chi sono",
+   "why": "",
+   "final": "https://robertociolli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:39"
+  },
+  "robertocosta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Roberto Costa | Chi sono",
+   "why": "",
+   "final": "https://robertocosta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:39"
+  },
+  "robertodimario.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Roberto Di Mario | Chi sono",
+   "why": "",
+   "final": "https://robertodimario.consulente.widiba.it",
+   "at": "2026-12-21T14:06:39"
+  },
+  "robertofontanini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Roberto Fontanini | Chi sono",
+   "why": "",
+   "final": "https://robertofontanini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:39"
+  },
+  "robertogangemi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Roberto Gangemi | Chi sono",
+   "why": "",
+   "final": "https://robertogangemi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:39"
+  },
+  "robertomazzarella.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Roberto Mazzarella | Chi sono",
+   "why": "",
+   "final": "https://robertomazzarella.consulente.widiba.it",
+   "at": "2026-12-21T14:06:39"
+  },
+  "robertoorlando.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Roberto Orlando | Chi sono",
+   "why": "",
+   "final": "https://robertoorlando.consulente.widiba.it",
+   "at": "2026-12-21T14:06:39"
+  },
+  "robertotagliabue.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Roberto Tagliabue | Chi sono",
+   "why": "",
+   "final": "https://robertotagliabue.consulente.widiba.it",
+   "at": "2026-12-21T14:06:39"
+  },
+  "robertotrebbi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Roberto Trebbi | Chi sono",
+   "why": "",
+   "final": "https://robertotrebbi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:40"
+  },
+  "robertovinciguerra.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Roberto Vinciguerra | Chi sono",
+   "why": "",
+   "final": "https://robertovinciguerra.consulente.widiba.it",
+   "at": "2026-12-21T14:06:40"
+  },
+  "roccoesposito.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Rocco Esposito | Chi sono",
+   "why": "",
+   "final": "https://roccoesposito.consulente.widiba.it",
+   "at": "2026-12-21T14:06:40"
+  },
+  "roccomarra.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Rocco Marra | Chi sono",
+   "why": "",
+   "final": "https://roccomarra.consulente.widiba.it",
+   "at": "2026-12-21T14:06:40"
+  },
+  "roccoviola.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Rocco Viola | Chi sono",
+   "why": "",
+   "final": "https://roccoviola.consulente.widiba.it",
+   "at": "2026-12-21T14:06:40"
+  },
+  "rosatolino.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Rosa Tolino | Chi sono",
+   "why": "",
+   "final": "https://rosatolino.consulente.widiba.it",
+   "at": "2026-12-21T14:06:40"
+  },
+  "rossanagiusti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Rossana Giusti | Chi sono",
+   "why": "",
+   "final": "https://rossanagiusti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:40"
+  },
+  "rubenscamilloni.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Rubens Camilloni | Chi sono",
+   "why": "",
+   "final": "https://rubenscamilloni.consulente.widiba.it",
+   "at": "2026-12-21T14:06:40"
+  },
+  "sabatinogabriele.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Sabatino Gabriele | Chi sono",
+   "why": "",
+   "final": "https://sabatinogabriele.consulente.widiba.it",
+   "at": "2026-12-21T14:06:40"
+  },
+  "sabinabarontini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Sabina Barontini | Chi sono",
+   "why": "",
+   "final": "https://sabinabarontini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:41"
+  },
+  "sabrinamanoni.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Sabrina Manoni | Chi sono",
+   "why": "",
+   "final": "https://sabrinamanoni.consulente.widiba.it",
+   "at": "2026-12-21T14:06:41"
+  },
+  "salvatoreferraiolo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Salvatore Ferraiolo | Chi sono",
+   "why": "",
+   "final": "https://salvatoreferraiolo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:41"
+  },
+  "salvatorepasqualino.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Salvatore Pasqualino | Chi sono",
+   "why": "",
+   "final": "https://salvatorepasqualino.consulente.widiba.it",
+   "at": "2026-12-21T14:06:41"
+  },
+  "salvatorespinosa.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Salvatore Spinosa | Chi sono",
+   "why": "",
+   "final": "https://salvatorespinosa.consulente.widiba.it",
+   "at": "2026-12-21T14:06:41"
+  },
+  "samueleraffaelli.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Samuele Raffaelli | Chi sono",
+   "why": "",
+   "final": "https://samueleraffaelli.consulente.widiba.it",
+   "at": "2026-12-21T14:06:41"
+  },
+  "sandramarconi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Sandra Marconi | Chi sono",
+   "why": "",
+   "final": "https://sandramarconi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:41"
+  },
+  "sandroangelucci.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Sandro Angelucci | Chi sono",
+   "why": "",
+   "final": "https://sandroangelucci.consulente.widiba.it",
+   "at": "2026-12-21T14:06:41"
+  },
+  "saveriomontenegro.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Saverio Montenegro | Chi sono",
+   "why": "",
+   "final": "https://saveriomontenegro.consulente.widiba.it",
+   "at": "2026-12-21T14:06:42"
+  },
+  "sergiodiberto.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Sergio Di Berto | Chi sono",
+   "why": "",
+   "final": "https://sergiodiberto.consulente.widiba.it",
+   "at": "2026-12-21T14:06:42"
+  },
+  "sergiomangione.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Sergio Mangione | Chi sono",
+   "why": "",
+   "final": "https://sergiomangione.consulente.widiba.it",
+   "at": "2026-12-21T14:06:42"
+  },
+  "sergiooriente.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Sergio Oriente | Chi sono",
+   "why": "",
+   "final": "https://sergiooriente.consulente.widiba.it",
+   "at": "2026-12-21T14:06:42"
+  },
+  "sergiopauluzzi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Sergio Pauluzzi | Chi sono",
+   "why": "",
+   "final": "https://sergiopauluzzi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:42"
+  },
+  "silviagasperini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Silvia Gasperini | Chi sono",
+   "why": "",
+   "final": "https://silviagasperini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:42"
+  },
+  "silviamassari.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Silvia Massari | Chi sono",
+   "why": "",
+   "final": "https://silviamassari.consulente.widiba.it",
+   "at": "2026-12-21T14:06:42"
+  },
+  "silvianabadiale.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Silviana Badiale | Chi sono",
+   "why": "",
+   "final": "https://silvianabadiale.consulente.widiba.it",
+   "at": "2026-12-21T14:06:42"
+  },
+  "simoneansovini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Simone Ansovini | Chi sono",
+   "why": "",
+   "final": "https://simoneansovini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:42"
+  },
+  "simonefilippini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Simone Filippini | Chi sono",
+   "why": "",
+   "final": "https://simonefilippini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:43"
+  },
+  "simonemarconi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Simone Marconi | Chi sono",
+   "why": "",
+   "final": "https://simonemarconi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:43"
+  },
+  "sofiafontanini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Sofia Fontanini | Chi sono",
+   "why": "",
+   "final": "https://sofiafontanini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:43"
+  },
+  "sofiafranciosi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Sofia Franciosi | Chi sono",
+   "why": "",
+   "final": "https://sofiafranciosi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:43"
+  },
+  "stefaniagatta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Stefania Gatta | Chi sono",
+   "why": "",
+   "final": "https://stefaniagatta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:43"
+  },
+  "stefanobenedettini.com": {
+   "s": "online",
+   "http": 200,
+   "t": "",
+   "why": "Raggiungibile solo in HTTP (senza HTTPS)",
+   "final": "http://stefanobenedettini.com",
+   "at": "2026-12-21T14:06:44"
+  },
+  "stefanobenedettini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Stefano Benedettini | Chi sono",
+   "why": "",
+   "final": "https://stefanobenedettini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:43"
+  },
+  "stefanobenedettini.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Stefano Benedettini – Consulente Finanziario",
+   "why": "",
+   "final": "https://stefanobenedettini.it",
+   "at": "2026-12-21T14:06:44"
+  },
+  "stefanobenedettiniconsulente.com": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "final": "https://stefanobenedettiniconsulente.com",
+   "at": "2026-12-21T14:06:42"
+  },
+  "stefanobenedettiniconsulente.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "final": "https://stefanobenedettiniconsulente.it",
+   "at": "2026-12-21T14:06:43"
+  },
+  "stefanobrasolin.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Stefano Brasolin | Chi sono",
+   "why": "",
+   "final": "https://stefanobrasolin.consulente.widiba.it",
+   "at": "2026-12-21T14:06:44"
+  },
+  "stefanodarin.com": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Stefano Da Rin is under construction",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://stefanodarin.com",
+   "at": "2026-12-21T14:06:46"
+  },
+  "stefanodarin.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Stefano Da Rin | Chi sono",
+   "why": "",
+   "final": "https://stefanodarin.consulente.widiba.it",
+   "at": "2026-12-21T14:06:44"
+  },
+  "stefanodarin.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Stefano Da Rin - Consulenza e Pianificazione Finanziaria - Venezia",
+   "why": "",
+   "final": "https://stefanodarin.it",
+   "at": "2026-12-21T14:06:44"
+  },
+  "stefanolangellotti.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Stefano Langellotti | Chi sono",
+   "why": "",
+   "final": "https://stefanolangellotti.consulente.widiba.it",
+   "at": "2026-12-21T14:06:44"
+  },
+  "stefanolanzon.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Stefano Lanzon | Chi sono",
+   "why": "",
+   "final": "https://stefanolanzon.consulente.widiba.it",
+   "at": "2026-12-21T14:06:44"
+  },
+  "stefanoolivieri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Stefano Olivieri | Chi sono",
+   "why": "",
+   "final": "https://stefanoolivieri.consulente.widiba.it",
+   "at": "2026-12-21T14:06:44"
+  },
+  "stefanoparise.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Stefano Parise | Chi sono",
+   "why": "",
+   "final": "https://stefanoparise.consulente.widiba.it",
+   "at": "2026-12-21T14:06:45"
+  },
+  "stefanopieracciani.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Stefano Pieracciani | Chi sono",
+   "why": "",
+   "final": "https://stefanopieracciani.consulente.widiba.it",
+   "at": "2026-12-21T14:06:45"
+  },
+  "stefanorossi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Stefano Rossi | Chi sono",
+   "why": "",
+   "final": "https://stefanorossi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:45"
+  },
+  "stefanovillani.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Stefano Villani | Chi sono",
+   "why": "",
+   "final": "https://stefanovillani.consulente.widiba.it",
+   "at": "2026-12-21T14:06:45"
+  },
+  "testamatteo.it": {
+   "s": "offline",
+   "http": 0,
+   "t": "",
+   "why": "RemoteDisconnected: Remote end closed connection without response",
+   "final": "https://testamatteo.it",
+   "at": "2026-12-21T14:06:46"
+  },
+  "tizianaalu.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Tiziana Alù | Chi sono",
+   "why": "",
+   "final": "https://tizianaalu.consulente.widiba.it",
+   "at": "2026-12-21T14:06:45"
+  },
+  "tizianapica.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Tiziana Pica | Chi sono",
+   "why": "",
+   "final": "https://tizianapica.consulente.widiba.it",
+   "at": "2026-12-21T14:06:45"
+  },
+  "tommasociavarella.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Tommaso Ciavarella | Chi sono",
+   "why": "",
+   "final": "https://tommasociavarella.consulente.widiba.it",
+   "at": "2026-12-21T14:06:45"
+  },
+  "tommasorinaldi.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Tommaso Rinaldi | Chi sono",
+   "why": "",
+   "final": "https://tommasorinaldi.consulente.widiba.it",
+   "at": "2026-12-21T14:06:46"
+  },
+  "tommasosimonini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Tommaso Simonini | Chi sono",
+   "why": "",
+   "final": "https://tommasosimonini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:46"
+  },
+  "tradingudine.com": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Stefano Rossi Consulente Finanziario",
+   "why": "Pagina quasi vuota",
+   "final": "https://tradingudine.com",
+   "at": "2026-12-21T14:06:45"
+  },
+  "valentinafraschetta.com": {
+   "s": "online",
+   "http": 200,
+   "t": "Valentina Fraschetta | Consulente Finanziario | Voghera e Milano",
+   "why": "",
+   "final": "https://valentinafraschetta.com",
+   "at": "2026-12-21T14:06:47"
+  },
+  "valentinafraschetta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Valentina Fraschetta | Chi sono",
+   "why": "",
+   "final": "https://valentinafraschetta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:46"
+  },
+  "valerioserafini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Valerio Serafini | Chi sono",
+   "why": "",
+   "final": "https://valerioserafini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:46"
+  },
+  "valtermerlat.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Valter Merlat | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://valtermerlat.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:47"
+  },
+  "valterzagaglia.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Valter Zagaglia | Chi sono",
+   "why": "",
+   "final": "https://valterzagaglia.consulente.widiba.it",
+   "at": "2026-12-21T14:06:46"
+  },
+  "vaniazanta.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Vania Zanta | Chi sono",
+   "why": "",
+   "final": "https://vaniazanta.consulente.widiba.it",
+   "at": "2026-12-21T14:06:46"
+  },
+  "veronicaromanini.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Veronica Romanini | Chi sono",
+   "why": "",
+   "final": "https://veronicaromanini.consulente.widiba.it",
+   "at": "2026-12-21T14:06:47"
+  },
+  "vincenzoarcadi.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Vincenzo Arcadi | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://vincenzoarcadi.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:47"
+  },
+  "vincenzocarideo.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Vincenzo Carideo | Chi sono",
+   "why": "",
+   "final": "https://vincenzocarideo.consulente.widiba.it",
+   "at": "2026-12-21T14:06:47"
+  },
+  "vincenzodaniele.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Vincenzo Daniele | Chi sono",
+   "why": "",
+   "final": "https://vincenzodaniele.consulente.widiba.it",
+   "at": "2026-12-21T14:06:47"
+  },
+  "vincenzogulli.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Vincenzo Gullì | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://vincenzogulli.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:48"
+  },
+  "vincenzoienuso.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Vincenzo Ienuso | Chi sono",
+   "why": "",
+   "final": "https://vincenzoienuso.consulente.widiba.it",
+   "at": "2026-12-21T14:06:47"
+  },
+  "vincenzosantagati.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Vincenzo Santagati | Chi sono",
+   "why": "",
+   "final": "https://vincenzosantagati.consulente.widiba.it",
+   "at": "2026-12-21T14:06:47"
+  },
+  "vincenzosessa.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Vincenzo Sessa | Chi sono",
+   "why": "",
+   "final": "https://vincenzosessa.consulente.widiba.it",
+   "at": "2026-12-21T14:06:48"
+  },
+  "virnafelicetti.consulente.widiba.it": {
+   "s": "manutenzione",
+   "http": 200,
+   "t": "Virna Felicetti | Work in progress",
+   "why": "Pagina di manutenzione / in costruzione",
+   "final": "https://virnafelicetti.consulente.widiba.it/work-in-progress",
+   "at": "2026-12-21T14:06:48"
+  },
+  "vitomusto.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Vito Musto | Chi sono",
+   "why": "",
+   "final": "https://vitomusto.consulente.widiba.it",
+   "at": "2026-12-21T14:06:48"
+  },
+  "vitoperri.consulente.widiba.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Vito Perri | Chi sono",
+   "why": "",
+   "final": "https://vitoperri.consulente.widiba.it",
+   "at": "2026-12-21T14:06:48"
+  },
+  "zadropaolo.it": {
+   "s": "online",
+   "http": 200,
+   "t": "Paolo Zadro | European Financial Advisor EFPA",
+   "why": "",
+   "final": "https://www.zadropaolo.it/",
+   "at": "2026-12-21T14:06:49"
+  }
+ }
+}
