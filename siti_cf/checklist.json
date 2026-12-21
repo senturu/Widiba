@@ -1,0 +1,288 @@
+{
+ "versione": "1.0",
+ "aree": [
+  {
+   "a": "A",
+   "t": "Autorizzazione e perimetro",
+   "it": [
+    {
+     "id": "A1",
+     "t": "Il sito è stato autorizzato formalmente da Comunicazione Rete (autorizzazione presente in archivio)",
+     "s": "Guida CF 9247D00044 §6.7.4 e §6.8 p.1",
+     "b": 1,
+     "w": 6,
+     "m": 1
+    },
+    {
+     "id": "A2",
+     "t": "Il sito è riferito a un solo consulente (non è un sito di ufficio o di più CF)",
+     "s": "Guida CF §6.7.4",
+     "b": 1,
+     "w": 4
+    },
+    {
+     "id": "A3",
+     "t": "Il sito non viene usato per collocare o distribuire prodotti (niente sottoscrizioni, acquisti, preventivi)",
+     "s": "Guida CF §6.7",
+     "b": 1,
+     "w": 7
+    }
+   ]
+  },
+  {
+   "a": "B",
+   "t": "Identificazione del consulente",
+   "it": [
+    {
+     "id": "B1",
+     "t": "Indica lo status di consulente finanziario abilitato all'offerta fuori sede iscritto all'Albo OCF",
+     "s": "Linee guida Assoreti (all. circ. 13/26) art. 8 i)",
+     "b": 1,
+     "w": 6
+    },
+    {
+     "id": "B2",
+     "t": "Indica la denominazione dell'intermediario per cui opera (Banca Widiba S.p.A.)",
+     "s": "Assoreti art. 8 i); Guida CF §5.4",
+     "b": 0,
+     "w": 5
+    },
+    {
+     "id": "B3",
+     "t": "L'iscrizione all'Albo OCF è verificabile (dati corretti, coerenti con l'Albo)",
+     "s": "Art. 31 TUF; Albo OCF",
+     "b": 0,
+     "w": 3
+    },
+    {
+     "id": "B4",
+     "t": "Non si presenta come consulente indipendente o autonomo, né con qualifiche non possedute",
+     "s": "Assoreti art. 8 vii); Reg. Intermediari Consob art. 158",
+     "b": 1,
+     "w": 5
+    },
+    {
+     "id": "B5",
+     "t": "Riporta la partita IVA nella home page",
+     "s": "Art. 35 c.1 DPR 633/1972 (Ris. AdE 60/E/2006)",
+     "b": 0,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "a": "C",
+   "t": "Marchi e riconoscibilità",
+   "it": [
+    {
+     "id": "C1",
+     "t": "Logo e marchio Widiba usati solo con autorizzazione scritta della Banca",
+     "s": "Guida CF §5.1, §6.7.4; contratto di agenzia art. 2 c.5",
+     "b": 1,
+     "w": 5
+    },
+    {
+     "id": "C2",
+     "t": "Nessun logo o materiale di altri intermediari o emittenti (case prodotto, compagnie…)",
+     "s": "Guida CF §6.7",
+     "b": 1,
+     "w": 5
+    },
+    {
+     "id": "C3",
+     "t": "Il sito non può essere scambiato per un sito ufficiale della Banca",
+     "s": "Assoreti art. 8 iii)",
+     "b": 0,
+     "w": 4
+    },
+    {
+     "id": "C4",
+     "t": "Nessun neologismo o nuovo nome per il modello di consulenza o i servizi Widiba",
+     "s": "Guida CF §6.7",
+     "b": 0,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "a": "D",
+   "t": "Contenuti non ammessi",
+   "it": [
+    {
+     "id": "D1",
+     "t": "Nessuna ipotesi di asset allocation o di portafoglio con strumenti e relativi rendimenti",
+     "s": "Guida CF §6.7",
+     "b": 1,
+     "w": 7
+    },
+    {
+     "id": "D2",
+     "t": "Nessuna proposta di consulenza né raccomandazione di investimento, personalizzata o generalizzata",
+     "s": "Guida CF §6.7; Assoreti art. 8 iv)",
+     "b": 1,
+     "w": 7
+    },
+    {
+     "id": "D3",
+     "t": "Nessuna lista di operazioni da effettuare o da non effettuare",
+     "s": "Guida CF §6.7",
+     "b": 1,
+     "w": 5
+    },
+    {
+     "id": "D4",
+     "t": "Nessuna sollecitazione o offerta al pubblico risparmio",
+     "s": "Guida CF §6.7; TUF",
+     "b": 1,
+     "w": 5
+    },
+    {
+     "id": "D5",
+     "t": "Nessuna promessa di risultato, garanzia o rendimento non contestualizzato; messaggi chiari e non fuorvianti",
+     "s": "Assoreti art. 8 v)-vii); MiFID II",
+     "b": 1,
+     "w": 5
+    },
+    {
+     "id": "D6",
+     "t": "Nessun dato, notizia o commento sulla Banca",
+     "s": "Guida CF §6.7",
+     "b": 0,
+     "w": 4
+    },
+    {
+     "id": "D7",
+     "t": "Nessun commento su altri intermediari, CF, emittenti o strumenti; nessun confronto con prodotti o servizi altrui",
+     "s": "Guida CF §6.7; Assoreti art. 8 vi)",
+     "b": 0,
+     "w": 5
+    },
+    {
+     "id": "D8",
+     "t": "Nessuna informativa finanziaria (es. dati di bilancio) diversa da quella prevista",
+     "s": "Guida CF §6.7",
+     "b": 0,
+     "w": 3
+    }
+   ]
+  },
+  {
+   "a": "E",
+   "t": "Contenuti ammessi e qualità",
+   "it": [
+    {
+     "id": "E1",
+     "t": "I contenuti restano nel perimetro ammesso: profilo, CV, presentazione personale; notizie su temi finanziari",
+     "s": "Guida CF §6.7",
+     "b": 0,
+     "w": 4
+    },
+    {
+     "id": "E2",
+     "t": "Notizie e articoli indicano fonte e provenienza",
+     "s": "Guida CF §6.7",
+     "b": 0,
+     "w": 4
+    },
+    {
+     "id": "E3",
+     "t": "Informazioni professionali (certificazioni, abilitazioni, specializzazioni) corrette e aggiornate",
+     "s": "Guida CF §6.8 p.3",
+     "b": 0,
+     "w": 3
+    },
+    {
+     "id": "E4",
+     "t": "Nessun contenuto protetto da diritto d'autore senza titolo (immagini, articoli integrali, video)",
+     "s": "Guida CF §6.7; Assoreti art. 8 v)",
+     "b": 0,
+     "w": 3
+    },
+    {
+     "id": "E5",
+     "t": "Nessun contenuto contrario a morale, ordine pubblico o lesivo di terzi; nessun legame con attività politiche o religiose",
+     "s": "Guida CF §5.2 e §6.7",
+     "b": 0,
+     "w": 2
+    },
+    {
+     "id": "E6",
+     "t": "I canali social collegati sono usati per la promozione solo se autorizzati",
+     "s": "Guida CF §5.5 g)",
+     "b": 0,
+     "w": 2,
+     "c": 1
+    }
+   ]
+  },
+  {
+   "a": "F",
+   "t": "Privacy e dati personali",
+   "it": [
+    {
+     "id": "F1",
+     "t": "Informativa privacy presente e completa (titolare, finalità, basi giuridiche, conservazione, diritti)",
+     "s": "GDPR artt. 13-14",
+     "b": 0,
+     "w": 4
+    },
+    {
+     "id": "F2",
+     "t": "Cookie e tracker non tecnici solo dopo consenso, con banner Accetta / Rifiuta",
+     "s": "Garante privacy, Linee guida cookie 10/6/2021",
+     "b": 0,
+     "w": 4
+    },
+    {
+     "id": "F3",
+     "t": "Nessun dato personale di clienti pubblicato; form di contatto con informativa",
+     "s": "Guida CF §6.7; GDPR",
+     "b": 1,
+     "w": 4
+    }
+   ]
+  },
+  {
+   "a": "G",
+   "t": "IVASS (solo se il sito promuove prodotti assicurativi)",
+   "it": [
+    {
+     "id": "G1",
+     "t": "Se promuove polizze non IBIP o l'attività di distribuzione assicurativa: dominio comunicato a IVASS e presente nel RUI",
+     "s": "Reg. IVASS 40/2018 artt. 5-6 (Provv. 128/2023); Guida CF §6.7.5",
+     "b": 1,
+     "w": 5,
+     "c": 1
+    },
+    {
+     "id": "G2",
+     "t": "Se promuove prodotti assicurativi: informazioni sull'intermediario e sui reclami / Arbitro assicurativo",
+     "s": "Reg. IVASS 40/2018 (Provv. 163/2025)",
+     "b": 0,
+     "w": 2,
+     "c": 1
+    }
+   ]
+  },
+  {
+   "a": "H",
+   "t": "Aspetti tecnici",
+   "it": [
+    {
+     "id": "H1",
+     "t": "Il sito è online e raggiungibile in HTTPS",
+     "s": "Controllo tecnico",
+     "b": 1,
+     "w": 3
+    },
+    {
+     "id": "H2",
+     "t": "Link funzionanti; analytics, pixel e incorporamenti coerenti con l'informativa",
+     "s": "Controllo tecnico",
+     "b": 0,
+     "w": 2
+    }
+   ]
+  }
+ ]
+}
