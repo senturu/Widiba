@@ -1,0 +1,29 @@
+{
+ "siteId": "a_41367058",
+ "url": "www.pianificareilfuturo.it",
+ "at": "2026-12-21T14:23:03",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [],
+  "tracker": [],
+  "cmp": false,
+  "iframe": [],
+  "immagini_marchi": [],
+  "stato": "offline",
+  "http": 0,
+  "motivo": "URLError: <urlopen error timed out>"
+ },
+ "risposte": {
+  "H1": {
+   "v": "no",
+   "note": "Sito non raggiungibile: URLError: <urlopen error timed out>"
+  }
+ },
+ "rilievi": [],
+ "sintesi": "Il sito risulta non raggiungibile: verifica dei contenuti non eseguibile.",
+ "richieste": "• Ripristinare il sito o comunicarne la chiusura a Comunicazione Rete",
+ "uso": {}
+}
