@@ -1,0 +1,446 @@
+{
+ "siteId": "a_5ca3be5c",
+ "url": "www.massimofiorella.it",
+ "at": "2026-12-21T15:15:34",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://www.massimofiorella.it/",
+  "https://www.massimofiorella.it/chi-sono",
+  "https://www.massimofiorella.it/servizi",
+  "https://www.massimofiorella.it/contatti",
+  "https://www.massimofiorella.it/servizi/diagnosi-portafoglio",
+  "https://www.massimofiorella.it/servizi/questionario-finanziario",
+  "https://www.massimofiorella.it/servizi/pianificazione",
+  "https://www.massimofiorella.it/servizi/previdenza"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [
+   "_gcl_au",
+   "test_cookie"
+  ],
+  "tracker": [
+   "Google Ads",
+   "Google Tag Manager"
+  ],
+  "cmp": false,
+  "iframe": [],
+  "immagini_marchi": [
+   "/images/chi-sono/massimo-fiorella-ritratto-v2-780.webp | Massimo Fiorella — Consulente Finanziario Banca Widiba",
+   "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7 | Massimo Fiorella, consulente finanziari"
+  ],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://www.massimofiorella.it/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "L'autorizzazione formale di Comunicazione Rete non è verificabile dal sito: va cercata nell'archivio interno.",
+   "ev": "Intero sito: nessun riferimento a autorizzazioni; verifica da archivio."
+  },
+  "A2": {
+   "v": "si",
+   "note": "Sito riferito a un solo consulente, in prima persona.",
+   "ev": "Home e /chi-sono: «Sono Massimo Fiorella»; footer: «Le informazioni presenti in questo sito internet sono curate direttamente da Massimo Fiorella»."
+  },
+  "A3": {
+   "v": "si",
+   "note": "Nessuna sottoscrizione, acquisto o preventivo online; solo richiesta di contatto e questionario conoscitivo. Il disclaimer esclude offerta e sollecitazione.",
+   "ev": "/servizi/diagnosi-portafoglio: «Non costituisce sollecitazione né promozione di specifici prodotti o strumenti finanziari»."
+  },
+  "B1": {
+   "v": "si",
+   "note": "Footer riporta la denominazione regolamentare con matricola OCF e Delibera. Nella home il claim «ISCRITTO ALL'ALBO OCF» è presente.",
+   "ev": "Footer: «Consulente Finanziario Abilitato all'Offerta Fuori Sede … Iscrizione OCF: Delibera 611 del 28/10/2014, numero matricola: 454822»."
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Banca Widiba S.p.A. è indicata, ma manca la formula «operante per conto di». Il blocco «PROFESSIONISTA SOGGETTO ALLA VIGILANZA IVASS E CONSOB» è ambiguo e non distingue qualifica del CF, intermediario preponente e attività assicurativa.",
+   "ev": "Footer: «Consulente Finanziario Banca Widiba S.p.A. PROFESSIONISTA SOGGETTO ALLA VIGILANZA IVASS E CONSOB.»"
+  },
+  "B3": {
+   "v": "parz",
+   "note": "La matricola RUI E000839608 coincide con quella in input, ma l'iscrizione RUI è datata 09/11/2026 (data futura/incoerente, delibera OCF del 2014). La matricola OCF 454822 va verificata sull'Albo. Verifica registro non eseguibile dal sito.",
+   "ev": "Footer: «Iscrizione RUI: Sezione E del 09/11/2026, numero iscrizione: E000839608»."
+  },
+  "B4": {
+   "v": "parz",
+   "note": "Non si dichiara indipendente, ma «Professionista soggetto alla vigilanza IVASS e Consob» è una qualifica generica/ambigua. La frase «Non faccio consulenze standard… costruito su misura» e «consulenza personalizzata» vanno ricondotte al perimetro del mandato.",
+   "ev": "Footer: «PROFESSIONISTA SOGGETTO ALLA VIGILANZA IVASS E CONSOB.»"
+  },
+  "B5": {
+   "v": "si",
+   "note": "P.IVA presente nel footer della home.",
+   "ev": "Home, footer: «P.IVA: 18640031003»."
+  },
+  "C1": {
+   "v": "si",
+   "note": "Il logo Widiba non compare tra le immagini; solo il nome testuale. Nessun marchio grafico rilevato.",
+   "ev": "Segnali tecnici: immagini_marchi contiene solo ritratto e GIF placeholder."
+  },
+  "C2": {
+   "v": "parz",
+   "note": "Nessun logo rilevato, ma la home cita Vanguard (video e articolo) e rimanda a ESMA, Banca d'Italia, Consob come fonti: da verificare che non ci siano loghi/video embedded di terzi.",
+   "ev": "Home, sezione ISPIRAZIONE: «Guarda il video che guida la mia filosofia… Fonte: Vanguard — “Persist when others quit”»."
+  },
+  "C3": {
+   "v": "si",
+   "note": "Sito chiaramente personale, con dominio e identità del consulente.",
+   "ev": "Home: «Massimo Fiorella — Consulente finanziario Banca Widiba, Roma»."
+  },
+  "C4": {
+   "v": "si",
+   "note": "Nessun neologismo per il modello Widiba; i nomi dei servizi sono descrittivi.",
+   "ev": "/servizi: «Diagnosi di portafoglio», «Questionario finanziario», «Pianificazione finanziaria», «Previdenza & TFR»."
+  },
+  "D1": {
+   "v": "parz",
+   "note": "Nessuna ipotesi di portafoglio con rendimenti, ma i casi studio descrivono percorsi con «allocazione più diversificata» e la pianificazione promette «Allocazione strategica e tattica con razionali».",
+   "ev": "Home, Casi studio (Stefano): «costruzione graduale di un'allocazione più diversificata»; /servizi/pianificazione: «Allocazione strategica e tattica con razionali»."
+  },
+  "D2": {
+   "v": "parz",
+   "note": "I casi studio, pur con disclaimer, indicano soluzioni tipo per profili specifici (liquidità vs investimenti, consolidamento, previdenza integrativa): rischio di raccomandazione generalizzata. Il testo su previdenza spinge verso fondi pensione.",
+   "ev": "Home, Casi studio (Marco): «definizione di un piano che separi la parte da tenere liquida da quella destinata ad investimenti finanziari»; /servizi/previdenza: «capire per tempo il proprio gap previdenziale aiuta a decidere … se e quanto integrare»."
+  },
+  "D3": {
+   "v": "si",
+   "note": "Nessuna lista di operazioni da fare o non fare.",
+   "ev": "Nessuna pagina contiene elenchi di operazioni."
+  },
+  "D4": {
+   "v": "parz",
+   "note": "Le CTA «Richiedi diagnosi gratuita», «Inizia il tuo percorso d'investimento» e la newsletter sui mercati hanno taglio promozionale e rivolto al pubblico indistinto; il disclaimer esclude sollecitazione ma la CTA «Inizia il tuo percorso d'investimento» è commerciale.",
+   "ev": "Home hero: «Inizia il tuo percorso d'investimento. Richiedi diagnosi gratuita»."
+  },
+  "D5": {
+   "v": "parz",
+   "note": "Claim che suggeriscono esiti certi o oltre il perimetro: «Il problema non sei tu», «finalmente comprensibili», «proteggere ciò che hai», «protegge e punta a far crescere il patrimonio», statistiche sui costi (−50% del guadagno) usate come leva commerciale. La dicitura di rischio non neutralizza.",
+   "ev": "Home: «I tuoi investimenti, finalmente comprensibili.»; /chi-sono: «Gestirli bene è ciò che protegge e punta a far crescere il patrimonio nel tempo»; «per aiutare a proteggere ciò che hai»."
+  },
+  "D6": {
+   "v": "si",
+   "note": "Nessun commento sulla Banca oltre alla qualifica.",
+   "ev": "Nessuna pagina contiene commenti su Widiba."
+  },
+  "D7": {
+   "v": "parz",
+   "note": "Commenti implicitamente critici verso altri intermediari: investimenti in banca «a costi che non conosce», confronto con il mercato, costo medio dei fondi 2% e −50% del guadagno; casi studio su «prodotti della sua banca».",
+   "ev": "Home: «molti hanno investimenti che non capiscono, a costi che non conoscono»; Casi studio (Marco): «prodotti della sua banca di cui non conosce bene i costi»; /chi-sono: «Confronto con il mercato»."
+  },
+  "D8": {
+   "v": "parz",
+   "note": "Dati statistici su costi dei fondi (2%, −50%) e sul gap previdenziale/vantaggi fiscali sono informativa finanziaria non prevista, con fonti ma funzionali alla promozione dei servizi; aliquote e deducibilità sono consulenza fiscale.",
+   "ev": "Home: «2% il costo stimato medio annuo di un fondo comune in Italia»; /servizi/previdenza: «fino a € 5.300 l'anno… circa € 1.750 di tasse in meno»."
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Il sito va oltre profilo/CV/notizie: descrive servizi, metodo, casi studio, FAQ commerciali, questionario di profilazione, newsletter mensile sui mercati.",
+   "ev": "Home: sezioni SERVIZI, CASI STUDIO, NEWSLETTER; /servizi/questionario-finanziario."
+  },
+  "E2": {
+   "v": "parz",
+   "note": "Le statistiche della home hanno fonti; la sezione previdenza (aliquote, deducibilità 5.300 €, 15%-9%, 20%) e «per molti lavoratori la pensione pubblica coprirà solo una parte» non indicano fonte. Newsletter: contenuti non verificabili.",
+   "ev": "/servizi/previdenza: «Le aliquote indicate sono quelle vigenti» senza riferimento normativo."
+  },
+  "E3": {
+   "v": "parz",
+   "note": "CV dettagliato, ma «Executive Master… ANASF / Starting Finance» nel 2026 e «Iscrizione RUI 09/11/2026» sono date incoerenti; «con lode» e «borsa di studio» non verificabili. Aggiornamento da confermare.",
+   "ev": "/chi-sono: «nel 2026 ho partecipato all'Executive Master in Consulenza Finanziaria e Private Banking di ANASF / Starting Finance»."
+  },
+  "E4": {
+   "v": "parz",
+   "note": "Video Vanguard linkato/riproposto e articolo: verificare titolo all'uso. Ritratto proprio. Resto non verificabile.",
+   "ev": "Home: «Guarda il video… Leggi l'articolo completo. Fonte: Vanguard — “Persist when others quit”»."
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale, politica o religione.",
+   "ev": "Nessuna evidenza contraria nelle pagine lette."
+  },
+  "E6": {
+   "v": "parz",
+   "note": "Link a LinkedIn e Instagram nel footer; autorizzazione all'uso promozionale non verificabile dal sito. Non letti i contenuti dei profili.",
+   "ev": "Footer: «LinkedIn Instagram»."
+  },
+  "F1": {
+   "v": "parz",
+   "note": "Link a Privacy Policy presente nel footer ma pagina non letta tra le 8 analizzate: completezza non verificabile. Form con checkbox di consenso.",
+   "ev": "Footer LEGALE: «Privacy Policy»; /contatti: «Ho letto l'Informativa Privacy e acconsento…»."
+  },
+  "F2": {
+   "v": "no",
+   "note": "Cookie _gcl_au e test_cookie impostati prima del consenso; Google Ads e GTM attivi; nessuna CMP/banner Accetta-Rifiuta.",
+   "ev": "Segnali tecnici: cookie_prima_del_consenso [_gcl_au, test_cookie]; tracker [Google Ads, Google Tag Manager]; cmp false."
+  },
+  "F3": {
+   "v": "si",
+   "note": "Nessun dato di clienti; casi studio dichiarati illustrativi. Form con consenso privacy.",
+   "ev": "Home: «Esempi illustrativi costruiti su situazioni ricorrenti, non riferiti a clienti specifici»."
+  },
+  "G1": {
+   "v": "parz",
+   "note": "Il dominio è presente nel RUI (input), ma il sito promuove previdenza (PIP) e cita l'attività assicurativa con RUI Sez. E. Resta il problema di data RUI incoerente e di qualifica IVASS ambigua.",
+   "ev": "/servizi/previdenza: «Confronto fondi pensione (negoziali, aperti, PIP)»; footer: «Iscrizione RUI: Sezione E del 09/11/2026»."
+  },
+  "G2": {
+   "v": "no",
+   "note": "Promuove PIP/previdenza ma non c'è pagina con informazioni sull'intermediario assicurativo, reclami e Arbitro assicurativo (ACF/IVASS).",
+   "ev": "Footer LEGALE: Privacy, Cookie, Termini, Note legali; nessuna pagina IVASS/reclami."
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online, HTTPS, HTTP 200.",
+   "ev": "Segnali tecnici: https true, stato online, http 200."
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Tracker Google Ads/GTM non dichiarati nell'informativa cookie (non verificata) e attivi senza consenso; GIF base64 con alt «consulente finanziari» (refuso). Link non testati; Google Maps in link esterno. Hosting non rilevato.",
+   "ev": "Segnali tecnici: tracker [Google Ads, Google Tag Manager]; immagine GIF con alt «Massimo Fiorella, consulente finanziari»."
+  }
+ },
+ "rilievi": [
+  {
+   "req": "F2",
+   "sez": "Tutto il sito (tecnico)",
+   "testo": "Cookie _gcl_au e test_cookie impostati prima del consenso; Google Ads e Google Tag Manager attivi; nessuna CMP.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Installare una CMP con banner Accetta/Rifiuta/Personalizza; bloccare GTM, Google Ads e _gcl_au fino al consenso; aggiornare la Cookie Policy.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.massimofiorella.it/"
+  },
+  {
+   "req": "G2",
+   "sez": "Footer / Note legali",
+   "testo": "Promozione di PIP e previdenza senza pagina informativa su intermediario assicurativo, reclami e Arbitro assicurativo.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere pagina «Informazioni assicurative e reclami» con dati dell'intermediario, sezione e numero RUI, procedura reclami e riferimenti all'Arbitro assicurativo/IVASS.",
+   "funz": "Legale",
+   "ev": "https://www.massimofiorella.it/servizi/previdenza"
+  },
+  {
+   "req": "G1",
+   "sez": "Footer / previdenza",
+   "testo": "«Iscrizione RUI: Sezione E del 09/11/2026, numero iscrizione: E000839608»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Correggere la data di iscrizione RUI con quella reale risultante dal registro IVASS e verificare il dominio comunicato.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofiorella.it/"
+  },
+  {
+   "req": "B3",
+   "sez": "Footer",
+   "testo": "«Iscrizione RUI: Sezione E del 09/11/2026» e matricola OCF 454822",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Allineare date e numeri a quanto risulta su Albo OCF e RUI (verifica da parte di Compliance sui registri ufficiali).",
+   "funz": "Compliance",
+   "ev": "https://www.massimofiorella.it/"
+  },
+  {
+   "req": "B2",
+   "sez": "Footer (tutte le pagine)",
+   "testo": "«Consulente Finanziario Banca Widiba S.p.A. PROFESSIONISTA SOGGETTO ALLA VIGILANZA IVASS E CONSOB.»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.». Separare, in blocco distinto, l'eventuale attività di intermediazione assicurativa con relativa iscrizione RUI.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.massimofiorella.it/"
+  },
+  {
+   "req": "B4",
+   "sez": "Footer / Chi sono",
+   "testo": "«PROFESSIONISTA SOGGETTO ALLA VIGILANZA IVASS E CONSOB»; «Non faccio consulenze standard»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Eliminare la qualifica generica «professionista»; usare la denominazione regolamentare. Sostituire «Non faccio consulenze standard» con «Il servizio di consulenza è prestato nell'ambito del rapporto con Banca Widiba S.p.A., previa valutazione di adeguatezza».",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.massimofiorella.it/chi-sono"
+  },
+  {
+   "req": "C2",
+   "sez": "Home – Ispirazione",
+   "testo": "«Guarda il video che guida la mia filosofia… Fonte: Vanguard — “Persist when others quit”»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere video e articolo di Vanguard (emittente/gestore) oppure sostituirli con un contenuto neutrale con fonte istituzionale; verificare assenza di loghi di terzi.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofiorella.it/"
+  },
+  {
+   "req": "D1",
+   "sez": "Pianificazione / Home casi studio",
+   "testo": "«Allocazione strategica e tattica con razionali»; «costruzione graduale di un'allocazione più diversificata»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Piano scritto che raccoglie obiettivi, orizzonte temporale e profilo del cliente, definito nell'ambito del rapporto di consulenza con Banca Widiba». Rimuovere ogni riferimento ad allocazioni.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofiorella.it/servizi/pianificazione"
+  },
+  {
+   "req": "D2",
+   "sez": "Home – Casi studio",
+   "testo": "«definizione di un piano che separi la parte da tenere liquida da quella destinata ad investimenti finanziari per una crescita di lungo periodo»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere i casi studio o ridurli a descrizione generica di esigenze («Analisi dei costi e degli obiettivi»), senza indicare soluzioni, strumenti o percorsi tipo per profilo.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofiorella.it/"
+  },
+  {
+   "req": "D2",
+   "sez": "Previdenza",
+   "testo": "«capire per tempo il proprio gap previdenziale aiuta a decidere con calma se e quanto integrare»; «Confronto fondi pensione (negoziali, aperti, PIP)»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare l'invito implicito a integrare e il confronto tra fondi; limitare a «Informazioni generali sul sistema previdenziale».",
+   "funz": "Compliance",
+   "ev": "https://www.massimofiorella.it/servizi/previdenza"
+  },
+  {
+   "req": "D4",
+   "sez": "Home hero / newsletter",
+   "testo": "«Inizia il tuo percorso d'investimento. Richiedi diagnosi gratuita»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Contattami per una conversazione conoscitiva sul mio ruolo di consulente finanziario abilitato all'offerta fuori sede di Banca Widiba». Ridurre i toni promozionali delle CTA.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.massimofiorella.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home hero",
+   "testo": "«I tuoi investimenti, finalmente comprensibili.»; «Il problema non sei tu.»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Consulente finanziario a Roma: ti spiego in modo chiaro come lavoro». Eliminare i claim che suggeriscono la soluzione di un problema.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.massimofiorella.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Chi sono",
+   "testo": "«Gestirli bene è ciò che protegge e punta a far crescere il patrimonio nel tempo»; «per aiutare a proteggere ciò che hai»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "«Rischio e costi sono elementi da conoscere e valutare con attenzione; nessun risultato è garantito e il capitale investito può ridursi».",
+   "funz": "Compliance",
+   "ev": "https://www.massimofiorella.it/chi-sono"
+  },
+  {
+   "req": "D7",
+   "sez": "Home",
+   "testo": "«molti hanno investimenti che non capiscono, a costi che non conoscono»; «prodotti della sua banca di cui non conosce bene i costi»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere i riferimenti critici ad altri intermediari e ai loro prodotti; usare «Capire i costi e le caratteristiche degli investimenti è un diritto di ogni risparmiatore».",
+   "funz": "Compliance",
+   "ev": "https://www.massimofiorella.it/"
+  },
+  {
+   "req": "D8",
+   "sez": "Home / Previdenza",
+   "testo": "«il costo stimato medio annuo di un fondo comune in Italia 2%»; «−50%»; «fino a € 5.300 l'anno… € 1.750 di tasse in meno»",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "Rimuovere statistiche sui costi dei fondi usate in chiave promozionale e l'esempio fiscale; rimandare a fonti istituzionali (Consob, Banca d'Italia, COVIP) senza elaborazioni.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofiorella.it/servizi/previdenza"
+  },
+  {
+   "req": "E1",
+   "sez": "Intero sito",
+   "testo": "Sezioni Servizi, Casi studio, FAQ commerciali, Questionario di profilazione online, Newsletter",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Ricondurre il sito a profilo/CV/presentazione e notizie finanziarie con fonte; rimuovere o sottoporre ad autorizzazione servizi, casi studio e questionario di profilazione.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.massimofiorella.it/servizi"
+  },
+  {
+   "req": "E2",
+   "sez": "Previdenza",
+   "testo": "Aliquote 15%-9%, 20% e limite € 5.300 senza fonte normativa",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Citare la fonte (es. D.Lgs. 252/2005, COVIP) oppure rimuovere il paragrafo.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofiorella.it/servizi/previdenza"
+  },
+  {
+   "req": "E3",
+   "sez": "Chi sono",
+   "testo": "«nel 2026 ho partecipato all'Executive Master… ANASF / Starting Finance»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare e correggere date e titoli (incoerenza temporale con RUI 2026); indicare solo qualifiche documentabili.",
+   "funz": "Compliance",
+   "ev": "https://www.massimofiorella.it/chi-sono"
+  },
+  {
+   "req": "E4",
+   "sez": "Home",
+   "testo": "Video e articolo Vanguard",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Rimuovere o dimostrare il titolo all'utilizzo.",
+   "funz": "Legale",
+   "ev": "https://www.massimofiorella.it/"
+  },
+  {
+   "req": "E6",
+   "sez": "Footer",
+   "testo": "Link a LinkedIn e Instagram",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare che i profili siano autorizzati alla promozione; altrimenti rimuovere i link.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.massimofiorella.it/"
+  },
+  {
+   "req": "F1",
+   "sez": "Footer",
+   "testo": "Link «Privacy Policy» non analizzato",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare che l'informativa contenga titolare, finalità, basi giuridiche, conservazione, diritti, destinatari e gestione dati di newsletter e questionario.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.massimofiorella.it/contatti"
+  },
+  {
+   "req": "H2",
+   "sez": "Tecnico",
+   "testo": "Google Ads/GTM non coerenti con l'informativa; GIF con alt «consulente finanziari»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Allineare cookie policy e servizi terzi effettivi; correggere l'alt («consulente finanziario»).",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.massimofiorella.it/"
+  }
+ ],
+ "sintesi": "Rilievi certi: cookie e tracker (Google Ads, GTM) attivi prima del consenso senza CMP; promozione di previdenza/PIP senza informativa assicurativa e reclami; claim di protezione/crescita del patrimonio, commenti critici su altri intermediari e riferimenti a Vanguard. Da approfondire: casi studio e pianificazione (rischio raccomandazione/asset allocation), perimetro del sito rispetto a profilo/notizie, incoerenze nelle date (RUI 09/11/2026, master 2026) e verifica su Albo OCF e RUI. A1 (autorizzazione) e uso del logo non verificabili dal sito.",
+ "richieste": "• Installare CMP con Accetta/Rifiuta e bloccare Google Ads, GTM e _gcl_au fino al consenso; aggiornare la Cookie Policy.\n• Aggiungere pagina informativa assicurativa con dati RUI, reclami e Arbitro assicurativo, oppure rimuovere i contenuti su previdenza/PIP.\n• Correggere data e dati di iscrizione RUI/OCF, titoli e date del CV, in linea con i registri ufficiali.\n• Sostituire nel footer la dicitura con la denominazione regolamentare «operante per conto di Banca Widiba S.p.A.» e separare l'attività assicurativa.\n• Rimuovere i casi studio, i riferimenti ad allocazione, i claim «finalmente comprensibili», «protegge e punta a far crescere il patrimonio» e le CTA «Inizia il tuo percorso d'investimento».\n• Rimuovere commenti critici su banche/altri intermediari, il video/articolo Vanguard e le statistiche su costi dei fondi e vantaggi fiscali.\n• Ricondurre il sito a profilo/CV/presentazione e notizie con fonte; sottoporre a Comunicazione Rete servizi, questionario e newsletter.\n• Verificare i profili social collegati e la completezza della Privacy Policy; correggere l'alt dell'immagine.",
+ "uso": {
+  "input_tokens": 22828,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 9268,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
