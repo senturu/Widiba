@@ -72,6 +72,107 @@ def crawl(url, max_pages=10):
     return pages, tech
 
 
+CHALLENGE = re.compile(r"(attendi che la tua richiesta|un momento, per favore|checking your browser|verify you are human|just a moment|verifica che tu sia umano|ddos protection|sgcaptcha|cf-chl)", re.I)
+CHROME_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+
+
+def crawl_browser(url, max_pages=8):
+    """Legge il sito con un browser vero (Chromium headless): esegue JavaScript, segue i redirect
+    e lascia completare le pagine d'attesa automatiche. Non interagisce con captcha o controlli umani."""
+    from playwright.sync_api import sync_playwright
+    pages, seen, queue, reqs = [], set(), [href(url)], set()
+    tech = {"https": href(url).startswith("https://"), "cookie_prima_del_consenso": [], "tracker": set(), "cmp": False,
+            "iframe": set(), "immagini_marchi": set(), "lettura": "browser"}
+    base = None
+    with sync_playwright() as pw:
+        b = pw.chromium.launch(executable_path=os.environ.get("CHROME_PATH") or None)
+        ctx = b.new_context(locale="it-IT", user_agent=CHROME_UA, viewport={"width": 1366, "height": 900})
+        pg = ctx.new_page()
+        pg.on("request", lambda r: reqs.add(r.url))
+        while queue and len(pages) < max_pages:
+            u = queue.pop(0)
+            k = u.split("#")[0].rstrip("/")
+            if k in seen:
+                continue
+            seen.add(k)
+            try:
+                resp = pg.goto(u, wait_until="domcontentloaded", timeout=35000)
+                try:
+                    pg.wait_for_load_state("networkidle", timeout=12000)
+                except Exception:
+                    pass
+                text = pg.inner_text("body") if pg.query_selector("body") else ""
+                for _ in range(5):  # pagine d'attesa che si risolvono da sole
+                    if CHALLENGE.search(text[:3000]) and len(text) < 2500:
+                        pg.wait_for_timeout(5000)
+                        try:
+                            pg.wait_for_load_state("networkidle", timeout=8000)
+                        except Exception:
+                            pass
+                        text = pg.inner_text("body") if pg.query_selector("body") else ""
+                    else:
+                        break
+                html = pg.content()
+            except Exception as e:
+                if not pages:
+                    tech.update({"stato": "offline", "http": 0, "motivo": str(e)[:200]})
+                    break
+                continue
+            final = pg.url
+            if not pages:
+                status = resp.status if resp else 0
+                base = host(final)
+                stato, why = classify(status, html, None)
+                if CHALLENGE.search(text[:3000]) and len(text) < 2500:
+                    stato, why = "bloccato", "il sito mostra una verifica anti-bot che non si completa da sola"
+                tech.update({"stato": stato, "http": status, "motivo": why or "", "https": final.startswith("https://"), "url_finale": final})
+                tech["cookie_prima_del_consenso"] = sorted({c["name"] for c in ctx.cookies()})[:15]
+                if stato in ("manutenzione", "offline", "bloccato"):
+                    pages.append({"url": final, "titolo": pg.title()[:150], "testo": text[:3000]})
+                    break
+            p = parse(html)
+            if CMP.search(html[:300000]):
+                tech["cmp"] = True
+            for f in p.iframes:
+                tech["iframe"].add(host(f))
+            for im in p.imgs:
+                if MARCHI.search(im) or re.search(r"widiba", im, re.I):
+                    tech["immagini_marchi"].add(im[:120])
+            pages.append({"url": final, "titolo": (pg.title() or "")[:150], "testo": text[:14000]})
+            try:
+                links = pg.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
+            except Exception:
+                links = []
+            nxt = []
+            for l in links:
+                if host(l) == base and l.startswith("http") and not re.search(r"\.(pdf|jpg|jpeg|png|gif|zip|docx?)$", l, re.I) \
+                        and l.split("#")[0].rstrip("/") not in seen:
+                    nxt.append(l.split("#")[0])
+            nxt = list(dict.fromkeys(nxt))
+            nxt.sort(key=lambda x: 0 if PRIORITA.search(x) else 1)
+            queue.extend(nxt[:30])
+        b.close()
+    for r in reqs:
+        for dom, name in TRACKERS.items():
+            if dom in r:
+                tech["tracker"].add(name)
+        if CMP.search(r):
+            tech["cmp"] = True
+    for k in ("tracker", "iframe", "immagini_marchi"):
+        tech[k] = sorted(tech[k])
+    return pages, tech
+
+
+def leggi_sito(url):
+    try:
+        return crawl_browser(url)
+    except ImportError:
+        return crawl(url)
+    except Exception as e:
+        print("  Browser non riuscito, provo la lettura semplice:", str(e)[:150], flush=True)
+        return crawl(url)
+
+
 def ask_claude(site, cf, pages, tech, checklist):
     items = []
     for a in checklist["aree"]:
@@ -197,16 +298,25 @@ def main():
         cf = cfx.get(s["cf"], {})
         print("Verifico", s["url"], "·", cf.get("nome"), flush=True)
         try:
-            pages, tech = crawl(s["url"])
+            pages, tech = leggi_sito(s["url"])
         except Exception as e:
             pages, tech = [], {"stato": "offline", "motivo": f"errore di lettura: {e}"}
-        if not pages or tech.get("stato") in ("manutenzione", "offline"):
-            st = "in manutenzione" if tech.get("stato") == "manutenzione" else "non raggiungibile"
-            res = {"risposte": {"H1": {"v": "no", "note": f"Sito {st}: " + (tech.get("motivo") or "")}}, "sintesi": f"Il sito risulta {st}: verifica dei contenuti non eseguibile.", "richieste": "• Ripristinare il sito o comunicarne la chiusura a Comunicazione Rete"}
-            usage = {}
+        st = tech.get("stato")
+        if not pages or st in ("manutenzione", "offline", "bloccato"):
+            msg = {"manutenzione": "Sito in manutenzione o quasi vuoto", "bloccato": "Sito protetto da una verifica anti-bot",
+                   "offline": "Sito non raggiungibile"}.get(st, "Sito non leggibile")
+            motivo = f"{msg}: verifica automatica non possibile, controllalo a mano o con Copilot" + (f" ({tech.get('motivo')})" if tech.get("motivo") else "")
+            print("  ✗", motivo, flush=True)
+            index[sid] = {"at": now(), "url": s["url"], "errore": motivo[:300], "stato": st}
+            save_json("verifiche/index.json", index)
+            git_push(f"Siti CF: {host(s['url'])} non leggibile")
+            continue
         else:
             try:
                 res, usage = ask_claude(s, cf, pages, tech, checklist)
+                valide = [a for a in (res.get("risposte") or {}).values() if isinstance(a, dict) and a.get("v") in ("si", "parz", "no")]
+                if len(valide) < 10:
+                    raise RuntimeError("Claude non ha trovato contenuti sufficienti per valutare il sito: " + (res.get("sintesi") or "")[:200])
             except Exception as e:
                 print("  ✗", e, flush=True)
                 errori.append(f'{s["url"]}: {e}')
