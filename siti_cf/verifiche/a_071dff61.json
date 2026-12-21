@@ -1,204 +1,509 @@
 {
  "siteId": "a_071dff61",
  "url": "giuseppegenco.it",
- "at": "2026-12-21T14:23:34",
+ "at": "2026-12-21T14:52:17",
  "modello": "claude-sonnet-5-5",
  "checklist": "1.1",
  "pagine": [
-  "https://giuseppegenco.it"
+  "https://giuseppegenco.it/"
  ],
  "tecnico": {
   "https": true,
-  "cookie_prima_del_consenso": [],
-  "tracker": [],
-  "cmp": false,
-  "iframe": [],
-  "immagini_marchi": [],
+  "cookie_prima_del_consenso": [
+   "PHPSESSID",
+   "_GRECAPTCHA",
+   "__cf_bm",
+   "ps_rettime",
+   "ps_returns"
+  ],
+  "tracker": [
+   "Google Maps"
+  ],
+  "cmp": true,
+  "iframe": [
+   "google.com"
+  ],
+  "immagini_marchi": [
+   "https://chart.apis.google.com/chart?cht=qr&chs=200x200&chld=L&choe=UTF-8&chl=BEGIN%3AVCARD%0AVERSION%3A3.0%0AN%3AGenco%3"
+  ],
+  "lettura": "browser",
   "stato": "online",
   "http": 200,
-  "motivo": ""
+  "motivo": "",
+  "url_finale": "https://giuseppegenco.it/"
  },
  "risposte": {
   "A1": {
    "v": "na",
-   "note": "L'autorizzazione di Comunicazione Rete è un documento interno e non si verifica dal sito. Va cercata in archivio.",
-   "ev": "Home: «Un momento, per favore…»; nessun contenuto verificabile"
+   "note": "Autorizzazione di Comunicazione Rete non verificabile dal sito: da riscontrare in archivio interno. Nota: l'indirizzo email @pfwidiba.it indica un rapporto con la Banca, ma non prova l'autorizzazione.",
+   "ev": "Home – 'giuseppe.genco@pfwidiba.it'"
   },
   "A2": {
-   "v": "na",
-   "note": "Letta solo una pagina di verifica anti-bot: non si può stabilire se il sito sia riferito a un solo consulente.",
-   "ev": "Home: «Attendi che la tua richiesta venga verificata…»"
+   "v": "si",
+   "note": "Il sito è riferito a un solo consulente; presenta solo Giuseppe Genco.",
+   "ev": "Home – 'Giuseppe Genco - Consulente Finanziario'"
   },
   "A3": {
-   "v": "na",
-   "note": "Il contenuto non è stato caricato, quindi non si può escludere né accertare l'uso del sito per collocare prodotti.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Nessun acquisto o preventivo online, ma il testo promette di proporre soluzioni di investimento e assicurative e invita a richiedere una consulenza: tono commerciale al limite della sollecitazione.",
+   "ev": "Home – 'Ti proporrò le soluzioni più adatte alle tue necessità' / 'Richiedi una consulenza'"
   },
   "B1": {
-   "v": "na",
-   "note": "Qualifica non verificabile: la pagina letta non contiene testo del sito. Nessuna conclusione dall'assenza di rilievi.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Si definisce 'Consulente Finanziario' iscritto all'Albo, ma manca la denominazione regolamentare 'Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.'. Gli estremi di iscrizione sono segnaposto.",
+   "ev": "Home, footer – 'Consulente Finanziario Iscritto all'Albo dei Consulenti Finanziari con Iscrizione Numero xxxxx del gg/mm/aaaa'"
   },
   "B2": {
-   "v": "na",
-   "note": "Footer e denominazione dell'intermediario non visibili: la pagina letta è una schermata di attesa.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Banca Widiba mai indicata con la denominazione completa. Compare solo 'la Banca con la quale collaboro' e il dominio email pfwidiba.it.",
+   "ev": "Home – 'il supporto di team di professionisti che la Banca con la quale collaboro mi mette a disposizione'"
   },
   "B3": {
-   "v": "na",
-   "note": "Nel sito non risultano numero OCF o dati da confrontare. La matricola RUI E000136227 è nota solo dall'anagrafica interna e va controllata su Albo OCF e RUI.",
-   "ev": "Home: solo loader"
+   "v": "no",
+   "note": "Numero e data di iscrizione all'Albo OCF sono placeholder (xxxxx, gg/mm/aaaa): iscrizione non verificabile dal sito.",
+   "ev": "Home, footer – 'Iscrizione Numero xxxxx del gg/mm/aaaa'"
   },
   "B4": {
-   "v": "na",
-   "note": "Non è possibile verificare se il sito usi formule come «indipendente» o «autonomo»: contenuto non letto.",
-   "ev": "Home: solo loader"
+   "v": "no",
+   "note": "Il sito rivendica più volte indipendenza ('analisi indipendente', 'visione indipendente'), incompatibile con lo status di monomandatario.",
+   "ev": "Home, 'Le mie convinzioni' – 'una consulenza adeguata, di una analisi indipendente e di una partnership solida' / 'con una visione indipendente e professionale'"
   },
   "B5": {
-   "v": "na",
-   "note": "Partita IVA non verificabile in home: la pagina reale non è stata letta.",
-   "ev": "Home: solo loader"
+   "v": "si",
+   "note": "P.IVA presente in home page (footer).",
+   "ev": "Home – 'P.Iva 02469320135'"
   },
   "C1": {
    "v": "na",
-   "note": "Nessun logo né marchio rilevato. L'assenza non è significativa, perché il segnale tecnico «immagini_marchi» è vuoto ma riferito alla pagina di verifica.",
-   "ev": "Segnali tecnici: immagini_marchi []; home: solo loader"
+   "note": "Nessun logo Widiba rilevato tra le immagini; il nome compare solo nell'indirizzo email. Resta da verificare l'uso del dominio pfwidiba.it come autorizzato.",
+   "ev": "Segnali tecnici – immagini_marchi: solo QR code vCard"
   },
   "C2": {
-   "v": "na",
-   "note": "Non verificabile: pagina reale non caricata. Il segnale tecnico sulle immagini di marchi è vuoto ma riferito al solo loader.",
-   "ev": "Segnali tecnici: immagini_marchi []; home: solo loader"
+   "v": "si",
+   "note": "Nessun logo di altri intermediari o emittenti rilevato.",
+   "ev": "Segnali tecnici – immagini_marchi"
   },
   "C3": {
-   "v": "na",
-   "note": "Grafica, nome e aspetto del sito non valutabili.",
-   "ev": "Home: solo loader"
+   "v": "si",
+   "note": "Il sito si presenta come personale del consulente e non come sito ufficiale della Banca.",
+   "ev": "Home – titolo 'Giuseppe Genco - Consulenza e Pianificazione Finanziaria - Como'"
   },
   "C4": {
-   "v": "na",
-   "note": "Nessun testo disponibile per cercare neologismi sui servizi Widiba.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Espressioni come 'Scopri il mio metodo' e 'metodo' Ascolto/Soluzioni/Controllo presentano un modello di consulenza proprio, non quello della Banca.",
+   "ev": "Home – 'Scopri il mio metodo' / 'Parto dalle esigenze. Trovo soluzioni e controllo i risultati'"
   },
   "D1": {
-   "v": "na",
-   "note": "Contenuti non letti: non verificabile.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Nessuna asset allocation con rendimenti, ma la pianificazione è descritta come costruzione di portafogli in base allo scenario di mercato, con possibilità di variare l'assetto: contenuto da ridimensionare.",
+   "ev": "Home, Servizi – 'Pianificare significa realizzare singoli portafogli in base alla visione dello scenario di riferimento e dei mercati finanziari... Successivamente si può, con aggiustamenti, variare assetto.'"
   },
   "D2": {
-   "v": "na",
-   "note": "Contenuti non letti: non verificabile, compreso l'eventuale target professionale.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Il sito promette soluzioni di investimento 'su misura' e 'più adatte', con un tono da consulenza personalizzata; nessuna raccomandazione specifica, ma messaggio sconfinante nell'offerta di consulenza.",
+   "ev": "Home – 'li trasformerò in un progetto personalizzato, con cura sartoriale' / 'soluzioni di investimento pensate su misura'"
   },
   "D3": {
-   "v": "na",
-   "note": "Contenuti non letti: non verificabile.",
-   "ev": "Home: solo loader"
+   "v": "si",
+   "note": "Nessuna lista di operazioni da effettuare o evitare.",
+   "ev": "Home – contenuto complessivo"
   },
   "D4": {
-   "v": "na",
-   "note": "Contenuti non letti: non verificabile.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Inviti diretti a richiedere consulenza e a presentare la propria situazione patrimoniale, con offerta di servizi al pubblico: confine con la sollecitazione da presidiare.",
+   "ev": "Home – 'Richiedi una consulenza, sarò felice di incontrarti' / 'Per una prima consulenza, scrivimi!'"
   },
   "D5": {
-   "v": "na",
-   "note": "Nessun claim analizzabile: la pagina letta contiene solo il messaggio di attesa.",
-   "ev": "Home: «Un momento, per favore…»"
+   "v": "no",
+   "note": "Più claim suggeriscono risultati o garanzie certe ('garantito la corretta allocazione', 'investimenti più sicuri', 'massimizzare le probabilità di successo', 'garanzia per il futuro dei risparmi', 'proteggere il patrimonio'). La dicitura di rischio non basta a neutralizzarli.",
+   "ev": "Home – 'hanno garantito loro la corretta allocazione, protezione, ottimizzazione di tutto il patrimonio' / 'Ti guiderò nella scelta degli investimenti più sicuri per massimizzare le probabilità di successo' / 'il valore la miglior garanzia per il futuro dei risparmi'"
   },
   "D6": {
-   "v": "na",
-   "note": "Contenuti non letti: non verificabile.",
-   "ev": "Home: solo loader"
+   "v": "si",
+   "note": "Nessun dato o commento sulla Banca, oltre a un riferimento generico ai team di supporto.",
+   "ev": "Home – 'team di professionisti che la Banca con la quale collaboro mi mette a disposizione'"
   },
   "D7": {
-   "v": "na",
-   "note": "Contenuti non letti: non verificabile.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Riferimenti generici ai 'migliori team al mondo' e ai 'migliori strumenti presenti sul mercato' implicano confronto con prodotti altrui, senza citare soggetti specifici.",
+   "ev": "Home, Servizi – 'studiate dai migliori team al mondo in quanto a gestione di risparmi e patrimoni'"
   },
   "D8": {
-   "v": "na",
-   "note": "Contenuti non letti: non verificabile.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Sezione 'Finanza Live' con indici finanziari in tempo reale: contenuto informativo finanziario non meglio identificato e senza fonte.",
+   "ev": "Home – 'Finanza Live – Gli indici finanziari in tempo reale'"
   },
   "E1": {
-   "v": "na",
-   "note": "Il perimetro dei contenuti non è valutabile perché il sito non è stato letto oltre la schermata di verifica.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Oltre a profilo e CV, il sito contiene descrizioni di servizi, metodo e inviti a consulenza che eccedono il perimetro profilo/CV/notizie.",
+   "ev": "Home – sezioni 'I servizi', 'Consulenza', 'Scopri il mio metodo'"
   },
   "E2": {
-   "v": "na",
-   "note": "Nessuna notizia o articolo letto, quindi nessuna fonte da verificare.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "La sezione indici in tempo reale non mostra alcuna fonte nel testo. Le citazioni (Wilde, Confucio, Gandhi, Mao) sono attribuite ma non sono notizie finanziarie.",
+   "ev": "Home – 'Finanza Live – Gli indici finanziari in tempo reale'"
   },
   "E3": {
-   "v": "na",
-   "note": "Certificazioni e abilitazioni non visibili: non verificabile.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Nessuna certificazione o abilitazione specifica indicata; il CV è narrativo e senza dati verificabili (date, titoli). Gli estremi Albo sono segnaposto.",
+   "ev": "Home – 'Curriculum e formazione professionale'"
   },
   "E4": {
-   "v": "na",
-   "note": "Immagini, video e articoli del sito non analizzati.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Citazioni e immagini non verificabili dal testo; la grafica del biglietto da visita usa un servizio esterno. Titolo sui diritti non accertabile.",
+   "ev": "Home – 'Powered by' / QR code Google Chart (chart.apis.google.com)"
   },
   "E5": {
-   "v": "na",
-   "note": "Contenuti non letti: non verificabile.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Citazione di Mao Tse Tung come epigrafe dei servizi: possibile inopportunità di immagine, da valutare per brand.",
+   "ev": "Home – '\"Quando soffia il vento del cambiamento alcuni costruiscono muri, altri mulini a vento.\" Mao Tse Tung'"
   },
   "E6": {
-   "v": "na",
-   "note": "Nessun canale social rilevabile dalla pagina letta.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Presente una sezione 'SEGUIMI SU' con icone social senza destinazione leggibile; autorizzazione dei canali non verificabile.",
+   "ev": "Home, footer – 'SEGUIMI SU'"
   },
   "F1": {
-   "v": "na",
-   "note": "Informativa privacy non verificabile: pagine interne e footer non raggiunti.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Il testo rimanda a una cookie policy e a una 'informativa sulla Privacy' ma il contenuto non è verificabile (nessuna pagina letta): completezza non accertabile.",
+   "ev": "Home – 'Ho letto e compreso l'informativa sulla Privacy' / banner cookie"
   },
   "F2": {
-   "v": "na",
-   "note": "I segnali tecnici (nessun cookie, tracker, CMP o iframe) sono stati raccolti verosimilmente sulla schermata di verifica. Non provano l'assenza di tracker sul sito reale né l'assenza di un banner.",
-   "ev": "Segnali tecnici: cookie_prima_del_consenso [], tracker [], cmp false; home: solo loader"
+   "v": "no",
+   "note": "Prima del consenso risultano impostati cookie non tecnici o non dichiarati e carica Google Maps. Il banner è solo informativo con 'OK', senza pulsante Rifiuta.",
+   "ev": "Segnali tecnici – cookie_prima_del_consenso: PHPSESSID, _GRECAPTCHA, __cf_bm, ps_rettime, ps_returns; tracker: Google Maps; iframe google.com / banner 'OK'"
   },
   "F3": {
-   "v": "na",
-   "note": "Non verificabile: nessun dato cliente o form di contatto visibile nella pagina letta.",
-   "ev": "Home: solo loader"
+   "v": "parz",
+   "note": "Nessun dato di clienti pubblicato, ma 'clienti soddisfatti' e 'portafogli gestiti' sono vanti numerici non documentati. Il form di contatto richiede l'accettazione di un'informativa privacy: completezza non verificata.",
+   "ev": "Home – 'I miei Numeri: clienti soddisfatti, portafogli gestiti' / 'Ho letto e compreso l'informativa sulla Privacy'"
   },
   "G1": {
-   "v": "na",
-   "note": "Non si sa se il sito promuova attività assicurativa non IBIP, quindi l'applicabilità non è accertabile. Il dominio non risulta nel RUI IVASS: se emergesse promozione assicurativa, il requisito sarebbe non rispettato (da approfondire).",
-   "ev": "Dato di input: «Dominio presente nel RUI IVASS: no»; home: solo loader"
+   "v": "no",
+   "note": "Il sito promuove 'Soluzioni assicurative' e il dominio non risulta nel RUI IVASS. Matricola E000136227 presente nel RUI, ma il dominio non è comunicato. Tali requisiti vanno regolarizzati.",
+   "ev": "Home – 'Soluzioni assicurative... consigliare al cliente le migliori soluzioni assicurative' / dato RUI: dominio presente: no"
   },
   "G2": {
-   "v": "na",
-   "note": "Applicabilità non verificabile: non è noto se il sito promuova prodotti assicurativi.",
-   "ev": "Home: solo loader"
+   "v": "no",
+   "note": "Sono promossi prodotti assicurativi senza indicare dati dell'intermediario, iscrizione al RUI, informazioni sui reclami o Arbitro assicurativo.",
+   "ev": "Home – sezione 'Soluzioni assicurative'; nessuna informativa IVASS/reclami nel testo"
   },
   "H1": {
    "v": "si",
-   "note": "Il sito risponde online in HTTPS con codice 200. Il contenuto restituito è però una schermata di verifica («Attendi che la tua richiesta venga verificata…»), probabilmente un controllo anti-bot: la lettura dei contenuti è incompleta.",
-   "ev": "Segnali tecnici: https true, stato online, http 200; home: «Un momento, per favore…»"
+   "note": "Sito online, HTTP 200, HTTPS attivo.",
+   "ev": "Segnali tecnici – https: true, stato: online, http: 200"
   },
   "H2": {
-   "v": "na",
-   "note": "Link, analytics, pixel e incorporamenti non verificabili. Segnali tecnici vuoti riferiti alla sola schermata di attesa. Hosting e fornitori da annotare dopo accesso al sito reale; il loader fa supporre un servizio di protezione davanti al sito.",
-   "ev": "Segnali tecnici: tracker [], iframe []; home: solo loader"
+   "v": "parz",
+   "note": "Errore visibile sulla mappa Google; servizi terzi (Google Maps, reCAPTCHA, Google Chart) non coerenti con una cookie policy verificata. Piattaforma sito sconosciuta (cookie PHPSESSID, Cloudflare).",
+   "ev": "Home – 'Errore Google Map: impossibile determinare l'indirizzo \"Via Pasquale Paoli, 3 , Como\"' / segnali tecnici"
   }
  },
- "rilievi": [],
- "sintesi": "La verifica non ha prodotto una valutazione di merito: l'unica pagina letta è una schermata di controllo («Attendi che la tua richiesta venga verificata…») e i contenuti del sito non sono stati analizzati. L'assenza di rilievi non va letta come conformità, e l'esito complessivo è «Non valutabile». Sono confermati solo online, HTTPS e codice 200, mentre è già noto che il dominio non è nel RUI IVASS: questo diventerebbe un rilievo bloccante solo se il sito promuovesse attività assicurativa (da approfondire). Servono una nuova lettura del sito reale e il controllo in archivio dell'autorizzazione A1.",
- "richieste": "• Verificare in archivio la mail di autorizzazione di Comunicazione Rete (A1); se manca, il sito va trattato come non autorizzato.\n• Chiedere al consulente di indicare se il sito è protetto da un sistema anti-bot (es. Cloudflare), di consentire l'accesso ai controlli automatici o di fornire uno screenshot completo di tutte le pagine.\n• Ripetere l'analisi su home, pagine interne, footer, informativa privacy e cookie dopo l'accesso al sito reale.\n• Chiedere al consulente di confermare se il sito promuove o descrive attività o prodotti assicurativi. In tal caso dovrà comunicare il dominio a IVASS e farlo risultare nel RUI, oggi assente, e pubblicare le informative su intermediario e reclami (G1, G2).\n• Controllare su Albo OCF e RUI la matricola E000136227 e il numero OCF (B3).\n• Dopo la riapertura, verificare che il banner cookie abbia Accetta/Rifiuta e che nessun tracker o servizio terzo parta prima del consenso (F2, H2).",
+ "rilievi": [
+  {
+   "req": "B4",
+   "sez": "Home – Le mie convinzioni",
+   "testo": "una consulenza adeguata, di una analisi indipendente e di una partnership solida / con una visione indipendente e professionale",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Credo che la soddisfazione del cliente nasca da un rapporto di ascolto e dalla cura dei suoi obiettivi, nell'ambito dell'offerta di Banca Widiba S.p.A.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home – Chi sono",
+   "testo": "hanno garantito loro la corretta allocazione, protezione, ottimizzazione di tutto il patrimonio",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Mi impegno ad assistere i miei clienti nelle scelte relative al patrimonio, nel rispetto dei loro obiettivi e della loro propensione al rischio; i risultati non sono garantiti.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home – Protezione",
+   "testo": "Ti guiderò nella scelta degli investimenti più sicuri per massimizzare le probabilità di successo",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Ti accompagnerò nella valutazione delle soluzioni di investimento coerenti con le tue esigenze e il tuo profilo di rischio.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home – Famiglia",
+   "testo": "Ti aiuterò a proteggere il patrimonio della tua famiglia e garantire stabilità economica ai tuoi figli",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Ti affiancherò nell'analisi delle esigenze di tutela e pianificazione della tua famiglia.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home – Spunti di riflessione",
+   "testo": "è proprio il valore la miglior garanzia per il futuro dei risparmi che gli vengono affidati",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Credo sia importante valutare con attenzione le scelte di investimento, tenendo presente che ogni investimento comporta rischi.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home – Sicurezza",
+   "testo": "Ti fornirò gli strumenti per scegliere le migliori assicurazioni e garantire il tuo benessere economico",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Ti illustrerò le soluzioni assicurative disponibili per aiutarti a valutare le tue esigenze di protezione.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home – Consulenza",
+   "testo": "garantirti il tenore di vita che meriti",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Partirò dalle tue esigenze per aiutarti a valutare le soluzioni più coerenti con i tuoi obiettivi.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "B1",
+   "sez": "Home – Footer",
+   "testo": "Consulente Finanziario Iscritto all'Albo dei Consulenti Finanziari con Iscrizione Numero xxxxx del gg/mm/aaaa",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A., iscritto all'Albo unico dei consulenti finanziari con n. [numero OCF reale] dal [data reale].",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "B2",
+   "sez": "Home – Chi sono / Footer",
+   "testo": "il supporto di team di professionisti che la Banca con la quale collaboro mi mette a disposizione",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Operando per conto di Banca Widiba S.p.A., mi avvalgo del supporto dei team specialistici messi a disposizione dalla Banca.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "B3",
+   "sez": "Home – Footer",
+   "testo": "Iscrizione Numero xxxxx del gg/mm/aaaa",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Inserire numero e data di iscrizione all'Albo OCF reali, verificabili sul registro ufficiale.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "A3",
+   "sez": "Home – Servizi",
+   "testo": "Ti proporrò le soluzioni più adatte alle tue necessità",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "Sono a disposizione per un colloquio conoscitivo, in cui illustrerò i servizi di Banca Widiba S.p.A. di cui sono consulente.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "C4",
+   "sez": "Home – Il mio metodo",
+   "testo": "Scopri il mio metodo / Parto dalle esigenze. Trovo soluzioni e controllo i risultati",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Il mio approccio: ascolto le tue esigenze e ti illustro i servizi della Banca disponibili.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "D1",
+   "sez": "Home – Servizi – Pianificazione finanziaria",
+   "testo": "Pianificare significa realizzare singoli portafogli in base alla visione dello scenario di riferimento e dei mercati finanziari... Successivamente si può, con aggiustamenti, variare assetto.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere il riferimento alla costruzione di portafogli e allo scenario di mercato; sostituire con: 'Pianificazione finanziaria: un percorso di ascolto e analisi delle esigenze del cliente, nell'ambito dei servizi di Banca Widiba S.p.A.'",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "D2",
+   "sez": "Home – Consulenza",
+   "testo": "li trasformerò in un progetto personalizzato, con cura sartoriale / soluzioni di investimento pensate su misura",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Sono a tua disposizione per un colloquio conoscitivo; la consulenza è prestata da Banca Widiba S.p.A. nel rispetto della normativa vigente.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "D4",
+   "sez": "Home – Consulenza / Contatti",
+   "testo": "Richiedi una consulenza, sarò felice di incontrarti / Per una prima consulenza, scrivimi!",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Per un colloquio conoscitivo puoi contattarmi ai recapiti indicati.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "D7",
+   "sez": "Home – Servizi – Risparmio gestito",
+   "testo": "studiate dai migliori team al mondo in quanto a gestione di risparmi e patrimoni",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Rimuovere il confronto superlativo; sostituire con: 'Posso illustrarti le soluzioni di risparmio gestito disponibili presso Banca Widiba S.p.A.'",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "D8",
+   "sez": "Home – Finanza Live",
+   "testo": "Finanza Live – Gli indici finanziari in tempo reale",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Rimuovere la sezione oppure indicare chiaramente la fonte dei dati e il fornitore, con avvertenza sul ritardo e sulla finalità solo informativa.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "E1",
+   "sez": "Home – Servizi / Consulenza / Metodo",
+   "testo": "sezioni 'I servizi', 'La Consulenza Finanziaria', 'Scopri il mio metodo'",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Ridurre i contenuti a profilo, CV e presentazione personale; eliminare o ridimensionare le sezioni di offerta di servizi e metodo.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "E2",
+   "sez": "Home – Finanza Live",
+   "testo": "Gli indici finanziari in tempo reale",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Indicare fonte e provenienza dei dati, oppure rimuovere la sezione.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "E3",
+   "sez": "Home – Curriculum",
+   "testo": "Curriculum e formazione professionale (testo narrativo senza titoli o date)",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Integrare con titoli, certificazioni e abilitazioni verificabili, con date.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "E4",
+   "sez": "Home – Footer",
+   "testo": "AGGIUNGIMI AI CONTATTI / Biglietto da Visita (QR code via Google Chart)",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare i diritti su immagini e contenuti; valutare la sostituzione del servizio Google Chart (deprecato) con un generatore locale.",
+   "funz": "Legale",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "E5",
+   "sez": "Home – Servizi",
+   "testo": "\"Quando soffia il vento del cambiamento alcuni costruiscono muri, altri mulini a vento.\" Mao Tse Tung",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Sostituire la citazione con una di autore neutro o rimuoverla.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "E6",
+   "sez": "Home – Footer",
+   "testo": "SEGUIMI SU",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Indicare i canali social collegati e confermarne l'autorizzazione, oppure rimuovere le icone.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "F1",
+   "sez": "Home – Banner cookie / Contatti",
+   "testo": "Ho letto e compreso l'informativa sulla Privacy",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Pubblicare un'informativa privacy completa (titolare, finalità, basi giuridiche, conservazione, diritti) e una cookie policy collegata.",
+   "funz": "Tutela Privacy",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "F2",
+   "sez": "Home – Banner cookie",
+   "testo": "si avvalgono di cookie necessari al funzionamento ed utili alle finalità illustrate nella cookie policy... OK",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Adottare un banner con 'Accetta' e 'Rifiuta'; bloccare Google Maps, reCAPTCHA e altri servizi terzi non tecnici fino al consenso; dichiarare nella cookie policy tutti i cookie.",
+   "funz": "Tutela Privacy",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "F3",
+   "sez": "Home – I miei Numeri",
+   "testo": "clienti soddisfatti / portafogli gestiti / obiettivi raggiunti",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Rimuovere i vanti numerici non documentati o sostituirli con dati verificabili e contestualizzati.",
+   "funz": "Compliance",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "G1",
+   "sez": "Home – Soluzioni assicurative",
+   "testo": "Stipulare un'assicurazione permette di avere una vita serena... consigliare al cliente le migliori soluzioni assicurative",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Comunicare il dominio a IVASS per l'iscrizione nel RUI prima di promuovere attività assicurativa, oppure rimuovere la sezione assicurativa fino a regolarizzazione.",
+   "funz": "Legale",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "G2",
+   "sez": "Home – Soluzioni assicurative / Footer",
+   "testo": "assenza di informativa IVASS e reclami",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Inserire: dati dell'intermediario assicurativo, numero e data di iscrizione al RUI, informazioni sui reclami (IVASS) e riferimento all'Arbitro assicurativo.",
+   "funz": "Legale",
+   "ev": "https://giuseppegenco.it/"
+  },
+  {
+   "req": "H2",
+   "sez": "Home – Contatti",
+   "testo": "Errore Google Map: impossibile determinare l'indirizzo \"Via Pasquale Paoli, 3 , Como\"",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Correggere o rimuovere la mappa; dichiarare nella cookie policy Google Maps, reCAPTCHA e il fornitore di hosting.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://giuseppegenco.it/"
+  }
+ ],
+ "sintesi": "Rilievi certi: dicitura di consulente indipendente (B4), estremi Albo OCF non compilati (B1/B3), più claim che suggeriscono risultati o garanzie (D5), cookie e tracker caricati prima del consenso con banner senza 'Rifiuta' (F2), promozione di soluzioni assicurative con dominio non presente nel RUI e senza informativa IVASS (G1/G2). Da approfondire: autorizzazione di Comunicazione Rete e uso del dominio pfwidiba.it (A1/C1), natura dei canali social (E6), contenuto di informativa privacy e cookie policy (F1), fonte della sezione 'Finanza Live' (D8/E2). Il sito non è conforme allo stato attuale e va corretto prima di un nuovo esame.",
+ "richieste": "• Inserire numero e data di iscrizione all'Albo OCF reali e la denominazione 'Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.'\n• Rimuovere ogni riferimento a 'indipendente/indipendenza' (analisi e visione indipendente).\n• Riformulare i claim su garanzia, sicurezza e protezione del patrimonio secondo i testi sostitutivi proposti.\n• Ridimensionare le sezioni Servizi, Metodo e Consulenza, eliminando riferimenti a portafogli, scenari di mercato e soluzioni 'su misura'.\n• Sostituire il banner cookie con uno con 'Accetta' e 'Rifiuta' e bloccare Google Maps, reCAPTCHA e altri servizi terzi fino al consenso; correggere l'errore della mappa.\n• Pubblicare informativa privacy e cookie policy complete, collegate al form di contatto.\n• Comunicare il dominio a IVASS per l'iscrizione nel RUI e aggiungere informativa sull'intermediario, reclami e Arbitro assicurativo, oppure rimuovere la sezione assicurativa fino a regolarizzazione.\n• Indicare fonte e fornitore della sezione 'Finanza Live' oppure rimuoverla; rimuovere o documentare i vanti numerici ('clienti soddisfatti', 'portafogli gestiti').\n• Confermare a Comunicazione Rete l'autorizzazione del sito, dell'uso del dominio pfwidiba.it e degli eventuali canali social collegati.\n• Valutare la sostituzione della citazione di Mao Tse Tung e del QR code via Google Chart.",
  "uso": {
-  "input_tokens": 3984,
+  "input_tokens": 8751,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 0,
   "cache_creation": {
    "ephemeral_5m_input_tokens": 0,
    "ephemeral_1h_input_tokens": 0
   },
-  "output_tokens": 3817,
+  "output_tokens": 9898,
   "output_tokens_details": {
-   "thinking_tokens": 733
+   "thinking_tokens": 0
   },
   "service_tier": "standard",
   "inference_geo": "global",
