@@ -1,0 +1,523 @@
+{
+ "siteId": "a_a5dc7c96",
+ "url": "www.donatelloceccotti.it",
+ "at": "2026-12-21T15:01:07",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://www.donatelloceccotti.it/",
+  "https://www.donatelloceccotti.it/about",
+  "https://www.donatelloceccotti.it/blog",
+  "https://www.donatelloceccotti.it/servizi-fiduciari",
+  "https://www.donatelloceccotti.it/servizi-di-investimento",
+  "https://www.donatelloceccotti.it/servizi-di-credito",
+  "https://www.donatelloceccotti.it/cart",
+  "https://www.donatelloceccotti.it/services"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [
+   "crumb"
+  ],
+  "tracker": [],
+  "cmp": false,
+  "iframe": [],
+  "immagini_marchi": [
+   "https://images.squarespace-cdn.com/content/v1/673f23b5462eec1354c10c0d/03806006-4fce-4df8-8a88-1153ea9dc339/apertura_con",
+   "https://images.squarespace-cdn.com/content/v1/673f23b5462eec1354c10c0d/1732648235266-CG1DMI54R6RBGOHHBZIZ/donatello_cecc",
+   "https://images.squarespace-cdn.com/content/v1/673f23b5462eec1354c10c0d/5116e072-0e60-4cf4-af41-3345cdb03762/apertura_con",
+   "https://images.squarespace-cdn.com/content/v1/673f23b5462eec1354c10c0d/5571ebd0-c297-46e3-86de-00c0dbc1ca65/servizi_di_i",
+   "https://images.squarespace-cdn.com/content/v1/673f23b5462eec1354c10c0d/6a36e99e-e951-4dca-9e76-4dbd37fb18b5/banca_widiba",
+   "https://images.squarespace-cdn.com/content/v1/673f23b5462eec1354c10c0d/8c99bd9a-17ef-462c-a62f-a082f71e2758/diventa_clie",
+   "https://images.squarespace-cdn.com/content/v1/673f23b5462eec1354c10c0d/9b92941f-a01f-4cd3-b666-5e6d28135297/apertura_con",
+   "https://images.squarespace-cdn.com/content/v1/673f23b5462eec1354c10c0d/a4117e30-2e9a-441c-8d3f-de4f22f479db/finanza_catt",
+   "https://images.squarespace-cdn.com/content/v1/673f23b5462eec1354c10c0d/a810a1b9-d36e-4dfb-aad6-25b036aa5c62/donatello_ce",
+   "https://images.squarespace-cdn.com/content/v1/673f23b5462eec1354c10c0d/b38e5bb6-8a43-4c1e-be1b-30b83607a575/servizi_inve",
+   "https://images.squarespace-cdn.com/content/v1/673f23b5462eec1354c10c0d/badd05ba-95d5-4af3-9e80-bf84ecc6616a/donatello_ce",
+   "https://images.squarespace-cdn.com/content/v1/673f23b5462eec1354c10c0d/ea6635b3-bef1-4e40-858c-cd28df53de3d/servizi_cred",
+   "https://images.squarespace-cdn.com/content/v1/673f23b5462eec1354c10c0d/f4396b7d-94cd-4ace-a874-a90741e6a098/donatello_ce"
+  ],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://www.donatelloceccotti.it/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "L'autorizzazione di Comunicazione Rete non è verificabile dal sito: va controllata in archivio. Si segnala però la presenza di un banner Widiba con offerta promozionale, che richiede autorizzazione specifica.",
+   "ev": "/servizi-fiduciari: 'Apri Conto Widiba – Richiedi l'apertura del Conto Widiba Classic entro il 13 gennaio 2027…'"
+  },
+  "A2": {
+   "v": "si",
+   "note": "Il sito è personale: nome, CV e firma del singolo consulente. Il footer cita però l'«Ufficio dei Consulenti Finanziari» di Frosinone, da chiarire.",
+   "ev": "Home: 'Donatello Ceccotti - Consulente Finanziario P.Iva 02064450600'; footer: 'Banca Widiba S.p.A. - Ufficio dei Consulenti Finanziari, Via Adige 6, Frosinone'"
+  },
+  "A3": {
+   "v": "parz",
+   "note": "Nessuna sottoscrizione online (il carrello è vuoto), ma i CTA 'Apri Conto Widiba' con condizioni economiche e 'Prenota ora la tua consulenza' spingono all'acquisto/apertura di un prodotto. Tipo e regime del conto vanno verificati.",
+   "ev": "/servizi-fiduciari: 'APRI CONTO WIDIBA… canone azzerato per il primo anno e tasso annuo lordo del 4% sui vincoli a 6 mesi di almeno 5.000 €'; /cart: 'Il carrello è vuoto'"
+  },
+  "B1": {
+   "v": "parz",
+   "note": "Indica l'iscrizione all'Albo unico dei Consulenti Finanziari ma non la denominazione regolamentare «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.». Compare solo 'Consulente Finanziario'.",
+   "ev": "Footer: 'Iscritto all'Albo unico dei Consulenti Finanziari Delibera 11682 del 03/11/1998'"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Banca Widiba è citata nel footer, ma con 'WISE DIALOG BANK SPA - BANCA WIDIBA' (denominazione non corretta), refuso 'OPERABANCA' e formula ambigua 'INTERMEDIARIO SOGGETTO ALLA VIGILANZA IVASS e CONSOB' che mescola qualifica CF, preponente e attività assicurativa.",
+   "ev": "Footer: 'SOGGETTO ABILITATO CON CUI IL CONSULENTE OPERABANCA WISE DIALOG BANK SPA - BANCA WIDIBA'"
+  },
+  "B3": {
+   "v": "parz",
+   "note": "Non è riportato il numero di iscrizione all'Albo OCF, ma solo la delibera di iscrizione (11682 del 03/11/1998). La matricola RUI E000136075 coincide con quella del consulente. Da verificare sull'Albo.",
+   "ev": "Footer: 'Iscritto all'Albo unico dei Consulenti Finanziari Delibera 11682 del 03/11/1998'"
+  },
+  "B4": {
+   "v": "no",
+   "note": "Si presenta come libero e indipendente rispetto alla società mandante. Il claim è vietato per un monomandatario.",
+   "ev": "/about: 'si fonda su: competenza, riservatezza, trasparenza, passione, rigore, impegno e, last but not least, libertà ed indipendenza rispetto alla società mandante'"
+  },
+  "B5": {
+   "v": "si",
+   "note": "P.IVA presente nel footer di tutte le pagine, home compresa.",
+   "ev": "Home: 'P.Iva 02064450600'"
+  },
+  "C1": {
+   "v": "parz",
+   "note": "Il logo Widiba non è confermato dai segnali tecnici (immagini con nome 'banca_widiba…', 'diventa_clie…'), che suggeriscono banner/loghi Widiba. Il banner promo del Conto è presente, ma l'autorizzazione scritta non è verificabile dal sito.",
+   "ev": "Segnali tecnici: immagini 'banca_widiba', 'diventa_clie'; /servizi-fiduciari: banner 'APRI CONTO WIDIBA'"
+  },
+  "C2": {
+   "v": "parz",
+   "note": "Il testo cita 'case di investimento internazionali, primarie compagnie di assicurazione, società fiduciarie e trust companies' come partner di eccellenza (senza nominarle). Un'immagine 'finanza_catt…' potrebbe essere un logo/riferimento a terzi. Non è possibile confermare loghi di terzi senza vedere le immagini.",
+   "ev": "/about: 'operare, in modo sinergico, con strutture di eccellenza (case di investimento internazionali, primarie compagnie di assicurazione…)'; segnali tecnici: immagine 'finanza_catt…'"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Il sito riporta nome, P.IVA e sede dell'ufficio del consulente: non è scambiabile per un sito ufficiale della Banca.",
+   "ev": "Header: 'Donatello Ceccotti - Consulente Finanziario dal 1998'"
+  },
+  "C4": {
+   "v": "parz",
+   "note": "Si propone un proprio 'servizio di wealth management' con approccio 'olistico' e 'servizi fiduciari' come offerta propria, e si presenta un'offerta di servizi non allineata alla denominazione ufficiale Widiba.",
+   "ev": "/about: 'un evoluto servizio di wealth management… secondo un approccio “olistico”, tipico della migliore tradizione anglosassone'"
+  },
+  "D1": {
+   "v": "parz",
+   "note": "Nessuna asset allocation con rendimenti. Si cita però la 'creazione di portafogli efficienti in termini di controllo del rischio' e la diversificazione come metodo, senza strumenti né rendimenti: da ricondurre a descrizione generica.",
+   "ev": "/about: 'attraverso la creazione di portafogli efficienti in termini di controllo del rischio'"
+  },
+  "D2": {
+   "v": "parz",
+   "note": "La pagina offre soluzioni 'altamente personalizzate' e 'strategie' per patrimoni, promuove un target professionale (studi di avvocati, commercialisti, notai) e dichiara di 'proporre soluzioni adeguate', suggerendo consulenza individualizzata. Non vi sono raccomandazioni su strumenti, ma i toni sono promozionali. L'adeguatezza non discende però esplicitamente dall'appartenenza professionale.",
+   "ev": "/about: 'La mia expertise consente di elaborare ed attuare strategie che ottimizzano il raggiungimento di tali obiettivi… anche a supporto di importanti studi professionali (avvocati, commercialisti e notai)'; Home: 'proponendo soluzioni adeguate'"
+  },
+  "D3": {
+   "v": "si",
+   "note": "Nessuna lista di operazioni da compiere o evitare.",
+   "ev": "Tutte le pagine lette"
+  },
+  "D4": {
+   "v": "parz",
+   "note": "Assenza di offerta di strumenti, ma la dicitura 'Messaggio pubblicitario con finalità promozionale' e le CTA 'PRENOTA OGGI LA TUA CONSULENZA GRATUITA' e il banner conto con tasso 4% hanno natura di sollecitazione. Il tasso 4% sui vincoli è un'offerta di prodotto.",
+   "ev": "/servizi-fiduciari: 'tasso annuo lordo del 4% sui vincoli a 6 mesi di almeno 5.000 €'"
+  },
+  "D5": {
+   "v": "no",
+   "note": "Diversi claim suggeriscono risultati certi o garanzie: 'garantendo il massimo livello di riservatezza', 'ottimizzano il raggiungimento', 'gestire in modo ottimale il proprio patrimonio', 'dormire sonni tranquilli', 'investire… consente di conservare il potere d'acquisto', 'riesca a gestire in modo ottimale… e raggiungere il livello di benessere che più desidera'. Il banner con 'tasso annuo lordo del 4%' non è contestualizzato (assenza di rischi, durata, condizioni).",
+   "ev": "/about: 'garantendo, nel contempo, il massimo livello di riservatezza nei confronti di terzi'; /about: 'riesca a gestire in modo ottimale il proprio patrimonio e possa raggiungere il livello di benessere che più desidera'; /servizi-di-investimento: 'consente di conservare nel tempo il potere d'acquisto dei nostri risparmi'"
+  },
+  "D6": {
+   "v": "parz",
+   "note": "Il testo di /services descrive l'offerta di Banca Widiba come 'articolata con precisione… per rispondere in modo efficace' e presenta i prodotti come 'esclusivo e personalizzato': è un commento/promozione sulla Banca non ammesso.",
+   "ev": "/services: 'L'offerta di Banca Widiba è articolata con precisione per tipologia di prodotto, includendo varie proposte che cercano di rispondere in modo efficace…'"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "Nel testo si critica il sistema bancario ('logiche che regolano il credito e l'operatività degli intermediari bancari… molto diverse (per non dire distorte) da quelle del cliente') e si contrappone la propria consulenza alla 'logica dei prodotti e della standardizzazione', implicita critica di altri intermediari.",
+   "ev": "/servizi-di-credito: 'Le logiche che regolano il credito e l'operatività degli intermediari bancari, spesso, sono molto diverse (per non dire distorte) da quelle del cliente'; /about: 'anteponendo la logica del valore e della personalizzazione a quella dei prodotti e della “standardizzazione”'"
+  },
+  "D8": {
+   "v": "si",
+   "note": "Nessun dato di bilancio o informativa finanziaria impropria.",
+   "ev": "Tutte le pagine lette"
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Oltre a profilo e notizie, il sito contiene pagine promozionali di servizi (fiduciari, investimento, credito) con testi che includono offerte commerciali e banner di prodotto: eccede il perimetro profilo/CV/notizie. Alcuni post del blog sono di tipo personale/promozionale (udienza dal Papa).",
+   "ev": "/servizi-fiduciari; /servizi-di-investimento; /servizi-di-credito; /blog: 'Donatello Ceccotti in udienza da Papa Francesco'"
+  },
+  "E2": {
+   "v": "parz",
+   "note": "Gli articoli del blog sono a firma propria ma non riportano fonti per dati o fatti citati (es. la storia del credito, 'è stato dimostrato in finanza').",
+   "ev": "/servizi-di-credito: 'Le origini del credito hanno radici antichissime…'; /servizi-di-investimento: 'è stato dimostrato che, nelle scelte di investimento…'"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "Sono citati 'Premi e riconoscimenti' (2017, 2018, 2023) senza dettaglio né fonte: non verificabili. Si cita il ruolo di 'guardiano' di trust ed esecutore testamentario, da verificare.",
+   "ev": "/services: 'Premi e riconoscimenti 2017 2018 2023'; /about: 'ricopro il ruolo di “guardiano” per alcuni trust e di esecutore testamentario'"
+  },
+  "E4": {
+   "v": "parz",
+   "note": "Foto attribuite a Unsplash (con refuso 'Unplash'). Presenti immagini non attribuibili (es. foto udienza Papa, Antonello Colonna) di cui non è dichiarata la titolarità dei diritti.",
+   "ev": "Footer: 'Foto di Unplash'; /blog: 'Donatello Ceccotti in udienza da Papa Francesco'"
+  },
+  "E5": {
+   "v": "parz",
+   "note": "L'articolo sull'udienza da Papa Francesco ha taglio religioso/istituzionale e commemora un evento con il proprio team: da valutare per il divieto di legami con attività religiose.",
+   "ev": "/blog: 'Il 12 febbraio dell'Anno Santo 2025 Donatello Ceccotti ha avuto il privilegio di partecipare, insieme a tutto il suo team, all'Udienza Generale di Papa Francesco'"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Un link a LinkedIn è presente ('Seguimi su LinkedIn'): l'autorizzazione del canale non è verificabile dal sito.",
+   "ev": "/about: 'Seguimi su LinkedIn'"
+  },
+  "F1": {
+   "v": "parz",
+   "note": "Il footer rimanda a un'informativa ('LEGGI L'INFORMATIVA') riferita però a IVASS/Consob, non a una privacy policy GDPR. Nessuna privacy policy completa (titolare, finalità, basi giuridiche, conservazione, diritti) tra le pagine lette.",
+   "ev": "Footer: 'INTERMEDIARIO SOGGETTO ALLA VIGILANZA IVASS e CONSOB - LEGGI L' INFORMATIVA'"
+  },
+  "F2": {
+   "v": "parz",
+   "note": "Banner con Accetta/Gestisci/Rifiuta presente nel testo, ma i segnali tecnici indicano cmp=false e il cookie 'crumb' (tecnico Squarespace) prima del consenso. Nessun tracker rilevato né iframe. Il banner parla di 'attività analitiche e personalizzazione': coerenza da verificare con i servizi effettivamente attivi.",
+   "ev": "Segnali tecnici: cmp false, cookie 'crumb', tracker []; banner: 'Seleziona “Accetta tutto”… RIFIUTA TUTTO / ACCETTA TUTTI'"
+  },
+  "F3": {
+   "v": "si",
+   "note": "Nessun dato personale di clienti pubblicato nelle pagine lette; il form di contatto non è visibile e l'informativa va verificata (v. F1).",
+   "ev": "Tutte le pagine lette"
+  },
+  "G1": {
+   "v": "si",
+   "note": "Il sito cita l'attività assicurativa (RUI sez. E E000136075) e il dominio risulta presente nel RUI IVASS. La pagina 'informativa' da sola non lo prova, ma il controllo sul RUI è positivo.",
+   "ev": "Dominio presente nel RUI IVASS: sì; footer: 'Iscrizione RUI – sezione E… E000136075'"
+  },
+  "G2": {
+   "v": "parz",
+   "note": "Sono presenti numero RUI e data di iscrizione, ma non risultano chiaramente informazioni su reclami e Arbitro assicurativo (IVASS) nelle pagine lette. L'informativa linkata va verificata.",
+   "ev": "Footer: 'Numero iscrizione: E000136075; Data Iscrizione: 26 marzo 2007'"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online, HTTP 200, HTTPS attivo.",
+   "ev": "Segnali tecnici: https true, stato online, http 200"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Piattaforma Squarespace (cdn images.squarespace-cdn.com). La pagina /cart è esposta senza funzione utile (carrello e-commerce vuoto), con CTA 'CONTINUA GLI ACQUISTI', incoerente con un sito non commerciale. Non sono emersi analytics/pixel/iframe.",
+   "ev": "/cart: 'Il carrello è vuoto. CONTINUA GLI ACQUISTI'; segnali tecnici: tracker [], iframe []"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "B4",
+   "sez": "Chi sono – Mission",
+   "testo": "libertà ed indipendenza rispetto alla società mandante",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare il riferimento. Testo suggerito: «… e si fonda su competenza, riservatezza, trasparenza, passione, rigore e impegno».",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/about"
+  },
+  {
+   "req": "D5",
+   "sez": "Chi sono",
+   "testo": "garantendo, nel contempo, il massimo livello di riservatezza nei confronti di terzi",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "«… cercando di rispettare, nel contesto della normativa applicabile, la riservatezza delle informazioni dei clienti.»",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/about"
+  },
+  {
+   "req": "D5",
+   "sez": "Chi sono – Mission",
+   "testo": "riesca a gestire in modo ottimale il proprio patrimonio e possa raggiungere il livello di benessere che più desidera",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Credo che chi si approcci in questo modo al denaro possa compiere scelte più consapevoli nella gestione del proprio patrimonio, in coerenza con i propri obiettivi.»",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/about"
+  },
+  {
+   "req": "D5",
+   "sez": "Chi sono",
+   "testo": "La mia expertise consente di elaborare ed attuare strategie che ottimizzano il raggiungimento di tali obiettivi sotto il profilo giuridico, finanziario e fiscale",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Offro un supporto consulenziale orientato a considerare gli aspetti giuridici, finanziari e fiscali connessi agli obiettivi del cliente, nel rispetto delle norme vigenti.»",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/about"
+  },
+  {
+   "req": "D5",
+   "sez": "Servizi di investimento",
+   "testo": "consente di conservare nel tempo il potere d'acquisto dei nostri risparmi… dormire sonni tranquilli",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«L'investimento può contribuire a sostenere nel tempo il potere d'acquisto dei risparmi, ma comporta rischi, anche di perdita del capitale investito.»",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/servizi-di-investimento"
+  },
+  {
+   "req": "D5",
+   "sez": "Servizi fiduciari / Servizi di investimento / Servizi di credito",
+   "testo": "Richiedi l'apertura del Conto Widiba Classic entro il 13 gennaio 2027, hai il canone azzerato per il primo anno e il tasso annuo lordo del 4% sui vincoli a 6 mesi di almeno 5.000 €.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere il banner e inserire solo contenuti autorizzati da Comunicazione Rete, con rimando alle informazioni ufficiali sul sito della Banca.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.donatelloceccotti.it/servizi-fiduciari"
+  },
+  {
+   "req": "A3",
+   "sez": "Servizi (banner Conto Widiba)",
+   "testo": "APRI CONTO WIDIBA",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere la CTA di apertura conto e la promo; mantenere solo recapiti per contattare il consulente.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.donatelloceccotti.it/servizi-fiduciari"
+  },
+  {
+   "req": "D4",
+   "sez": "Servizi (banner Conto Widiba)",
+   "testo": "tasso annuo lordo del 4% sui vincoli a 6 mesi di almeno 5.000 €",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare il riferimento al tasso e alle condizioni economiche.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.donatelloceccotti.it/servizi-di-investimento"
+  },
+  {
+   "req": "D6",
+   "sez": "Servizi",
+   "testo": "L'offerta di Banca Widiba è articolata con precisione per tipologia di prodotto, includendo varie proposte che cercano di rispondere in modo efficace alle diverse esigenze",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere il paragrafo. Testo suggerito: «Opero come consulente finanziario abilitato all'offerta fuori sede per conto di Banca Widiba S.p.A.».",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/services"
+  },
+  {
+   "req": "D7",
+   "sez": "Servizi di credito",
+   "testo": "Le logiche che regolano il credito e l'operatività degli intermediari bancari, spesso, sono molto diverse (per non dire distorte) da quelle del cliente",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Prima di richiedere un finanziamento è opportuno informarsi su condizioni, costi e criteri di valutazione del merito creditizio.»",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/servizi-di-credito"
+  },
+  {
+   "req": "D7",
+   "sez": "Chi sono",
+   "testo": "anteponendo la logica del valore e della personalizzazione a quella dei prodotti e della “standardizzazione”",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Eliminare il confronto implicito con altri operatori.",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/about"
+  },
+  {
+   "req": "B1",
+   "sez": "Footer",
+   "testo": "Iscritto all'Albo unico dei Consulenti Finanziari Delibera 11682 del 03/11/1998",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "«Donatello Ceccotti, Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A., iscritto all'Albo unico dei consulenti finanziari (n. [numero OCF], delibera n. 11682 del 03/11/1998).»",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/"
+  },
+  {
+   "req": "B2",
+   "sez": "Footer",
+   "testo": "SOGGETTO ABILITATO CON CUI IL CONSULENTE OPERABANCA WISE DIALOG BANK SPA - BANCA WIDIBA",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Separare in tre blocchi: (1) qualifica CF e preponente: «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A., sede legale…»; (2) attività assicurativa: «Iscritto al RUI sez. E n. E000136075 – soggetto alla vigilanza IVASS»; (3) rimuovere «INTERMEDIARIO SOGGETTO ALLA VIGILANZA IVASS e CONSOB» e correggere il refuso «OPERABANCA».",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/"
+  },
+  {
+   "req": "B3",
+   "sez": "Footer",
+   "testo": "Iscritto all'Albo unico dei Consulenti Finanziari Delibera 11682 del 03/11/1998",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Aggiungere il numero di iscrizione all'Albo OCF e verificarne la corrispondenza con l'Albo.",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/"
+  },
+  {
+   "req": "C1",
+   "sez": "Servizi / banner",
+   "testo": "Immagini 'banca_widiba…' e 'diventa_clie…'",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere loghi/banner Widiba o fornire l'autorizzazione scritta della Banca.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://www.donatelloceccotti.it/services"
+  },
+  {
+   "req": "C2",
+   "sez": "Chi sono / immagini",
+   "testo": "strutture di eccellenza (case di investimento internazionali, primarie compagnie di assicurazione, società fiduciarie e trust companies…); immagine 'finanza_catt…'",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Verificare le immagini e rimuovere eventuali loghi di terzi; eliminare l'elenco di categorie di partner o riformularlo senza enfasi.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://www.donatelloceccotti.it/about"
+  },
+  {
+   "req": "C4",
+   "sez": "Chi sono",
+   "testo": "un evoluto servizio di wealth management… secondo un approccio “olistico”, tipico della migliore tradizione anglosassone",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Usare la terminologia ufficiale Widiba per il modello di consulenza e i servizi, senza proprie denominazioni.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://www.donatelloceccotti.it/about"
+  },
+  {
+   "req": "D2",
+   "sez": "Home / Chi sono",
+   "testo": "proponendo soluzioni adeguate; soluzioni altamente personalizzate in grado di rispondere efficacemente a qualsiasi tipo di esigenza",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Ascolto le esigenze del cliente per comprenderne gli obiettivi.» Evitare riferimenti a soluzioni su misura. Per il target professionale, specificare che l'adeguatezza è valutata sul singolo cliente e non discende dalla professione.",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/about"
+  },
+  {
+   "req": "D1",
+   "sez": "Chi sono",
+   "testo": "attraverso la creazione di portafogli efficienti in termini di controllo del rischio",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "«… attività di consulenza finanziaria svolta nel rispetto del profilo del cliente.»",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/about"
+  },
+  {
+   "req": "E1",
+   "sez": "Servizi e Blog",
+   "testo": "Pagine /servizi-fiduciari, /servizi-di-investimento, /servizi-di-credito; post su udienza dal Papa",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Ricondurre le pagine servizi a descrizione neutra del profilo professionale; limitare il blog a notizie finanziarie con fonte e contenuti personali non promozionali.",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/servizi-fiduciari"
+  },
+  {
+   "req": "E2",
+   "sez": "Servizi di credito / investimento",
+   "testo": "Le origini del credito hanno radici antichissime…; è stato dimostrato che…",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Indicare le fonti di dati e affermazioni (es. studi di finanza comportamentale).",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/servizi-di-investimento"
+  },
+  {
+   "req": "E3",
+   "sez": "Servizi",
+   "testo": "Premi e riconoscimenti 2017 2018 2023",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Specificare ente, titolo, anno e fonte dei premi o rimuoverli; verificare le qualifiche di 'guardiano' di trust ed esecutore testamentario.",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/services"
+  },
+  {
+   "req": "E4",
+   "sez": "Footer / Blog",
+   "testo": "Foto di Unplash",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Correggere il refuso (Unsplash) e confermare titolarità o licenza delle immagini del blog.",
+   "funz": "Legale",
+   "ev": "https://www.donatelloceccotti.it/blog"
+  },
+  {
+   "req": "E5",
+   "sez": "Blog",
+   "testo": "Donatello Ceccotti in udienza da Papa Francesco",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Valutare la rimozione del post a contenuto religioso/istituzionale.",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/blog"
+  },
+  {
+   "req": "F1",
+   "sez": "Footer",
+   "testo": "LEGGI L' INFORMATIVA",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Pubblicare una informativa privacy GDPR completa (titolare, finalità, basi giuridiche, conservazione, diritti) e linkarla nel footer, distinta dall'informativa IVASS.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.donatelloceccotti.it/"
+  },
+  {
+   "req": "F2",
+   "sez": "Banner cookie",
+   "testo": "Cookie 'crumb' prima del consenso; CMP non rilevata",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare che il banner funzioni come CMP e che il cookie 'crumb' sia solo tecnico; allineare il testo del banner (analitiche/personalizzazione) ai servizi effettivamente attivi.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.donatelloceccotti.it/"
+  },
+  {
+   "req": "G2",
+   "sez": "Footer",
+   "testo": "Numero iscrizione: E000136075; Data Iscrizione: 26 marzo 2007",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere l'informativa su reclami e Arbitro Assicurativo (IVASS) come previsto dal Reg. IVASS 40/2018.",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/"
+  },
+  {
+   "req": "H2",
+   "sez": "/cart",
+   "testo": "Il carrello è vuoto. CONTINUA GLI ACQUISTI",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Disattivare/rimuovere la pagina carrello e la funzione e-commerce non utilizzata.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://www.donatelloceccotti.it/cart"
+  },
+  {
+   "req": "D4",
+   "sez": "Footer",
+   "testo": "Messaggio pubblicitario con finalità promozionale.",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Il sito dovrebbe avere finalità di presentazione professionale, non promozionale; rivedere la dicitura insieme ai contenuti.",
+   "funz": "Compliance",
+   "ev": "https://www.donatelloceccotti.it/"
+  }
+ ],
+ "sintesi": "Il sito è online in HTTPS e il dominio risulta nel RUI IVASS, con P.IVA in home. Sono presenti rilievi certi e bloccanti: il claim di 'libertà ed indipendenza rispetto alla società mandante' (B4), il banner promozionale 'Apri Conto Widiba' con tasso 4% e CTA commerciale (A3/D4/D5, da verificare con Comunicazione Rete e per l'autorizzazione A1/C1), le promesse implicite di risultato e di garanzia di riservatezza (D5), la qualifica CF non conforme alla denominazione regolamentare (B1/B2) e l'assenza di una privacy policy GDPR (F1). Da approfondire: gli eventuali loghi/immagini di Widiba e di terzi, i riconoscimenti non documentati, i reclami/Arbitro assicurativo e la coerenza del banner cookie.",
+ "richieste": "• Rimuovere la frase su «libertà ed indipendenza rispetto alla società mandante» (pagina Chi sono).\n• Eliminare il banner «Apri Conto Widiba» (tasso 4%, canone azzerato) da tutte le pagine, salvo autorizzazione di Comunicazione Rete; fornire l'autorizzazione per qualsiasi logo o banner Widiba.\n• Sostituire la qualifica con «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.», correggere la denominazione e il refuso «OPERABANCA» e separare qualifica CF, preponente e attività assicurativa; aggiungere il numero OCF.\n• Riformulare i claim con tono di garanzia o risultato (riservatezza «garantita», «ottimizzano», «gestire in modo ottimale», «sonni tranquilli») con i testi proposti.\n• Rimuovere il paragrafo su Banca Widiba in /services e le frasi critiche verso gli intermediari bancari in /servizi-di-credito.\n• Ricondurre le pagine servizi al perimetro profilo/CV/notizie e rimuovere CTA di prenotazione commerciale e formule da servizio proprio (wealth management «olistico»).\n• Pubblicare un'informativa privacy GDPR completa e verificare il funzionamento del banner cookie e del cookie «crumb».\n• Documentare o rimuovere «Premi e riconoscimenti» e il ruolo di guardiano/esecutore testamentario; indicare le fonti di articoli e dati; verificare i diritti delle immagini.\n• Verificare le immagini (loghi Widiba o di terzi, «finanza_catt…») e rimuovere quelle non autorizzate.\n• Aggiungere l'informativa su reclami e Arbitro Assicurativo; disattivare la pagina /cart.\n• Valutare la rimozione del post sull'udienza dal Papa e del riferimento a LinkedIn se non autorizzato.",
+ "uso": {
+  "input_tokens": 23050,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 11670,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
