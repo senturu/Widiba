@@ -11,9 +11,10 @@
   "url": "stefanobenedettini.it"
  },
  "a_dc2b4bfb": {
-  "at": "2026-12-21T14:22:07",
+  "at": "2026-12-21T14:49:31",
   "url": "stefanobenedettini.com",
-  "errore": "Esito precedente non valido (pagina anti-bot, manutenzione o sito non raggiungibile): rilancia la verifica automatica"
+  "errore": "Sito non raggiungibile: verifica automatica non possibile, controllalo a mano o con Copilot (Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://stefanobenedettini.com/\nCall log:\n  - navigating to \"https://stefanobenedettini.com/\", waiting until \"domcontentloaded\"\n)",
+  "stato": "offline"
  },
  "a_8fce4ca1": {
   "at": "2026-12-21T14:22:35",
