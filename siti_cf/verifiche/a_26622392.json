@@ -1,0 +1,463 @@
+{
+ "siteId": "a_26622392",
+ "url": "www.pasqualebarone.it",
+ "at": "2026-12-21T14:58:13",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://pasqualebarone.consulente.widiba.it/",
+  "https://pasqualebarone.consulente.widiba.it/",
+  "https://pasqualebarone.consulente.widiba.it/consulenza",
+  "https://pasqualebarone.consulente.widiba.it/servizi",
+  "https://pasqualebarone.consulente.widiba.it/blog",
+  "https://pasqualebarone.consulente.widiba.it/contatti",
+  "https://pasqualebarone.consulente.widiba.it/blog/banca-widiba-lancia-dialoga-il-primo-home-banking-conversazionale-in-italia-YogAA",
+  "https://pasqualebarone.consulente.widiba.it/blog/il-valore-e-la-qualita-della-formazione-nella-consulenza-finanziaria-ljWdX"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [
+   "XSRF-TOKEN",
+   "promobulls_cms_session"
+  ],
+  "tracker": [
+   "Google Maps"
+  ],
+  "cmp": false,
+  "iframe": [
+   "google.com",
+   "maps.google.com"
+  ],
+  "immagini_marchi": [
+   "/storage/galleries/global/1e4d0dc3-368e-4a34-bbb6-6ff52b879b77_20260220.webp | Rappresentazione visiva dell'articolo: Ba",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/chi-sono/efpa-bg-new.webp | Background EFPA",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/chi-sono/icone-specializzazioni/checkup_finanziario.svg | ",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/chi-sono/icone-specializzazioni/consulenza_fiscale.svg | ",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/chi-sono/icone-specializzazioni/passaggio_generazionale.svg",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/chi-sono/icone-specializzazioni/pianificazione_finanziaria.",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/chi-sono/icone-specializzazioni/trading_online.svg | ",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/algebris.svg | Logo algebri",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/allianz.svg | Logo allian",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/amundi.svg | Logo amund",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/anima.svg | Logo anim",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/arca.svg | Logo arc",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/blackrock.svg | Logo blackroc",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/bnp.svg | Logo bn",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/bny.svg | Logo bn",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/candriam.svg | Logo candria",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/carmignac.svg | Logo carmigna",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/columbia.svg | Logo columbi",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/dws.svg | Logo dw",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/fidelity.svg | Logo fidelit",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/franklin.svg | Logo frankli",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/gam.svg | Logo ga",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/goldman.svg | Logo goldma",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/invesco.svg | Logo invesc",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/jpmorgan.svg | Logo jpmorga",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/kairos.svg | Logo kairo",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/lemanik.svg | Logo lemani",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/mediobancaSGR.svg | Logo mediobancaSG",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/meg.svg | Logo me",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/morgan.svg | Logo morga",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/natixis.svg | Logo natixi",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/nordea.svg | Logo norde",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/pictet.svg | Logo picte",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/pimco.svg | Logo pimc",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/quaestio.svg | Logo quaesti",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/reiffeisen.svg | Logo reiffeise",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/schroders.svg | Logo schroder",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/ubs.svg | Logo ub",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/a_domicilio.webp | A DOMICILIO",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/architettura_aperta.webp | Architettura ap",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/conoscenza.svg | icona consapevolezza",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/consapevolezza.svg | icona consapevolezza",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/gestione_indipendente.webp | GESTIONE INDI",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/in_ufficio.webp | IN UFFICIO",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/multibrand.webp | MULTIBRAND",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/pianificazione.svg | icona consapevolezza",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/web_collab.webp | WEB COLLABORATION",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/sofa-new.webp  | Sofa",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/web-slices.png | Pagine Widiba Wise",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/contatti/dove-raggiungermi.webp | Background EFPA",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/contatti/email.webp | Icona email",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/contatti/qr_code.webp | Icona qrcode",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/contatti/telefono.webp | Icona telefono",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/efpa-preview.webp | thumbnail EFPA video",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/logo/logo-widiba-w.webp | Widiba logo",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/logo/logo-widiba.webp | Logo Widiba",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/logo/uni-iso-magenta.webp | ",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/hero-servizi-new.webp | Uomo e donna che leggono gl",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/ammne_fiduciaria.webp | amministrazione fiduc",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/fondi_pensione.svg | FONDI PENSIONE",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/mercati_mondiali.webp | Accesso a oltre<br>20",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/piani_pensione.svg | PIANI PENSIONISTICI",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/pianificazione_successoria.webp | PIANIFICAZI",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/processi_digitali.webp | PROCESSI 100% <br>DI",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/protezione_vita.svg | PROTEZIONE VITA",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/strumenti_su_misura.webp | SOLUZIONI FINANZIA",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/trust_protezione.webp | trust e protezione"
+  ],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://pasqualebarone.consulente.widiba.it/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "Autorizzazione di Comunicazione Rete non verificabile dal sito; occorre controllare l'archivio interno. Il sito è ospitato su sottodominio consulente.widiba.it, struttura di template della Banca.",
+   "ev": "URL finale: pasqualebarone.consulente.widiba.it"
+  },
+  "A2": {
+   "v": "si",
+   "note": "Sito riferito al solo consulente Pasquale Barone, anche se indica due uffici (Sassari, Cagliari).",
+   "ev": "Home: 'PASQUALE BARONE – Consulente finanziario'; 'Ufficio Sassari… Ufficio Cagliari'"
+  },
+  "A3": {
+   "v": "parz",
+   "note": "Nessun modulo di sottoscrizione, ma sono presenti CTA 'APRI IL CONTO' e 'Apri il conto online. Solo 5 minuti per attivare il conto' e riferimenti a collocamento diretto e firma digitale delle proposte: orientano all'acquisizione di clientela/prodotti.",
+   "ev": "Consulenza: 'APRI IL CONTO ONLINE. Solo 5 minuti per attivare il conto'; Servizi: 'firmare in digitale le proposte'"
+  },
+  "B1": {
+   "v": "si",
+   "note": "Denominazione regolamentare completa con riferimento all'Albo.",
+   "ev": "Home: 'Consulente Finanziario abilitato all'offerta fuori sede, incaricato da Banca Widiba S.p.A. Iscrizione all'Albo unico dei consulenti Finanziari con delibera 396485 del 19/06/2012'"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Widiba è indicata, ma il blocco RUI/sede legale è confuso: 'Intermediario iscritto al RUI' associato a Banca Widiba mescola qualifica del CF, preponente e attività assicurativa. Footer privo di separazione chiara.",
+   "ev": "Home: 'Intermediario iscritto al RUI con numero di iscrizione E000438183… Sede Legale: Banca Widiba S.p.A.'"
+  },
+  "B3": {
+   "v": "si",
+   "note": "Dati Albo OCF (delibera, data) presenti e link 'Verifica le credenziali'; da riscontrare sull'Albo. Matricola RUI E000438183 coerente con l'anagrafica fornita.",
+   "ev": "Home: 'Verifica le credenziali'"
+  },
+  "B4": {
+   "v": "parz",
+   "note": "Non si dichiara indipendente come status, ma 'GESTIONE INDIPENDENTE' e 'libero di formulare le proposte' possono far percepire autonomia dalla Banca.",
+   "ev": "Consulenza: 'GESTIONE INDIPENDENTE – Proposte senza vincoli di scelta e senza budget di prodotto'; Servizi: 'sono libero di formulare le proposte di investimento'"
+  },
+  "B5": {
+   "v": "no",
+   "note": "Partita IVA non presente in home page né nel footer.",
+   "ev": "Home: assente"
+  },
+  "C1": {
+   "v": "na",
+   "note": "Logo Widiba presente (logo-widiba.webp) ma l'autorizzazione scritta non è verificabile dal sito; da riscontrare con l'archivio Comunicazione Rete. Il sito sembra usare il template ufficiale della Banca.",
+   "ev": "Segnali tecnici: logo/widiba/logo-widiba.webp"
+  },
+  "C2": {
+   "v": "no",
+   "note": "Caricati oltre 30 loghi di case di gestione/emittenti (Algebris, Allianz, Amundi, BlackRock, PIMCO, UBS, ecc.), presumibilmente nella pagina Consulenza; vietati dalle regole Widiba.",
+   "ev": "Segnali tecnici: consulenza/brands/new/*.svg; Consulenza/Servizi: 'Oltre 30 case di gestione per più di 7.000 comparti'"
+  },
+  "C3": {
+   "v": "parz",
+   "note": "Il sito è identificato come del consulente, ma contenuti e sezioni 'BANCA', 'ACCEDI AL CONTO', 'APRI IL CONTO', copy della Banca e disclaimer 'curate da Pasquale Barone e Banca Widiba' lo rendono assimilabile a un sito ufficiale.",
+   "ev": "Menu: 'BANCA', 'ACCEDI AL CONTO', 'APRI IL CONTO'"
+  },
+  "C4": {
+   "v": "parz",
+   "note": "Denominazioni come 'Global Advisory', 'WISE', 'WidiExpress' sono nomi di servizi/modelli della Banca; da verificare che siano quelli ufficiali e non neologismi.",
+   "ev": "Servizi: 'Il nostro servizio di Global Advisory'; 'Con WidiExpress puoi chiudere il tuo vecchio conto'"
+  },
+  "D1": {
+   "v": "si",
+   "note": "Nessuna asset allocation né rendimento individuato.",
+   "ev": "Tutte le pagine lette"
+  },
+  "D2": {
+   "v": "parz",
+   "note": "Frasi di promessa di servizio personalizzato e di selezione degli strumenti 'più adatti' configurano un'offerta di consulenza implicita; la selezione di strumenti non può essere promossa sul sito.",
+   "ev": "Servizi: 'Possiamo selezionare gli strumenti finanziari più adatti alle tue esigenze'; 'formulare le proposte di investimento più adatte alle esigenze di ogni cliente'"
+  },
+  "D3": {
+   "v": "si",
+   "note": "Nessuna lista di operazioni.",
+   "ev": "Tutte le pagine lette"
+  },
+  "D4": {
+   "v": "parz",
+   "note": "Inviti diretti a richiedere consulenza e aprire il conto sono vicini alla sollecitazione del risparmio, anche se mitigati dai disclaimer.",
+   "ev": "Articoli: 'RICHIEDI UNA CONSULENZA'; Consulenza: 'INIZIAMO? APRI IL CONTO ONLINE'"
+  },
+  "D5": {
+   "v": "parz",
+   "note": "Claim sulla piattaforma e sul servizio suggeriscono risultati/benefici certi o superiorità; la dicitura di rischio non li neutralizza. 'Percorso di benessere e sicurezza finanziaria', 'futuro sereno', 'totale serenità', 'metodo scientifico', 'La più ampia libertà'.",
+   "ev": "Home: 'costruire insieme un percorso di benessere e sicurezza finanziaria'; Servizi: 'Prodotti assicurativi che proteggono dagli imprevisti… garantiscono totale serenità'; Consulenza: 'metodo scientifico e trasparente'"
+  },
+  "D6": {
+   "v": "parz",
+   "note": "Presenti notizie e commenti sulla Banca (lancio DiAloga con dichiarazioni dei dirigenti, certificazioni della Banca, 'Gruppo Montepaschi') e articoli promozionali di prodotti Widiba (Conto Classic).",
+   "ev": "Blog: 'Banca Widiba lancia DiAloga…'; 'Scopri Conto Widiba Classic'; Servizi: 'PRIMA BANCA CERTIFICATA IN ITALIA'"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "Affermazioni comparative implicite sulla Banca ('primo home banking conversazionale in Italia', 'prima banca certificata', 'catalogo multimarca fra i più completi sul mercato').",
+   "ev": "Consulenza: 'Un catalogo multimarca fra i più completi sul mercato'; Blog: 'la prima App di home banking con IA Generativa'"
+  },
+  "D8": {
+   "v": "si",
+   "note": "Nessun dato di bilancio o informativa finanziaria impropria.",
+   "ev": "Tutte le pagine lette"
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Oltre a profilo e notizie finanziarie, il sito contiene contenuti commerciali e di marketing della Banca (servizi, WidiExpress, apertura conto, news corporate).",
+   "ev": "Servizi: 'TRASFERISCI IL TUO VECCHIO CONTO E I TUOI INVESTIMENTI IN BANCA WIDIBA'"
+  },
+  "E2": {
+   "v": "parz",
+   "note": "Gli articoli indicano come autore 'Banca Widiba' ma non riportano fonti esterne per dati e affermazioni; non è chiaro se i contenuti siano del consulente o della Banca.",
+   "ev": "Blog: 'Autore: Banca Widiba'"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "Certificazioni EFPA/EFA e UNI ISO indicate, ma non datate né verificabili; il testo cita una Certificazione EFA senza data di scadenza.",
+   "ev": "Home: 'Ho conseguito: Certificazione EFA'; 'UNI ISO 22222:2008'"
+  },
+  "E4": {
+   "v": "na",
+   "note": "Titolarità di immagini e video (es. video EFPA) non verificabile dal sito.",
+   "ev": "Segnali tecnici: efpa-preview.webp"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale o legato a politica/religione.",
+   "ev": "Tutte le pagine lette"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Nessun canale social collegato alla promozione, solo link di condivisione e WhatsApp.",
+   "ev": "Articoli: 'Condividi su Facebook/Linkedin'"
+  },
+  "F1": {
+   "v": "parz",
+   "note": "Link 'Informativa Privacy' presente, ma il contenuto non è stato letto; da verificare completezza (titolare, finalità, basi giuridiche, conservazione, diritti) anche per reCAPTCHA.",
+   "ev": "Footer: 'Informativa Privacy'"
+  },
+  "F2": {
+   "v": "no",
+   "note": "Cookie non tecnici (XSRF-TOKEN, promobulls_cms_session) impostati prima del consenso; Google Maps/iframe e reCAPTCHA caricati senza CMP rilevato; il banner dichiara solo 'cookie tecnici e di analytics' senza consenso.",
+   "ev": "Segnali tecnici: cmp false; cookie_prima_del_consenso; iframe google.com/maps.google.com; Contatti: 'protetto da reCAPTCHA'"
+  },
+  "F3": {
+   "v": "parz",
+   "note": "Nessun dato di clienti pubblicato; il form di contatto richiede presa visione dell'informativa ma raccoglie dati personali con reCAPTCHA di terzi.",
+   "ev": "Contatti: 'Ho preso visione dell'informativa sul trattamento dei dati personali'"
+  },
+  "G1": {
+   "v": "si",
+   "note": "Il dominio risulta presente nel RUI IVASS e il sito promuove prodotti assicurativi (Protezione Vita, previdenza).",
+   "ev": "Dato fornito: dominio presente nel RUI IVASS; Servizi: 'PROTEZIONE VITA'"
+  },
+  "G2": {
+   "v": "parz",
+   "note": "Indicati numero RUI e link reclami alla Banca, ma non l'Arbitro assicurativo (IVASS) né le informazioni complete sull'intermediario assicurativo.",
+   "ev": "Home: 'Per la presentazione di eventuali reclami scrivi da https://www.widiba.it/banca/online/it/reclami'"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online in HTTPS, HTTP 200.",
+   "ev": "Segnali tecnici: https true, http 200"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Incorporati Google Maps e reCAPTCHA non coerenti con il banner che parla solo di cookie tecnici e analytics; piattaforma CMS Promobulls (storage S3).",
+   "ev": "Segnali tecnici: tracker Google Maps; iframe google.com"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "C2",
+   "sez": "Consulenza / asset del sito",
+   "testo": "Loghi di Algebris, Allianz, Amundi, Anima, Arca, BlackRock, BNP, BNY, Candriam, Carmignac, Columbia, DWS, Fidelity, Franklin, GAM, Goldman, Invesco, JPMorgan, Kairos, Lemanik, Mediobanca SGR, Morgan, Natixis, Nordea, Pictet, PIMCO, Quaestio, Raiffeisen, Schroders, UBS",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere tutti i loghi delle case prodotto. Testo sostitutivo: 'La Banca mette a disposizione una piattaforma con una gamma articolata di soluzioni di investimento di diversi emittenti.'",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/consulenza"
+  },
+  {
+   "req": "D5",
+   "sez": "Home",
+   "testo": "costruire insieme un percorso di benessere e sicurezza finanziaria",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "costruire insieme un percorso di pianificazione finanziaria coerente con le tue esigenze e il tuo profilo di rischio.",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Servizi",
+   "testo": "Prodotti assicurativi che proteggono dagli imprevisti tutto ciò che ami e garantiscono totale serenità.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Prodotti assicurativi pensati per offrire una copertura economica a fronte di specifici eventi, nei limiti e alle condizioni previste dal contratto.",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/servizi"
+  },
+  {
+   "req": "D5",
+   "sez": "Servizi",
+   "testo": "Sarò al tuo fianco per aiutarti a proteggere e garantire un futuro sereno a chi ami.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Sarò al tuo fianco per valutare insieme le soluzioni di previdenza e protezione in linea con le esigenze della tua famiglia.",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/servizi"
+  },
+  {
+   "req": "D5",
+   "sez": "Consulenza",
+   "testo": "La piattaforma di consulenza WISE permette di costruire il portafoglio seguendo un metodo scientifico e trasparente.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "La piattaforma WISE supporta il consulente nell'analisi della situazione patrimoniale e nella definizione di una strategia coerente con gli obiettivi del cliente.",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/consulenza"
+  },
+  {
+   "req": "D5",
+   "sez": "Servizi",
+   "testo": "Possiamo selezionare gli strumenti finanziari più adatti alle tue esigenze.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere il claim; in alternativa: 'Insieme valuteremo le tue esigenze finanziarie nell'ambito del servizio di consulenza della Banca.'",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/servizi"
+  },
+  {
+   "req": "D2",
+   "sez": "Servizi",
+   "testo": "Come consulente finanziario Widiba sono libero di formulare le proposte di investimento più adatte alle esigenze di ogni cliente.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere. Eventuale testo: 'Offro consulenza nell'ambito del servizio di Banca Widiba, previa valutazione di adeguatezza e sottoscrizione del relativo contratto.'",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/servizi"
+  },
+  {
+   "req": "B4",
+   "sez": "Consulenza",
+   "testo": "GESTIONE INDIPENDENTE – Proposte senza vincoli di scelta e senza budget di prodotto.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere o sostituire con: 'Piattaforma aperta con una pluralità di soluzioni di investimento messe a disposizione dalla Banca.'",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/consulenza"
+  },
+  {
+   "req": "D6",
+   "sez": "Blog e Servizi",
+   "testo": "Banca Widiba lancia DiAloga, il primo home banking \"conversazionale\" in Italia (con dichiarazioni di Marazia e Fissi); 'PRIMA BANCA CERTIFICATA IN ITALIA'",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere gli articoli e i claim corporate sulla Banca; mantenere solo notizie finanziarie generali con indicazione della fonte.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://pasqualebarone.consulente.widiba.it/blog/banca-widiba-lancia-dialoga-il-primo-home-banking-conversazionale-in-italia-YogAA"
+  },
+  {
+   "req": "D7",
+   "sez": "Consulenza",
+   "testo": "Un catalogo multimarca fra i più completi sul mercato.",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Un catalogo multimarca con una pluralità di soluzioni di investimento.",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/consulenza"
+  },
+  {
+   "req": "D4",
+   "sez": "Consulenza / Articoli",
+   "testo": "INIZIAMO? APRI IL CONTO ONLINE. Solo 5 minuti per attivare il conto.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere la CTA di apertura conto e il testo promozionale; lasciare solo il contatto con il consulente.",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/consulenza"
+  },
+  {
+   "req": "A3",
+   "sez": "Servizi",
+   "testo": "Potrai seguire l'andamento dei tuoi investimenti da qualsiasi dispositivo e firmare in digitale le proposte.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere il riferimento a proposte e firma; il sito non deve richiamare processi di collocamento.",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/servizi"
+  },
+  {
+   "req": "F2",
+   "sez": "Tutte le pagine",
+   "testo": "Cookie XSRF-TOKEN e promobulls_cms_session impostati prima del consenso; Google Maps e reCAPTCHA senza CMP; banner: 'Questo sito impiega cookie tecnici e di analytics per i quali non è richiesto il consenso esplicito'",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Implementare CMP con Accetta/Rifiuta, bloccare Maps e reCAPTCHA fino al consenso, aggiornare la cookie policy elencando tutti i servizi terzi.",
+   "funz": "Tutela Privacy",
+   "ev": "https://pasqualebarone.consulente.widiba.it/"
+  },
+  {
+   "req": "B5",
+   "sez": "Home / footer",
+   "testo": "Partita IVA assente",
+   "rischio": "basso",
+   "tipo": "obbligatoria",
+   "sost": "Inserire in footer: 'P. IVA [numero]'.",
+   "funz": "Legale",
+   "ev": "https://pasqualebarone.consulente.widiba.it/"
+  },
+  {
+   "req": "B2",
+   "sez": "Home – Le mie certificazioni",
+   "testo": "Intermediario iscritto al RUI con numero di iscrizione E000438183 e abilitazione dell'esercizio dell'attività in Italia. Sede Legale: Banca Widiba S.p.A.",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Separare nel footer: 'Pasquale Barone, Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A. (Albo OCF delibera 396485). Iscritto al RUI n. E000438183 per l'attività di distribuzione assicurativa.'",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/"
+  },
+  {
+   "req": "G2",
+   "sez": "Home – footer",
+   "testo": "Per la presentazione di eventuali reclami scrivi da https://www.widiba.it/banca/online/it/reclami.",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Aggiungere sezione 'Reclami e informazioni sull'intermediario' con riferimento all'IVASS e all'Arbitro assicurativo, oltre al link reclami della Banca.",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/"
+  },
+  {
+   "req": "E2",
+   "sez": "Blog",
+   "testo": "Autore: Banca Widiba",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Indicare per ogni articolo la fonte esterna dei dati e chiarire se il contenuto è della Banca o del consulente.",
+   "funz": "Compliance",
+   "ev": "https://pasqualebarone.consulente.widiba.it/blog"
+  }
+ ],
+ "sintesi": "Il sito, basato su template Widiba, presenta profilo e denominazione del consulente corretti ma ha criticità certe: loghi di oltre 30 emittenti (C2), claim che suggeriscono risultati certi o superiorità (D5), proposte di investimento e CTA di apertura conto/firma proposte (D2, D4, A3), contenuti e commenti corporate sulla Banca (D6) e cookie non tecnici/Maps/reCAPTCHA senza CMP (F2). Da approfondire: autorizzazione di Comunicazione Rete e del logo Widiba (A1, C1), contenuto dell'informativa privacy (F1) e verifica dell'Albo OCF. Il dominio è nel RUI, ma ciò non esaurisce le informazioni assicurative richieste (G2).",
+ "richieste": "• Rimuovere tutti i loghi di case prodotto/emittenti dalla pagina Consulenza (C2).\n• Riformulare i claim su serenità, sicurezza, metodo scientifico, strumenti 'più adatti' e proposte di investimento con i testi sostitutivi indicati (D5, D2).\n• Eliminare 'Gestione indipendente' e 'libero di formulare proposte' (B4).\n• Rimuovere CTA 'Apri il conto', riferimenti a firma digitale delle proposte e promozione di WidiExpress/Conto Classic (D4, A3).\n• Eliminare articoli corporate e commenti sulla Banca (DiAloga, 'prima banca certificata') e indicare le fonti per le notizie finanziarie (D6, E2).\n• Implementare CMP con Accetta/Rifiuta e bloccare Maps e reCAPTCHA fino al consenso; aggiornare cookie policy (F2).\n• Inserire la partita IVA in home page (B5).\n• Riorganizzare il footer separando qualifica del CF, preponente e attività assicurativa; aggiungere info IVASS/Arbitro assicurativo (B2, G2).\n• Fornire la mail di autorizzazione di Comunicazione Rete e l'autorizzazione all'uso del logo Widiba (A1, C1).",
+ "uso": {
+  "input_tokens": 26445,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 8146,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
