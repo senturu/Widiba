@@ -1,0 +1,414 @@
+{
+ "siteId": "a_f34af054",
+ "url": "www.giulioalessioraia.com",
+ "at": "2026-12-21T15:12:24",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://www.giulioalessioraia.com/",
+  "https://www.giulioalessioraia.com/servizi.html",
+  "https://www.giulioalessioraia.com/contatti.html"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [
+   "__cf_bm",
+   "_snow_id.f1cd",
+   "_snow_ses.f1cd",
+   "language",
+   "site_session",
+   "sp"
+  ],
+  "tracker": [
+   "Google Maps",
+   "Meta Pixel"
+  ],
+  "cmp": false,
+  "iframe": [
+   ""
+  ],
+  "immagini_marchi": [],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://www.giulioalessioraia.com/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "Autorizzazione interna di Comunicazione Rete non verificabile dal sito: controllare l'archivio.",
+   "ev": "Home: nessun elemento verificabile"
+  },
+  "A2": {
+   "v": "si",
+   "note": "Sito riferito a un solo consulente; presenza di 'Ufficio Consulenti Finanziari' e uso di 'Le nostre sedi' (plurale) da uniformare, ma non è un sito multi-CF.",
+   "ev": "Home: 'GIULIO ALESSIO RAIA - CONSULENTE FINANZIARIO'; footer 'Le nostre sedi'"
+  },
+  "A3": {
+   "v": "si",
+   "note": "Nessuna sottoscrizione o acquisto online; il form raccoglie solo richieste di contatto.",
+   "ev": "Contatti: 'Oppure compilate il seguente modulo'"
+  },
+  "B1": {
+   "v": "parz",
+   "note": "Qualifica 'Consulente Finanziario abilitato all'offerta fuori sede con Banca Widiba' presente nel corpo della home, ma la qualifica nel footer/titolo è solo 'Consulente Finanziario' e manca la formula regolamentare completa 'operante per conto di Banca Widiba S.p.A.'.",
+   "ev": "Home: 'Dal 2016 collaboro come Consulente Finanziario abilitato all'offerta fuori sede con Banca Widiba S.p.A.'; footer: 'Consulente Finanziario Iscritto all'Albo Unico dei Consulenti Finanziari (OCF)'"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Banca Widiba è citata come preponente solo nel testo di presentazione; il footer riporta la formula ambigua 'Intermediario soggetto alla vigilanza IVASS e Consob' e non separa qualifica CF, preponente e attività assicurativa.",
+   "ev": "Footer: 'Intermediario soggetto alla vigilanza IVASS e Consob.'"
+  },
+  "B3": {
+   "v": "parz",
+   "note": "Indicati delibera OCF n. 713 del 18/12/2015 e RUI E000545813 con link 'consultabile qui', ma non è indicato il numero di iscrizione all'Albo OCF e i link non sono verificabili dal testo; dato RUI coerente con l'anagrafica. Verificare su Albo OCF.",
+   "ev": "Footer: 'Iscritto all'Albo Unico dei Consulenti Finanziari (OCF) del. n. 713 del 18/12/2015 consultabile qui'"
+  },
+  "B4": {
+   "v": "parz",
+   "note": "Non si dichiara indipendente, ma 'libero da pressioni commerciali' e 'approccio su misura' possono suggerire autonomia; inoltre 'Consulenza certificata' e 'Intermediario' come autoqualifica sono da chiarire.",
+   "ev": "Home: 'senza rinunciare a un approccio umano, su misura, e libero da pressioni commerciali'"
+  },
+  "B5": {
+   "v": "si",
+   "note": "Partita IVA presente nel footer della home.",
+   "ev": "Home footer: 'P.IVA: 08269571215'"
+  },
+  "C1": {
+   "v": "si",
+   "note": "Nessun logo Widiba rilevato (immagini_marchi vuoto); solo citazione testuale.",
+   "ev": "Segnali tecnici: immagini_marchi []"
+  },
+  "C2": {
+   "v": "si",
+   "note": "Nessun logo di altri intermediari o emittenti rilevato. Citati testualmente ANASF, EFPA, UNI: verificare che non siano usati loghi.",
+   "ev": "Segnali tecnici: immagini_marchi []"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Il sito si presenta come sito personale del consulente e non della Banca.",
+   "ev": "Home: titolo 'GIULIO ALESSIO RAIA - CONSULENTE FINANZIARIO'"
+  },
+  "C4": {
+   "v": "si",
+   "note": "Nessun neologismo per modello di consulenza o servizi Widiba.",
+   "ev": "Servizi: nessun nome di modello proprietario"
+  },
+  "D1": {
+   "v": "parz",
+   "note": "Non ci sono ipotesi di portafoglio né rendimenti, ma la pagina Servizi descrive come servizio la costruzione di portafogli e la scelta di strumenti, e la home accosta 'rendimenti e responsabilità sociale'.",
+   "ev": "Servizi: 'Costruzione e revisione di portafogli personalizzati'; Home: 'coniugare rendimenti e responsabilità sociale'"
+  },
+  "D2": {
+   "v": "no",
+   "note": "Il sito descrive servizi di consulenza in investimenti ('Soluzioni personalizzate per far crescere il capitale') come offerta, e propone target ('imprenditori e liberi professionisti') senza far discendere l'adeguatezza dall'appartenenza professionale. L'elenco dei servizi di consulenza d'investimento configura proposta di consulenza generalizzata/offerta di servizi da ricondurre al solo profilo.",
+   "ev": "Servizi: 'Investimenti e Gestione del Risparmio: Soluzioni personalizzate per far crescere il capitale, con attenzione al profilo di rischio.'"
+  },
+  "D3": {
+   "v": "no",
+   "note": "Nessuna lista di operazioni da effettuare o evitare.",
+   "ev": "Servizi: nessuna lista di operazioni"
+  },
+  "D4": {
+   "v": "parz",
+   "note": "La pagina Servizi ha tono promozionale e di offerta di servizi di investimento ('Soluzioni personalizzate per far crescere il capitale', 'Apertura e gestione conti correnti') con invito a fissare appuntamento: rischio di sollecitazione.",
+   "ev": "Servizi: 'Consulenza Bancaria e Servizi Evoluti – Apertura e gestione conti correnti'; Contatti: 'Fissiamo insieme un appuntamento'"
+  },
+  "D5": {
+   "v": "parz",
+   "note": "Claim che suggeriscono risultati o garanzie: 'trasformare i propri obiettivi in strategie reali e sostenibili', 'garanzia di affidabilità e rigore', 'sinonimo di eccellenza', 'Garantire serenità oggi e domani', 'tutelare e far crescere il tuo patrimonio', 'libertà e sicurezza economica nel tempo'.",
+   "ev": "Servizi: 'Garantire serenità oggi e domani'; Home: 'È una garanzia di affidabilità e rigore metodologico'"
+  },
+  "D6": {
+   "v": "parz",
+   "note": "Commenti sulla Banca e sul Gruppo: 'una delle realtà bancarie più storiche e consolidate del Paese', 'piattaforma digitale avanzata', 'libero da pressioni commerciali'.",
+   "ev": "Home: 'Banca Widiba S.p.A., parte del Gruppo Monte dei Paschi di Siena, una delle realtà bancarie più storiche e consolidate del Paese'"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "Riferimento implicito critico ad altri soggetti: 'contrastare truffe, improvvisazione e dipendenza bancaria'. Nessun confronto esplicito con intermediari.",
+   "ev": "Home: 'l'educazione sia lo strumento più potente per contrastare truffe, improvvisazione e dipendenza bancaria'"
+  },
+  "D8": {
+   "v": "si",
+   "note": "Nessun dato di bilancio o informativa finanziaria impropria.",
+   "ev": "Tutte le pagine: nessun dato finanziario"
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Home/profilo nel perimetro, ma la pagina Servizi è un catalogo di servizi e non solo profilo/CV; nessuna notizia finanziaria presente.",
+   "ev": "Servizi: elenco di sei aree di servizio"
+  },
+  "E2": {
+   "v": "na",
+   "note": "Non ci sono notizie o articoli finanziari sul sito.",
+   "ev": "Nessuna sezione news"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "Dichiarate molte qualifiche (UNI ISO 22222:2008, CTU Tribunale di Nola, EFPA ESG Advisor, formatore ANASF) non verificabili dal sito; la norma UNI ISO 22222:2008 è citata come 'standard internazionale' e 'riconosciuta a livello europeo' (enfasi da verificare). Nessun logo o estremi di certificazione.",
+   "ev": "Home: 'La certificazione UNI ISO 22222:2008 è uno standard internazionale... riconosciuta a livello europeo e sinonimo di eccellenza professionale'"
+  },
+  "E4": {
+   "v": "na",
+   "note": "Non verificabile dal solo testo; nessun contenuto di terzi evidente.",
+   "ev": "Nessun elemento rilevato"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale o legato a politica/religione.",
+   "ev": "Tutte le pagine"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Nessun canale social collegato rilevato; presente solo WhatsApp come contatto.",
+   "ev": "Contatti: 'messaggio WhatsApp al 328 454 29 07'"
+  },
+  "F1": {
+   "v": "no",
+   "note": "Non risulta alcuna informativa privacy (titolare, finalità, basi, conservazione, diritti) né link nel footer o nel form.",
+   "ev": "Contatti: form 'NOME / E-MAIL / ESIGENZE' senza informativa; footer senza link privacy"
+  },
+  "F2": {
+   "v": "no",
+   "note": "Cookie e tracker non tecnici (Meta Pixel, Google Maps, _snow_id) impostati prima del consenso; nessun CMP/banner.",
+   "ev": "Segnali tecnici: cmp false, tracker ['Google Maps','Meta Pixel'], cookie_prima_del_consenso presenti"
+  },
+  "F3": {
+   "v": "parz",
+   "note": "Nessun dato di clienti pubblicato, ma il form di contatto è privo di informativa.",
+   "ev": "Contatti: form 'INDICA UN CAMPO OBBLIGATORIO' senza informativa privacy"
+  },
+  "G1": {
+   "v": "si",
+   "note": "Il dominio risulta presente nel RUI IVASS (dato fornito); la pagina 'Tutela del contraente' da sola non è prova, ma il riscontro RUI c'è. Servizi cita consulenza assicurativa.",
+   "ev": "Dato RUI: dominio presente; Servizi: 'Consulenza assicurativa (vita, infortuni, malattia)'"
+  },
+  "G2": {
+   "v": "parz",
+   "note": "Presente sezione reclami con rinvio a IVASS/Consob e Banca, ma manca l'indicazione dell'Arbitro assicurativo (ACF/ABF/Arbitro) e dei dati dell'intermediario assicurativo; il reclamo cita 'polizza' e 'impresa' in modo generico.",
+   "ev": "Footer: 'Il contraente ha facoltà di inoltrare reclamo... rivolgersi all'IVASS o alla Consob'"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online, HTTP 200, HTTPS attivo.",
+   "ev": "Segnali tecnici: https true, http 200, stato online"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Meta Pixel e Google Maps presenti senza informativa coerente; non verificati i link 'consultabile qui'. Hosting non identificato (sito statico .html).",
+   "ev": "Segnali tecnici: tracker ['Google Maps','Meta Pixel']"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "F2",
+   "sez": "Tutte le pagine (aspetti tecnici)",
+   "testo": "Cookie _snow_id, _snow_ses, __cf_bm, site_session, language, sp impostati prima del consenso; Meta Pixel e Google Maps attivi; nessun CMP",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Installare un banner cookie con 'Accetta' e 'Rifiuta' di pari evidenza; caricare Meta Pixel e Google Maps solo dopo consenso, oppure rimuovere Meta Pixel; dichiarare gli strumenti nella cookie policy.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.giulioalessioraia.com/"
+  },
+  {
+   "req": "F1",
+   "sez": "Footer / Contatti",
+   "testo": "Nessuna informativa privacy; form 'NOME, E-MAIL, ESIGENZE' senza informativa",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Inserire link a informativa privacy ex artt. 13-14 GDPR (titolare, finalità, basi giuridiche, conservazione, diritti, destinatari) e collegarla al form con checkbox o testo breve.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.giulioalessioraia.com/contatti.html"
+  },
+  {
+   "req": "F3",
+   "sez": "Contatti",
+   "testo": "Form di contatto senza informativa",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere sotto il form: 'I dati sono trattati per rispondere alla tua richiesta. Leggi l'informativa privacy.' con link.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.giulioalessioraia.com/contatti.html"
+  },
+  {
+   "req": "D2",
+   "sez": "Servizi – Investimenti e Gestione del Risparmio",
+   "testo": "Soluzioni personalizzate per far crescere il capitale, con attenzione al profilo di rischio. Scelta e allocazione degli strumenti finanziari; Costruzione e revisione di portafogli personalizzati",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere la sezione di offerta di consulenza in investimenti e sostituirla con una descrizione professionale: 'Mi occupo di consulenza finanziaria per conto di Banca Widiba S.p.A. Le caratteristiche dei servizi e dei prodotti sono illustrate in sede di incontro e nella documentazione ufficiale della Banca.'",
+   "funz": "Compliance",
+   "ev": "https://www.giulioalessioraia.com/servizi.html"
+  },
+  {
+   "req": "D1",
+   "sez": "Servizi / Home",
+   "testo": "Costruzione e revisione di portafogli personalizzati; coniugare rendimenti e responsabilità sociale",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare i riferimenti a costruzione di portafogli e a 'rendimenti'; per l'ESG usare: 'Ho conseguito la qualifica EFPA ESG Advisor, che attesta competenze sulla finanza sostenibile.'",
+   "funz": "Compliance",
+   "ev": "https://www.giulioalessioraia.com/servizi.html"
+  },
+  {
+   "req": "D5",
+   "sez": "Servizi – Protezione",
+   "testo": "Garantire serenità oggi e domani.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "'Mi occupo di consulenza assicurativa e di protezione della persona; le soluzioni dipendono dalla situazione e dalle esigenze di ciascun cliente.'",
+   "funz": "Compliance",
+   "ev": "https://www.giulioalessioraia.com/servizi.html"
+  },
+  {
+   "req": "D5",
+   "sez": "Home – Consulenza Certificata",
+   "testo": "È una garanzia di affidabilità e rigore metodologico... sinonimo di eccellenza professionale.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "'Sono Pianificatore Finanziario certificato UNI ISO 22222:2008, norma che definisce requisiti per la pianificazione finanziaria personale.'",
+   "funz": "Compliance",
+   "ev": "https://www.giulioalessioraia.com/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home – intro e Mission",
+   "testo": "aiutandoli a trasformare i propri obiettivi finanziari in strategie reali e sostenibili nel tempo; percorso di libertà e sicurezza economica nel tempo; proteggere e far crescere il proprio patrimonio",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "'Da oltre 10 anni affianco risparmiatori e investitori in tutta Italia nella valutazione dei loro obiettivi finanziari. Ogni scelta comporta rischi e va valutata in base alla situazione personale.'",
+   "funz": "Compliance",
+   "ev": "https://www.giulioalessioraia.com/"
+  },
+  {
+   "req": "D6",
+   "sez": "Home – Consulente Finanziario abilitato",
+   "testo": "Banca Widiba... una delle realtà bancarie più storiche e consolidate del Paese; piattaforma digitale avanzata, soluzioni bancarie complete e strumenti operativi efficienti",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "'Dal 2016 opero come Consulente finanziario abilitato all'offerta fuori sede per conto di Banca Widiba S.p.A.'",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://www.giulioalessioraia.com/"
+  },
+  {
+   "req": "D7",
+   "sez": "Home – Formatore ANASF",
+   "testo": "contrastare truffe, improvvisazione e dipendenza bancaria",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "'L'educazione finanziaria favorisce scelte consapevoli.'",
+   "funz": "Compliance",
+   "ev": "https://www.giulioalessioraia.com/"
+  },
+  {
+   "req": "B1",
+   "sez": "Footer",
+   "testo": "Consulente Finanziario Iscritto all'Albo Unico dei Consulenti Finanziari (OCF)",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "'Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A. – iscritto all'Albo Unico dei Consulenti Finanziari (OCF) n. [numero], delibera n. 713 del 18/12/2015.'",
+   "funz": "Compliance",
+   "ev": "https://www.giulioalessioraia.com/"
+  },
+  {
+   "req": "B2",
+   "sez": "Footer",
+   "testo": "Intermediario soggetto alla vigilanza IVASS e Consob.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Separare in tre righe: qualifica (CF abilitato all'offerta fuori sede), intermediario preponente (Banca Widiba S.p.A.) e attività assicurativa (iscritto al RUI n. E000545813 per conto di Banca Widiba S.p.A.). Eliminare la formula ambigua.",
+   "funz": "Compliance",
+   "ev": "https://www.giulioalessioraia.com/"
+  },
+  {
+   "req": "B3",
+   "sez": "Footer",
+   "testo": "Iscritto all'Albo Unico... del. n. 713 del 18/12/2015 consultabile qui",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Indicare il numero di iscrizione all'Albo OCF e verificare che i link 'consultabile qui' puntino ai registri ufficiali (OCF e RUI).",
+   "funz": "Compliance",
+   "ev": "https://www.giulioalessioraia.com/"
+  },
+  {
+   "req": "B4",
+   "sez": "Home",
+   "testo": "libero da pressioni commerciali",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "'con un approccio attento alle esigenze del cliente'.",
+   "funz": "Compliance",
+   "ev": "https://www.giulioalessioraia.com/"
+  },
+  {
+   "req": "D4",
+   "sez": "Servizi / Contatti",
+   "testo": "Consulenza Bancaria e Servizi Evoluti: Apertura e gestione conti correnti; Fissiamo insieme un appuntamento",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare l'elenco di servizi/prodotti bancari e lasciare un invito neutro al contatto: 'Per informazioni puoi contattarmi ai recapiti indicati.'",
+   "funz": "Compliance",
+   "ev": "https://www.giulioalessioraia.com/servizi.html"
+  },
+  {
+   "req": "E1",
+   "sez": "Servizi",
+   "testo": "Pagina Servizi con sei aree di servizio",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Trasformare la pagina in una presentazione del profilo professionale (competenze e ambiti di attività) senza descrivere servizi/prodotti come offerta.",
+   "funz": "Compliance",
+   "ev": "https://www.giulioalessioraia.com/servizi.html"
+  },
+  {
+   "req": "E3",
+   "sez": "Home",
+   "testo": "UNI ISO 22222:2008 è uno standard internazionale... riconosciuta a livello europeo; CTU Tribunale di Nola; EFPA ESG Advisor",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare e documentare in archivio le qualifiche dichiarate (certificato, estremi iscrizione CTU, EFPA) e allinearle a termini sobri e aggiornati.",
+   "funz": "Compliance",
+   "ev": "https://www.giulioalessioraia.com/"
+  },
+  {
+   "req": "G2",
+   "sez": "Footer – Tutela del contraente",
+   "testo": "Il contraente ha facoltà di inoltrare reclamo... rivolgersi all'IVASS o alla Consob",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Integrare con i dati dell'intermediario assicurativo (iscrizione RUI, sede, impresa preponente), l'indicazione dell'IVASS per i reclami assicurativi e dei sistemi alternativi di risoluzione delle controversie previsti.",
+   "funz": "Legale",
+   "ev": "https://www.giulioalessioraia.com/"
+  },
+  {
+   "req": "H2",
+   "sez": "Aspetti tecnici",
+   "testo": "Meta Pixel e Google Maps senza informativa coerente",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere il Meta Pixel o dichiararlo e subordinarlo al consenso; incorporare Google Maps solo previo consenso o sostituirlo con link; documentare hosting e fornitori.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.giulioalessioraia.com/"
+  }
+ ],
+ "sintesi": "Il sito è online in HTTPS e riporta P.IVA, OCF e RUI, ma presenta rilievi certi su privacy e cookie (nessun banner/CMP, Meta Pixel e Google Maps attivi prima del consenso, assenza di informativa privacy anche sul form) e sul perimetro dei contenuti: la pagina Servizi descrive come offerta consulenza in investimenti, portafogli personalizzati e servizi bancari, con claim di garanzia ('Garantire serenità', 'garanzia di affidabilità') e commenti sulla Banca. Da approfondire: autorizzazione di Comunicazione Rete (A1), correttezza e verifica delle qualifiche (UNI ISO 22222, CTU, EFPA), validità dei link a OCF/RUI e completezza dell'informativa assicurativa.",
+ "richieste": "• Implementare un banner cookie con Accetta/Rifiuta e bloccare Meta Pixel e Google Maps fino al consenso (o rimuoverli).\n• Pubblicare un'informativa privacy completa e collegarla al form di contatto e al footer.\n• Riscrivere la pagina Servizi come presentazione di profilo, eliminando offerta di investimenti, portafogli, conti correnti e servizi bancari.\n• Sostituire i claim 'Garantire serenità oggi e domani', 'garanzia di affidabilità', 'trasformare obiettivi in strategie reali' con i testi proposti.\n• Eliminare i commenti sulla Banca e sul Gruppo e il riferimento a 'libero da pressioni commerciali' e a 'rendimenti'.\n• Correggere il footer con la qualifica regolamentare 'Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.', separare preponente e attività assicurativa ed eliminare 'Intermediario soggetto alla vigilanza IVASS e Consob'.\n• Indicare il numero di iscrizione all'Albo OCF e verificare i link ai registri OCF e RUI.\n• Integrare la sezione reclami con i dati dell'intermediario assicurativo e i sistemi di risoluzione delle controversie.\n• Fornire documentazione delle qualifiche dichiarate (UNI ISO 22222, CTU, EFPA, ANASF) e confermare l'assenza di loghi di terzi.\n• Verificare in archivio l'autorizzazione di Comunicazione Rete (A1).",
+ "uso": {
+  "input_tokens": 10279,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 8542,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
