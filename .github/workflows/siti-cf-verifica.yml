@@ -17,15 +17,22 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Verifica i siti con Claude
         env:
+          PYTHONUNBUFFERED: "1"
+          GIT_AUTHOR_NAME: siti-cf-bot
+          GIT_AUTHOR_EMAIL: siti-cf-bot@users.noreply.github.com
+          GIT_COMMITTER_NAME: siti-cf-bot
+          GIT_COMMITTER_EMAIL: siti-cf-bot@users.noreply.github.com
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           SITI: ${{ github.event.inputs.siti }}
         run: python scripts/siti_cf/verifica.py
       - name: Salva i risultati
+        if: always()
         run: |
           git config user.name "siti-cf-bot"
           git config user.email "siti-cf-bot@users.noreply.github.com"
