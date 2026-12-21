@@ -1,0 +1,402 @@
+{
+ "siteId": "a_c80c7798",
+ "url": "marialuisavisione.it",
+ "at": "2026-12-21T15:14:26",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://marialuisavisione.it/",
+  "https://marialuisavisione.it/consulente-patrimoniale/",
+  "https://marialuisavisione.it/articoli/",
+  "http://marialuisavisione.it/consulente-patrimoniale/",
+  "https://marialuisavisione.it/la-felicita-economica-nuova-edizione/",
+  "https://marialuisavisione.it/la-felicita-economica/",
+  "https://marialuisavisione.it/la-felicita-immobiliare/",
+  "http://marialuisavisione.it/la-felicita-economica-nuova-edizione/"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [],
+  "tracker": [
+   "YouTube embed"
+  ],
+  "cmp": true,
+  "iframe": [
+   "about:blank",
+   "linkedin.com"
+  ],
+  "immagini_marchi": [],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://marialuisavisione.it/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "L'autorizzazione di Comunicazione Rete non è verificabile dal sito: va cercata nell'archivio interno.",
+   "ev": "Nessuna pagina: requisito verificabile solo in archivio"
+  },
+  "A2": {
+   "v": "si",
+   "note": "Il sito è riferito a una sola consulente, in prima persona, senza altri nominativi o uffici.",
+   "ev": "Home: «Sono Maria Luisa Visione, di origini abruzzesi. Vivo a Siena.»"
+  },
+  "A3": {
+   "v": "si",
+   "note": "Nessuna sottoscrizione o preventivo; i soli link di acquisto riguardano i libri dell'autrice (Amazon, editore).",
+   "ev": "Home: «Acquista su Amazon»; «Visita il sito dell'editore»"
+  },
+  "B1": {
+   "v": "no",
+   "note": "Manca la denominazione regolamentare. Compare solo «Consulente Patrimoniale, Formatrice ed Educatrice Finanziaria certificata», qualifica UNI non regolamentata. «Intermediario soggetto alla vigilanza IVASS e Consob» non indica lo status OCF.",
+   "ev": "Home e footer: «Intermediario soggetto alla vigilanza IVASS e Consob»; /consulente-patrimoniale/: «Consulente Patrimoniale UNI ISO»"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Banca Widiba compare solo nel dominio email e nei reclami; manca la dicitura «operante per conto di Banca Widiba S.p.A.». La formula del footer è ambigua. Sede legale e operativa sono presenti.",
+   "ev": "Footer: «Mail: marialuisa.visione@pfwidiba.it»; «Banca Widiba SpA - Ufficio Legale - Settore Reclami»"
+  },
+  "B3": {
+   "v": "parz",
+   "note": "È riportata la matricola RUI E000136510 con link al registro. Manca il numero di iscrizione all'Albo OCF, quindi l'iscrizione non è verificabile dal sito.",
+   "ev": "Footer: «Numero di iscrizione al RUI E000136510»"
+  },
+  "B4": {
+   "v": "parz",
+   "note": "Non si dichiara indipendente o autonoma. «Consulente Patrimoniale» e «Pianificazione Finanziaria … certificata» sono qualifiche volontarie non coordinate con lo status di consulente abilitato all'offerta fuori sede; vanno precisate. L'espressione «scegliere il proprio consulente finanziario … neutrale» è da verificare.",
+   "ev": "/consulente-patrimoniale/: «Utilizzo il metodo della Pianificazione Finanziaria Economica e Patrimoniale, Personalizzata certificata (UNI ISO 22222:2008)»; /la-felicita-economica/: «scelta consapevole e neutrale del consulente finanziario»"
+  },
+  "B5": {
+   "v": "si",
+   "note": "P.IVA presente in home.",
+   "ev": "Home, footer: «P.I. 01052140520»"
+  },
+  "C1": {
+   "v": "na",
+   "note": "Nessun logo Widiba tra le immagini rilevate; l'uso del nome Widiba è solo testuale.",
+   "ev": "Segnali tecnici: immagini_marchi []"
+  },
+  "C2": {
+   "v": "si",
+   "note": "Nessun logo o marchio di altri intermediari o emittenti rilevato. Gli editori e le testate citati non sono intermediari.",
+   "ev": "Segnali tecnici: immagini_marchi []"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Sito personale, non confondibile con il sito della Banca.",
+   "ev": "Home: «Maria Luisa Visione» come titolo e brand del sito"
+  },
+  "C4": {
+   "v": "si",
+   "note": "Nessun neologismo riferito al modello di consulenza Widiba. «Felicità economica/immobiliare» sono titoli di libri dell'autrice.",
+   "ev": "Home: «La Felicità Economica – Nuova Edizione»"
+  },
+  "D1": {
+   "v": "si",
+   "note": "Nessuna ipotesi di portafoglio o rendimento.",
+   "ev": "Pagine lette: nessun riferimento"
+  },
+  "D2": {
+   "v": "parz",
+   "note": "Nessuna raccomandazione su strumenti specifici. Sono promossi servizi di consulenza globale e pianificazione («Il dialogo naturale … Consulente patrimoniale e Cliente»; consulenza «evoluta a 360°, come proposizione di valore»), con tono promozionale di servizi della Banca da valutare.",
+   "ev": "/la-felicita-immobiliare/: «propone la consulenza finanziaria globale evoluta a 360°, come proposizione di valore»"
+  },
+  "D3": {
+   "v": "si",
+   "note": "Nessuna lista di operazioni da fare o non fare.",
+   "ev": "Pagine lette: nessun elenco di operazioni"
+  },
+  "D4": {
+   "v": "si",
+   "note": "Nessuna sollecitazione del risparmio.",
+   "ev": "Pagine lette: nessuna offerta di prodotti"
+  },
+  "D5": {
+   "v": "parz",
+   "note": "Claim che suggeriscono un esito certo: «diventare liberi finanziariamente», «con l'esito di renderci liberi finanziariamente», «difende dall'incertezza», «senza alcuna difficoltà», «senza disperdere il patrimonio». Riferiti ai libri, ma il rischio di messaggio fuorviante è presente.",
+   "ev": "/la-felicita-economica-nuova-edizione/: «Migliorare la propria cultura finanziaria difende dall'incertezza»; «con l'esito di renderci liberi finanziariamente»"
+  },
+  "D6": {
+   "v": "parz",
+   "note": "La Banca è citata solo per reclami e tutela del contraente, informazioni dovute. Nessun commento sulla Banca. Il blocco reclami copia testo assicurativo («contraente», «polizza», «DIP aggiuntivi»), non coerente con l'attività del sito.",
+   "ev": "Footer: «Informazioni sugli strumenti di tutela del contraente … l'ufficio di consulenza finanziaria di riferimento o che ha emesso la polizza»"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "Nessun confronto con prodotti o intermediari. Il blog commenta emittenti e strumenti (Binance, Bitcoin, criptovalute, euro digitale). Possibile commento su emittenti/strumenti da valutare; i testi completi non sono stati letti.",
+   "ev": "/articoli/: «La vicenda Binance a colpi di malware e finti colloqui di lavoro»; «È allarme crittografia, e il Bitcoin va in caduta libera.»"
+  },
+  "D8": {
+   "v": "na",
+   "note": "Nessun dato di bilancio o informativa finanziaria impropria rilevata nelle pagine lette.",
+   "ev": "Pagine lette: nessun dato di bilancio"
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Profilo, CV e notizie finanziarie sono nel perimetro. Il blog tratta anche temi non finanziari (violenza economica, lavoro, IA). Le recensioni e la promozione dei libri sono contenuto commerciale accessorio ammissibile ma da validare.",
+   "ev": "/articoli/: «La violenza economica, una violenza sommersa…»; Home: sezione «Recensioni – Dicono di me»"
+  },
+  "E2": {
+   "v": "parz",
+   "note": "Gli articoli del blog sono firmati dall'autrice, ma nelle anteprime mancano fonti esplicite, pur citando dati (Istat, Codacons, CGIA). Verificare la fonte nei testi completi.",
+   "ev": "/articoli/: «L'Istat certifica per il 2025 un quadro stabile» (senza link alla fonte nell'anteprima)"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "Certificazioni UNI e master dichiarati. Le date sono incoerenti: articoli datati dicembre 2026, anno non coerente con le altre pagine (ultimi post sotto «Chi sono» del 2025). Il copyright fermo al 2023 indica un aggiornamento non allineato.",
+   "ev": "Home: «15 Dicembre 2026»; footer: «© 2019-2023»"
+  },
+  "E4": {
+   "v": "parz",
+   "note": "Citazioni di recensioni e testate riportate con attribuzione, probabilmente nei limiti del diritto di citazione. Non verificabile se i testi siano autorizzati dai terzi.",
+   "ev": "Home: «Laila Bonazzi per Marie Claire Italia»; «Debora Rosciani - Due di Denari»"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale, ordine pubblico, politico o religioso.",
+   "ev": "Pagine lette: nessun rilievo"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Nessun canale social promozionale individuato; l'iframe linkedin.com non è verificabile dal testo.",
+   "ev": "Segnali tecnici: iframe «linkedin.com»"
+  },
+  "F1": {
+   "v": "no",
+   "note": "Nessuna informativa privacy né link visibile nel footer o nelle pagine lette; resta solo la menzione della cookie policy nel banner.",
+   "ev": "Footer: nessun link a privacy policy; banner: «come specificato nella cookie policy»"
+  },
+  "F2": {
+   "v": "parz",
+   "note": "CMP presente e nessun cookie prima del consenso. Il banner offre «Accetta» e «Scopri di più e personalizza» ma non un «Rifiuta» di pari evidenza (è proposto «Chiudi»). Rilevato YouTube embed.",
+   "ev": "Banner: «Usa il pulsante «Accetta» per acconsentire. Chiudi questa informativa per continuare senza accettare.»; tracker: YouTube embed"
+  },
+  "F3": {
+   "v": "si",
+   "note": "Nessun dato personale di clienti. Le recensioni riportano nome e cognome di terzi e testate; non sono clienti dichiarati. Nessun form di contatto rilevato.",
+   "ev": "Home: «Dicono di me»"
+  },
+  "G1": {
+   "v": "si",
+   "note": "Il dominio è presente nel RUI come indicato; la matricola RUI è riportata. L'attività assicurativa non è promossa direttamente: si parla di «protezione dei rischi».",
+   "ev": "Dato di input: dominio presente nel RUI IVASS; footer: «Numero di iscrizione al RUI E000136510»"
+  },
+  "G2": {
+   "v": "parz",
+   "note": "Sono presenti reclami e rinvio a IVASS e Consob, ma non è chiara la distinzione tra attività assicurativa e consulenza finanziaria; manca la menzione di Arbitro assicurativo (ACF/IVASS).",
+   "ev": "Footer: «il contraente ha facoltà di rivolgersi all'IVASS o alla Consob»"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online in HTTPS, HTTP 200.",
+   "ev": "Segnali tecnici: https true, stato online, http 200"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Un YouTube embed e un iframe LinkedIn non menzionati in un'informativa. Hosting non identificabile (probabile WordPress). Le versioni http e https del sito sono entrambe raggiungibili; verificare il redirect.",
+   "ev": "Segnali tecnici: tracker [YouTube embed], iframe [about:blank, linkedin.com]; pagine http://marialuisavisione.it/ lette"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "B1",
+   "sez": "Home e footer",
+   "testo": "Intermediario soggetto alla vigilanza IVASS e Consob",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Maria Luisa Visione – Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A. – Iscritta all'Albo OCF n. [numero] – RUI E000136510",
+   "funz": "Compliance",
+   "ev": "https://marialuisavisione.it/"
+  },
+  {
+   "req": "B2",
+   "sez": "Footer",
+   "testo": "Intermediario soggetto alla vigilanza IVASS e Consob",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Operante per conto di Banca Widiba S.p.A. (preponente). Attività assicurativa: iscritta al RUI E000136510 per conto di Banca Widiba S.p.A.",
+   "funz": "Compliance",
+   "ev": "https://marialuisavisione.it/consulente-patrimoniale/"
+  },
+  {
+   "req": "B3",
+   "sez": "Footer",
+   "testo": "Numero di iscrizione al RUI E000136510",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere: «Iscritta all'Albo unico dei consulenti finanziari (OCF) n. [numero], delibera [data]» e verificarlo sull'Albo ufficiale.",
+   "funz": "Compliance",
+   "ev": "https://marialuisavisione.it/"
+  },
+  {
+   "req": "B4",
+   "sez": "Chi sono",
+   "testo": "Utilizzo il metodo della Pianificazione Finanziaria Economica e Patrimoniale, Personalizzata certificata (UNI ISO 22222:2008).",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Consulente finanziario abilitato all'offerta fuori sede per conto di Banca Widiba S.p.A.; ho conseguito la certificazione volontaria UNI ISO 22222 in pianificazione finanziaria personale. Rimuovere «neutrale» riferito alla scelta del consulente.",
+   "funz": "Compliance",
+   "ev": "https://marialuisavisione.it/consulente-patrimoniale/"
+  },
+  {
+   "req": "D2",
+   "sez": "La Felicità Immobiliare",
+   "testo": "propone la consulenza finanziaria globale evoluta a 360°, come proposizione di valore",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "Il libro approfondisce il ruolo della ricchezza immobiliare nel patrimonio familiare, con finalità di educazione finanziaria e senza costituire consulenza o raccomandazione.",
+   "funz": "Compliance",
+   "ev": "https://marialuisavisione.it/la-felicita-immobiliare/"
+  },
+  {
+   "req": "D5",
+   "sez": "La Felicità Economica – Nuova Edizione",
+   "testo": "Un percorso necessario per diventare liberi finanziariamente e difendersi dall'incertezza … con l'esito di renderci liberi finanziariamente",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Un percorso di educazione finanziaria per acquisire conoscenze e competenze utili a gestire in modo più consapevole le proprie finanze personali. Il libro ha finalità divulgative e non garantisce alcun risultato.",
+   "funz": "Compliance",
+   "ev": "https://marialuisavisione.it/la-felicita-economica-nuova-edizione/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home",
+   "testo": "Libro … Un percorso necessario per diventare liberi finanziariamente e difendersi dall'incertezza",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Un libro di educazione finanziaria per orientarsi nelle scelte economiche con maggiore consapevolezza.",
+   "funz": "Compliance",
+   "ev": "https://marialuisavisione.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "La Felicità Economica – Nuova Edizione",
+   "testo": "Migliorare la propria cultura finanziaria difende dall'incertezza e consente di gestire le finanze personali in modo sereno e consapevole … senza alcuna difficoltà … senza disperdere il patrimonio",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Migliorare la propria cultura finanziaria aiuta a comprendere meglio i temi economici e a prendere decisioni più informate.",
+   "funz": "Compliance",
+   "ev": "https://marialuisavisione.it/la-felicita-economica-nuova-edizione/"
+  },
+  {
+   "req": "D6",
+   "sez": "Footer",
+   "testo": "Informazioni sugli strumenti di tutela del contraente … ufficio di consulenza finanziaria di riferimento o che ha emesso la polizza",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Sostituire con il testo reclami concordato con la Banca per la consulenza finanziaria e, separatamente, quello assicurativo, con rinvio al sito Widiba per i reclami.",
+   "funz": "Legale",
+   "ev": "https://marialuisavisione.it/"
+  },
+  {
+   "req": "D7",
+   "sez": "Blog",
+   "testo": "La vicenda Binance a colpi di malware e finti colloqui di lavoro; È allarme crittografia, e il Bitcoin va in caduta libera.",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "Verificare i testi completi: mantenere solo notizie con fonte, senza commenti su emittenti o strumenti e senza valutazioni su singole criptovalute o piattaforme.",
+   "funz": "Compliance",
+   "ev": "https://marialuisavisione.it/articoli/"
+  },
+  {
+   "req": "E1",
+   "sez": "Blog",
+   "testo": "La violenza economica, una violenza sommersa che continua a prendere forma",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Limitare il blog a notizie su temi finanziari con fonte; valutare la rimozione dei contenuti estranei al perimetro.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://marialuisavisione.it/articoli/"
+  },
+  {
+   "req": "E2",
+   "sez": "Blog",
+   "testo": "L'Istat certifica per il 2025 un quadro stabile.",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Aggiungere a ogni articolo la fonte con link (es. «Fonte: Istat, [titolo], [data]»).",
+   "funz": "Comunicazione Rete",
+   "ev": "https://marialuisavisione.it/articoli/"
+  },
+  {
+   "req": "E3",
+   "sez": "Footer e blog",
+   "testo": "© 2019-2023. Tutti i diritti riservati.",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Aggiornare l'anno del copyright e verificare le date degli articoli e dei dati professionali.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://marialuisavisione.it/"
+  },
+  {
+   "req": "E4",
+   "sez": "Home",
+   "testo": "Laila Bonazzi per Marie Claire Italia; Debora Rosciani - Due di Denari",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Conservare in archivio le autorizzazioni alla riproduzione delle recensioni, oppure ridurle a citazioni brevi con link alla fonte.",
+   "funz": "Legale",
+   "ev": "https://marialuisavisione.it/"
+  },
+  {
+   "req": "F1",
+   "sez": "Intero sito",
+   "testo": "Nessun link a informativa privacy nel footer né nelle pagine",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere nel footer una Privacy Policy con titolare, finalità, basi giuridiche, conservazione e diritti (artt. 13-14 GDPR), compresi i fornitori terzi.",
+   "funz": "Tutela Privacy",
+   "ev": "https://marialuisavisione.it/"
+  },
+  {
+   "req": "F2",
+   "sez": "Banner cookie",
+   "testo": "Usa il pulsante «Accetta» per acconsentire. Chiudi questa informativa per continuare senza accettare.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Inserire un pulsante «Rifiuta» di pari evidenza ad «Accetta»; la chiusura non deve valere come scelta non equivalente.",
+   "funz": "Tutela Privacy",
+   "ev": "https://marialuisavisione.it/"
+  },
+  {
+   "req": "G2",
+   "sez": "Footer",
+   "testo": "il contraente ha facoltà di rivolgersi all'IVASS o alla Consob",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Distinguere il reclamo assicurativo (IVASS) da quello sui servizi di investimento (Consob/ACF) e indicare gli strumenti alternativi di risoluzione.",
+   "funz": "Legale",
+   "ev": "https://marialuisavisione.it/"
+  },
+  {
+   "req": "H2",
+   "sez": "Home e tecnico",
+   "testo": "Tracker: YouTube embed; iframe linkedin.com",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Dichiarare YouTube e LinkedIn nella cookie policy e caricarli solo dopo il consenso; verificare il redirect http→https.",
+   "funz": "Tutela Privacy",
+   "ev": "https://marialuisavisione.it/"
+  }
+ ],
+ "sintesi": "Il sito è nel complesso un sito divulgativo: profilo, libri e blog, senza proposte di prodotto né loghi di terzi. I rilievi certi riguardano la qualifica regolamentare (assente la dicitura di consulente abilitato all'offerta fuori sede, operante per conto di Banca Widiba, e l'iscrizione OCF), l'assenza di informativa privacy, il banner cookie senza «Rifiuta» e i claim sui libri che suggeriscono un esito certo («liberi finanziariamente»). Da approfondire: i testi completi del blog (cripto, fonti), l'autorizzazione di Comunicazione Rete (A1, non verificabile dal sito) e il logo Widiba, non rilevato.",
+ "richieste": "• Inserire in home e nel footer la dicitura «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.» con numero di iscrizione all'Albo OCF e matricola RUI, separando l'attività assicurativa.\n• Sostituire i claim sui libri («diventare liberi finanziariamente», «difende dall'incertezza», «senza alcuna difficoltà») con i testi proposti, di taglio divulgativo e senza risultati garantiti.\n• Pubblicare un'informativa privacy completa, linkata nel footer.\n• Adeguare il banner cookie con pulsante «Rifiuta» di pari evidenza; dichiarare YouTube e LinkedIn nella cookie policy.\n• Chiarire il riferimento alle qualifiche UNI (non regolamentate) e rimuovere «neutrale» nella scelta del consulente.\n• Rivedere i post su cripto e piattaforme (Binance, Bitcoin) e aggiungere la fonte a ogni articolo; valutare la rimozione dei contenuti estranei al perimetro (es. violenza economica).\n• Sostituire il blocco reclami con il testo concordato con la Banca, separando consulenza finanziaria e attività assicurativa.\n• Aggiornare anno del copyright e date; verificare l'autorizzazione di Comunicazione Rete (A1) in archivio e l'assenza del logo Widiba non autorizzato.",
+ "uso": {
+  "input_tokens": 28940,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 7910,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
