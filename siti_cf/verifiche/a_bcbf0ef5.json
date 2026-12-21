@@ -1,0 +1,312 @@
+{
+ "siteId": "a_bcbf0ef5",
+ "url": "www.cfmarcorizzo.net",
+ "at": "2026-12-21T15:13:15",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://www.cfmarcorizzo.it/",
+  "https://www.cfmarcorizzo.it/privacy/",
+  "https://www.cfmarcorizzo.it/"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [],
+  "tracker": [],
+  "cmp": false,
+  "iframe": [],
+  "immagini_marchi": [],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://www.cfmarcorizzo.it/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "L'autorizzazione di Comunicazione Rete non è verificabile dal sito: va controllata in archivio interno.",
+   "ev": "Home: nessun elemento verificabile dal sito"
+  },
+  "A2": {
+   "v": "si",
+   "note": "Sito riferito al solo Marco Rizzo; presenti più sedi ma un unico consulente.",
+   "ev": "Home: 'Sono Marco Rizzo, consulente finanziario abilitato all'offerta fuori sede per Banca Widiba'"
+  },
+  "A3": {
+   "v": "si",
+   "note": "Nessuna sottoscrizione, acquisto o preventivo: solo contatto via WhatsApp/telefono/email. Il calcolatore è indicativo e dichiarato non offerta.",
+   "ev": "Home: 'Calcolo indicativo… non costituisce un'offerta'; 'Nessuna proposta al primo incontro'"
+  },
+  "B1": {
+   "v": "si",
+   "note": "Indicato status di CF abilitato all'offerta fuori sede incaricato da Banca Widiba e iscrizione all'Albo (n. 350624). Il footer usa la formula più sintetica 'Consulente Finanziario, Banca Widiba S.p.A.', da allineare alla denominazione regolamentare.",
+   "ev": "Home: 'Sono consulente finanziario abilitato all'offerta fuori sede, incaricato da Banca Widiba S.p.A., iscritto all'Albo unico dei Consulenti Finanziari con delibera numero 350624'"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Banca Widiba S.p.A. è citata, ma nel footer qualifica del CF, intermediario preponente e attività assicurativa sono mescolati; 'Professionista soggetto alla vigilanza IVASS e Consob' è ambiguo e 'Intermediario iscritto al RUI' riferito al consulente persona fisica genera confusione.",
+   "ev": "Home, footer: 'Intermediario iscritto al RUI con numero… Professionista soggetto alla vigilanza IVASS e Consob'"
+  },
+  "B3": {
+   "v": "parz",
+   "note": "Numero Albo OCF e matricola RUI presenti, ma la coerenza con i registri ufficiali va verificata (nel prompt la matricola RUI è E000637007; sul sito la data 'del 19/09/2019' va riscontrata). Il sito dichiara 'Iscritto all'Albo… del 19/09/2019' mentre il testo della home parla di 'delibera numero 350624': dicitura non uniforme.",
+   "ev": "Home, footer: 'Iscrizione Numero 350624 del 19/09/2019'"
+  },
+  "B4": {
+   "v": "si",
+   "note": "Nessuna qualifica di indipendenza/autonomia o titoli non posseduti.",
+   "ev": "Home: presentazione professionale"
+  },
+  "B5": {
+   "v": "si",
+   "note": "P.IVA presente in home (footer).",
+   "ev": "Home, footer: 'P.IVA 04650630264'"
+  },
+  "C1": {
+   "v": "si",
+   "note": "Nessun logo Widiba rilevato (nessuna immagine/marchio); solo citazione testuale.",
+   "ev": "Segnali tecnici: immagini_marchi vuoto"
+  },
+  "C2": {
+   "v": "si",
+   "note": "Nessun logo o materiale di altri intermediari/emittenti.",
+   "ev": "Segnali tecnici: immagini_marchi vuoto; iframe vuoto"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Sito chiaramente personale, a nome del consulente.",
+   "ev": "Home: titolo 'Marco Rizzo | Consulente Finanziario a Treviso – Widiba'"
+  },
+  "C4": {
+   "v": "si",
+   "note": "Nessun neologismo per il modello di consulenza.",
+   "ev": "Home: sezione 'Di cosa mi occupo'"
+  },
+  "D1": {
+   "v": "si",
+   "note": "Nessuna asset allocation o rendimento. Il cursore orizzonte temporale resta generico, ma da monitorare perché richiama la correlazione orizzonte-strumenti.",
+   "ev": "Home: 'Il tema non è il rendimento, è avere la cifra disponibile quando serve davvero'"
+  },
+  "D2": {
+   "v": "parz",
+   "note": "Le card 'Con chi lavoro' (es. 'Servono ordine e una rete di sicurezza personale') e il cursore 'Tra quanto ti serviranno questi soldi?' con testo per fascia temporale ('si ragiona su progetti definiti') configurano un'indicazione generalizzata per profilo/orizzonte, vicina a una raccomandazione. I target (famiglie, partite IVA, pensionandi) sono ammessi come posizionamento, ma i testi non devono suggerire cosa fare.",
+   "ev": "Home: 'Con chi lavoro' e 'Con un orizzonte di qualche anno si ragiona su progetti definiti: la casa, un'auto, l'università dei figli'"
+  },
+  "D3": {
+   "v": "si",
+   "note": "Nessuna lista di operazioni da fare o non fare.",
+   "ev": "Home: intero testo"
+  },
+  "D4": {
+   "v": "parz",
+   "note": "Nessuna offerta di prodotti, ma i CTA 'Chiedi di pianificazione finanziaria', 'Fissa un primo incontro' e l'elenco di servizi (fondi di investimento, gestione del portafoglio) accanto a form/WhatsApp assumono carattere promozionale/di ricerca clienti da approfondire. Per i pensionandi il testo 'cosa si può ancora fare adesso' è vicino a una sollecitazione.",
+   "ev": "Home: 'Chi si avvicina alla pensione… cosa si può ancora fare adesso'; 'Chiedi di pianificazione finanziaria'"
+  },
+  "D5": {
+   "v": "parz",
+   "note": "Claim che suggeriscono risultati/benefici certi o garantiti dal servizio: 'I risparmi di una vita meritano tempo, non fretta' (accettabile), ma 'Verifichiamo le condizioni vere' (implica confronto/risparmio) e la testimonianza 'Rende comprensibile ogni valutazione economica' sono da rivedere. 'Costruzione di un piano coerente con il tuo orizzonte' è accettabile.",
+   "ev": "Home: 'Verifichiamo le condizioni vere'; testimonianza 'Rende comprensibile ogni valutazione economica…'"
+  },
+  "D6": {
+   "v": "si",
+   "note": "Nessun commento sulla Banca oltre alla menzione del rapporto di incarico.",
+   "ev": "Home: intero testo"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "La FAQ 'Che differenza c'è tra te e lo sportello della mia banca?' e il passaggio sul passato in 'Istituti Bancari tradizionali' implicano un confronto con altri intermediari; il contenuto della risposta non è leggibile: da verificare. 'Verifichiamo le condizioni vere' presuppone un confronto con condizioni altrui.",
+   "ev": "Home: 'Che differenza c'è tra te e lo sportello della mia banca?'; 'Istituti Bancari tradizionali'"
+  },
+  "D8": {
+   "v": "si",
+   "note": "Nessun dato di bilancio o informativa finanziaria impropria.",
+   "ev": "Home: intero testo"
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Profilo e CV presenti, ma il sito è prevalentemente commerciale (servizi, target, calcolatore, check-up, FAQ, CTA) e non contiene notizie finanziarie con fonte: eccede il perimetro profilo/CV/notizie.",
+   "ev": "Home: sezioni 'Servizi', 'Calcola', 'Check-up', 'Domande'"
+  },
+  "E2": {
+   "v": "na",
+   "note": "Non sono presenti notizie o articoli esterni.",
+   "ev": "Home: nessuna sezione notizie"
+  },
+  "E3": {
+   "v": "si",
+   "note": "Qualifiche coerenti: CF abilitato, iscrizione Albo, esperienza dal 1991. Nessuna certificazione non dimostrata.",
+   "ev": "Home: 'Dal 1991 al 2014 ho svolto la mia attività lavorativa presso Istituti Bancari tradizionali'"
+  },
+  "E4": {
+   "v": "si",
+   "note": "Nessun contenuto protetto da copyright rilevato.",
+   "ev": "Home: nessuna immagine di terzi"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale o legato ad attività politiche/religiose.",
+   "ev": "Home: intero testo"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Nessun canale social collegato; solo WhatsApp come contatto.",
+   "ev": "Home: nessun link social"
+  },
+  "F1": {
+   "v": "si",
+   "note": "Informativa completa: titolare, finalità, basi giuridiche, conservazione, diritti, destinatari. Refuso: data di aggiornamento '6 dicembre 2026' (futura?) e sede indicata come Villorba vs sede legale Milano in footer.",
+   "ev": "/privacy/: 'Ultimo aggiornamento: 6 dicembre 2026'"
+  },
+  "F2": {
+   "v": "si",
+   "note": "Nessun cookie né tracker rilevato prima del consenso; nessun servizio di terze parti caricato; assenza di banner coerente con solo cookie tecnici.",
+   "ev": "Segnali tecnici: cookie_prima_del_consenso [], tracker [], iframe []; /privacy/ §7"
+  },
+  "F3": {
+   "v": "parz",
+   "note": "Nessun form con dati salvati e informativa presente, ma compare un nome e iniziale di un cliente in una testimonianza ('Salvatore Z., cliente'): possibile dato personale di cliente pubblicato; serve consenso documentato. Inoltre la testimonianza è vietata come promozione.",
+   "ev": "Home: 'Rende comprensibile ogni valutazione economica… Salvatore Z., cliente'"
+  },
+  "G1": {
+   "v": "na",
+   "note": "Non risulta promozione di polizze non IBIP; dominio comunque presente nel RUI (dato fornito).",
+   "ev": "Home: servizi elencati senza prodotti assicurativi"
+  },
+  "G2": {
+   "v": "na",
+   "note": "Non si promuovono prodotti assicurativi; la 'Previdenza complementare' può includere PIP: da approfondire.",
+   "ev": "Home: 'Previdenza complementare'"
+  },
+  "H1": {
+   "v": "parz",
+   "note": "Sito online (HTTP 200, HTTPS attivo), ma il dominio richiesto (.net) reindirizza a .it: verificare che il dominio .net sia quello comunicato/autorizzato e presente nel RUI.",
+   "ev": "Segnali tecnici: url_finale https://www.cfmarcorizzo.it/ ; sito indicato https://www.cfmarcorizzo.net"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Link a mappe e WhatsApp coerenti con l'informativa; non è stato verificato il funzionamento di tutti i link. Hosting dichiarato in privacy: Serverplan S.r.l.",
+   "ev": "/privacy/ §4-5: 'Nel sito ci sono solo collegamenti a WhatsApp e a Google Maps'"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "D2",
+   "sez": "Home – Con chi lavoro / cursore orizzonte temporale",
+   "testo": "Con un orizzonte di qualche anno si ragiona su progetti definiti: la casa, un'auto, l'università dei figli.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere il cursore con testi per fascia temporale oppure sostituire con: 'Ogni persona ha obiettivi e tempi diversi. Nel primo incontro ne parliamo insieme.' Per le card target: 'Mi rivolgo a famiglie, professionisti e persone in momenti di vita diversi.' (senza indicazioni di cosa fare)",
+   "funz": "Compliance",
+   "ev": "https://www.cfmarcorizzo.it/"
+  },
+  {
+   "req": "D4",
+   "sez": "Home – CTA e area 'Chi si avvicina alla pensione'",
+   "testo": "Mancano pochi anni e la domanda è una sola: quanto cambierà davvero, e cosa si può ancora fare adesso.",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "'Mi occupo di persone che si avvicinano alla pensione e desiderano informarsi sul proprio percorso previdenziale.' Evitare CTA come 'Chiedi di…' legati ai servizi di investimento.",
+   "funz": "Compliance",
+   "ev": "https://www.cfmarcorizzo.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home – sezione calcolatore e testimonianza",
+   "testo": "Verifichiamo le condizioni vere / Rende comprensibile ogni valutazione economica anche a chi, come me, si occupa di tutt'altro.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Sostituire 'Verifichiamo le condizioni vere' con 'Se vuoi, ne parliamo insieme'. Eliminare la testimonianza.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.cfmarcorizzo.it/"
+  },
+  {
+   "req": "D7",
+   "sez": "Home – FAQ",
+   "testo": "Che differenza c'è tra te e lo sportello della mia banca?",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare la FAQ oppure riformulare: 'Come lavori?' con risposta descrittiva del solo servizio del consulente, senza confronti con altri intermediari. Verificare il testo della risposta.",
+   "funz": "Compliance",
+   "ev": "https://www.cfmarcorizzo.it/"
+  },
+  {
+   "req": "F3",
+   "sez": "Home – testimonianza",
+   "testo": "Salvatore Z., cliente",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere la testimonianza (dato personale di cliente e contenuto promozionale non ammesso).",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.cfmarcorizzo.it/"
+  },
+  {
+   "req": "E1",
+   "sez": "Home – impianto complessivo",
+   "testo": "Sezioni 'Servizi', 'Calcola', 'Check-up', 'Domande'",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "Ricondurre il sito a profilo, CV, presentazione e contatti; valutare la rimozione di calcolatore e check-up o la preventiva autorizzazione.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.cfmarcorizzo.it/"
+  },
+  {
+   "req": "B2",
+   "sez": "Home – footer",
+   "testo": "Intermediario iscritto al RUI con numero di iscrizione E000637007… Professionista soggetto alla vigilanza IVASS e Consob.",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "'Marco Rizzo – Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A. Iscritto all'Albo unico dei Consulenti Finanziari n. 350624. Iscritto al RUI (sez. E) n. E000637007.'",
+   "funz": "Compliance",
+   "ev": "https://www.cfmarcorizzo.it/"
+  },
+  {
+   "req": "B3",
+   "sez": "Home – footer / presentazione",
+   "testo": "Iscrizione Numero 350624 del 19/09/2019 / delibera numero 350624",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Uniformare la dicitura ('Iscritto all'Albo unico dei Consulenti Finanziari, n. 350624 del 19/09/2019') dopo verifica sull'Albo OCF.",
+   "funz": "Compliance",
+   "ev": "https://www.cfmarcorizzo.it/"
+  },
+  {
+   "req": "H1",
+   "sez": "Dominio",
+   "testo": "Sito indicato .net con redirect a .it",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Confermare il dominio ufficiale, verificare che sia .it sia .net (se attivo) siano comunicati e presenti nel RUI; mantenere un solo dominio o un redirect dichiarato.",
+   "funz": "Compliance",
+   "ev": "https://www.cfmarcorizzo.it/"
+  },
+  {
+   "req": "F1",
+   "sez": "Privacy",
+   "testo": "Ultimo aggiornamento: 6 dicembre 2026",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Correggere la data di aggiornamento e allineare l'indirizzo del titolare (Villorba vs sede legale Milano).",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.cfmarcorizzo.it/privacy/"
+  }
+ ],
+ "sintesi": "Il sito è tecnicamente pulito (HTTPS, nessun tracker, informativa privacy completa) e riporta correttamente status, Albo, RUI e P.IVA. I rilievi certi riguardano la testimonianza di un cliente (dato personale e contenuto promozionale), il claim 'Verifichiamo le condizioni vere' e la FAQ di confronto con lo sportello bancario. Da approfondire: l'impostazione prevalentemente commerciale (calcolatore, check-up, testi per target/orizzonte) rispetto al perimetro ammesso, la coerenza del dominio .net/.it e l'autorizzazione A1, non verificabile dal sito.",
+ "richieste": "• Rimuovere la testimonianza 'Salvatore Z., cliente'.\n• Sostituire 'Verifichiamo le condizioni vere' con un testo neutro e rivedere i claim di beneficio.\n• Eliminare o riscrivere la FAQ di confronto con lo sportello bancario e inviare il testo di tutte le risposte FAQ per verifica.\n• Rivedere il cursore dell'orizzonte temporale e i testi per target per evitare indicazioni generalizzate e sollecitazione del risparmio.\n• Valutare la rimozione o l'autorizzazione preventiva di calcolatore e check-up.\n• Riformulare il footer separando qualifica CF, intermediario preponente (Banca Widiba S.p.A.) e iscrizione RUI.\n• Chiarire il dominio ufficiale (.net vs .it) e confermarne la comunicazione a IVASS/RUI.\n• Correggere la data della privacy policy e allineare l'indirizzo del titolare.\n• Verificare in archivio l'autorizzazione di Comunicazione Rete (A1) e l'eventuale offerta di PIP nella 'Previdenza complementare'.",
+ "uso": {
+  "input_tokens": 11831,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 6426,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
