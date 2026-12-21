@@ -66,5 +66,11 @@
   "at": "2026-12-21T15:03:41",
   "file": "a_c93bf19a.json",
   "url": "www.costantinocutolo.com"
+ },
+ "a_84346108": {
+  "at": "2026-12-21T15:03:48",
+  "url": "www.stefanodarin.com",
+  "errore": "Sito in manutenzione o quasi vuoto: verifica automatica non possibile, controllalo a mano o con Copilot (Pagina di manutenzione / in costruzione)",
+  "stato": "manutenzione"
  }
 }
