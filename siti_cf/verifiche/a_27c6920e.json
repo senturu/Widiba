@@ -1,0 +1,543 @@
+{
+ "siteId": "a_27c6920e",
+ "url": "antonioannunziata.it",
+ "at": "2026-12-21T14:55:59",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://antonioannunziata.consulente.widiba.it/",
+  "https://antonioannunziata.consulente.widiba.it/",
+  "https://antonioannunziata.consulente.widiba.it/consulenza",
+  "https://antonioannunziata.consulente.widiba.it/servizi",
+  "https://antonioannunziata.consulente.widiba.it/blog",
+  "https://antonioannunziata.consulente.widiba.it/contatti",
+  "https://antonioannunziata.consulente.widiba.it/blog/banca-widiba-lancia-dialoga-il-primo-home-banking-conversazionale-in-italia-YogAA",
+  "https://antonioannunziata.consulente.widiba.it/blog/dallai-a-bisogni-in-evoluzione-le-sfide-della-consulenza-nel-2027-15R1l"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [
+   "XSRF-TOKEN",
+   "promobulls_cms_session"
+  ],
+  "tracker": [
+   "Google Maps"
+  ],
+  "cmp": false,
+  "iframe": [
+   "google.com",
+   "maps.google.com"
+  ],
+  "immagini_marchi": [
+   "/storage/galleries/global/1e4d0dc3-368e-4a34-bbb6-6ff52b879b77_20260220.webp | Rappresentazione visiva dell'articolo: Ba",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/chi-sono/efpa-bg-new.webp | Background EFPA",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/chi-sono/icone-specializzazioni/checkup_finanziario.svg | ",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/chi-sono/icone-specializzazioni/consulenza_fiscale.svg | ",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/chi-sono/icone-specializzazioni/gestioni_patrimoniali.svg |",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/chi-sono/icone-specializzazioni/pianificazione_finanziaria.",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/chi-sono/icone-specializzazioni/trading_online.svg | ",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/algebris.svg | Logo algebri",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/allianz.svg | Logo allian",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/amundi.svg | Logo amund",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/anima.svg | Logo anim",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/arca.svg | Logo arc",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/blackrock.svg | Logo blackroc",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/bnp.svg | Logo bn",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/bny.svg | Logo bn",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/candriam.svg | Logo candria",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/carmignac.svg | Logo carmigna",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/columbia.svg | Logo columbi",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/dws.svg | Logo dw",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/fidelity.svg | Logo fidelit",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/franklin.svg | Logo frankli",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/gam.svg | Logo ga",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/goldman.svg | Logo goldma",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/invesco.svg | Logo invesc",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/jpmorgan.svg | Logo jpmorga",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/kairos.svg | Logo kairo",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/lemanik.svg | Logo lemani",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/mediobancaSGR.svg | Logo mediobancaSG",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/meg.svg | Logo me",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/morgan.svg | Logo morga",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/natixis.svg | Logo natixi",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/nordea.svg | Logo norde",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/pictet.svg | Logo picte",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/pimco.svg | Logo pimc",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/quaestio.svg | Logo quaesti",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/reiffeisen.svg | Logo reiffeise",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/schroders.svg | Logo schroder",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/brands/new/ubs.svg | Logo ub",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/a_domicilio.webp | A DOMICILIO",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/architettura_aperta.webp | Architettura ap",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/conoscenza.svg | icona consapevolezza",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/consapevolezza.svg | icona consapevolezza",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/gestione_indipendente.webp | GESTIONE INDI",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/in_ufficio.webp | IN UFFICIO",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/multibrand.webp | MULTIBRAND",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/pianificazione.svg | icona consapevolezza",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/icone/web_collab.webp | WEB COLLABORATION",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/sofa-new.webp  | Sofa",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/consulenza/web-slices.png | Pagine Widiba Wise",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/contatti/dove-raggiungermi.webp | Background EFPA",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/contatti/email.webp | Icona email",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/contatti/qr_code.webp | Icona qrcode",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/contatti/telefono.webp | Icona telefono",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/efpa-preview.webp | thumbnail EFPA video",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/logo/logo-widiba-w.webp | Widiba logo",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/logo/logo-widiba.webp | Logo Widiba",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/logo/uni-iso-magenta.webp | ",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/hero-servizi-new.webp | Uomo e donna che leggono gl",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/ammne_fiduciaria.webp | amministrazione fiduc",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/fondi_pensione.svg | FONDI PENSIONE",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/mercati_mondiali.webp | Accesso a oltre<br>20",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/piani_pensione.svg | PIANI PENSIONISTICI",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/pianificazione_successoria.webp | PIANIFICAZI",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/processi_digitali.webp | PROCESSI 100% <br>DI",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/protezione_vita.svg | PROTEZIONE VITA",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/strumenti_su_misura.webp | SOLUZIONI FINANZIA",
+   "https://cms-promobulls-public-assets.s3.amazonaws.com/widiba/servizi/icone/trust_protezione.webp | trust e protezione"
+  ],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://antonioannunziata.consulente.widiba.it/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "Autorizzazione di Comunicazione Rete non verificabile dal sito: va cercata in archivio. Il sito è un template Widiba (dominio consulente.widiba.it, 'Powered by') con logo e menu Banca; verificare la mail di autorizzazione.",
+   "ev": "Home: 'Powered by' e 'Accesso consulente'"
+  },
+  "A2": {
+   "v": "si",
+   "note": "Il sito è riferito al solo Antonio Annunziata, ma nel footer figura un 'Ufficio Napoli' e il testo del blog usa il plurale ('il nostro servizio', 'nostro impegno').",
+   "ev": "Home: 'ANTONIO ANNUNZIATA District Manager'; Servizi: 'Il nostro servizio di Global Advisory…'"
+  },
+  "A3": {
+   "v": "parz",
+   "note": "Non ci sono sottoscrizioni o acquisti in pagina, ma i CTA 'APRI IL CONTO' (ripetuto in ogni pagina) e 'Apri il conto online. Solo 5 minuti per attivare il conto' invitano all'apertura di un rapporto bancario dal sito, con possibile raccolta di adesione. 'WidiExpress' promuove il trasferimento di conto e investimenti.",
+   "ev": "Consulenza: 'INIZIAMO? APRI IL CONTO ONLINE. Solo 5 minuti per attivare il conto'; Servizi: 'TRASFERISCI IL TUO VECCHIO CONTO… Con WidiExpress…'"
+  },
+  "B1": {
+   "v": "parz",
+   "note": "Presente la dicitura 'Consulente Finanziario abilitato all'offerta fuori sede, incaricato da Banca Widiba S.p.A.', ma manca 'operante per conto di' e nel header compare la qualifica 'District Manager', fuorviante rispetto allo status regolamentare. L'iscrizione all'Albo è citata con 'delibera 135078'.",
+   "ev": "Home, 'LE MIE CERTIFICAZIONI': 'Consulente Finanziario abilitato all'offerta fuori sede, incaricato da Banca Widiba S.p.A.'; header: 'District Manager'"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Banca Widiba S.p.A. è citata con sede legale, ma nel blocco certificazioni la frase 'Intermediario iscritto al RUI con numero E000135965' è ambigua: non distingue la qualifica del CF dall'attività assicurativa e il numero RUI è personale del CF, non dell'intermediario.",
+   "ev": "Home: 'Intermediario iscritto al RUI con numero di iscrizione E000135965… Sede Legale: Banca Widiba S.p.A. Via Messina 38'"
+  },
+  "B3": {
+   "v": "parz",
+   "note": "Sono riportati la delibera di iscrizione all'Albo (135078) e il link 'Verifica le credenziali'; il numero RUI è coerente con quello fornito (E000135965). Non risulta il numero di iscrizione OCF esplicito né è verificabile dal testo la coerenza con l'Albo.",
+   "ev": "Home: 'Iscrizione all'Albo unico dei consulenti Finanziari con delibera 135078… Verifica le credenziali'"
+  },
+  "B4": {
+   "v": "parz",
+   "note": "Non usa 'indipendente' come qualifica personale, ma il claim 'GESTIONE INDIPENDENTE – Proposte senza vincoli di scelta e senza budget di prodotto' e 'sono libero di formulare le proposte' possono far percepire un'indipendenza non coerente con lo status di monomandatario. Inoltre 'District Manager' e 'Life Planner' sono qualifiche non regolamentari.",
+   "ev": "Consulenza: 'GESTIONE INDIPENDENTE'; Servizi: 'Come consulente finanziario Widiba sono libero di formulare le proposte'; Home: 'Sono un Life Planner'"
+  },
+  "B5": {
+   "v": "no",
+   "note": "Nella home e nel footer non compare alcuna partita IVA.",
+   "ev": "Home: footer con sola sede 'Ufficio Napoli, Via Depretis 51' e disclaimer"
+  },
+  "C1": {
+   "v": "na",
+   "note": "Il logo Widiba è presente (logo-widiba.webp, logo-widiba-w.webp) ed è parte del template ufficiale; l'autorizzazione scritta della Banca non è verificabile dal sito.",
+   "ev": "Segnali tecnici: immagini '/widiba/logo/logo-widiba.webp'"
+  },
+  "C2": {
+   "v": "no",
+   "note": "Nella pagina Consulenza sono caricati loghi di oltre 30 case prodotto/emittenti (Algebris, Allianz, Amundi, Anima, BlackRock, BNP, Fidelity, PIMCO, UBS, ecc.), tra cui anche UNI-ISO e EFPA. Vietato dalla policy.",
+   "ev": "https://antonioannunziata.consulente.widiba.it/consulenza — immagini '/widiba/consulenza/brands/new/*.svg' (Logo algebris, allianz, amundi, blackrock…); testo: 'Oltre 30 case di gestione per più di 7.000 comparti'"
+  },
+  "C3": {
+   "v": "parz",
+   "note": "Il sito è su sottodominio widiba.it con logo Widiba, menu 'BANCA', 'ACCEDI AL CONTO', 'APRI IL CONTO' e testi in prima persona plurale ('il nostro servizio'): può essere scambiato per sito ufficiale della Banca. Il disclaimer finale lo identifica come sito del CF solo in parte.",
+   "ev": "Servizi: 'Il nostro servizio di Global Advisory rappresenta il cuore del nostro impegno'; header: 'BANCA', 'ACCEDI AL CONTO'"
+  },
+  "C4": {
+   "v": "parz",
+   "note": "Compaiono denominazioni di modello/servizio come 'Global Advisory', 'WISE', 'ISO-WISE', 'WidiExpress': vanno verificate che siano nomenclatura ufficiale Widiba e non neologismi del consulente. 'Life Planner' è un'etichetta personale non ufficiale.",
+   "ev": "Servizi: 'ISO- WISE WIDIBA PRIMA BANCA CERTIFICATA IN ITALIA'; Home: 'Sono un Life Planner'"
+  },
+  "D1": {
+   "v": "no",
+   "note": "Non risultano ipotesi di asset allocation o rendimenti nelle pagine lette.",
+   "ev": "Tutte le pagine lette: assenza di portafogli o rendimenti"
+  },
+  "D2": {
+   "v": "no",
+   "note": "Il testo promette un 'progetto di investimento personalizzato' e 'soluzioni di investimento più idonee ai tuoi bisogni', e 'Possiamo selezionare gli strumenti finanziari più adatti alle tue esigenze': formulazioni che suggeriscono consulenza/adeguatezza personalizzata sul sito. Non c'è raccomandazione su strumenti specifici, ma il tono è di proposta di consulenza.",
+   "ev": "Home: 'trasformarli in un progetto di investimento personalizzato, cucito su di te con cura sartoriale… ti propone le soluzioni di investimento più idonee ai tuoi bisogni'"
+  },
+  "D3": {
+   "v": "no",
+   "note": "Nessuna lista di operazioni da fare o non fare.",
+   "ev": "Tutte le pagine lette"
+  },
+  "D4": {
+   "v": "parz",
+   "note": "'Collocamento diretto delle soluzioni di investimento', 'Oltre 30 case di gestione per più di 7.000 comparti in Fondi e Sicav' e il CTA 'RICHIEDI UNA CONSULENZA'/'INVESTI NUOVA LIQUIDITÀ E TI RIMBORSIAMO IL BOLLO' (titolo blog) hanno taglio promozionale-commerciale su investimenti. Il disclaimer dei post indica 'Messaggio pubblicitario con finalità promozionale'.",
+   "ev": "Consulenza: 'collocamento diretto delle soluzioni di investimento'; Blog: 'INVESTI NUOVA LIQUIDITÀ E TI RIMBORSIAMO IL BOLLO DI TUTTO IL 2027'"
+  },
+  "D5": {
+   "v": "no",
+   "note": "Claim che suggeriscono risultati certi o garanzie: 'Il mio compito è … renderlo possibile' (il futuro), 'garantire un futuro sereno', 'garantiscono totale serenità', 'servizio di Global Advisory… per assicurarci che le strategie… rimangano allineate'. Il disclaimer non neutralizza questi claim.",
+   "ev": "Home: 'Il mio compito non è prevedere il futuro, ma renderlo possibile'; Servizi: 'aiutarti a proteggere e garantire un futuro sereno'; 'Prodotti assicurativi… garantiscono totale serenità'"
+  },
+  "D6": {
+   "v": "no",
+   "note": "Sono presenti articoli sulla Banca ('Banca Widiba lancia DiAloga, il primo home banking conversazionale') con citazioni dei vertici della Banca e anticipazioni di funzioni, nonché sezione 'BANCA'. Si tratta di notizie e commenti sulla Banca vietati sul sito del CF.",
+   "ev": "https://antonioannunziata.consulente.widiba.it/blog/banca-widiba-lancia-dialoga-… — 'Banca Widiba lancia una novità assoluta nel panorama delle banche italiane'; Blog: 'Scopri Conto Widiba Classic'"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "Il blog 2027 parla di 'concorrenza' (neobank, neobroker) e propone di 'attingere dalla concorrenza'; la pagina Servizi afferma 'PRIMA BANCA CERTIFICATA IN ITALIA' e 'la prima in Italia a ricevere la certificazione' con confronto implicito con altri intermediari.",
+   "ev": "Blog 2027: 'neobank, neobroker… La capacità delle reti di consulenza deve essere quella di attingere dalla concorrenza'; Servizi: 'PRIMA BANCA CERTIFICATA IN ITALIA'"
+  },
+  "D8": {
+   "v": "na",
+   "note": "Non si rilevano dati di bilancio o informative finanziarie quantitative non ammesse.",
+   "ev": "Tutte le pagine lette"
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Il sito include contenuti promozionali di Banca (articoli di prodotto, CTA di apertura conto, offerta bollo rimborsato, loghi case prodotto), oltre il perimetro profilo/CV/notizie finanziarie.",
+   "ev": "Blog: 'Scopri Conto Widiba Classic', 'Investi nuova liquidità e ti rimborsiamo il bollo'; Consulenza: sezione loghi"
+  },
+  "E2": {
+   "v": "parz",
+   "note": "Gli articoli riportano 'Autore: Banca Widiba' e data, ma l'articolo sulla consulenza 2027 non cita fonti esterne per dati/normative (RIS, PRIIPs, ESMA).",
+   "ev": "Blog 2027: 'l'ESMA ha annunciato un'azione di vigilanza congiunta…' senza link/fonte"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "Certificazioni descritte (EFA, UNI ISO 22222, Practitioner PNL, corso Cattolica) non verificabili dal sito; 'Certificazione ISO-WISE' e 'Practitioner in PNL' meritano riscontro. L'immagine EFPA è presente ma la certificazione va confrontata con il registro EFPA.",
+   "ev": "Home: 'Ho conseguito: Certificazione EFA… attestazione di Practitioner in PNL… certificazione ISO-WISE'"
+  },
+  "E4": {
+   "v": "na",
+   "note": "Non verificabile dal testo la titolarità dei diritti su immagini e video (EFPA video, immagini dei post); contenuti dei post firmati Banca Widiba.",
+   "ev": "Home: 'Guarda il video' (EFPA); immagini Pexels/CMS non attribuite"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale o legato a politica/religione. Compare però un elenco di nomi di clienti (vedi F3).",
+   "ev": "Tutte le pagine lette"
+  },
+  "E6": {
+   "v": "parz",
+   "note": "Collegati WhatsApp, LinkedIn, Facebook e Instagram dal footer; non è verificabile se siano autorizzati per la promozione.",
+   "ev": "Footer: 'Scrivimi su Whatsapp / Colleghiamoci su Linkedin / Seguimi su Facebook / Seguimi su Instagram'"
+  },
+  "F1": {
+   "v": "parz",
+   "note": "Link 'Informativa Privacy' presente nel footer e nel form; il contenuto non è nel testo letto e non se ne può verificare la completezza (titolare, finalità, basi, conservazione, diritti). Il form richiede solo presa visione.",
+   "ev": "Contatti: 'Ho preso visione dell'informativa sul trattamento dei dati personali'; footer 'Informativa Privacy'"
+  },
+  "F2": {
+   "v": "no",
+   "note": "Cookie pre-consenso: XSRF-TOKEN, promobulls_cms_session; incorporati Google Maps/iframe (google.com, maps.google.com) e reCAPTCHA; CMP non rilevata dal controllo tecnico (cmp: false), mentre nel testo compare un banner Accetta/Rifiuta/Preferenze. Maps e reCAPTCHA sono servizi terzi: caricamento prima del consenso da verificare. L'uso di cookie 'analytics' dichiarati come non soggetti a consenso va chiarito.",
+   "ev": "Segnali tecnici: cookie_prima_del_consenso, tracker 'Google Maps', iframe google.com; Contatti: 'protetto da reCAPTCHA'; banner: 'cookie tecnici e di analytics per i quali non è richiesto il consenso'"
+  },
+  "F3": {
+   "v": "no",
+   "note": "Nella home sono elencati nomi di persone con i relativi obiettivi (casa di Michele, laurea di Adolfo, piano pensionistico di Francesca Elisa e Pasquale…): se si riferiscono a clienti reali sono dati personali pubblicati senza evidenza di consenso. Il form di contatto ha informativa.",
+   "ev": "Home: 'la casa di Michele; la laurea di Adolfo; il piano pensionistico di Francesca Elisa e Pasquale; gli studi di Filomena e Rita; lo studio medico di Carlo…'"
+  },
+  "G1": {
+   "v": "si",
+   "note": "Il sito promuove protezione vita, piani pensionistici e fondi pensione. Il dominio risulta presente nel RUI IVASS (dato fornito); matricola E000135965 coerente. Una pagina IVASS dedicata non è comunque di per sé prova.",
+   "ev": "Servizi: 'PROTEZIONE VITA', 'PIANI PENSIONISTICI'; dato fornito: dominio presente nel RUI"
+  },
+  "G2": {
+   "v": "parz",
+   "note": "Mancano informazioni specifiche sull'intermediario assicurativo, sulla sezione di iscrizione RUI e sui reclami all'IVASS / Arbitro assicurativo; presente solo il rimando a un link di reclami Widiba e la dicitura RUI.",
+   "ev": "Home: 'Per la presentazione di eventuali reclami scrivi da https://www.widiba.it/banca/online/it/reclami'; Servizi: 'Prodotti assicurativi che proteggono dagli imprevisti'"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online, HTTP 200, HTTPS attivo; reindirizzamento al sottodominio consulente.widiba.it.",
+   "ev": "Segnali tecnici: https true, stato online, http 200"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Servizi terzi incorporati: Google Maps (iframe), reCAPTCHA, CMS Promobulls su S3; nessuna informazione sull'hosting o su analytics dichiarati in informativa. Coerenza con la cookie policy da verificare.",
+   "ev": "Segnali tecnici: tracker Google Maps, iframe google.com/maps.google.com; Contatti: reCAPTCHA"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "C2",
+   "sez": "Consulenza – sezione 'Per te la più ampia libertà'",
+   "testo": "Loghi di oltre 30 case prodotto/emittenti (Algebris, Allianz, Amundi, Anima, Arca, BlackRock, BNP, Fidelity, PIMCO, UBS…) e testo 'Oltre 30 case di gestione per più di 7.000 comparti in Fondi e Sicav'",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere tutti i loghi dei terzi. Testo sostitutivo: 'Accedo a un'ampia gamma di soluzioni offerte da diverse società di gestione, selezionate da Banca Widiba S.p.A.'",
+   "funz": "Compliance",
+   "ev": "https://antonioannunziata.consulente.widiba.it/consulenza"
+  },
+  {
+   "req": "D5",
+   "sez": "Home – Chi sono",
+   "testo": "'Il mio compito non è prevedere il futuro, ma renderlo possibile'",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "'Il mio compito è supportarti nella definizione dei tuoi obiettivi finanziari e nella pianificazione, nella consapevolezza che ogni investimento comporta rischi e non è possibile prevedere i risultati futuri.'",
+   "funz": "Comunicazione Rete",
+   "ev": "https://antonioannunziata.consulente.widiba.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Servizi – Previdenza e protezione",
+   "testo": "'Sarò al tuo fianco per aiutarti a proteggere e garantire un futuro sereno a chi ami' / 'Prodotti assicurativi che proteggono dagli imprevisti tutto ciò che ami e garantiscono totale serenità'",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "'Ti affianco nella valutazione delle tue esigenze di previdenza e protezione; le soluzioni assicurative prevedono coperture, limiti ed esclusioni descritti nella documentazione informativa.'",
+   "funz": "Compliance",
+   "ev": "https://antonioannunziata.consulente.widiba.it/servizi"
+  },
+  {
+   "req": "D5",
+   "sez": "Servizi – Una consulenza globale",
+   "testo": "'ISO-WISE WIDIBA PRIMA BANCA CERTIFICATA IN ITALIA' e 'ti forniamo un monitoraggio continuo per assicurarci che le strategie messe in atto rimangano allineate ai tuoi obiettivi'",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "'La piattaforma di consulenza utilizzata da Banca Widiba è certificata secondo lo standard UNI ISO. La certificazione riguarda il processo di servizio e non costituisce garanzia di risultato.' Sostituire 'assicurarci' con 'verificare periodicamente'.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://antonioannunziata.consulente.widiba.it/servizi"
+  },
+  {
+   "req": "D2",
+   "sez": "Home – Chi sono",
+   "testo": "'progetto di investimento personalizzato, cucito su di te con cura sartoriale… un professionista che ti propone le soluzioni di investimento più idonee ai tuoi bisogni' / Servizi: 'Possiamo selezionare gli strumenti finanziari più adatti alle tue esigenze'",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "'Ti ascolto per comprendere obiettivi ed esigenze e, in sede di colloquio e previa sottoscrizione del contratto di consulenza, valutiamo insieme eventuali soluzioni nel rispetto della normativa vigente.'",
+   "funz": "Compliance",
+   "ev": "https://antonioannunziata.consulente.widiba.it/"
+  },
+  {
+   "req": "D6",
+   "sez": "Blog / menu 'Banca'",
+   "testo": "Articolo 'Banca Widiba lancia DiAloga, il primo home banking conversazionale in Italia' con dichiarazioni di Marco Marazia e Silvia Fissi; articolo 'Scopri Conto Widiba Classic'; 'Investi nuova liquidità e ti rimborsiamo il bollo di tutto il 2027'",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere gli articoli e i contenuti sulla Banca e sulle sue offerte commerciali; mantenere solo notizie finanziarie generali con fonte indicata.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://antonioannunziata.consulente.widiba.it/blog/banca-widiba-lancia-dialoga-il-primo-home-banking-conversazionale-in-italia-YogAA"
+  },
+  {
+   "req": "D4",
+   "sez": "Consulenza e Blog",
+   "testo": "'collocamento diretto delle soluzioni di investimento'; 'INVESTI NUOVA LIQUIDITÀ E TI RIMBORSIAMO IL BOLLO'; 'Messaggio pubblicitario con finalità promozionale'",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare riferimenti al collocamento e alle offerte commerciali di prodotto. Testo sostitutivo: 'Informazioni a carattere generale sulla professione e sui servizi di consulenza disponibili presso Banca Widiba S.p.A.'",
+   "funz": "Compliance",
+   "ev": "https://antonioannunziata.consulente.widiba.it/consulenza"
+  },
+  {
+   "req": "A3",
+   "sez": "Tutte le pagine (header) / Consulenza / Servizi",
+   "testo": "'APRI IL CONTO', 'APRI IL CONTO ONLINE. Solo 5 minuti per attivare il conto', 'TRASFERISCI IL TUO VECCHIO CONTO… con WidiExpress'",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare i pulsanti e i blocchi di apertura/trasferimento conto dal sito personale; mantenere solo il contatto con il consulente: 'Contattami per un colloquio conoscitivo.'",
+   "funz": "Comunicazione Rete",
+   "ev": "https://antonioannunziata.consulente.widiba.it/consulenza"
+  },
+  {
+   "req": "B1",
+   "sez": "Header e Home – Certificazioni",
+   "testo": "'District Manager' e 'Consulente Finanziario abilitato all'offerta fuori sede, incaricato da Banca Widiba S.p.A.'",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "'Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A. – iscritto all'Albo OCF n. [numero]'. Rimuovere 'District Manager' dall'header o qualificarlo come ruolo interno non pertinente al pubblico.",
+   "funz": "Compliance",
+   "ev": "https://antonioannunziata.consulente.widiba.it/"
+  },
+  {
+   "req": "B2",
+   "sez": "Home – Certificazioni",
+   "testo": "'Intermediario iscritto al RUI con numero di iscrizione E000135965 e abilitazione dell'esercizio dell'attività in Italia.'",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Separare nel footer: (1) qualifica del CF e intermediario preponente Banca Widiba S.p.A.; (2) 'Iscritto al RUI IVASS, sezione E, n. E000135965, per l'attività di distribuzione assicurativa per conto di Banca Widiba S.p.A.'",
+   "funz": "Compliance",
+   "ev": "https://antonioannunziata.consulente.widiba.it/"
+  },
+  {
+   "req": "B4",
+   "sez": "Consulenza / Servizi / Home",
+   "testo": "'GESTIONE INDIPENDENTE – Proposte senza vincoli di scelta e senza budget di prodotto'; 'sono libero di formulare le proposte'; 'Sono un Life Planner'",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "'Opero per conto di Banca Widiba S.p.A. e propongo soluzioni tra quelle disponibili nella piattaforma della Banca.' Sostituire 'Gestione indipendente' con 'Piattaforma multibrand' e rimuovere 'Life Planner'.",
+   "funz": "Compliance",
+   "ev": "https://antonioannunziata.consulente.widiba.it/consulenza"
+  },
+  {
+   "req": "B5",
+   "sez": "Home – Footer",
+   "testo": "Partita IVA assente",
+   "rischio": "basso",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere nel footer della home: 'P. IVA [numero]'.",
+   "funz": "Legale",
+   "ev": "https://antonioannunziata.consulente.widiba.it/"
+  },
+  {
+   "req": "B3",
+   "sez": "Home – Certificazioni",
+   "testo": "'Iscrizione all'Albo unico dei consulenti Finanziari con delibera 135078.'",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Indicare in modo esplicito 'Iscritto all'Albo OCF con delibera n. 135078 del [data]' e verificare la coerenza con l'Albo.",
+   "funz": "Compliance",
+   "ev": "https://antonioannunziata.consulente.widiba.it/"
+  },
+  {
+   "req": "C3",
+   "sez": "Tutte le pagine",
+   "testo": "'Il nostro servizio di Global Advisory… il nostro impegno'; menu 'BANCA', 'ACCEDI AL CONTO'",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "Riformulare in prima persona singolare e inserire in header/footer: 'Sito personale di Antonio Annunziata, consulente finanziario abilitato all'offerta fuori sede per conto di Banca Widiba S.p.A. Non è il sito ufficiale della Banca.'",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://antonioannunziata.consulente.widiba.it/servizi"
+  },
+  {
+   "req": "C4",
+   "sez": "Servizi / Home",
+   "testo": "'Global Advisory', 'ISO-WISE', 'WidiExpress', 'Life Planner'",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Usare solo denominazioni ufficiali Widiba (WISE, ove confermato) e rimuovere 'Life Planner'.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://antonioannunziata.consulente.widiba.it/servizi"
+  },
+  {
+   "req": "D7",
+   "sez": "Servizi / Blog",
+   "testo": "'PRIMA BANCA CERTIFICATA IN ITALIA'; 'attingere dalla concorrenza… neobank, neobroker'",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Eliminare i riferimenti comparativi ('prima in Italia', 'concorrenza') e rimuovere l'articolo o riformularlo senza giudizi su altri intermediari.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://antonioannunziata.consulente.widiba.it/blog/dallai-a-bisogni-in-evoluzione-le-sfide-della-consulenza-nel-2027-15R1l"
+  },
+  {
+   "req": "E1",
+   "sez": "Blog / Consulenza",
+   "testo": "Contenuti promozionali di prodotto e Banca",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Limitare i contenuti a profilo, CV, presentazione personale e notizie finanziarie con fonte.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://antonioannunziata.consulente.widiba.it/blog"
+  },
+  {
+   "req": "E2",
+   "sez": "Blog – articolo 2027",
+   "testo": "'l'ESMA ha annunciato un'azione di vigilanza congiunta…'; riferimenti a RIS e PRIIPs senza fonte",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Aggiungere la fonte (es. 'Fonte: ESMA, [titolo documento], [data]') e il link.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://antonioannunziata.consulente.widiba.it/blog/dallai-a-bisogni-in-evoluzione-le-sfide-della-consulenza-nel-2027-15R1l"
+  },
+  {
+   "req": "E3",
+   "sez": "Home – Percorso formativo",
+   "testo": "'Practitioner in PNL', 'certificazione ISO-WISE', 'Corso di formazione per Consulenti e Gestori… IFAF'",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Mantenere solo le qualifiche documentate con ente emittente e anno; rimuovere o documentare quelle non verificabili.",
+   "funz": "Compliance",
+   "ev": "https://antonioannunziata.consulente.widiba.it/"
+  },
+  {
+   "req": "E6",
+   "sez": "Footer",
+   "testo": "Link a WhatsApp, LinkedIn, Facebook, Instagram",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Mantenere solo i canali autorizzati e ricordare che i contenuti promozionali sui social richiedono autorizzazione.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://antonioannunziata.consulente.widiba.it/"
+  },
+  {
+   "req": "F1",
+   "sez": "Footer / Contatti",
+   "testo": "Link 'Informativa Privacy'",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare che l'informativa indichi titolare, finalità, basi giuridiche, conservazione, diritti e destinatari (Google reCAPTCHA incluso).",
+   "funz": "Tutela Privacy",
+   "ev": "https://antonioannunziata.consulente.widiba.it/contatti"
+  },
+  {
+   "req": "F2",
+   "sez": "Tutte le pagine – banner cookie",
+   "testo": "Cookie XSRF-TOKEN e promobulls_cms_session prima del consenso; iframe Google Maps; reCAPTCHA; 'cookie tecnici e di analytics per i quali non è richiesto il consenso'",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Caricare Google Maps e reCAPTCHA solo dopo consenso (o usare anteprima statica con click-to-load); verificare che i cookie pre-consenso siano effettivamente tecnici e che gli analytics siano anonimizzati; aggiornare la cookie policy elencando i servizi terzi.",
+   "funz": "Tutela Privacy",
+   "ev": "https://antonioannunziata.consulente.widiba.it/contatti"
+  },
+  {
+   "req": "F3",
+   "sez": "Home – Chi sono",
+   "testo": "'la casa di Michele; la laurea di Adolfo; il piano pensionistico di Francesca Elisa e Pasquale; gli studi di Filomena e Rita; lo studio medico di Carlo; le vacanze di Fabio; l'auto nuova di Felice; l'erasmus di Giulia; il camper di Teresa'",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "'Aiuto le persone a realizzare i loro progetti: l'acquisto della casa, gli studi dei figli, la pianificazione previdenziale, l'avvio di un'attività professionale, il tempo libero.' Rimuovere i nomi o fornire prova di consenso scritto.",
+   "funz": "Tutela Privacy",
+   "ev": "https://antonioannunziata.consulente.widiba.it/"
+  },
+  {
+   "req": "G2",
+   "sez": "Servizi / Footer",
+   "testo": "Informazioni assicurative e reclami limitate al rimando a pagina Widiba",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere: 'Per l'attività di distribuzione assicurativa: iscritto al RUI n. E000135965; reclami all'impresa/intermediario e, in caso di esito insoddisfacente, all'IVASS; Arbitro assicurativo (ACF/ANIA) disponibile come previsto dal Reg. IVASS 40/2018.'",
+   "funz": "Compliance",
+   "ev": "https://antonioannunziata.consulente.widiba.it/servizi"
+  },
+  {
+   "req": "H2",
+   "sez": "Tutte le pagine",
+   "testo": "Google Maps (iframe), reCAPTCHA, CMS Promobulls su S3, link 'Powered by'",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Documentare nella cookie policy hosting e fornitori terzi (Promobulls/AWS S3, Google) e verificare i link esterni.",
+   "funz": "Tutela Privacy",
+   "ev": "https://antonioannunziata.consulente.widiba.it/"
+  }
+ ],
+ "sintesi": "Il sito è tecnicamente online e in HTTPS, il dominio risulta nel RUI e l'impianto è quello del template Widiba. Rilievi certi e bloccanti: loghi di oltre 30 case prodotto nella pagina Consulenza (C2), CTA di apertura/trasferimento conto (A3), claim che suggeriscono risultati certi o garanzie (D5), articoli e commenti sulla Banca (D6), nomi di persone con obiettivi nella home (F3) e cookie/servizi terzi precedenti al consenso (F2). Da approfondire in archivio: autorizzazione di Comunicazione Rete (A1), autorizzazione all'uso del logo Widiba (C1), verifica dell'Albo OCF, delle certificazioni e dei canali social, e se i nomi in home siano clienti reali.",
+ "richieste": "• Rimuovere tutti i loghi delle case prodotto e il testo sul numero di case/comparti dalla pagina Consulenza.\n• Eliminare i pulsanti 'APRI IL CONTO', il blocco 'Apri il conto online' e il blocco WidiExpress dal sito personale.\n• Riformulare i claim su futuro/serenità/garanzia (Home e Servizi) con i testi sostitutivi indicati.\n• Rimuovere gli articoli sulla Banca (DiAloga, Conto Widiba Classic, offerta bollo) e il menu 'BANCA'; lasciare solo notizie finanziarie con fonte.\n• Eliminare i nomi di persone e i loro obiettivi dalla home, o produrre i consensi scritti.\n• Correggere qualifica e footer: rimuovere 'District Manager' e 'Life Planner', usare 'operante per conto di Banca Widiba S.p.A.', separare qualifica CF e iscrizione RUI, aggiungere P. IVA.\n• Sostituire 'Gestione indipendente' e 'sono libero di formulare le proposte' con formule coerenti con lo status di monomandatario.\n• Caricare Google Maps e reCAPTCHA solo dopo consenso e aggiornare cookie policy e informativa privacy con i servizi terzi.\n• Integrare le informazioni assicurative (RUI, reclami IVASS, Arbitro assicurativo).\n• Fornire l'autorizzazione di Comunicazione Rete, l'autorizzazione all'uso del logo Widiba e l'elenco dei canali social autorizzati.",
+ "uso": {
+  "input_tokens": 27958,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 12375,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
