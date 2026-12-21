@@ -1,9 +1,9 @@
 {
  "siteId": "a_fb04dae7",
  "url": "www.tradingudine.com",
- "at": "2026-12-21T14:53:09",
+ "at": "2026-12-21T17:38:39",
  "modello": "claude-sonnet-5-5",
- "checklist": "1.1",
+ "checklist": "1.2",
  "pagine": [
   "https://tradingudine.com/"
  ],
@@ -26,73 +26,73 @@
  "risposte": {
   "A1": {
    "v": "na",
-   "note": "L'autorizzazione interna di Comunicazione Rete non è verificabile dal sito; da cercare in archivio. Il sito è già online, quindi non si tratta di verifica preliminare.",
-   "ev": "Home: n/a"
+   "note": "Autorizzazione di Comunicazione Rete non verificabile dal sito: da riscontrare in archivio interno.",
+   "ev": "Home page: nessun riferimento ad autorizzazioni"
   },
   "A2": {
    "v": "si",
-   "note": "Il sito è riferito a un solo consulente, con nome, indirizzo e contatti personali.",
-   "ev": "Home: «Il tuo consulente – Stefano Rossi»"
+   "note": "Il sito è riferito a un solo consulente.",
+   "ev": "Home: «Stefano Rossi – Consulente Finanziario … Il tuo consulente»"
   },
   "A3": {
    "v": "si",
-   "note": "Nessuna sottoscrizione, acquisto o preventivo online; solo richiesta di appuntamento e contatti. La voce «Trading on line» tra le aree di esperienza va comunque chiarita.",
-   "ev": "Home: «Fissa un appuntamento», «Contattami oggi stesso»"
+   "note": "Nessuna sottoscrizione, acquisto o preventivo online; solo richiesta di appuntamento/contatto.",
+   "ev": "Home: «Fissa un appuntamento»; «Contattami oggi stesso»"
   },
   "B1": {
-   "v": "parz",
-   "note": "Si qualifica solo «Consulente Finanziario»: manca la denominazione regolamentare «abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.» e il riferimento all'Albo OCF. Il testo cita solo il RUI.",
-   "ev": "Home: «Stefano Rossi – Consulente Finanziario»; «Intermediario iscritto al RUI con numero di iscrizione E000136393»"
+   "v": "no",
+   "note": "Si qualifica solo come «Consulente Finanziario» e «Professionista soggetto alla vigilanza IVASS e Consob»; manca la denominazione regolamentare di consulente abilitato all'offerta fuori sede iscritto all'Albo OCF che opera per conto di Banca Widiba.",
+   "ev": "Home: «Stefano Rossi – Consulente Finanziario»; «Professionista soggetto alla vigilanza IVASS e Consob»"
   },
   "B2": {
    "v": "parz",
-   "note": "Banca Widiba compare solo nel testo biografico e nel paragrafo reclami; manca un footer che indichi chiaramente l'intermediario preponente, distinto dalla qualifica del CF e dall'attività assicurativa.",
+   "note": "Banca Widiba è citata solo nel testo di presentazione e nel rinvio reclami, non come intermediario preponente in modo chiaro (es. nel footer).",
    "ev": "Home: «Oggi, in Banca Widiba, che rappresenta una nuova frontiera…»; «Ufficio Reclami di Banca Widiba»"
   },
   "B3": {
    "v": "parz",
-   "note": "Manca il numero di iscrizione all'Albo OCF. La matricola RUI E000136393 è dichiarata, ma il dominio non risulta nel RUI. L'Albo OCF e il RUI vanno verificati sui registri ufficiali.",
-   "ev": "Home: «numero di iscrizione E000136393»"
+   "note": "Indicata solo la matricola RUI E000136393; manca il numero di iscrizione all'Albo OCF, verificabile sui registri ufficiali.",
+   "ev": "Home: «Intermediario iscritto al RUI con numero di iscrizione E000136393»"
   },
   "B4": {
-   "v": "parz",
-   "note": "Non si dichiara indipendente, ma «Intermediario» e «Professionista soggetto alla vigilanza IVASS e Consob» sono formule ambigue che non chiariscono il rapporto con Widiba.",
-   "ev": "Home: «Professionista soggetto alla vigilanza IVASS e Consob»"
+   "v": "si",
+   "note": "Non si presenta come indipendente o autonomo né con qualifiche non possedute. Nota: «Intermediario» riferito al RUI è però improprio per un consulente finanziario.",
+   "ev": "Home: nessun claim di indipendenza"
   },
   "B5": {
    "v": "no",
-   "note": "Nessuna partita IVA in home page.",
-   "ev": "Home: assente nel blocco contatti"
+   "note": "Partita IVA non presente in home page.",
+   "ev": "Home: sezione contatti senza P. IVA"
   },
   "C1": {
    "v": "si",
-   "note": "Nessun logo Widiba visibile; solo citazione testuale della Banca. Immagini non analizzate (lettura browser, nessun marchio rilevato).",
-   "ev": "Segnali tecnici: immagini_marchi []"
+   "note": "Nessun logo o marchio Widiba presente (nessuna immagine-marchio rilevata).",
+   "ev": "Segnali tecnici: immagini_marchi vuoto; home senza logo"
   },
   "C2": {
    "v": "si",
-   "note": "Non risultano loghi di altri intermediari o emittenti. Resta il riferimento testuale a Banca del Salento (esperienza passata, non logo).",
-   "ev": "Segnali tecnici: immagini_marchi []"
+   "note": "Nessun logo o materiale di altri intermediari o emittenti.",
+   "ev": "Segnali tecnici: immagini_marchi vuoto, iframe vuoto"
   },
   "C3": {
    "v": "si",
-   "note": "Il sito è chiaramente personale (nome del CF, dominio personale) e non si presenta come sito ufficiale della Banca.",
-   "ev": "Home: «Il tuo consulente – Stefano Rossi»"
+   "note": "Il sito ha dominio e identità propri e non è confondibile con il sito ufficiale della Banca.",
+   "ev": "Dominio tradingudine.com; home: «Stefano Rossi Consulente Finanziario»"
   },
   "C4": {
-   "v": "parz",
-   "note": "Si introduce il neologismo «Le tre direttrici» (Protezione, Risparmio, Investimento) e si definisce Widiba «una nuova frontiera della consulenza»: appare come un modello di servizio proprio e un commento sulla Banca.",
-   "ev": "Home: «Le tre direttrici»; «una nuova frontiera della consulenza»"
+   "v": "si",
+   "note": "Nessun neologismo per il modello di consulenza Widiba.",
+   "ev": "Home: nessun nome di servizio inventato"
   },
   "D1": {
    "v": "si",
-   "note": "Nessuna ipotesi di asset allocation o rendimenti.",
-   "ev": "Home: assente"
+   "note": "Nessuna ipotesi di asset allocation o portafoglio con rendimenti.",
+   "ev": "Home: nessun portafoglio o rendimento"
   },
   "D2": {
    "v": "parz",
-   "note": "Le tre definizioni sono generiche e non personalizzate, ma «Contribuisco alla definizione di un percorso finanziario che risponda alle tue esigenze» e i servizi elencati (Pensione integrativa, Trading on line, Passaggio generazionale, Check up) possono configurare promozione di servizi di consulenza.",
-   "ev": "Home: «Contribuisco alla definizione di un percorso finanziario che risponda alle tue esigenze»"
+   "note": "Le voci «Trading on line», «Pensione integrativa» e «Passaggio Generazionale» e le «tre direttrici» presentano servizi/prodotti senza proporre raccomandazioni specifiche, ma l'elenco è promozionale e borderline rispetto al perimetro ammesso.",
+   "ev": "Home: «Pianificazione Finanziaria / Pensione integrativa / Trading on line / Passaggio Generazionale / Check up»"
   },
   "D3": {
    "v": "si",
@@ -100,114 +100,114 @@
    "ev": "Home: assente"
   },
   "D4": {
-   "v": "parz",
-   "note": "L'invito a risparmiare, proteggersi e investire («Investire comporta allocare denaro… al fine di ottenere un ritorno finanziario») e la voce «Trading on line» sfiorano la sollecitazione al risparmio, senza una vera offerta.",
-   "ev": "Home: «INVESTIMENTO – Investire comporta allocare denaro… ritorno finanziario»; «Trading on line»"
+   "v": "si",
+   "note": "Nessuna sollecitazione o offerta al pubblico risparmio in senso proprio.",
+   "ev": "Home: assente"
   },
   "D5": {
    "v": "parz",
-   "note": "«Proteggersi… per preservare la propria sicurezza, il benessere» e «ottenere un ritorno finanziario» sono generici ma suggeriscono benefici attesi; «offrire una pianificazione finanziaria adeguata» è una dichiarazione assertiva di adeguatezza.",
-   "ev": "Home: «PROTEZIONE»; «INVESTIMENTO»; «pianificazione finanziaria adeguata e coerente con i nuovi scenari»"
+   "note": "Messaggi generici sul risparmio e l'investimento («ottenere un ritorno finanziario o un beneficio futuro») e «Proteggersi … preservare la propria sicurezza»: suggeriscono benefici senza specificare rischi; assenti avvertenze sui rischi. Il nome di dominio/handle «tradingudine» evoca attività di trading.",
+   "ev": "Home: «Investire comporta allocare denaro … al fine di ottenere un ritorno finanziario o un beneficio futuro»; «Trading on line»; Social: @tradingudine"
   },
   "D6": {
    "v": "parz",
-   "note": "Commento di apprezzamento sulla Banca come «nuova frontiera della consulenza», non ammesso.",
+   "note": "Commento promozionale sulla Banca non ammesso («nuova frontiera della consulenza»).",
    "ev": "Home: «Banca Widiba, che rappresenta una nuova frontiera della consulenza perché combina nuove tecnologie e l'esperienza umana»"
   },
   "D7": {
    "v": "parz",
-   "note": "Commento implicito su altri soggetti: «la volatilità della finanza era meglio lasciarla ai gestori»; citazione di Banca del Salento come esperienza passata.",
-   "ev": "Home: «la volatilità della finanza era meglio lasciarla ai gestori»"
+   "note": "Commento implicito su altri soggetti/strumenti: la volatilità della finanza è «meglio lasciarla ai gestori»; riferimento a Banca del Salento come ex datore di lavoro (accettabile nel CV, ma da valutare nel tono).",
+   "ev": "Home: «la volatilità della finanza era meglio lasciarla ai gestori»; «Banca del Salento»"
   },
   "D8": {
    "v": "si",
-   "note": "Nessun dato di bilancio o informativa finanziaria.",
+   "note": "Nessuna informativa finanziaria o dati di bilancio.",
    "ev": "Home: assente"
   },
   "E1": {
    "v": "parz",
-   "note": "Prevale il profilo/CV, ma «Le tre direttrici» e l'elenco servizi hanno natura promozionale e nessuna notizia finanziaria è presente.",
-   "ev": "Home: «Le tre direttrici»; «La mia esperienza»"
+   "note": "Prevale il profilo/CV, ma sono presenti descrizioni di servizi e commenti sulla Banca che escono dal perimetro ammesso; nessuna notizia finanziaria.",
+   "ev": "Home: sezioni «La mia esperienza», «Le tre direttrici»"
   },
   "E2": {
    "v": "na",
    "note": "Nessuna notizia o articolo pubblicato.",
-   "ev": "Home: assente"
+   "ev": "Home: assenti"
   },
   "E3": {
    "v": "parz",
-   "note": "Si dichiara esperienza in recruiting, tecnologia e derivati senza certificazioni; non verificabili. «Banca del Salento» a Udine non è verificabile e va confermata.",
-   "ev": "Home: «Tutto iniziò nel 1998 a Udine con Banca del Salento»"
+   "note": "Esperienza professionale descritta, ma non indicate certificazioni/abilitazioni; la qualifica di «Professionista soggetto alla vigilanza IVASS e Consob» è generica e la dicitura sul RUI è impropria.",
+   "ev": "Home: «Intermediario iscritto al RUI … abilitazione all'esercizio dell'attività in Italia»"
   },
   "E4": {
    "v": "na",
-   "note": "Immagini e media non analizzabili dal testo; nessuna evidenza di violazioni.",
-   "ev": "Home: n/a"
+   "note": "Non verificabile: nessun materiale di terzi evidente dal testo; immagini non analizzabili.",
+   "ev": "Home: testo senza contenuti di terzi"
   },
   "E5": {
    "v": "si",
-   "note": "Nessun contenuto contrario a morale o legami politici/religiosi.",
+   "note": "Nessun contenuto contrario a morale, ordine pubblico, politica o religione.",
    "ev": "Home: assente"
   },
   "E6": {
    "v": "parz",
-   "note": "È indicato il canale social «@tradingudine», con piattaforma non specificata e promozione non verificabile; occorre verificare se autorizzato.",
+   "note": "Indicato un profilo social @tradingudine senza link verificabile; da accertare l'autorizzazione all'uso promozionale.",
    "ev": "Home: «Social: @tradingudine»"
   },
   "F1": {
    "v": "no",
-   "note": "Nessuna informativa privacy visibile né link nel footer.",
-   "ev": "Home: assente"
+   "note": "Nessuna informativa privacy né link visibile nel testo, pur essendo presenti contatti e richiesta di appuntamento.",
+   "ev": "Home: nessun link o testo privacy"
   },
   "F2": {
-   "v": "parz",
-   "note": "Nessun banner (cmp: false). Prima del consenso sono impostati CCDA e __cf_bm, cookie Cloudflare probabilmente tecnici (bot management/sicurezza); nessun tracker rilevato. Va redatta cookie policy che li dichiari.",
-   "ev": "Segnali tecnici: cookie_prima_del_consenso [CCDA, __cf_bm], cmp false, tracker []"
+   "v": "no",
+   "note": "Cookie «CCDA» e «__cf_bm» presenti prima del consenso e CMP assente; nessun banner Accetta/Rifiuto. Se i cookie sono solo tecnici (es. Cloudflare bot management) va documentato nell'informativa.",
+   "ev": "Segnali tecnici: cookie_prima_del_consenso [CCDA, __cf_bm]; cmp false; tracker []"
   },
   "F3": {
    "v": "si",
-   "note": "Nessun dato di clienti pubblicato; nessun form di contatto presente nel testo letto.",
-   "ev": "Home: solo contatti del CF"
+   "note": "Nessun dato personale di clienti pubblicato; non è presente un form di contatto (solo recapiti).",
+   "ev": "Home: «Contattami oggi stesso» con tel/email"
   },
   "G1": {
-   "v": "parz",
-   "note": "Il sito si presenta come «Intermediario iscritto al RUI… soggetto alla vigilanza IVASS» con link «Consulta il registro» e area «Protezione», evocando attività assicurativa. Il dominio non risulta nel RUI IVASS.",
-   "ev": "Home: «Intermediario iscritto al RUI…»; «PROTEZIONE»; Dominio nel RUI: no"
+   "v": "no",
+   "note": "Il sito richiama attività assicurativa (RUI, IVASS, reclami) ma il dominio non risulta nel RUI IVASS; la pagina reclami non prova l'adempimento.",
+   "ev": "Dominio presente nel RUI IVASS: no; home: «Intermediario iscritto al RUI … soggetto alla vigilanza IVASS e Consob»"
   },
   "G2": {
    "v": "parz",
-   "note": "Sono presenti reclami verso l'ufficio di Widiba, ma mancano informazioni complete sull'intermediario e sull'Arbitro assicurativo; il link reclami presenta uno spazio errato («widiba .it»).",
+   "note": "Presente rinvio all'Ufficio Reclami della Banca, ma mancano dati dell'intermediario assicurativo e riferimenti all'Arbitro assicurativo; il link reclami presenta uno spazio nell'URL.",
    "ev": "Home: «https://www.widiba .it/banca/online/it/reclami»"
   },
   "H1": {
    "v": "si",
-   "note": "Sito online, HTTP 200, HTTPS attivo.",
-   "ev": "Segnali tecnici: https true, stato online, http 200"
+   "note": "Sito online in HTTPS, risposta 200.",
+   "ev": "Segnali tecnici: https true, http 200, stato online"
   },
   "H2": {
    "v": "parz",
-   "note": "Link reclami malformato; nessun analytics o pixel. Cloudflare in uso (cookie CCDA e __cf_bm) e non dichiarato in alcuna informativa. Hosting non identificato.",
-   "ev": "Home: «widiba .it»; Segnali tecnici: cookie CCDA, __cf_bm"
+   "note": "Nessun tracker o incorporamento; il link reclami nel testo è malformato (spazio in «widiba .it»); hosting/CDN Cloudflare dedotto dai cookie e non dichiarato.",
+   "ev": "Home: «widiba .it/banca/online/it/reclami»; cookie __cf_bm"
   }
  },
  "rilievi": [
   {
    "req": "B1",
    "sez": "Home – intestazione",
-   "testo": "Stefano Rossi – Consulente Finanziario",
+   "testo": "Consulente Finanziario … Professionista soggetto alla vigilanza IVASS e Consob",
    "rischio": "alto",
    "tipo": "obbligatoria",
-   "sost": "Stefano Rossi – Consulente finanziario abilitato all'offerta fuori sede, iscritto all'Albo OCF (n. [da inserire]), operante per conto di Banca Widiba S.p.A.",
+   "sost": "Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A., iscritto all'Albo OCF (n. [numero OCF])",
    "funz": "Compliance",
    "ev": "https://tradingudine.com/"
   },
   {
    "req": "B2",
-   "sez": "Home – footer",
-   "testo": "Assente footer con intermediario preponente",
+   "sez": "Home – footer/intestazione",
+   "testo": "Oggi, in Banca Widiba … / Ufficio Reclami di Banca Widiba",
    "rischio": "medio",
    "tipo": "obbligatoria",
-   "sost": "Inserire nel footer: «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A. – [sede, iscrizione registri]», separando la sezione dedicata all'eventuale attività assicurativa.",
+   "sost": "Inserire in footer: «Stefano Rossi, consulente finanziario abilitato all'offerta fuori sede, opera per conto di Banca Widiba S.p.A. (intermediario preponente)», separando l'eventuale attività assicurativa.",
    "funz": "Compliance",
    "ev": "https://tradingudine.com/"
   },
@@ -217,97 +217,77 @@
    "testo": "Intermediario iscritto al RUI con numero di iscrizione E000136393",
    "rischio": "medio",
    "tipo": "obbligatoria",
-   "sost": "Aggiungere il numero di iscrizione all'Albo OCF e verificare la coerenza di dati e matricola sui registri ufficiali.",
-   "funz": "Compliance",
-   "ev": "https://tradingudine.com/"
-  },
-  {
-   "req": "B4",
-   "sez": "Home – intestazione",
-   "testo": "Professionista soggetto alla vigilanza IVASS e Consob",
-   "rischio": "medio",
-   "tipo": "obbligatoria",
-   "sost": "Eliminare e sostituire con la denominazione regolamentare del CF abilitato all'offerta fuori sede per conto di Banca Widiba S.p.A.",
+   "sost": "Aggiungere il numero di iscrizione all'Albo OCF e, se rilevante, la matricola RUI come dato separato; verificare i dati sui registri ufficiali.",
    "funz": "Compliance",
    "ev": "https://tradingudine.com/"
   },
   {
    "req": "B5",
    "sez": "Home – contatti",
-   "testo": "Assenza partita IVA",
+   "testo": "Stefano Rossi Via Deciani, 17 33100 Udine Tel. … Email: …",
    "rischio": "basso",
    "tipo": "obbligatoria",
-   "sost": "Inserire «P. IVA [numero]» nel blocco contatti o nel footer.",
+   "sost": "Aggiungere «P. IVA [numero]» nei contatti/footer della home page.",
    "funz": "Legale",
    "ev": "https://tradingudine.com/"
   },
   {
-   "req": "C4",
-   "sez": "Home – «Le tre direttrici»",
-   "testo": "Le tre direttrici: PROTEZIONE, RISPARMIO, INVESTIMENTO",
-   "rischio": "basso",
-   "tipo": "miglioramento",
-   "sost": "Rimuovere la denominazione «Le tre direttrici», che sembra un modello di servizio proprio, oppure riformulare come presentazione personale di ambiti professionali, senza nomi di modelli.",
-   "funz": "Brand e Customer Experience",
-   "ev": "https://tradingudine.com/"
-  },
-  {
    "req": "D2",
-   "sez": "Home – «La mia esperienza» / «Contribuisco…»",
-   "testo": "Pianificazione Finanziaria · Pensione integrativa · Trading on line · Passaggio Generazionale · Check up; «Contribuisco alla definizione di un percorso finanziario che risponda alle tue esigenze»",
-   "rischio": "alto",
-   "tipo": "obbligatoria",
-   "sost": "Eliminare l'elenco servizi e la promessa di percorso. Sostituire con una presentazione professionale: «Sono consulente finanziario dal [anno]. Le mie aree di competenza sono [ambiti], maturate in [esperienze]». Rimuovere «Trading on line».",
-   "funz": "Compliance",
-   "ev": "https://tradingudine.com/"
-  },
-  {
-   "req": "D4",
-   "sez": "Home – «INVESTIMENTO»",
-   "testo": "Investire comporta allocare denaro o risorse in un'attività o un'opportunità al fine di ottenere un ritorno finanziario o un beneficio futuro.",
+   "sez": "Home – La mia esperienza",
+   "testo": "Pianificazione Finanziaria · Pensione integrativa · Trading on line · Passaggio Generazionale · Check up",
    "rischio": "medio",
-   "tipo": "obbligatoria",
-   "sost": "Eliminare le tre definizioni promozionali; se si vuole mantenere un contenuto educativo, trasformarlo in notizia finanziaria con fonte, senza invito a investire.",
+   "tipo": "miglioramento",
+   "sost": "Presentare le competenze come descrizione del percorso professionale (es. «Nel mio percorso ho maturato esperienza in pianificazione finanziaria e previdenza»), eliminando le voci che appaiono come offerta di servizi/prodotti, in particolare «Trading on line».",
    "funz": "Compliance",
    "ev": "https://tradingudine.com/"
   },
   {
    "req": "D5",
-   "sez": "Home – «PROTEZIONE» / biografia",
-   "testo": "Proteggersi è un comportamento fondamentale per preservare la propria sicurezza, il benessere e gli interessi personali; «offrire una pianificazione finanziaria adeguata e coerente con i nuovi scenari»",
-   "rischio": "medio",
+   "sez": "Home – Le tre direttrici / handle",
+   "testo": "Investire comporta allocare denaro … al fine di ottenere un ritorno finanziario o un beneficio futuro; Trading on line; @tradingudine",
+   "rischio": "alto",
    "tipo": "obbligatoria",
-   "sost": "Rimuovere i claim sulla protezione di benessere e interessi e sull'adeguatezza assicurata. Testo sostitutivo: «Affianco i clienti nella valutazione delle loro esigenze finanziarie, nel rispetto della normativa e del profilo di ciascuno.»",
+   "sost": "Rimuovere o sostituire con testo neutro: «Investire comporta l'allocazione di risorse in strumenti finanziari ed è soggetto a rischi, inclusa la possibile perdita del capitale investito.» Rivedere nome dominio/handle che richiamano il trading.",
    "funz": "Compliance",
    "ev": "https://tradingudine.com/"
   },
   {
    "req": "D6",
-   "sez": "Home – biografia",
+   "sez": "Home – Il tuo consulente",
    "testo": "Banca Widiba, che rappresenta una nuova frontiera della consulenza perché combina nuove tecnologie e l'esperienza umana",
    "rischio": "medio",
    "tipo": "obbligatoria",
-   "sost": "Eliminare il commento. Testo sostitutivo: «Opero come consulente finanziario abilitato all'offerta fuori sede per conto di Banca Widiba S.p.A.»",
-   "funz": "Compliance",
+   "sost": "Operare per conto di Banca Widiba S.p.A. come consulente finanziario abilitato all'offerta fuori sede.",
+   "funz": "Brand e Customer Experience",
    "ev": "https://tradingudine.com/"
   },
   {
    "req": "D7",
-   "sez": "Home – biografia",
+   "sez": "Home – Il tuo consulente",
    "testo": "la volatilità della finanza era meglio lasciarla ai gestori e non a chi, come me, si occupa di sogni e progetti di vita",
    "rischio": "basso",
    "tipo": "miglioramento",
-   "sost": "Eliminare la frase, che commenta altri operatori e delinea un posizionamento non verificabile. Valutare anche la citazione di Banca del Salento, che nel CV va solo indicata in forma fattuale e verificabile.",
+   "sost": "Eliminare il confronto con i gestori e limitarsi a descrivere il proprio percorso professionale in modo neutro.",
+   "funz": "Compliance",
+   "ev": "https://tradingudine.com/"
+  },
+  {
+   "req": "E1",
+   "sez": "Home – complessivo",
+   "testo": "Sezioni «La mia esperienza» e «Le tre direttrici»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Limitare i contenuti a profilo/CV/presentazione personale ed eventuali notizie finanziarie con fonte.",
    "funz": "Compliance",
    "ev": "https://tradingudine.com/"
   },
   {
    "req": "E3",
-   "sez": "Home – biografia",
-   "testo": "La pianificazione finanziaria, la tecnologia, il recruiting e la gestione delle risorse sono le quattro aree in cui ho maturato la mia esperienza professionale. Tutto iniziò nel 1998 a Udine con Banca del Salento",
+   "sez": "Home – intestazione",
+   "testo": "Intermediario iscritto al RUI … abilitazione all'esercizio dell'attività in Italia",
    "rischio": "basso",
    "tipo": "miglioramento",
-   "sost": "Riportare esperienze verificabili e coerenti con l'Albo (date, ruoli, abilitazioni) e indicare eventuali certificazioni con ente e anno.",
+   "sost": "Indicare in modo puntuale abilitazioni e certificazioni possedute, evitando formule generiche e il termine «Intermediario» riferito al consulente.",
    "funz": "Compliance",
    "ev": "https://tradingudine.com/"
   },
@@ -317,82 +297,72 @@
    "testo": "Social: @tradingudine",
    "rischio": "basso",
    "tipo": "miglioramento",
-   "sost": "Indicare la piattaforma e il link; verificare con Comunicazione Rete che l'uso promozionale del canale sia autorizzato.",
+   "sost": "Indicare il link al profilo solo se autorizzato all'uso promozionale; altrimenti rimuovere il riferimento.",
    "funz": "Comunicazione Rete",
    "ev": "https://tradingudine.com/"
   },
   {
    "req": "F1",
-   "sez": "Intero sito",
-   "testo": "Nessuna informativa privacy",
+   "sez": "Home – footer",
+   "testo": "Assente",
    "rischio": "alto",
    "tipo": "obbligatoria",
-   "sost": "Pubblicare un'informativa ex artt. 13-14 GDPR (titolare, finalità, basi giuridiche, conservazione, diritti, reclamo al Garante), linkata dal footer e da ogni modulo contatti.",
+   "sost": "Inserire in footer un link a un'informativa privacy completa (titolare, finalità, basi giuridiche, conservazione, diritti) ai sensi degli artt. 13-14 GDPR.",
    "funz": "Tutela Privacy",
    "ev": "https://tradingudine.com/"
   },
   {
    "req": "F2",
-   "sez": "Intero sito",
-   "testo": "Cookie CCDA e __cf_bm impostati prima del consenso; nessun banner o cookie policy",
-   "rischio": "basso",
-   "tipo": "miglioramento",
-   "sost": "Verificare la natura tecnica dei cookie Cloudflare, dichiararli in una cookie policy con indicazione del fornitore; installare un banner Accetta/Rifiuta solo se si aggiungono servizi non tecnici.",
+   "sez": "Tecnico – cookie",
+   "testo": "Cookie CCDA e __cf_bm presenti prima del consenso; nessun banner",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Verificare la natura dei cookie: se tecnici, dichiararli nell'informativa/cookie policy; se non tecnici, installare un CMP con Accetta/Rifiuto e bloccarli fino al consenso.",
    "funz": "Tutela Privacy",
    "ev": "https://tradingudine.com/"
   },
   {
    "req": "G1",
-   "sez": "Home – intestazione e «PROTEZIONE»",
-   "testo": "Intermediario iscritto al RUI con numero di iscrizione E000136393… Consulta il registro",
+   "sez": "Home – intestazione/reclami",
+   "testo": "Intermediario iscritto al RUI … soggetto alla vigilanza IVASS e Consob",
    "rischio": "alto",
    "tipo": "obbligatoria",
-   "sost": "Se il sito promuove o richiama attività assicurativa, comunicare il dominio a IVASS e farlo risultare nel RUI; altrimenti eliminare i riferimenti a RUI/IVASS e al tema «Protezione» con finalità assicurativa. La sola dicitura sul RUI non prova l'adempimento.",
-   "funz": "Compliance",
+   "sost": "Se l'attività assicurativa è promossa: comunicare il dominio a IVASS e verificarne la presenza nel RUI. Se non lo è: rimuovere i riferimenti assicurativi e la formula «Intermediario … IVASS».",
+   "funz": "Legale",
    "ev": "https://tradingudine.com/"
   },
   {
    "req": "G2",
    "sez": "Home – reclami",
-   "testo": "https://www.widiba .it/banca/online/it/reclami",
+   "testo": "Per la presentazione di eventuali reclami è possibile scrivere all'Ufficio Reclami di Banca Widiba …",
    "rischio": "medio",
    "tipo": "obbligatoria",
-   "sost": "Correggere il link (www.widiba.it/…) e, se resta attività assicurativa, aggiungere informazioni su intermediario, reclami e Arbitro assicurativo, secondo il Reg. IVASS 40/2018.",
+   "sost": "Se si mantiene il riferimento assicurativo: aggiungere dati dell'intermediario, procedura reclami e riferimenti all'Arbitro assicurativo; correggere il link (https://www.widiba.it/...).",
    "funz": "Legale",
    "ev": "https://tradingudine.com/"
   },
   {
    "req": "H2",
-   "sez": "Home – reclami",
-   "testo": "Link reclami con spazio nel dominio; Cloudflare non dichiarato",
+   "sez": "Home – reclami / tecnico",
+   "testo": "https://www.widiba .it/banca/online/it/reclami",
    "rischio": "basso",
    "tipo": "miglioramento",
-   "sost": "Correggere l'URL, indicare hosting e fornitori terzi (es. Cloudflare) nell'informativa o cookie policy.",
-   "funz": "Tutela Privacy",
-   "ev": "https://tradingudine.com/"
-  },
-  {
-   "req": "E1",
-   "sez": "Home – complessiva",
-   "testo": "Struttura promozionale in tre direttrici ed elenco servizi",
-   "rischio": "medio",
-   "tipo": "miglioramento",
-   "sost": "Ricondurre il sito a profilo/CV/presentazione personale e, se desiderato, notizie finanziarie con fonte.",
-   "funz": "Compliance",
+   "sost": "Correggere l'URL eliminando lo spazio e verificare il link; documentare hosting/CDN (Cloudflare) nell'informativa.",
+   "funz": "Comunicazione Rete",
    "ev": "https://tradingudine.com/"
   }
  ],
- "sintesi": "Il sito è online, in HTTPS e riferito a un solo consulente, ma presenta rilievi certi di compliance: qualifica non regolamentare (manca «abilitato all'offerta fuori sede per conto di Banca Widiba S.p.A.» e il numero Albo OCF), assenza di partita IVA e informativa privacy, commento positivo sulla Banca, elenco di servizi e definizioni di Protezione/Risparmio/Investimento a carattere promozionale. Il richiamo a RUI/IVASS con dominio non presente nel RUI e il tema «Protezione» richiedono un chiarimento su una possibile attività assicurativa (rilievo bloccante se confermata). Da approfondire: autorizzazione di Comunicazione Rete (A1), natura dei cookie Cloudflare, immagini non analizzate, canale social @tradingudine.",
- "richieste": "• Fornire l'autorizzazione di Comunicazione Rete al sito, oppure richiederla prima della pubblicazione.\n• Correggere la qualifica con la denominazione regolamentare e aggiungere numero Albo OCF, intermediario preponente nel footer e partita IVA.\n• Rimuovere «Professionista soggetto alla vigilanza IVASS e Consob» e chiarire se il sito promuove attività assicurativa: in tal caso comunicare il dominio a IVASS e farlo inserire nel RUI, altrimenti eliminare i riferimenti RUI/IVASS e «Protezione».\n• Eliminare «Trading on line», l'elenco servizi, le tre definizioni (Protezione/Risparmio/Investimento), il claim sull'adeguatezza e la denominazione «Le tre direttrici».\n• Eliminare il commento su Banca Widiba («nuova frontiera della consulenza») e la frase sui gestori.\n• Verificare e riformulare la biografia con esperienze e certificazioni verificabili.\n• Pubblicare informativa privacy completa e cookie policy (cookie Cloudflare); correggere il link reclami.\n• Indicare piattaforma e link del canale social @tradingudine e verificarne l'autorizzazione.",
+ "sintesi": "Il sito è online in HTTPS, riferito a un solo consulente e senza loghi, tracker o promesse di rendimento esplicite. Rilievi certi e bloccanti: qualifica non conforme (manca la denominazione di consulente abilitato all'offerta fuori sede iscritto all'Albo OCF e operante per conto della Banca), assenza di informativa privacy e di banner cookie, riferimenti assicurativi/RUI con dominio non presente nel RUI IVASS. Da approfondire: la voce «Trading on line», il claim sul ritorno dell'investimento, il commento sulla Banca e l'autorizzazione di Comunicazione Rete (A1, non verificabile dal sito).",
+ "richieste": "• Sostituire la qualifica con «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.» e indicare il numero di iscrizione all'Albo OCF.\n• Inserire in footer l'intermediario preponente, la P. IVA e separare chiaramente l'eventuale attività assicurativa.\n• Pubblicare l'informativa privacy completa e documentare o gestire i cookie CCDA e __cf_bm (cookie policy o banner Accetta/Rifiuto).\n• Chiarire se si promuove attività assicurativa: in caso positivo comunicare il dominio a IVASS e farlo risultare nel RUI; altrimenti eliminare i riferimenti a IVASS/RUI e alla vigilanza IVASS.\n• Eliminare «Trading on line», il testo sul «ritorno finanziario» e il commento sulla Banca come «nuova frontiera della consulenza»; rivedere il nome dominio/handle «tradingudine».\n• Rimuovere il confronto con i gestori sulla volatilità e limitare i contenuti a profilo/CV.\n• Correggere il link reclami (spazio nell'URL) e, se serve, aggiungere i riferimenti all'Arbitro assicurativo.\n• Fornire la mail di autorizzazione di Comunicazione Rete (A1) e l'eventuale autorizzazione per il profilo social @tradingudine.",
  "uso": {
-  "input_tokens": 4963,
+  "input_tokens": 5206,
   "cache_creation_input_tokens": 0,
   "cache_read_input_tokens": 0,
   "cache_creation": {
    "ephemeral_5m_input_tokens": 0,
    "ephemeral_1h_input_tokens": 0
   },
-  "output_tokens": 7610,
+  "output_tokens": 6747,
   "output_tokens_details": {
    "thinking_tokens": 0
   },
