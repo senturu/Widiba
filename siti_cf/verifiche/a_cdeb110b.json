@@ -1,0 +1,411 @@
+{
+ "siteId": "a_cdeb110b",
+ "url": "www.valentinafraschetta.com",
+ "at": "2026-12-21T15:06:22",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://valentinafraschetta.com/",
+  "https://valentinafraschetta.com/chi-sono/",
+  "https://valentinafraschetta.com/consulenza-previdenziale/",
+  "https://valentinafraschetta.com/servizi-bancari/",
+  "https://valentinafraschetta.com/contatti/",
+  "https://valentinafraschetta.com/",
+  "https://valentinafraschetta.com/analisi-patrimoniale/",
+  "https://valentinafraschetta.com/credito/"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [
+   "_GRECAPTCHA"
+  ],
+  "tracker": [],
+  "cmp": true,
+  "iframe": [
+   "google.com"
+  ],
+  "immagini_marchi": [],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://valentinafraschetta.com/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "Autorizzazione di Comunicazione Rete non verificabile dal sito: da cercare in archivio interno.",
+   "ev": "Verifica interna, non desumibile dal sito"
+  },
+  "A2": {
+   "v": "si",
+   "note": "Sito riferito a un solo consulente, con due sedi operative (Voghera e Milano) dello stesso CF.",
+   "ev": "/contatti/: «VALENTINA FRASCHETTA CONSULENTE FINANZIARIO – Sede di Voghera / Sede di Milano»"
+  },
+  "A3": {
+   "v": "parz",
+   "note": "Nessuna sottoscrizione online, ma i form di richiesta su credito, prestito personale e servizi bancari sono finalizzati a ottenere un prodotto (prestito/conto). Da approfondire che non diventino preventivi o richieste di collocamento.",
+   "ev": "/credito/: «Prestito personale, richiedi informazioni.»; /servizi-bancari/: «Richiedi un approfondimento sulla qualità e sulle opportunità dei nostri servizi bancari»"
+  },
+  "B1": {
+   "v": "parz",
+   "note": "Lo status è presente ma la denominazione non è quella regolamentare completa («operante per conto di Banca Widiba S.p.A.»). Il footer è inoltre scritto in modo anomalo («abilitato all'offerta fuorisede mandataria Banca Widiba»).",
+   "ev": "Footer: «Consulente Finanziario, abilitato all'offerta fuorisede mandataria Banca Widiba»; /chi-sono/: «iscritta all'Albo OCF dal 2017 con delibera n. 852»"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Banca Widiba è citata ma senza la denominazione completa «Banca Widiba S.p.A.», e non c'è una separazione chiara tra qualifica del CF, preponente e attività assicurativa nel footer.",
+   "ev": "Footer: «mandataria Banca Widiba»"
+  },
+  "B3": {
+   "v": "no",
+   "note": "Incoerenza: sul sito è riportata matricola 568590 (numero OCF), mentre in scheda risulta matricola RUI E000597909. Il numero OCF va verificato sull'Albo; la matricola RUI non è esposta in modo chiaro.",
+   "ev": "/chi-sono/: «iscritta all'Albo OCF dal 2017 con delibera n. 852, matricola 568590»"
+  },
+  "B4": {
+   "v": "si",
+   "note": "Nessuna presentazione come indipendente o autonomo.",
+   "ev": "Footer: «Consulente Finanziario, abilitato all'offerta fuorisede mandataria Banca Widiba»"
+  },
+  "B5": {
+   "v": "no",
+   "note": "Partita IVA non presente in home page né nel footer.",
+   "ev": "Home: footer privo di P.IVA; «© 2026 AB&A»"
+  },
+  "C1": {
+   "v": "si",
+   "note": "Nessun logo Widiba rilevato (immagini_marchi vuoto), solo menzione testuale.",
+   "ev": "Segnali tecnici: immagini_marchi []"
+  },
+  "C2": {
+   "v": "si",
+   "note": "Nessun logo di altri intermediari o emittenti.",
+   "ev": "Segnali tecnici: immagini_marchi []"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Il sito è chiaramente personale e non confondibile con quello della Banca.",
+   "ev": "Home: «VALENTINA FRASCHETTA Consulente Finanziario»"
+  },
+  "C4": {
+   "v": "si",
+   "note": "Nessun neologismo per il modello di consulenza Widiba.",
+   "ev": "Home e /chi-sono/"
+  },
+  "D1": {
+   "v": "no",
+   "note": "Nessuna asset allocation né rendimenti specifici. Non si rilevano ipotesi di portafoglio.",
+   "ev": "Home e /chi-sono/: nessuna composizione di portafoglio"
+  },
+  "D2": {
+   "v": "parz",
+   "note": "Claim di strategia ottimale e «gestire al meglio il patrimonio» assimilabili a promessa di consulenza generalizzata; l'esempio sull'interesse composto (post «Agire subito fa la differenza») spinge a investire subito, con tono di raccomandazione.",
+   "ev": "Home: «Accompagno i risparmiatori nella scelta della strategia migliore…»; «Sai che aspettare ad investire ti costa dei soldi?… Ogni giorno che rimandi, lasci sul tavolo una parte del potenziale guadagno»"
+  },
+  "D3": {
+   "v": "no",
+   "note": "Nessuna lista di operazioni da fare o non fare.",
+   "ev": "Tutte le pagine lette"
+  },
+  "D4": {
+   "v": "parz",
+   "note": "Il post che incita a investire subito e le offerte di «analisi gratuita» e «check-up gratuito» con form di raccolta dati hanno carattere promozionale/sollecitatorio.",
+   "ev": "Home: «Richiedi un'analisi gratuita del tuo portafoglio e scopri come gestire al meglio il patrimonio»; /servizi-bancari/: «Check-up di portafoglio gratuito! Richiedi informazioni.»"
+  },
+  "D5": {
+   "v": "parz",
+   "note": "Claim che suggeriscono risultati certi: «mettere al sicuro i propri risparmi o farli fruttare», «gestire al meglio», «lasci sul tavolo una parte del potenziale guadagno», «ci affidiamo ad un professionista… meglio di quanto avremmo potuto fare da soli», «Servizi bancari… vantaggiosi». Nessuna dicitura di rischio presente.",
+   "ev": "Home: «mettere al sicuro i propri risparmi o farli fruttare»; /chi-sono/: «operi al nostro servizio, meglio di quanto avremmo potuto fare da soli»; /servizi-bancari/: «Servizi bancari semplici completi vantaggiosi»; /credito/: «Sono tutte facili e convenienti»"
+  },
+  "D6": {
+   "v": "no",
+   "note": "Nessun commento sulla Banca oltre alla menzione del mandato.",
+   "ev": "Tutte le pagine lette"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "La pagina crediti rinvia a un confronto di proposte di mutuo e di finanziamenti («valutare diverse offerte… confrontiamo insieme le proposte») che implica altri intermediari non identificati; da chiarire che si tratta solo di prodotti Widiba.",
+   "ev": "/credito/: «confrontiamo insieme le proposte di mutuo»; «è bene valutare diverse offerte»"
+  },
+  "D8": {
+   "v": "no",
+   "note": "Nessun dato di bilancio o informativa finanziaria impropria.",
+   "ev": "Tutte le pagine lette"
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Il sito oltrepassa profilo/CV e notizie finanziarie: ha pagine di servizi con taglio commerciale (credito, mutui, servizi bancari, pianificazione), con descrizione di prodotti della Banca e form di richiesta.",
+   "ev": "/credito/: «MUTUI», «FINANZIAMENTI», «Prestito personale, richiedi informazioni»; /servizi-bancari/: «conti correnti, carte di pagamento, servizi online»"
+  },
+  "E2": {
+   "v": "parz",
+   "note": "Gli approfondimenti (es. «Agire subito fa la differenza») e il box «Focus» non riportano fonte né data; la citazione di Graham è attribuita. Le sezioni «News & Incontri» non sono state lette.",
+   "ev": "Home: «APPROFONDIMENTI – AGIRE SUBITO FA LA DIFFERENZA… Ecco un esempio […]»"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "Dati professionali presenti (OCF dal 2017, esperienza dal 1999) ma matricola/delibera da verificare; la qualifica di «educatore finanziario» non è supportata da certificazione indicata.",
+   "ev": "/chi-sono/: «Moglie, consulente finanziario, educatore finanziario sono i ruoli…»"
+  },
+  "E4": {
+   "v": "na",
+   "note": "Non verificabile dal testo: immagini ed e-book non esaminati.",
+   "ev": "Non desumibile dal testo"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale, politica o religione.",
+   "ev": "Tutte le pagine lette"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Nessun canale social collegato rilevato.",
+   "ev": "Footer: solo telefono, e-mail, privacy/cookie/IVASS"
+  },
+  "F1": {
+   "v": "parz",
+   "note": "Link a Privacy Policy presente, ma il contenuto non è stato letto: completezza (titolare, finalità, basi giuridiche, conservazione, diritti) non verificabile. Il titolare «AB&A» nel footer non è chiarito.",
+   "ev": "Footer: «Privacy Policy - Cookie Policy - Informazioni IVASS»; «© 2026 AB&A»"
+  },
+  "F2": {
+   "v": "parz",
+   "note": "CMP presente con banner «Accetta» e link «Scopri di più e personalizza», ma manca un pulsante «Rifiuta» esplicito (solo chiusura con X). Cookie _GRECAPTCHA presente prima del consenso (di norma tecnico, da dichiarare). Presente iframe google.com (da chiarire se mappa/reCAPTCHA); la mappa è OpenStreetMap.",
+   "ev": "Banner: «Usa il pulsante “Accetta” per acconsentire. Chiudi questa informativa per continuare senza accettare.»; segnali: cookie _GRECAPTCHA, iframe google.com"
+  },
+  "F3": {
+   "v": "parz",
+   "note": "Nessun dato di clienti pubblicato. Form di contatto con consenso collegato alla Privacy Policy, ma il form previdenziale raccoglie dati personali (data di nascita, tipo di lavoro, data inizio lavoro) con la sola formula di acconsento senza informativa estesa visibile.",
+   "ev": "/consulenza-previdenziale/: «Nome e Cognome, E-mail, Data di nascita, Tipologia di lavoro… Acconsento al trattamento dei dati personali così come indicato nella Privacy Policy»"
+  },
+  "G1": {
+   "v": "si",
+   "note": "Dominio presente nel RUI IVASS (dato di scheda). Si ricorda che la pagina «Informazioni IVASS» non prova da sola l'iscrizione.",
+   "ev": "Dato di scheda: dominio presente nel RUI; footer: «Informazioni IVASS»"
+  },
+  "G2": {
+   "v": "parz",
+   "note": "Il sito cita protezione e assicurazione («proteggere sé stessi e i propri cari dagli imprevisti», «pianificazione assicurativa») e ha il link «Informazioni IVASS», ma la pagina non è stata letta: presenza di dati intermediario, reclami e Arbitro assicurativo da verificare. Nel footer manca la separazione tra attività OCF e attività assicurativa.",
+   "ev": "Home: «proteggere sé stessi e i propri cari dagli imprevisti»; /servizi-bancari/: «pianificazione finanziaria, assicurativa e previdenziale»; footer: «Informazioni IVASS»"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online, HTTP 200 e HTTPS attivo.",
+   "ev": "Segnali tecnici: https true, stato online, http 200"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Nessun tracker rilevato; presente iframe Google e cookie reCAPTCHA non dichiarati nell'informativa letta. Hosting/CMS non identificato. Il pulsante «Scarica l'e-book» e i link a News & Incontri non sono stati verificati.",
+   "ev": "Segnali tecnici: tracker [], iframe [google.com], cookie_prima_del_consenso [_GRECAPTCHA]"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "B1",
+   "sez": "Footer di tutte le pagine; /chi-sono/",
+   "testo": "Consulente Finanziario, abilitato all'offerta fuorisede mandataria Banca Widiba",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Valentina Fraschetta – Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A., iscritta all'Albo OCF (n. [da verificare])",
+   "funz": "Compliance",
+   "ev": "https://valentinafraschetta.com/"
+  },
+  {
+   "req": "B2",
+   "sez": "Footer di tutte le pagine",
+   "testo": "mandataria Banca Widiba",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Operante per conto di Banca Widiba S.p.A. (denominazione completa). Attività assicurativa, se svolta, indicata separatamente con numero RUI.",
+   "funz": "Compliance",
+   "ev": "https://valentinafraschetta.com/"
+  },
+  {
+   "req": "B3",
+   "sez": "/chi-sono/",
+   "testo": "iscritta all'Albo OCF dal 2017 con delibera n. 852, matricola 568590",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Esporre i dati esattamente come risultano all'Albo OCF e, se si promuove attività assicurativa, la matricola RUI E000597909; rimuovere i dati non confermati.",
+   "funz": "Compliance",
+   "ev": "https://valentinafraschetta.com/chi-sono/"
+  },
+  {
+   "req": "B5",
+   "sez": "Home page, footer",
+   "testo": "Assenza di partita IVA",
+   "rischio": "basso",
+   "tipo": "obbligatoria",
+   "sost": "Inserire in home (footer) «P.IVA [numero]» come da art. 35 DPR 633/1972.",
+   "funz": "Legale",
+   "ev": "https://valentinafraschetta.com/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home, hero",
+   "testo": "mettere al sicuro i propri risparmi o farli fruttare, assicurarsi una pensione adeguata in vecchiaia",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Affianco i risparmiatori nell'analisi della propria situazione e nell'individuazione di obiettivi personali, quali la gestione dei risparmi, la previdenza, la protezione dagli imprevisti e la successione. Ogni investimento comporta rischi, incluso quello di perdita del capitale.",
+   "funz": "Compliance",
+   "ev": "https://valentinafraschetta.com/"
+  },
+  {
+   "req": "D5",
+   "sez": "/chi-sono/",
+   "testo": "Non cambia il senso di tranquillità quando ci affidiamo ad un professionista preparato che opera al nostro servizio, meglio di quanto avremmo potuto fare da soli.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Mi propongo come interlocutore professionale per aiutarti a comprendere la tua situazione finanziaria e a pianificare in modo consapevole.",
+   "funz": "Compliance",
+   "ev": "https://valentinafraschetta.com/chi-sono/"
+  },
+  {
+   "req": "D5",
+   "sez": "/servizi-bancari/ e /credito/",
+   "testo": "Servizi bancari semplici completi vantaggiosi… Sono tutte facili e convenienti.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Servizi bancari di Banca Widiba S.p.A. per la gestione dell'operatività quotidiana. Le condizioni economiche sono indicate nei fogli informativi disponibili presso la Banca.",
+   "funz": "Compliance",
+   "ev": "https://valentinafraschetta.com/servizi-bancari/"
+  },
+  {
+   "req": "D2",
+   "sez": "Home, approfondimenti",
+   "testo": "Sai che aspettare ad investire ti costa dei soldi?… Ogni giorno che rimandi, lasci sul tavolo una parte del potenziale guadagno",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere l'articolo o riscriverlo in chiave educativa e neutrale (es. «L'interesse composto: cos'è e come funziona»), con fonte, senza invito a investire né riferimenti a guadagni potenziali, e con avvertenza sui rischi.",
+   "funz": "Compliance",
+   "ev": "https://valentinafraschetta.com/"
+  },
+  {
+   "req": "D4",
+   "sez": "Home, /chi-sono/, /analisi-patrimoniale/, /servizi-bancari/",
+   "testo": "Richiedi un'analisi gratuita del tuo portafoglio e scopri come gestire al meglio il patrimonio; Check-up di portafoglio gratuito!",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere le offerte promozionali e sostituirle con un invito generico: «Per un primo contatto conoscitivo scrivimi o chiamami.»",
+   "funz": "Compliance",
+   "ev": "https://valentinafraschetta.com/servizi-bancari/"
+  },
+  {
+   "req": "A3",
+   "sez": "/credito/ e /servizi-bancari/",
+   "testo": "Prestito personale, richiedi informazioni; Richiedi un approfondimento sulla qualità e sulle opportunità dei nostri servizi bancari",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare i form di richiesta prodotto; mantenere solo il form di contatto generico, senza riferimento a prestiti, mutui o conti.",
+   "funz": "Compliance",
+   "ev": "https://valentinafraschetta.com/credito/"
+  },
+  {
+   "req": "D7",
+   "sez": "/credito/",
+   "testo": "confrontiamo insieme le proposte di mutuo; è bene valutare diverse offerte",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Rimuovere ogni riferimento al confronto tra offerte e limitarsi a contenuti informativi generali sul credito, con fonte.",
+   "funz": "Compliance",
+   "ev": "https://valentinafraschetta.com/credito/"
+  },
+  {
+   "req": "E1",
+   "sez": "/credito/, /servizi-bancari/, home (sezione servizi)",
+   "testo": "MUTUI… FINANZIAMENTI… conti correnti, carte di pagamento, servizi online",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Ricondurre le pagine ai contenuti ammessi (profilo, CV, notizie finanziarie con fonte); eliminare o riscrivere in chiave informativa le pagine di descrizione prodotti/servizi bancari.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://valentinafraschetta.com/credito/"
+  },
+  {
+   "req": "E2",
+   "sez": "Home, approfondimenti; box Focus",
+   "testo": "AGIRE SUBITO FA LA DIFFERENZA… Ecco un esempio […]",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Indicare per ogni articolo fonte, autore e data; per i contenuti propri dichiarare che sono elaborazioni personali a scopo educativo.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://valentinafraschetta.com/"
+  },
+  {
+   "req": "E3",
+   "sez": "/chi-sono/",
+   "testo": "Moglie, consulente finanziario, educatore finanziario sono i ruoli per cui quotidianamente scendo in campo",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Rimuovere «educatore finanziario» se non supportato da una qualifica/certificazione, oppure indicare titolo e ente.",
+   "funz": "Compliance",
+   "ev": "https://valentinafraschetta.com/chi-sono/"
+  },
+  {
+   "req": "F1",
+   "sez": "Footer / Privacy Policy",
+   "testo": "© 2026 AB&A; link Privacy Policy non verificato",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Verificare/integrare la privacy policy con titolare (Valentina Fraschetta e, se applicabile, Banca Widiba S.p.A. come titolare autonomo), finalità, basi giuridiche, conservazione, diritti e contatti; chiarire il significato di «AB&A» o rimuoverlo.",
+   "funz": "Tutela Privacy",
+   "ev": "https://valentinafraschetta.com/"
+  },
+  {
+   "req": "F2",
+   "sez": "Banner cookie",
+   "testo": "Usa il pulsante “Accetta” per acconsentire. Chiudi questa informativa per continuare senza accettare.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere un pulsante «Rifiuta» di pari evidenza ad «Accetta»; dichiarare in cookie policy _GRECAPTCHA (reCAPTCHA) e l'iframe Google, o caricarli solo dopo il consenso.",
+   "funz": "Tutela Privacy",
+   "ev": "https://valentinafraschetta.com/"
+  },
+  {
+   "req": "F3",
+   "sez": "/consulenza-previdenziale/",
+   "testo": "Nome e Cognome, E-mail, Data di nascita, Tipologia di lavoro, Data di inizio lavoro, Note… Acconsento al trattamento dei dati personali così come indicato nella Privacy Policy",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Ridurre i campi al minimo (nome, e-mail, messaggio), eliminando data di nascita, tipologia e inizio lavoro; collocare l'informativa breve in prossimità del form.",
+   "funz": "Tutela Privacy",
+   "ev": "https://valentinafraschetta.com/consulenza-previdenziale/"
+  },
+  {
+   "req": "G2",
+   "sez": "Footer / pagina Informazioni IVASS",
+   "testo": "Informazioni IVASS",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare che la pagina riporti dati dell'intermediario (RUI E000597909), sezione di iscrizione, reclami e Arbitro assicurativo; separare nel footer attività OCF e attività assicurativa.",
+   "funz": "Legale",
+   "ev": "https://valentinafraschetta.com/"
+  },
+  {
+   "req": "H2",
+   "sez": "Controllo tecnico",
+   "testo": "Cookie _GRECAPTCHA prima del consenso; iframe google.com",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Documentare i servizi terzi (reCAPTCHA, mappe), l'hosting/CMS, e allineare l'informativa; verificare il link dell'e-book e le pagine News & Incontri.",
+   "funz": "Tutela Privacy",
+   "ev": "https://valentinafraschetta.com/"
+  }
+ ],
+ "sintesi": "Il sito è tecnicamente online, riferito a un solo consulente, senza loghi, tracker o asset allocation, e il dominio è presente nel RUI. Rilievi certi: claim di risultato non neutralizzati dalla dicitura di rischio (assente), post «Agire subito» con tono di sollecitazione, offerte di analisi/check-up gratuiti, form di richiesta prodotti (prestito, servizi bancari), partita IVA mancante, banner cookie senza «Rifiuta» e form previdenziale con dati eccedenti. Da approfondire: coerenza dei dati OCF/RUI (matricola 568590 vs E000597909), contenuto di Privacy Policy e pagina IVASS, pagine News & Incontri ed e-book, e autorizzazione A1 in archivio.",
+ "richieste": "• Verificare in archivio l'autorizzazione di Comunicazione Rete (A1) e, se assente, sospendere la pubblicazione fino all'autorizzazione.\n• Correggere denominazione e footer: «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.», con numero OCF verificato e matricola RUI corretta.\n• Inserire la partita IVA in home page.\n• Riscrivere i claim D5 (home, chi sono, servizi bancari, credito) con i testi sostitutivi proposti e aggiungere l'avvertenza sui rischi.\n• Rimuovere o riscrivere in chiave educativa l'articolo «Agire subito fa la differenza», con fonte e data.\n• Eliminare «analisi gratuita del portafoglio» e «check-up gratuito» e i form di richiesta prestito/servizi bancari; ricondurre le pagine credito e servizi bancari al perimetro ammesso.\n• Aggiungere il pulsante «Rifiuta» nel banner, dichiarare reCAPTCHA/iframe Google e ridurre i campi del form previdenziale.\n• Fornire Privacy Policy, Cookie Policy e pagina «Informazioni IVASS» per la verifica, chiarire «AB&A» e indicare fonte/data dei contenuti di News & Incontri.",
+ "uso": {
+  "input_tokens": 16357,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 8535,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
