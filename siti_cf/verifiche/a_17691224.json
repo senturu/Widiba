@@ -1,0 +1,519 @@
+{
+ "siteId": "a_17691224",
+ "url": "www.berti-investments.com",
+ "at": "2026-12-21T14:59:39",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://www.berti-investments.com/",
+  "https://www.berti-investments.com/servizi/",
+  "https://www.berti-investments.com/articoli/",
+  "https://www.berti-investments.com/contatti/",
+  "https://www.berti-investments.com/servizi/",
+  "https://www.berti-investments.com/contatti/",
+  "https://www.berti-investments.com/articoli/",
+  "https://www.berti-investments.com/privacy-policy/"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [
+   "PHPSESSID",
+   "_fbp",
+   "_ga",
+   "_ga_GS7D5ZFB9S",
+   "_ga_KWWSYCQZDK",
+   "fr",
+   "last_pysTrafficSource",
+   "last_pys_landing_page",
+   "pysTrafficSource",
+   "pys_cd",
+   "pys_first_visit",
+   "pys_landing_page",
+   "pys_session_limit",
+   "pys_start_session"
+  ],
+  "tracker": [
+   "Google Analytics",
+   "Google Maps",
+   "Google Tag Manager",
+   "Meta Pixel"
+  ],
+  "cmp": true,
+  "iframe": [
+   "googletagmanager.com"
+  ],
+  "immagini_marchi": [],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://www.berti-investments.com/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "Autorizzazione formale di Comunicazione Rete non verificabile dal sito: da riscontrare in archivio interno.",
+   "ev": "n/d (verifica interna)"
+  },
+  "A2": {
+   "v": "parz",
+   "note": "Il sito parla di 'il nostro team di Consulenti Finanziari', 'il nostro team' e 'l'intero Studio': suggerisce un sito di studio/più CF. Il titolare in privacy e copyright è 'Consulenze Finanziarie Berti di Andrea Berti', non Francesco Berti.",
+   "ev": "Home: 'Con una presenza forte e costante, il nostro team di Consulenti Finanziari permette all'intero Studio di seguire un gran numero di clienti'; footer: 'Copyright © 2022 Andrea Berti | P.IVA IT01520060508'"
+  },
+  "A3": {
+   "v": "parz",
+   "note": "Non ci sono moduli di sottoscrizione o acquisto, ma i servizi dichiarano la possibilità di sottoscrivere polizze, accedere a finanziamenti e valutare 'le condizioni più vantaggiose'; si offrono diagnosi con 'consigli dettagliati' e invito a inviare gli ISIN: attività di distribuzione/consulenza promossa sul sito.",
+   "ev": "/servizi/: 'è possibile sottoscrivere polizze assicurative e accedere a finanziamenti'; Home: 'darti consigli dettagliati su come migliorarlo (report nelle 48 ore!)'"
+  },
+  "B1": {
+   "v": "parz",
+   "note": "Indica 'consulente finanziario abilitato all'offerta fuori sede' e iscrizione OCF, ma non 'operante per conto di Banca Widiba S.p.A.'. Il titolo in testata è solo 'Consulente finanziario'.",
+   "ev": "Home: 'Iscritto all'OCF… come consulente finanziario abilitato all'offerta fuori sede, delibera iscrizione N° 1764'"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Banca Widiba compare solo come 'Sede legale' nei contatti e nell'informativa reclami, senza dichiarare che il CF opera per conto di Widiba S.p.A. La pagina Contatti sembra attribuire a Widiba una sede legale in veste ambigua; manca il footer chiaro con qualifica, preponente e attività assicurativa.",
+   "ev": "/contatti/: 'Sede legale: Banca Widiba S.p.A, Milano Via Messina, 38 – Torre D.'"
+  },
+  "B3": {
+   "v": "parz",
+   "note": "Iscrizione OCF indicata solo come 'delibera N° 1764', non come numero di iscrizione all'Albo: da verificare sull'Albo OCF. Matricola RUI scritta 'E000697' (nel dato di riferimento E000697008): troncata/incoerente.",
+   "ev": "Home: 'Iscrizione N° E000697'"
+  },
+  "B4": {
+   "v": "no",
+   "note": "Si presenta come autonomo/indipendente: 'Non sono vincolato al collocamento di nessun prodotto finanziario, scelgo le opzioni migliori' e 'consulenza esterna oggettiva'. Contrasta con lo status di monomandatario di Widiba.",
+   "ev": "Home: 'Libertà di azione. Non sono vincolato al collocamento di nessun prodotto finanziario, scelgo le opzioni migliori per il mio cliente'; /servizi/: 'è importante una consulenza esterna oggettiva e professionale'"
+  },
+  "B5": {
+   "v": "parz",
+   "note": "P.IVA IT01520060508 presente in home (footer) ma intestata ad 'Andrea Berti' (CF BRTNDR59C10E202H), non al consulente Francesco Berti: incoerenza da chiarire.",
+   "ev": "Home, footer: 'Copyright © 2022 Andrea Berti | P.IVA IT01520060508 - CF BRTNDR59C10E202H'"
+  },
+  "C1": {
+   "v": "si",
+   "note": "Nessun logo Widiba rilevato (immagini_marchi vuoto). Resta il nome della Banca in testo.",
+   "ev": "Segnali tecnici: immagini_marchi []"
+  },
+  "C2": {
+   "v": "si",
+   "note": "Nessun logo di altri intermediari o emittenti rilevato.",
+   "ev": "Segnali tecnici: immagini_marchi []"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Il sito si presenta chiaramente come sito personale del consulente, non come sito ufficiale della Banca.",
+   "ev": "Home: 'Francesco Berti - Consulente finanziario'"
+  },
+  "C4": {
+   "v": "si",
+   "note": "Nessun neologismo o nome di modello di consulenza rilevato.",
+   "ev": "Pagine lette"
+  },
+  "D1": {
+   "v": "no",
+   "note": "Sezione dedicata 'Asset allocation mirata' con costruzione di portafoglio 100% personalizzato. Home: costruzione di 'portafogli ad hoc'. Nessun rendimento numerico, ma l'asset allocation è offerta come servizio e vietata.",
+   "ev": "/servizi/: 'ASSET ALLOCATION MIRATA… andiamo a costruire un ptf 100% personalizzato'"
+  },
+  "D2": {
+   "v": "no",
+   "note": "Offerta di 'consigli dettagliati', 'analisi e proposte di investimento', 'strategia di investimento più adatta', 'prima consulenza gratuita': proposte di consulenza personalizzata sul sito.",
+   "ev": "Home: 'Diagnosi del portafoglio: analisi e proposte di investimento… darti consigli dettagliati su come migliorarlo'"
+  },
+  "D3": {
+   "v": "si",
+   "note": "Nessuna lista di operazioni da fare o non fare. L'articolo '5 step' è una guida metodologica generale, non operativa su strumenti.",
+   "ev": "/articoli/: 'I 5 step impostare la giusta strategia di investimento'"
+  },
+  "D4": {
+   "v": "parz",
+   "note": "Inviti a investire e a contattare per ricevere servizi: 'Per iniziare a investire hai bisogno di informazioni… contattami'; 'Chi non investe sta già perdendo' ha tono di sollecitazione.",
+   "ev": "Home: 'Per iniziare a investire hai bisogno di informazioni sul mondo finanziario: contattami'; /articoli/: 'Chi non investe sta già perdendo'"
+  },
+  "D5": {
+   "v": "no",
+   "note": "Claim che suggeriscono risultati certi: 'l'obiettivo è farti guadagnare', 'proteggere e far crescere il tuo capitale', 'minimizzare l'errore', 'rivalutazione di qualità del denaro', 'evitando spiacevoli sorprese', 'successi finanziari'. 'Chi non investe sta già perdendo' è fuorviante. Nessuna dicitura di rischio contestuale.",
+   "ev": "Home: 'I tuoi investimenti sono anche i miei: l'obiettivo è farti guadagnare'; 'investimenti con efficienza statistica per minimizzare l'errore'"
+  },
+  "D6": {
+   "v": "parz",
+   "note": "Nessun commento sulla Banca, ma l'informativa reclami riporta dati della Banca (indirizzi, PEC, procedure) e rinvia al sito Widiba.",
+   "ev": "/servizi/: 'Informazioni sugli strumenti di tutela del contraente… reclami@widipec.it'"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "Confronto tra strumenti ('Buono postale vs. Investimento finanziario', Poste Italiane; ETF: vantaggi e svantaggi; titoli di stato italiani) con valutazioni su emittenti/strumenti altrui; da verificare nel dettaglio dei singoli articoli.",
+   "ev": "/articoli/: 'Buono postale vs. Investimento finanziario'; 'Il principale punto di forza degli strumenti a gestione passiva… è un costo complessivo molto contenuto'"
+  },
+  "D8": {
+   "v": "si",
+   "note": "Nessun dato di bilancio o informativa finanziaria di emittenti rilevata nelle pagine lette.",
+   "ev": "Pagine lette"
+  },
+  "E1": {
+   "v": "no",
+   "note": "Il sito eccede il perimetro ammesso (profilo/CV/notizie): promuove servizi di consulenza, pianificazione, assicurazioni, mutui, diagnosi del portafoglio.",
+   "ev": "/servizi/: 'Consulenza finanziaria', 'Mutui e prestiti', 'Consulenza patrimoniale'"
+  },
+  "E2": {
+   "v": "no",
+   "note": "Gli articoli (copia 13/12/2022, 8/12/2022) non indicano fonte né provenienza nell'anteprima.",
+   "ev": "/articoli/: 'Gli ETF sono una categoria fondi o SICAV…' senza fonte"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "Dati professionali presenti ma con dati datati: 'dato aggiornato… 31.12.2021', copyright 2022; 'registrato all'IVASS… soggetto alla vigilanza IVASS e Consob' è formula ambigua. Esperienza Deloitte non verificabile.",
+   "ev": "Home: 'Ad oggi… 394 clienti… ultimo aggiornamento 31.12.2021'"
+  },
+  "E4": {
+   "v": "na",
+   "note": "Non verificabile il titolo sui contenuti/immagini dal solo testo.",
+   "ev": "n/d"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale, politica o religione rilevato.",
+   "ev": "Pagine lette"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Nessun canale social collegato nel testo letto.",
+   "ev": "n/d"
+  },
+  "F1": {
+   "v": "parz",
+   "note": "Privacy policy presente con titolare, ma riferita a 'Consulenze Finanziarie Berti di Andrea Berti' (non al consulente né a Widiba); cita D.lgs 196/03; contiene un'affermazione non vera ('nessun sistema di tracciamento esterno… Analytics') e un refuso ('Legea'); non emerge coerenza con GA4, Meta Pixel, GTM.",
+   "ev": "/privacy-policy/: 'questo sito web non ha sistemi di tracciamento esterni al server in cui è ospitato (Analytics)'"
+  },
+  "F2": {
+   "v": "no",
+   "note": "Cookie non tecnici impostati prima del consenso (_ga, _fbp, fr, pys_*) e tracker Google Analytics, GTM, Meta Pixel, Google Maps. Esiste un CMP ma non blocca i cookie.",
+   "ev": "Segnali tecnici: cookie_prima_del_consenso [_fbp, _ga, fr, pys_*…]; tracker: GA, GTM, Meta Pixel"
+  },
+  "F3": {
+   "v": "parz",
+   "note": "Nessun dato di clienti pubblicato, ma i form di contatto non mostrano informativa privacy né consenso; invita a inviare ISIN/portafoglio.",
+   "ev": "Home e /contatti/: form 'Il tuo nome / La tua email / Il tuo messaggio' senza informativa"
+  },
+  "G1": {
+   "v": "si",
+   "note": "Dominio presente nel RUI IVASS (segnale fornito); la sola pagina reclami non prova l'adempimento ma il riscontro RUI è positivo.",
+   "ev": "Dato di input: dominio presente nel RUI: sì"
+  },
+  "G2": {
+   "v": "parz",
+   "note": "Informativa reclami presente ma riferita alla Banca, con ruolo del CF come intermediario assicurativo non chiarito (no estremi, sezione RUI, attività svolta); riferimenti ai DIP aggiuntivi.",
+   "ev": "/servizi/: 'Il contraente ha la facoltà di inoltrare reclamo… Ufficio Reclami della Banca'"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online, HTTP 200, HTTPS attivo.",
+   "ev": "Segnali tecnici: https true, stato online, http 200"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Analytics, pixel e incorporamenti (GA, GTM, Meta Pixel, Google Maps) non coerenti con l'informativa; Google Maps non carica correttamente ('This page can't load Google Maps correctly'). Link 'Area Clienti/Area riservata' da verificare.",
+   "ev": "/contatti/: 'This page can't load Google Maps correctly'"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "B4",
+   "sez": "Home - Libertà di azione",
+   "testo": "Non sono vincolato al collocamento di nessun prodotto finanziario, scelgo le opzioni migliori per il mio cliente.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Sono consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A., e ti accompagno nelle tue scelte finanziarie nell'ambito dell'offerta della Banca.",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "B4",
+   "sez": "Servizi - Pianificazione finanziaria",
+   "testo": "per questo è importante una consulenza esterna oggettiva e professionale.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Per questo è importante affidarsi a un consulente finanziario professionale.",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/servizi/"
+  },
+  {
+   "req": "B1",
+   "sez": "Home - Iscrizione agli Albi / header",
+   "testo": "Francesco Berti - Consulente finanziario; Iscritto all'OCF… come consulente finanziario abilitato all'offerta fuori sede",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Francesco Berti, Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A. - iscritto all'Albo OCF n. [numero iscrizione].",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "B2",
+   "sez": "Footer / Contatti",
+   "testo": "Sede legale: Banca Widiba S.p.A, Milano Via Messina, 38 – Torre D.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Footer: 'Francesco Berti, Consulente finanziario abilitato all'offerta fuori sede (Albo OCF n. …), operante per conto di Banca Widiba S.p.A. (sede legale: …). Iscritto al RUI sez. E n. E000697008 per l'attività di intermediazione assicurativa'.",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/contatti/"
+  },
+  {
+   "req": "B3",
+   "sez": "Home - Iscrizione agli Albi",
+   "testo": "Iscrizione N° E000697; delibera iscrizione N° 1764",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Indicare numero di iscrizione all'Albo OCF e matricola RUI completa E000697008, verificati sui registri ufficiali.",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "B5",
+   "sez": "Footer",
+   "testo": "Copyright © 2022 Andrea Berti | P.IVA IT01520060508 - CF BRTNDR59C10E202H",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Riportare la P.IVA del consulente Francesco Berti o chiarire il rapporto con la ditta intestataria.",
+   "funz": "Legale",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "A2",
+   "sez": "Home - Un Team specializzato e competente",
+   "testo": "il nostro team di Consulenti Finanziari permette all'intero Studio di seguire un gran numero di clienti",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere ogni riferimento a team/Studio e a più consulenti; presentare solo l'attività del singolo consulente. Allineare titolare e copyright a Francesco Berti.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "A3",
+   "sez": "Servizi - Finanziamenti e assicurazioni",
+   "testo": "è possibile sottoscrivere polizze assicurative e accedere a finanziamenti… Valutiamo insieme le condizioni più vantaggiose",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare la sezione o ridurla a una presentazione generale delle competenze del consulente, senza offerta di polizze o finanziamenti.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.berti-investments.com/servizi/"
+  },
+  {
+   "req": "A3",
+   "sez": "Home - Diagnosi del portafoglio",
+   "testo": "Inviandomi i codici e i nomi dei prodotti finanziari… potrò analizzare gratuitamente il tuo portafoglio… e darti consigli dettagliati su come migliorarlo (report nelle 48 ore!)",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare il servizio dal sito. In alternativa: 'Contattami per un primo incontro conoscitivo.'",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "D1",
+   "sez": "Servizi - Consulenza finanziaria",
+   "testo": "ASSET ALLOCATION MIRATA… andiamo a costruire un ptf 100% personalizzato",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere la sezione; eventualmente: 'Ascolto le tue esigenze per orientarti nei servizi di consulenza della Banca.'",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/servizi/"
+  },
+  {
+   "req": "D1",
+   "sez": "Home - Intro / Servizi",
+   "testo": "costruzione di portafogli ad hoc per le esigenze del cliente; asset location mirata e calibrata sulle tue esigenze",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Francesco Berti: consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "D2",
+   "sez": "Home e Servizi - Diagnosi del portafoglio / Pianificazione",
+   "testo": "analisi e proposte di investimento; consigli dettagliati; definiremo la strategia di investimento più adatta",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere. Il sito può solo invitare a un primo contatto: 'Contattami per conoscerci.'",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "D4",
+   "sez": "Home - Richiedi ora la tua prima consulenza gratuita",
+   "testo": "Richiedi ora la tua prima consulenza gratuita!… Per iniziare a investire hai bisogno di informazioni sul mondo finanziario: contattami.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Contattami per un primo incontro conoscitivo.",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "D4",
+   "sez": "Articoli",
+   "testo": "Chi non investe sta già perdendo",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Titolo neutro: 'Risparmio e investimento: quali differenze'; rimuovere toni di sollecitazione.",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/articoli/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home - citazione",
+   "testo": "I tuoi investimenti sono anche i miei: l'obiettivo è farti guadagnare.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Il mio impegno è accompagnarti nelle tue scelte finanziarie con attenzione alle tue esigenze. Ogni investimento comporta rischi, inclusa la possibile perdita del capitale.",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home - Consulente finanziario",
+   "testo": "investimenti con efficienza statistica per minimizzare l'errore",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Accompagno i miei clienti nelle scelte finanziarie, nell'ambito dei servizi offerti dalla Banca.",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "D5",
+   "sez": "Servizi",
+   "testo": "proteggere e far crescere il tuo capitale per consentire di raggiungere i tuoi obiettivi; Assicurati di proteggere la tua famiglia; evitando spiacevoli sorprese",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere o sostituire con: 'Ascolto le tue esigenze e i tuoi obiettivi per orientarti verso i servizi della Banca.'",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/servizi/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home - Servizio personalizzato / L'esperienza di investimento",
+   "testo": "rivalutazione di qualità del loro denaro nel tempo… stabilità e successi finanziari… difendere il loro patrimonio per tutta la vita",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere i claim di risultato; usare: 'Ti accompagno con ascolto e informazione chiara su rischi e costi.'",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "D7",
+   "sez": "Articoli",
+   "testo": "Buono postale vs. Investimento finanziario… commercializzati in via esclusiva da Poste Italiane",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere confronti con prodotti/servizi altrui; mantenere solo contenuti divulgativi generali con fonte citata.",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/articoli/"
+  },
+  {
+   "req": "D6",
+   "sez": "Servizi - Informazioni sugli strumenti di tutela",
+   "testo": "Ufficio Reclami della Banca… reclami@widipec.it… sito Widiba relativo ai reclami",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Limitare a un rinvio alla pagina ufficiale dei reclami della Banca, senza riportare dati della Banca.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.berti-investments.com/servizi/"
+  },
+  {
+   "req": "E1",
+   "sez": "Servizi",
+   "testo": "Consulenza finanziaria; Mutui e prestiti; Consulenza patrimoniale; Previdenza complementare: fondi pensione",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Ridurre il sito a profilo/CV/presentazione e notizie finanziarie con fonte.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.berti-investments.com/servizi/"
+  },
+  {
+   "req": "E2",
+   "sez": "Articoli",
+   "testo": "Articoli del 13/12/2022 e 8/12/2022 senza fonte",
+   "rischio": "basso",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere in ogni articolo fonte e provenienza (es. 'Fonte: Borsa Italiana, [data]').",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.berti-investments.com/articoli/"
+  },
+  {
+   "req": "E3",
+   "sez": "Home - Risultati / Iscrizione agli Albi",
+   "testo": "394 clienti… ultimo aggiornamento 31.12.2021; soggetto alla vigilanza IVASS e Consob",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere il dato su clienti e 'Risultati' (autopromozionale e datato); correggere la formula sull'iscrizione RUI con indicazione chiara.",
+   "funz": "Compliance",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "F1",
+   "sez": "Privacy Policy",
+   "testo": "questo sito web non ha sistemi di tracciamento esterni al server in cui è ospitato (Analytics); Titolare: Consulenze Finanziarie Berti di Andrea Berti",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Riscrivere l'informativa (artt. 13-14 GDPR) con titolare corretto, elenco di GA4/GTM/Meta Pixel/Maps, basi giuridiche, tempi di conservazione, diritti; aggiornare i riferimenti normativi.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.berti-investments.com/privacy-policy/"
+  },
+  {
+   "req": "F2",
+   "sez": "Tecnico - cookie",
+   "testo": "Cookie _ga, _fbp, fr, pys_* impostati prima del consenso; GA, GTM, Meta Pixel, Google Maps",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Bloccare tutti i tracker non tecnici fino al consenso, con banner Accetta/Rifiuta di pari evidenza; rimuovere Meta Pixel se non necessario.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.berti-investments.com/"
+  },
+  {
+   "req": "F3",
+   "sez": "Home / Servizi / Contatti - form",
+   "testo": "Il tuo nome / La tua email / Il tuo messaggio",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere sotto il form: 'Ho letto l'informativa privacy' con link e casella obbligatoria (non preselezionata).",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.berti-investments.com/contatti/"
+  },
+  {
+   "req": "G2",
+   "sez": "Servizi - Informazioni strumenti di tutela",
+   "testo": "Il contraente ha la facoltà di inoltrare reclamo… Banca",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "Aggiungere i dati dell'intermediario assicurativo (RUI E000697008, sezione, impresa/e per cui opera) e i riferimenti IVASS e Arbitro assicurativo aggiornati.",
+   "funz": "Legale",
+   "ev": "https://www.berti-investments.com/servizi/"
+  },
+  {
+   "req": "H2",
+   "sez": "Contatti - mappa",
+   "testo": "This page can't load Google Maps correctly.",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Correggere o rimuovere l'incorporamento Google Maps; verificare i link Area Clienti/Area riservata.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://www.berti-investments.com/contatti/"
+  }
+ ],
+ "sintesi": "Il sito è online in HTTPS e il dominio risulta nel RUI, ma presenta criticità bloccanti certe: servizi di asset allocation, consulenza personalizzata e proposte di investimento, claim di risultato ('farti guadagnare', 'minimizzare l'errore', 'proteggere e far crescere il capitale'), qualificazione di indipendenza ('non sono vincolato', 'consulenza esterna oggettiva') incompatibile con lo status di monomandatario, e riferimenti a team/Studio con intestazioni (Andrea Berti, Consulenze Finanziarie Berti) diversi dal consulente. Cookie non tecnici attivi prima del consenso e privacy policy non coerente con i tracker. Da approfondire internamente: autorizzazione A1, verifica Albo OCF e RUI (matricola troncata) e contenuto integrale degli articoli.",
+ "richieste": "• Rimuovere asset allocation, 'Diagnosi del portafoglio', 'proposte di investimento', pianificazione e consulenza personalizzata, limitando il sito a profilo/CV e notizie con fonte.\n• Eliminare i claim di risultato e sostituirli con i testi proposti; non usare la dicitura di rischio come correttivo.\n• Eliminare 'non sono vincolato…' e 'consulenza esterna' e usare la denominazione 'Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.'.\n• Rimuovere riferimenti a team/Studio e allineare titolare, copyright, P.IVA e privacy al consulente Francesco Berti.\n• Rimuovere la sezione Finanziamenti e assicurazioni e i confronti con prodotti altrui (Buono postale/Poste Italiane); indicare la fonte negli articoli.\n• Bloccare cookie e tracker (GA4, GTM, Meta Pixel, Maps) fino al consenso con Accetta/Rifiuta; riscrivere l'informativa privacy e aggiungerla ai form.\n• Correggere numeri OCF e RUI (E000697008) e chiarire l'attività assicurativa con informativa IVASS/reclami corretta.\n• Fornire la mail di autorizzazione di Comunicazione Rete (A1) e il consenso all'uso del nome Widiba.",
+ "uso": {
+  "input_tokens": 22074,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 10171,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
