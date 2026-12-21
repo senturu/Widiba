@@ -20,6 +20,10 @@ jobs:
         with: { fetch-depth: 0 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - name: Installa il browser per leggere i siti
+        run: |
+          pip install -q playwright
+          python -m playwright install --with-deps chromium
       - name: Verifica i siti con Claude
         env:
           PYTHONUNBUFFERED: "1"
