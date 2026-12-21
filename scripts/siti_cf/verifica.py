@@ -302,6 +302,13 @@ def main():
         except Exception as e:
             pages, tech = [], {"stato": "offline", "motivo": f"errore di lettura: {e}"}
         st = tech.get("stato")
+        finale = tech.get("url_finale") or (pages[0]["url"] if pages else "")
+        if finale and re.search(r"widiba\.it", host(finale), re.I) and not re.search(r"widiba\.it", s["url"], re.I):
+            print("  → rimanda al minisito Widiba:", finale, flush=True)
+            index[sid] = {"at": now(), "url": s["url"], "redirWidiba": finale}
+            save_json("verifiche/index.json", index)
+            git_push(f"Siti CF: {host(s['url'])} rimanda a Widiba")
+            continue
         if not pages or st in ("manutenzione", "offline", "bloccato"):
             msg = {"manutenzione": "Sito in manutenzione o quasi vuoto", "bloccato": "Sito protetto da una verifica anti-bot",
                    "offline": "Sito non raggiungibile"}.get(st, "Sito non leggibile")
