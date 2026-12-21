@@ -1,0 +1,207 @@
+{
+ "siteId": "a_071dff61",
+ "url": "giuseppegenco.it",
+ "at": "2026-12-21T14:23:34",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://giuseppegenco.it"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [],
+  "tracker": [],
+  "cmp": false,
+  "iframe": [],
+  "immagini_marchi": [],
+  "stato": "online",
+  "http": 200,
+  "motivo": ""
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "L'autorizzazione di Comunicazione Rete è un documento interno e non si verifica dal sito. Va cercata in archivio.",
+   "ev": "Home: «Un momento, per favore…»; nessun contenuto verificabile"
+  },
+  "A2": {
+   "v": "na",
+   "note": "Letta solo una pagina di verifica anti-bot: non si può stabilire se il sito sia riferito a un solo consulente.",
+   "ev": "Home: «Attendi che la tua richiesta venga verificata…»"
+  },
+  "A3": {
+   "v": "na",
+   "note": "Il contenuto non è stato caricato, quindi non si può escludere né accertare l'uso del sito per collocare prodotti.",
+   "ev": "Home: solo loader"
+  },
+  "B1": {
+   "v": "na",
+   "note": "Qualifica non verificabile: la pagina letta non contiene testo del sito. Nessuna conclusione dall'assenza di rilievi.",
+   "ev": "Home: solo loader"
+  },
+  "B2": {
+   "v": "na",
+   "note": "Footer e denominazione dell'intermediario non visibili: la pagina letta è una schermata di attesa.",
+   "ev": "Home: solo loader"
+  },
+  "B3": {
+   "v": "na",
+   "note": "Nel sito non risultano numero OCF o dati da confrontare. La matricola RUI E000136227 è nota solo dall'anagrafica interna e va controllata su Albo OCF e RUI.",
+   "ev": "Home: solo loader"
+  },
+  "B4": {
+   "v": "na",
+   "note": "Non è possibile verificare se il sito usi formule come «indipendente» o «autonomo»: contenuto non letto.",
+   "ev": "Home: solo loader"
+  },
+  "B5": {
+   "v": "na",
+   "note": "Partita IVA non verificabile in home: la pagina reale non è stata letta.",
+   "ev": "Home: solo loader"
+  },
+  "C1": {
+   "v": "na",
+   "note": "Nessun logo né marchio rilevato. L'assenza non è significativa, perché il segnale tecnico «immagini_marchi» è vuoto ma riferito alla pagina di verifica.",
+   "ev": "Segnali tecnici: immagini_marchi []; home: solo loader"
+  },
+  "C2": {
+   "v": "na",
+   "note": "Non verificabile: pagina reale non caricata. Il segnale tecnico sulle immagini di marchi è vuoto ma riferito al solo loader.",
+   "ev": "Segnali tecnici: immagini_marchi []; home: solo loader"
+  },
+  "C3": {
+   "v": "na",
+   "note": "Grafica, nome e aspetto del sito non valutabili.",
+   "ev": "Home: solo loader"
+  },
+  "C4": {
+   "v": "na",
+   "note": "Nessun testo disponibile per cercare neologismi sui servizi Widiba.",
+   "ev": "Home: solo loader"
+  },
+  "D1": {
+   "v": "na",
+   "note": "Contenuti non letti: non verificabile.",
+   "ev": "Home: solo loader"
+  },
+  "D2": {
+   "v": "na",
+   "note": "Contenuti non letti: non verificabile, compreso l'eventuale target professionale.",
+   "ev": "Home: solo loader"
+  },
+  "D3": {
+   "v": "na",
+   "note": "Contenuti non letti: non verificabile.",
+   "ev": "Home: solo loader"
+  },
+  "D4": {
+   "v": "na",
+   "note": "Contenuti non letti: non verificabile.",
+   "ev": "Home: solo loader"
+  },
+  "D5": {
+   "v": "na",
+   "note": "Nessun claim analizzabile: la pagina letta contiene solo il messaggio di attesa.",
+   "ev": "Home: «Un momento, per favore…»"
+  },
+  "D6": {
+   "v": "na",
+   "note": "Contenuti non letti: non verificabile.",
+   "ev": "Home: solo loader"
+  },
+  "D7": {
+   "v": "na",
+   "note": "Contenuti non letti: non verificabile.",
+   "ev": "Home: solo loader"
+  },
+  "D8": {
+   "v": "na",
+   "note": "Contenuti non letti: non verificabile.",
+   "ev": "Home: solo loader"
+  },
+  "E1": {
+   "v": "na",
+   "note": "Il perimetro dei contenuti non è valutabile perché il sito non è stato letto oltre la schermata di verifica.",
+   "ev": "Home: solo loader"
+  },
+  "E2": {
+   "v": "na",
+   "note": "Nessuna notizia o articolo letto, quindi nessuna fonte da verificare.",
+   "ev": "Home: solo loader"
+  },
+  "E3": {
+   "v": "na",
+   "note": "Certificazioni e abilitazioni non visibili: non verificabile.",
+   "ev": "Home: solo loader"
+  },
+  "E4": {
+   "v": "na",
+   "note": "Immagini, video e articoli del sito non analizzati.",
+   "ev": "Home: solo loader"
+  },
+  "E5": {
+   "v": "na",
+   "note": "Contenuti non letti: non verificabile.",
+   "ev": "Home: solo loader"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Nessun canale social rilevabile dalla pagina letta.",
+   "ev": "Home: solo loader"
+  },
+  "F1": {
+   "v": "na",
+   "note": "Informativa privacy non verificabile: pagine interne e footer non raggiunti.",
+   "ev": "Home: solo loader"
+  },
+  "F2": {
+   "v": "na",
+   "note": "I segnali tecnici (nessun cookie, tracker, CMP o iframe) sono stati raccolti verosimilmente sulla schermata di verifica. Non provano l'assenza di tracker sul sito reale né l'assenza di un banner.",
+   "ev": "Segnali tecnici: cookie_prima_del_consenso [], tracker [], cmp false; home: solo loader"
+  },
+  "F3": {
+   "v": "na",
+   "note": "Non verificabile: nessun dato cliente o form di contatto visibile nella pagina letta.",
+   "ev": "Home: solo loader"
+  },
+  "G1": {
+   "v": "na",
+   "note": "Non si sa se il sito promuova attività assicurativa non IBIP, quindi l'applicabilità non è accertabile. Il dominio non risulta nel RUI IVASS: se emergesse promozione assicurativa, il requisito sarebbe non rispettato (da approfondire).",
+   "ev": "Dato di input: «Dominio presente nel RUI IVASS: no»; home: solo loader"
+  },
+  "G2": {
+   "v": "na",
+   "note": "Applicabilità non verificabile: non è noto se il sito promuova prodotti assicurativi.",
+   "ev": "Home: solo loader"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Il sito risponde online in HTTPS con codice 200. Il contenuto restituito è però una schermata di verifica («Attendi che la tua richiesta venga verificata…»), probabilmente un controllo anti-bot: la lettura dei contenuti è incompleta.",
+   "ev": "Segnali tecnici: https true, stato online, http 200; home: «Un momento, per favore…»"
+  },
+  "H2": {
+   "v": "na",
+   "note": "Link, analytics, pixel e incorporamenti non verificabili. Segnali tecnici vuoti riferiti alla sola schermata di attesa. Hosting e fornitori da annotare dopo accesso al sito reale; il loader fa supporre un servizio di protezione davanti al sito.",
+   "ev": "Segnali tecnici: tracker [], iframe []; home: solo loader"
+  }
+ },
+ "rilievi": [],
+ "sintesi": "La verifica non ha prodotto una valutazione di merito: l'unica pagina letta è una schermata di controllo («Attendi che la tua richiesta venga verificata…») e i contenuti del sito non sono stati analizzati. L'assenza di rilievi non va letta come conformità, e l'esito complessivo è «Non valutabile». Sono confermati solo online, HTTPS e codice 200, mentre è già noto che il dominio non è nel RUI IVASS: questo diventerebbe un rilievo bloccante solo se il sito promuovesse attività assicurativa (da approfondire). Servono una nuova lettura del sito reale e il controllo in archivio dell'autorizzazione A1.",
+ "richieste": "• Verificare in archivio la mail di autorizzazione di Comunicazione Rete (A1); se manca, il sito va trattato come non autorizzato.\n• Chiedere al consulente di indicare se il sito è protetto da un sistema anti-bot (es. Cloudflare), di consentire l'accesso ai controlli automatici o di fornire uno screenshot completo di tutte le pagine.\n• Ripetere l'analisi su home, pagine interne, footer, informativa privacy e cookie dopo l'accesso al sito reale.\n• Chiedere al consulente di confermare se il sito promuove o descrive attività o prodotti assicurativi. In tal caso dovrà comunicare il dominio a IVASS e farlo risultare nel RUI, oggi assente, e pubblicare le informative su intermediario e reclami (G1, G2).\n• Controllare su Albo OCF e RUI la matricola E000136227 e il numero OCF (B3).\n• Dopo la riapertura, verificare che il banner cookie abbia Accetta/Rifiuta e che nessun tracker o servizio terzo parta prima del consenso (F2, H2).",
+ "uso": {
+  "input_tokens": 3984,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3817,
+  "output_tokens_details": {
+   "thinking_tokens": 733
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
