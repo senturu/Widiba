@@ -1,0 +1,399 @@
+{
+ "siteId": "a_0d059869",
+ "url": "www.lucianoliguori.it",
+ "at": "2026-12-21T15:07:43",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://www.lucianoliguori.it/",
+  "https://www.lucianoliguori.it/chisono/",
+  "https://www.lucianoliguori.it/contatti/",
+  "https://www.lucianoliguori.it/categoria/blog/",
+  "https://www.lucianoliguori.it/privacy-policy/",
+  "https://www.lucianoliguori.it/competenze/",
+  "https://www.lucianoliguori.it/dicono-di-me/",
+  "https://www.lucianoliguori.it/"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [
+   "__cf_bm",
+   "_ga",
+   "_ga_82X9KPG6BW"
+  ],
+  "tracker": [
+   "Google Analytics",
+   "Google Tag Manager"
+  ],
+  "cmp": false,
+  "iframe": [
+   "platform.twitter.com",
+   "syndication.twitter.com",
+   "widget.spreaker.com",
+   "youtube.com"
+  ],
+  "immagini_marchi": [],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://www.lucianoliguori.it/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "L'autorizzazione di Comunicazione Rete non è verificabile dal sito: va cercata in archivio interno.",
+   "ev": "Non verificabile dal sito"
+  },
+  "A2": {
+   "v": "parz",
+   "note": "Il sito è personale, ma i footer riportano 'Ufficio CF GENOVA' e 'Sede operativa' con indirizzi diversi (15/1 e 15/7): da chiarire che non sia sito di ufficio.",
+   "ev": "Footer: 'Ufficio CF GENOVA Piazza della Vittoria 15/1'; /contatti/: 'Sede operativa: Piazza della Vittoria 15/7'"
+  },
+  "A3": {
+   "v": "si",
+   "note": "Nessuna sottoscrizione o acquisto. Il sito invita solo a richiedere un appuntamento conoscitivo.",
+   "ev": "Home: 'Richiedi un appuntamento… colloquio conoscitivo'"
+  },
+  "B1": {
+   "v": "parz",
+   "note": "Si dichiara iscritto all'Albo OCF dal 2015, ma non compare la denominazione regolamentare 'Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.'. Si usa 'Consulente Finanziario Widiba' e 'Personal Advisor'.",
+   "ev": "/chisono/: 'albo unico dei consulenti finanziari al quale io sono iscritto dal 30 luglio 2015 con delibera 686'; footer: 'Consulente Finanziario Widiba'"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Banca Widiba è citata come 'la banca con cui opero' e nel footer come 'Consulente Finanziario Widiba'. Manca la denominazione completa 'Banca Widiba S.p.A.' e la formula 'per conto di'.",
+   "ev": "/chisono/: 'la banca con cui opero in qualità di consulente finanziario'"
+  },
+  "B3": {
+   "v": "parz",
+   "note": "Indicati data e delibera di iscrizione, ma non il numero di iscrizione all'Albo OCF. La matricola RUI E000543865 coincide con quella fornita; il link 'Iscrizione albo' nel footer non è verificabile dal testo.",
+   "ev": "/chisono/: 'iscritto dal 30 luglio 2015 con delibera 686'; 'numero iscrizione E000543865 Sezione E'"
+  },
+  "B4": {
+   "v": "si",
+   "note": "Nessuna dichiarazione di indipendenza o autonomia. 'Certificato ISO 22222' è una certificazione di competenze, non una qualifica impropria; da verificare con l'attestato Kiwa.",
+   "ev": "/chisono/: 'CONSULENTE FINANZIARIO CERTIFICATO ISO 22222'"
+  },
+  "B5": {
+   "v": "si",
+   "note": "P.IVA presente nel footer di tutte le pagine, inclusa la home.",
+   "ev": "Footer: 'P.IVA 02354940997'"
+  },
+  "C1": {
+   "v": "na",
+   "note": "Nel testo non emergono loghi Widiba (immagini_marchi vuoto), ma il footer e i link 'Vai alla mia certificazione ISO-WISE' potrebbero usare il marchio. Da verificare l'autorizzazione scritta in archivio.",
+   "ev": "/chisono/: sezione WIDIBA; segnali tecnici: immagini_marchi []"
+  },
+  "C2": {
+   "v": "parz",
+   "note": "Citati Il Sole 24 Ore, We Wealth, Class CNBC, Wall Street Italia, Kiwa e Villa Durazzo con link; non si rileva se compaiano loghi. Da verificare visivamente le immagini delle collaborazioni.",
+   "ev": "/dicono-di-me/: 'We Wealth', 'Il Sole 24 Ore', 'Class CNBC'"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Il sito è chiaramente un blog personale, con il disclaimer sui termini di utilizzo.",
+   "ev": "Footer: 'Questo è il blog personale di Luciano Liguori'"
+  },
+  "C4": {
+   "v": "parz",
+   "note": "Si usa 'Personal Advisor' e 'consulenza certificata' in senso generico. Il servizio 'WISE' è un nome Widiba esistente, ma 'Personal Advisor' va ricondotto alla qualifica regolamentare.",
+   "ev": "/chisono/: 'ho scelto la professione di Personal Advisor'"
+  },
+  "D1": {
+   "v": "si",
+   "note": "Nessuna asset allocation né rendimenti rilevati nelle pagine lette.",
+   "ev": "Pagine lette"
+  },
+  "D2": {
+   "v": "parz",
+   "note": "Nessuna raccomandazione di strumenti. Il claim 'soluzioni più adeguate' e l'offerta di analisi patrimoniale personalizzata sconfinano però nella promozione del servizio; l'articolo sulle borse 'Che fare?' è da leggere per verificare l'assenza di indicazioni operative.",
+   "ev": "/chisono/: 'vengono illustrate le soluzioni più adeguate al soddisfacimento dei bisogni indicati'; /categoria/blog/: 'Mercati finanziari: che fare?'"
+  },
+  "D3": {
+   "v": "parz",
+   "note": "Titolo e testo del post 'Mercati finanziari: che fare?' potrebbero contenere indicazioni su cosa fare o non fare; testo integrale non letto.",
+   "ev": "/categoria/blog/: 'Mercati finanziari: che fare?… hanno consolidato'"
+  },
+  "D4": {
+   "v": "si",
+   "note": "Nessuna sollecitazione di prodotti o servizi di investimento specifici.",
+   "ev": "Pagine lette"
+  },
+  "D5": {
+   "v": "no",
+   "note": "Claim che suggeriscono un risultato certo e il 'miglior investimento' è un claim assoluto; la presenza della Privacy Policy non lo neutralizza. Anche 'progetti di investimento migliori' e 'scegliere il meglio' sono assoluti.",
+   "ev": "Home e /contatti/: 'Il miglior investimento? Un consulente'; /chisono/: 'un professionista capace di realizzare con te i progetti di investimento migliori per le tue esigenze'"
+  },
+  "D6": {
+   "v": "parz",
+   "note": "Si descrive il servizio WISE di Widiba e la sua certificazione, e si citano iniziative della Banca (Effetto Consulenza, Presente!). È un commento sulla Banca non ammesso dalla Guida.",
+   "ev": "/chisono/: 'Anche il servizio di consulenza WISE di Widiba… è certificato'; blog: 'Effetto Consulenza, il roadshow digitale di Banca Widiba'"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "Il claim 'fondi e consulenti non sono tutti uguali' implica un confronto con altri consulenti e prodotti; il blog 'Il valore del risparmio' va verificato.",
+   "ev": "/categoria/blog/: 'Il valore del risparmio: fondi e consulenti non sono tutti uguali'"
+  },
+  "D8": {
+   "v": "si",
+   "note": "Nessun dato di bilancio o informativa finanziaria specifica rilevata.",
+   "ev": "Pagine lette"
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Contenuti in prevalenza ammessi (profilo, articoli, collaborazioni). Le sezioni 'Competenze' e 'SCOPRI' descrivono servizi (pianificazione, previdenza, protezione) con tono promozionale.",
+   "ev": "/chisono/: 'Le mie competenze… Accanto ai miei clienti nella valutazione delle esigenze finanziarie'"
+  },
+  "E2": {
+   "v": "parz",
+   "note": "Gli articoli sono propri; alcuni riferimenti esterni (studio Università di Cambridge, Warren Buffett) non riportano fonte puntuale.",
+   "ev": "/categoria/blog/: 'Secondo uno studio dell'Università di Cambridge'"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "Certificazione ISO 22222 e formazione Assoreti dichiarate; non verificabili dal sito. Data dell'ultimo articolo 2024 e 'ultima modifica' della privacy 2018: contenuti poco aggiornati.",
+   "ev": "/chisono/: 'CERTIFICATO ISO 22222'; privacy: 'ULTIMA MODIFICA: 22/09/2018'"
+  },
+  "E4": {
+   "v": "na",
+   "note": "Non verificabile dal solo testo. Incorporamenti YouTube, Spreaker e Twitter presenti; da controllare titolo d'uso di immagini e video.",
+   "ev": "Segnali tecnici: iframe youtube.com, widget.spreaker.com, platform.twitter.com"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale o legato ad attività politiche o religiose.",
+   "ev": "Pagine lette"
+  },
+  "E6": {
+   "v": "parz",
+   "note": "Collegati Facebook, Instagram, LinkedIn e Twitter. Non risulta dal sito l'autorizzazione all'uso promozionale dei canali.",
+   "ev": "Footer: 'Facebook Instagram LinkedIn Twitter'"
+  },
+  "F1": {
+   "v": "parz",
+   "note": "Informativa presente ma obsoleta: richiama il D.lgs. 196/2003 e un GDPR generico, titolare non indicato ('Il titolare del trattamento è:' vuoto), basi giuridiche e tempi di conservazione assenti. Dichiara inoltre che non si usano cookie di profilazione né tracciamento, in contrasto con GA/GTM.",
+   "ev": "/privacy-policy/: 'Il titolare del trattamento è:' (campo vuoto); 'ULTIMA MODIFICA: 22/09/2018'"
+  },
+  "F2": {
+   "v": "no",
+   "note": "Cookie _ga e _ga_82X9KPG6BW e tracker GA/GTM attivi prima del consenso; CMP assente; il banner ha solo 'ACCETTO' senza 'Rifiuta'. La policy afferma che non si usano cookie persistenti né tracciamento.",
+   "ev": "Segnali tecnici: cookie_prima_del_consenso ['__cf_bm','_ga','_ga_82X9KPG6BW'], cmp false; banner: 'clicca Accetto'"
+  },
+  "F3": {
+   "v": "parz",
+   "note": "Nessun dato di clienti pubblicato. Il form di contatto ha consenso, ma l'informativa rinviata è carente (vedi F1).",
+   "ev": "/contatti/: 'Accetto i termini e le condizioni relative all'utilizzo dei dati personali'"
+  },
+  "G1": {
+   "v": "si",
+   "note": "Il sito promuove protezione patrimoniale e strumenti assicurativi. Dominio presente nel RUI (dato fornito) e matricola E000543865 sezione E dichiarata sul sito.",
+   "ev": "Input: Dominio presente nel RUI IVASS: sì; /chisono/: 'numero iscrizione E000543865 Sezione E'"
+  },
+  "G2": {
+   "v": "parz",
+   "note": "Il sito cita RUI e vigilanza IVASS, ma mancano le informazioni sull'intermediario assicurativo di riferimento, sui reclami e sull'Arbitro assicurativo. La frase 'sottoposta alla vigilanza dell'IVASS e della Consob' è ambigua.",
+   "ev": "/chisono/: 'La mia attività di consulente finanziario è pertanto sottoposta alla vigilanza dell'IVASS e della Consob'"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online, HTTP 200, HTTPS attivo.",
+   "ev": "Segnali tecnici: https true, http 200"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Piattaforma apparentemente WordPress (tema Avada/ThemeFusion). Analytics, GTM e incorporamenti (Twitter, Spreaker, YouTube) non coerenti con l'informativa, che dichiara solo GA anonimizzato e social button. Link non testati.",
+   "ev": "Segnali tecnici: tracker GA/GTM; iframe twitter, spreaker, youtube; blog: 'Tweets da theme_fusion'"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "F2",
+   "sez": "Banner cookie / tutte le pagine",
+   "testo": "Su questo Blog utilizzo cookie tecnici e, previo tuo consenso, cookie di profilazione di terze parti. Se sei d'accordo clicca \"Accetto\"",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Installare un CMP con pulsanti 'Accetta' e 'Rifiuta' di pari evidenza, bloccare GA4, GTM e incorporamenti terzi (YouTube, Spreaker, Twitter) fino al consenso, e documentare il consenso.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.lucianoliguori.it/"
+  },
+  {
+   "req": "F1",
+   "sez": "Privacy Policy",
+   "testo": "Il titolare del trattamento è: [vuoto]; 'Non viene fatto uso di cookies… per il tracciamento degli utenti'; riferimento al D.lgs. 196/2003; ultima modifica 22/09/2018",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Riscrivere l'informativa ex artt. 13-14 GDPR con titolare e contatti, finalità, basi giuridiche, tempi di conservazione, destinatari/trasferimenti extra-UE, diritti e reclamo al Garante; elencare GA4, GTM, YouTube, Spreaker, Twitter, MailChimp, OneSignal e allineare la cookie policy.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.lucianoliguori.it/privacy-policy/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home, Contatti, Chi sono",
+   "testo": "Il miglior investimento? Un consulente",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Affiancarti a un consulente finanziario può aiutarti a impostare le tue scelte in modo più consapevole. Richiedi un colloquio conoscitivo.",
+   "funz": "Compliance",
+   "ev": "https://www.lucianoliguori.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Chi sono",
+   "testo": "un professionista capace di realizzare con te i progetti di investimento migliori per le tue esigenze",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "un professionista che ti affianca nella valutazione delle tue esigenze finanziarie e nella definizione dei tuoi obiettivi.",
+   "funz": "Compliance",
+   "ev": "https://www.lucianoliguori.it/chisono/"
+  },
+  {
+   "req": "B1",
+   "sez": "Chi sono / footer",
+   "testo": "Consulente Finanziario Widiba; Personal Advisor",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Luciano Liguori – Consulente finanziario abilitato all'offerta fuori sede, iscritto all'Albo OCF (n. [da inserire]), operante per conto di Banca Widiba S.p.A.",
+   "funz": "Compliance",
+   "ev": "https://www.lucianoliguori.it/chisono/"
+  },
+  {
+   "req": "B2",
+   "sez": "Footer e Chi sono",
+   "testo": "la banca con cui opero in qualità di consulente finanziario",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Operante per conto di Banca Widiba S.p.A. Separare in footer qualifica OCF, intermediario preponente e iscrizione RUI sez. E.",
+   "funz": "Compliance",
+   "ev": "https://www.lucianoliguori.it/chisono/"
+  },
+  {
+   "req": "B3",
+   "sez": "Chi sono",
+   "testo": "iscritto dal 30 luglio 2015 con delibera 686",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Aggiungere il numero di iscrizione all'Albo OCF e un link attivo al registro ufficiale.",
+   "funz": "Compliance",
+   "ev": "https://www.lucianoliguori.it/chisono/"
+  },
+  {
+   "req": "D6",
+   "sez": "Chi sono / Blog",
+   "testo": "Anche il servizio di consulenza WISE di Widiba… è certificato; 'Effetto Consulenza, il roadshow digitale di Banca Widiba'",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere commenti e descrizioni sul servizio e sulle iniziative della Banca; eventuale riferimento solo previa autorizzazione di Comunicazione Rete.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.lucianoliguori.it/chisono/"
+  },
+  {
+   "req": "D7",
+   "sez": "Blog",
+   "testo": "Il valore del risparmio: fondi e consulenti non sono tutti uguali",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Riformulare il titolo in modo neutro (es. 'Il valore del risparmio e il ruolo della consulenza') ed eliminare ogni confronto con altri consulenti o prodotti.",
+   "funz": "Compliance",
+   "ev": "https://www.lucianoliguori.it/categoria/blog/"
+  },
+  {
+   "req": "D3",
+   "sez": "Blog",
+   "testo": "Mercati finanziari: che fare?",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Verificare il testo integrale; eliminare indicazioni operative su cosa fare o non fare e riformulare il titolo in chiave informativa (es. 'Mercati finanziari: il ruolo del comportamento').",
+   "funz": "Compliance",
+   "ev": "https://www.lucianoliguori.it/categoria/blog/"
+  },
+  {
+   "req": "D2",
+   "sez": "Chi sono",
+   "testo": "Grazie alla piattaforma Wise di Widiba vengono illustrate le soluzioni più adeguate al soddisfacimento dei bisogni indicati.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare il riferimento alle soluzioni e alla piattaforma Widiba; descrivere solo in termini generali l'attività di affiancamento nella pianificazione.",
+   "funz": "Compliance",
+   "ev": "https://www.lucianoliguori.it/chisono/"
+  },
+  {
+   "req": "C2",
+   "sez": "Dicono di me",
+   "testo": "Collaborazioni con We Wealth, Il Sole 24 Ore, Wall Street Italia, Class CNBC, Villa Durazzo",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare l'assenza di loghi di terzi e limitare i riferimenti a testi con fonte e link; per gli eventi usare solo menzione testuale.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.lucianoliguori.it/dicono-di-me/"
+  },
+  {
+   "req": "G2",
+   "sez": "Chi sono",
+   "testo": "La mia attività di consulente finanziario è pertanto sottoposta alla vigilanza dell'IVASS e della Consob",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Separare i profili: attività di consulente finanziario sotto vigilanza Consob; attività assicurativa quale collaboratore (RUI E000543865, sez. E) con indicazione dell'intermediario di riferimento, dei reclami e dell'Arbitro assicurativo.",
+   "funz": "Compliance",
+   "ev": "https://www.lucianoliguori.it/chisono/"
+  },
+  {
+   "req": "A2",
+   "sez": "Footer / Contatti",
+   "testo": "Ufficio CF GENOVA Piazza della Vittoria 15/1; Sede operativa: Piazza della Vittoria 15/7",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Uniformare l'indirizzo e sostituire 'Ufficio CF' con la sede del singolo consulente; rendere chiaro che il sito è riferito a un solo consulente.",
+   "funz": "Compliance",
+   "ev": "https://www.lucianoliguori.it/contatti/"
+  },
+  {
+   "req": "E2",
+   "sez": "Blog",
+   "testo": "Secondo uno studio dell'Università di Cambridge… Warren Buffett",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Aggiungere citazione puntuale della fonte con link per ogni dato o studio richiamato.",
+   "funz": "Compliance",
+   "ev": "https://www.lucianoliguori.it/categoria/blog/"
+  },
+  {
+   "req": "E6",
+   "sez": "Footer",
+   "testo": "Facebook, Instagram, LinkedIn, Twitter",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Confermare l'autorizzazione all'uso promozionale dei profili social collegati oppure rimuovere i link.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.lucianoliguori.it/"
+  },
+  {
+   "req": "H2",
+   "sez": "Tutto il sito",
+   "testo": "Incorporamenti twitter, spreaker, youtube; GA e GTM",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Allineare l'informativa ai servizi effettivamente attivi e caricare gli incorporamenti solo dopo il consenso.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.lucianoliguori.it/"
+  }
+ ],
+ "sintesi": "Il sito è online in HTTPS e il dominio è presente nel RUI; il profilo è per lo più nel perimetro ammesso (blog, CV, collaborazioni), senza asset allocation né rendimenti. Rilievi certi: privacy e cookie non conformi (GA/GTM attivi prima del consenso, nessun 'Rifiuta', informativa del 2018 senza titolare), claim assoluto 'Il miglior investimento? Un consulente', qualifica e intermediario non indicati con la denominazione regolamentare e commenti sul servizio WISE di Widiba. Da approfondire: testo integrale dei post 'Mercati finanziari: che fare?' e 'fondi e consulenti non sono tutti uguali', eventuali loghi di terzi e Widiba, autorizzazione di Comunicazione Rete e dei canali social.",
+ "richieste": "• Installare un CMP con 'Accetta/Rifiuta' e bloccare GA4, GTM e incorporamenti (YouTube, Spreaker, Twitter) prima del consenso.\n• Riscrivere la Privacy Policy (titolare, finalità, basi giuridiche, conservazione, diritti, fornitori terzi) e allinearla ai cookie effettivi.\n• Sostituire il claim 'Il miglior investimento? Un consulente' e 'progetti di investimento migliori' con i testi proposti.\n• Inserire la denominazione regolamentare 'Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.', il numero OCF e la distinzione tra attività finanziaria e assicurativa nel footer.\n• Rimuovere o far autorizzare i riferimenti al servizio WISE, alla certificazione ISO-WISE e alle iniziative Widiba.\n• Rivedere titoli e testi dei post 'Mercati finanziari: che fare?' e 'fondi e consulenti non sono tutti uguali', e indicare fonti puntuali.\n• Confermare l'assenza di loghi di terzi o Widiba non autorizzati nelle immagini e l'autorizzazione dei canali social.\n• Uniformare indirizzi e rimuovere 'Ufficio CF'; aggiungere informazioni su reclami e Arbitro assicurativo.",
+ "uso": {
+  "input_tokens": 20966,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 8180,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
