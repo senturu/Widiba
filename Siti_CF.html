@@ -1110,7 +1110,7 @@ function openSite(id){const s=SITX[id];if(!s)return;const c=CFX[s.cf]||{};const 
       ${s.tipo==="auto"?`<div><div class="k">Autorizzazione Comunicazione Rete</div><div class="v">${s.autorizzato?"Sì"+(s.autData?" · "+esc(fmtD(s.autData)):""):s.autorizzato===false?'<span style="color:var(--neg)">No</span>':"Da verificare"}</div></div><div><div class="k">Verifica ${esc(periodLabel(PER))}</div><div class="v">${esc(verStatus(s,PER).l)}</div></div>`:""}
     </div></div>
     <div class="blk"><div class="bh">Azioni IVASS</div><div class="acts">${acts.join("")}</div><div class="tiny" style="margin-top:8px">${esc(IV[s.ivass].h)}</div></div>
-    ${s.tipo==="auto"?`<div class="blk"><div class="bh">Verifiche di conformità</div><div class="acts" style="margin-bottom:10px"><button class="btn dark" onclick="openReport('${s.id}')">${ICO.check}Nuova verifica</button><button class="btn ghost" onclick="toggleAut('${s.id}')">Autorizzazione…</button></div>${vers||'<div class="tiny">Nessuna verifica registrata</div>'}</div>`:""}
+    ${s.tipo==="auto"?`<div class="blk"><div class="bh">Verifiche di conformità</div>${autoBox(s)}<div class="acts" style="margin-bottom:10px"><button class="btn dark" onclick="openReport('${s.id}')">${ICO.check}Nuova verifica</button><button class="btn ghost" onclick="toggleAut('${s.id}')">Autorizzazione…</button></div>${vers||'<div class="tiny">Nessuna verifica registrata</div>'}</div>`:""}
     <div class="blk"><div class="bh">Consulente e struttura</div><div class="kvg">
       <div><div class="k">Consulente</div><div class="v"><a href="#" onclick="openCF('${c.id}');return false">${esc(c.nome||"")}</a></div></div><div><div class="k">Matricola RUI</div><div class="v">${esc(c.rui||"—")}</div></div>
       <div><div class="k">District Manager</div><div class="v">${esc(c.dm||"—")}</div></div><div><div class="k">Area Manager</div><div class="v">${esc(c.am||"—")}</div></div>
@@ -1211,7 +1211,7 @@ function viewVer(){const rows=verRows().sort((a,b)=>{const o={todo:0,draft:1,ok:
   ${rows.map(s=>{const c=CFX[s.cf];const v=verStatus(s,PER);const lv=lastVer(s);const auto=machVerFor(s);
     return `<tr onclick="openSite('${s.id}')"><td><span class="nm">${esc(c.nome)}<small>${esc(c.dm||"")} · ${esc(c.am||"")}</small></span></td><td><a class="url" href="${esc(href(s.url))}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(s.url)}</a></td><td>${bON(s.online)}</td>
     <td class="tiny">${s.autorizzato?"Sì":s.autorizzato===false?'<b style="color:var(--neg)">No</b>':"Da verificare"}</td>
-    <td><span class="bd" style="color:${v.k==="ok"?"#3F7F6F":v.k==="draft"?"#B7791F":"#D03F65"}"><span class="d"></span>${v.l}</span>${auto?` <span class="bd" style="color:#4B778F" title="Esito automatico pronto da rivedere">automatica pronta</span>`:""}${MACH.ver&&MACH.ver[s.id]&&MACH.ver[s.id].errore?` <span class="bd" style="color:#A4475F" title="${esc(MACH.ver[s.id].errore)}">automatica non riuscita</span>`:""}</td>
+    <td><span class="bd" style="color:${v.k==="ok"?"#3F7F6F":v.k==="draft"?"#B7791F":"#D03F65"}"><span class="d"></span>${v.l}</span>${auto?` <span class="bd" style="color:#4B778F;cursor:pointer" title="Apri l'esito automatico" onclick="event.stopPropagation();openAuto('${s.id}')">automatica pronta ›</span>`:""}${MACH.ver&&MACH.ver[s.id]&&MACH.ver[s.id].errore?` <span class="bd" style="color:#A4475F" title="${esc(MACH.ver[s.id].errore)}">automatica non riuscita</span>`:""}</td>
     <td>${v.v?bScore(v.v):'<span class="tiny">—</span>'}</td><td class="tiny">${lv?esc(fmtD(lv.data))+" · "+lv.score:"—"}</td>
     <td onclick="event.stopPropagation()"><button class="btn sm ${v.k==="ok"?"ghost":"primary"}" onclick="openReport('${s.id}'${v.v?",'"+v.v.id+"'":""})">${v.k==="ok"?"Apri report":v.k==="draft"?"Continua":"Verifica"}</button></td></tr>`}).join("")}
   </tbody></table>${!rows.length?'<div class="empty">Nessun sito autofinanziato</div>':""}</div>`}
@@ -1352,6 +1352,12 @@ function mailReport(kind){const m=mailParts();const {siteId,rep}=REP;const s=SIT
 
 /* ---------------- verifica automatica (GitHub Actions + Claude API) ---------------- */
 function machVerFor(s){const v=MACH.ver&&MACH.ver[s.id];if(!v||v.errore)return null;const mine=(s.verifiche||[]).some(x=>x.autoAt===v.at);return mine?null:v}
+function autoBox(s){const m=MACH.ver&&MACH.ver[s.id];if(!m)return "";
+  if(m.errore)return `<div class="notebox" style="border-left-color:#A4475F;margin-bottom:10px"><b>Verifica automatica non riuscita</b> · ${locDT(m.at)}<br><span class="tiny">${esc(m.errore.slice(0,200))}</span></div>`;
+  if(!machVerFor(s))return "";
+  return `<div class="notebox" style="border-left-color:#4B778F;background:#EEF4F7;margin-bottom:10px;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><div style="flex:1;min-width:200px"><b>Esito automatico pronto da rivedere</b><br><span class="tiny">Verifica fatta da Claude il ${locDT(m.at)}</span></div><button class="btn primary" onclick="openAuto('${s.id}')">Apri esito</button></div>`}
+function locDT(u){const d=new Date(u+"Z");return isNaN(d)?"":d.toLocaleDateString("it-IT")+" alle "+d.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"})}
+function openAuto(id){openReport(id);loadMachVer(id)}
 async function loadMachVer(siteId){const s=SITX[siteId];const v=MACH.ver[siteId];try{const t=await loadText(DATA_DIR+"verifiche/"+(v.file||siteId+".json"));const j=JSON.parse(t.text);
   if(!REP||REP.siteId!==siteId) openReport(siteId);mergePrefill(REP.rep,Object.assign({metodo:"claude"},j));REP.rep.autoAt=v.at;renderReport();toast("Esito automatico caricato: rivedi le risposte prima di confermare",4500)}catch(e){toast("Esito automatico non leggibile")}}
 async function runClaude(siteId){if(!ghCfg().token){toast("La verifica automatica parte da GitHub: inserisci il token in Impostazioni",4500);return}
