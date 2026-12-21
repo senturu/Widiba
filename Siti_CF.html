@@ -541,7 +541,7 @@ const MOLLA="M1187.1,1058.4c-75.7,0-146.2-41.9-185.1-110.6c-93.6-165.4,51.5-411,
    verifiche semestrali con report, dashboard ed export.
    Funzioni tutte globali (regola della suite). Nessuna dipendenza esterna.
    ===================================================================== */
-const APP_VER="1.6";
+const APP_VER="1.7";
 const APP_BUILD="2026-12-21";
 const APP_NAME="Siti CF · IVASS";
 const DATA_DIR="siti_cf/";
@@ -575,7 +575,7 @@ const ON={online:{l:"Online",c:"#3F7F6F"},manutenzione:{l:"Manutenzione",c:"#B77
 const TIPO={widiba:"Minisito Widiba",auto:"Autofinanziato"};
 
 /* ---------------- checklist verifica siti autofinanziati (v1.0 · 21/12/2026) ---------------- */
-const CHECK_VER="1.2";
+const CHECK_VER="1.3";
 const CHECK=[
  {a:"A",t:"Autorizzazione e perimetro",it:[
   {id:"A1",t:"Il sito è stato autorizzato formalmente da Comunicazione Rete (autorizzazione presente in archivio)",s:"Guida CF 9247D00044 §6.7.4 e §6.8 p.1",b:1,w:6,m:1,h:"Cerca la mail di autorizzazione di Comunicazione Rete. Per un sito nuovo la verifica è preliminare: non vale come autorizzazione."},
@@ -584,10 +584,13 @@ const CHECK=[
  ]},
  {a:"B",t:"Identificazione del consulente",it:[
   {id:"B1",t:"Indica lo status di consulente finanziario abilitato all'offerta fuori sede iscritto all'Albo OCF",s:"Linee guida Assoreti (all. circ. 13/26) art. 8 i)",b:1,w:6,h:"Preferire la denominazione regolamentare «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.»; «monomandatario» da solo non basta."},
-  {id:"B2",t:"Indica la denominazione dell'intermediario per cui opera (Banca Widiba S.p.A.)",s:"Assoreti art. 8 i); Guida CF §5.4",b:0,w:5,h:"Footer chiaro: separare qualifica del CF, intermediario preponente e attività assicurativa. Formule come «Intermediario soggetto alla vigilanza IVASS e Consob» sono ambigue."},
-  {id:"B3",t:"L'iscrizione all'Albo OCF è verificabile (dati corretti, coerenti con l'Albo)",s:"Art. 31 TUF; Albo OCF",b:0,w:3,h:"Controllare numero OCF e matricola RUI sui registri ufficiali; non inserire qualifiche non confermate."},
+  {id:"B2",t:"Indica la denominazione dell'intermediario per cui opera (es. «incaricato da Banca Widiba S.p.A.»)",s:"Assoreti art. 8 i); Guida CF §5.4",b:0,w:5,h:"Formula tipo: «Consulente Finanziario abilitato all'offerta fuori sede, incaricato da Banca Widiba S.p.A.». Footer chiaro: separare qualifica del CF, intermediario preponente e attività assicurativa. Formule come «Intermediario soggetto alla vigilanza IVASS e Consob» sono ambigue."},
+  {id:"B3",t:"Riporta gli estremi dell'iscrizione all'Albo unico dei consulenti finanziari (n. delibera OCF), corretti e coerenti con l'Albo",s:"Art. 31 TUF; Albo OCF",b:0,w:3,h:"Formula tipo: «Iscrizione all'Albo unico dei consulenti finanziari con delibera n. …». Controllare il numero sull'Albo OCF; non inserire qualifiche non confermate."},
   {id:"B4",t:"Non si presenta come consulente indipendente o autonomo, né con qualifiche non possedute",s:"Assoreti art. 8 vii); Reg. Intermediari Consob art. 158",b:1,w:5},
-  {id:"B5",t:"Riporta la partita IVA nella home page",s:"Art. 35 c.1 DPR 633/1972 (Ris. AdE 60/E/2006)",b:0,w:3}
+  {id:"B5",t:"Riporta la partita IVA nella home page",s:"Art. 35 c.1 DPR 633/1972 (Ris. AdE 60/E/2006)",b:0,w:3},
+  {id:"B6",t:"Dichiara il possesso dei requisiti di onorabilità e professionalità (D.M. 472 dell'11/11/1998)",s:"Art. 31 TUF; D.M. 472/1998",b:0,w:2,dal:"1.3",h:"Formula tipo: «In possesso dei requisiti di onorabilità e professionalità (D.M. 472 del 11/11/1998)»."},
+  {id:"B7",t:"Riporta l'iscrizione al RUI IVASS con il numero (sezione E) e l'abilitazione all'esercizio dell'attività in Italia",s:"Reg. IVASS 40/2018 (informativa precontrattuale); RUI IVASS",b:0,w:3,dal:"1.3",h:"Formula tipo: «Intermediario iscritto al RUI con numero di iscrizione E000… e abilitazione all'esercizio dell'attività in Italia». Controllare che il numero coincida con la matricola RUI del CF."},
+  {id:"B8",t:"Riporta la sede legale di Banca Widiba e come presentare reclami (link alla pagina reclami Widiba)",s:"Reg. IVASS 40/2018; Guida CF §6.7",b:0,w:2,dal:"1.3",h:"Formula tipo: «Sede legale: Banca Widiba S.p.A., Via Messina 38, Torre D, Milano» e «Per eventuali reclami: https://www.widiba.it/banca/online/it/reclami»."}
  ]},
  {a:"C",t:"Marchi e riconoscibilità",it:[
   {id:"C1",t:"Logo e marchio Widiba non usati senza autorizzazione scritta della Banca (se il sito non li usa: rispettato)",s:"Guida CF §5.1, §6.7.4; contratto di agenzia art. 2 c.5",b:1,w:5,h:"Se il logo Widiba non compare, il requisito è rispettato: non usarlo è corretto. Non è rispettato solo se il logo o il marchio compaiono senza autorizzazione scritta."},
@@ -627,6 +630,8 @@ const CHECK=[
   {id:"H2",t:"Link funzionanti; analytics, pixel e incorporamenti coerenti con l'informativa",s:"Controllo tecnico",b:0,w:2,h:"Annotare hosting e fornitori (es. Vercel, Wix, WordPress) e i servizi terzi incorporati."}
  ]}
 ];
+function verGE(a,b){const x=String(a||"1.0").split(".").map(Number),y=String(b).split(".").map(Number);for(let i=0;i<Math.max(x.length,y.length);i++){const d=(x[i]||0)-(y[i]||0);if(d)return d>0}return true}
+function inRep(it,rep){return !it.dal||!rep||rep.stato!=="conclusa"||verGE(rep.checkVer,it.dal)}
 const CHECK_ITEMS=CHECK.flatMap(a=>a.it.map(x=>Object.assign({area:a.a,areaT:a.t},x)));
 const ANS={si:{l:"Rispettato",c:"#3F7F6F"},parz:{l:"In parte",c:"#B7791F"},no:{l:"Non rispettato",c:"#A4475F"},na:{l:"Non applicabile",c:"#6F6762"}};
 
@@ -1245,12 +1250,12 @@ const FUNZ=["Comunicazione Rete","Compliance","Legale","Brand e Customer Experie
 const ESITI_MAN={"":"Automatico (dal voto)",off:"Iter chiuso · sito non online",ok:"Conforme / Approvabile",mod:"Con modifiche richieste",ko:"Non conforme / Non approvabile",nv:"Non valutabile · istruttoria incompleta"};
 function funzOf(id){return /^[DG]/.test(id)?"Compliance":/^(E4|F)/.test(id)?(id[0]==="F"?"Tutela Privacy":"Legale"):/^C/.test(id)?"Brand e Customer Experience":"Comunicazione Rete"}
 function scoreOf(rep){let w=0,g=0,ko=false,warn=false,miss=0;
-  CHECK_ITEMS.forEach(it=>{const a=(rep.risposte||{})[it.id];if(!a||!a.v){miss++;return}if(a.v==="na")return;w+=it.w;if(a.v==="si")g+=it.w;else if(a.v==="parz"){g+=it.w/2;if(it.b)warn=true}else if(a.v==="no"&&it.b)ko=true});
+  CHECK_ITEMS.filter(it=>inRep(it,rep)).forEach(it=>{const a=(rep.risposte||{})[it.id];if(!a||!a.v){miss++;return}if(a.v==="na")return;w+=it.w;if(a.v==="si")g+=it.w;else if(a.v==="parz"){g+=it.w/2;if(it.b)warn=true}else if(a.v==="no"&&it.b)ko=true});
   return {score:w?Math.round(g*100/w):0,ko,warn,miss}}
 function esitoKey(rep){const sc=rep.score!=null&&rep.miss!=null?rep:Object.assign({},rep,scoreOf(rep));
   if(rep.esitoMan) return rep.esitoMan;
   const h1=(rep.risposte||{}).H1; if(h1&&h1.v==="no"&&/manutenz|raggiungibil|accessibil/i.test(h1.note||"")) return "nv";
-  const valid=CHECK_ITEMS.filter(i=>{const a=(rep.risposte||{})[i.id];return a&&a.v&&a.v!=="na"}).length; if(valid<CHECK_ITEMS.length*0.5) return "nv";
+  const _its=CHECK_ITEMS.filter(i=>inRep(i,rep));const valid=_its.filter(i=>{const a=(rep.risposte||{})[i.id];return a&&a.v&&a.v!=="na"}).length; if(valid<_its.length*0.5) return "nv";
   if(sc.ko||sc.score<60) return "ko"; if(sc.warn||sc.score<85||(rep.rilievi||[]).some(r=>r.tipo==="obbligatoria")) return "mod"; return "ok"}
 function NVK(k){return k==="nv"||k==="off"}
 const OFFM={offline:"sito offline o dominio inesistente",manutenzione:"sito in manutenzione",irraggiungibile:"sito non raggiungibile"};
@@ -1272,7 +1277,7 @@ function renderReport(){const _db=document.querySelector("#drawer .db");const _t
   _renderReport();REP._rendered=REP.rep.id;if(_top){const n=document.querySelector("#drawer .db");if(n)n.scrollTop=_top}}
 function _renderReport(){const {siteId,rep}=REP;const s=SITX[siteId];const c=CFX[s.cf];const sc=scoreOf(rep);const e=esitoOf(Object.assign({},rep,sc));
   const g=NVK(e.k)?gaugeNV():gauge(sc.score,e.c);
-  const areas=CHECK.map(a=>{const ans=a.it.map(i=>(rep.risposte[i.id]||{}).v);const ok=ans.filter(v=>v==="si").length,no=ans.filter(v=>v==="no").length;
+  const areas=CHECK.map(a0=>{const a=Object.assign({},a0,{it:a0.it.filter(i=>inRep(i,rep))});const ans=a.it.map(i=>(rep.risposte[i.id]||{}).v);const ok=ans.filter(v=>v==="si").length,no=ans.filter(v=>v==="no").length;
     return `<div class="area"><div class="ah">${a.a} · ${esc(a.t)}<span class="c">${ok} rispettati · ${no} non rispettati · ${a.it.length-ans.filter(Boolean).length} da compilare</span></div>${a.it.map(it=>{const r=rep.risposte[it.id]||{};
       return `<div class="req${r.v==="no"?" ko":""}" id="rq_${it.id}"><div class="rt"><span class="rid">${it.id}</span><div class="rx">${esc(it.t)}${it.b?'<span class="blk-b">BLOCCANTE</span>':""}${it.c?'<span class="cond-b">SE APPLICABILE</span>':""}<span class="src">${esc(it.s)} · peso ${it.w}</span>${it.h?`<span class="src" style="color:var(--celeste)">Cosa guardare: ${esc(it.h)}</span>`:""}</div></div>
       <div class="seg">${Object.entries(ANS).map(([k,v])=>`<button data-v="${k}" class="${r.v===k?"on":""}" onclick="setAns('${it.id}','${k}')">${v.l}</button>`).join("")}</div>
@@ -1337,7 +1342,7 @@ function closeReport(){REP=null;closeDrawer()}
 /* stampa / html del report */
 function reportHtml(forMail){const {siteId,rep}=REP;const s=SITX[siteId];const c=CFX[s.cf];const sc=scoreOf(rep);const e=esitoOf(Object.assign({},rep,sc));
   const ff=forMail?"Arial,Helvetica,sans-serif":"var(--tBook),Arial,sans-serif";
-  const rows=CHECK.map(a=>`<tr><td colspan="3" style="background:#EFE9DA;color:#2C2E39;font-weight:bold;padding:7px 9px;font-size:12px">${a.a} · ${esc(a.t)}</td></tr>`+a.it.map(it=>{const r=rep.risposte[it.id]||{};const an=ANS[r.v];
+  const rows=CHECK.map(a0=>Object.assign({},a0,{it:a0.it.filter(i=>inRep(i,rep))})).map(a=>`<tr><td colspan="3" style="background:#EFE9DA;color:#2C2E39;font-weight:bold;padding:7px 9px;font-size:12px">${a.a} · ${esc(a.t)}</td></tr>`+a.it.map(it=>{const r=rep.risposte[it.id]||{};const an=ANS[r.v];
     return `<tr><td style="padding:7px 9px;border-bottom:1px solid #EFE9DA;font-size:12px;vertical-align:top;width:34px;color:#74757F"><b>${it.id}</b></td><td style="padding:7px 9px;border-bottom:1px solid #EFE9DA;font-size:12px;vertical-align:top">${esc(it.t)}${it.b?' <b style="color:#A4475F;font-size:10px">BLOCCANTE</b>':""}<div style="color:#74757F;font-size:10.5px;margin-top:2px">${esc(it.s)}</div>${r.note?`<div style="margin-top:4px;color:#2C2E39;font-size:11.5px;white-space:pre-wrap">${esc(r.note)}${r.ev?"\nEvidenza: "+esc(r.ev):""}</div>`:""}</td><td style="padding:7px 9px;border-bottom:1px solid #EFE9DA;font-size:12px;vertical-align:top;white-space:nowrap;font-weight:bold;color:${an?an.c:"#958B87"}">${an?an.l:"—"}</td></tr>`}).join("")).join("");
   const molla=`<svg viewBox="0 0 2160 1080" width="40" height="20"><path fill="#D03F65" d="${MOLLA}"/></svg>`;
   return `<div style="font-family:${ff};color:#2C2E39;max-width:820px;margin:0 auto">
