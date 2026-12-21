@@ -1,5 +1,5 @@
 {
- "versione": "1.1",
+ "versione": "1.2",
  "aree": [
   {
    "a": "A",
@@ -80,10 +80,11 @@
    "it": [
     {
      "id": "C1",
-     "t": "Logo e marchio Widiba usati solo con autorizzazione scritta della Banca",
+     "t": "Logo e marchio Widiba non usati senza autorizzazione scritta della Banca (se il sito non li usa: rispettato)",
      "s": "Guida CF §5.1, §6.7.4; contratto di agenzia art. 2 c.5",
      "b": 1,
-     "w": 5
+     "w": 5,
+     "h": "Se il logo Widiba non compare, il requisito è rispettato: non usarlo è corretto. Non è rispettato solo se il logo o il marchio compaiono senza autorizzazione scritta."
     },
     {
      "id": "C2",
@@ -94,7 +95,7 @@
     },
     {
      "id": "C3",
-     "t": "Il sito non può essere scambiato per un sito ufficiale della Banca",
+     "t": "Il sito si distingue chiaramente da un sito ufficiale della Banca (non può essere scambiato per Widiba)",
      "s": "Assoreti art. 8 iii)",
      "b": 0,
      "w": 4
