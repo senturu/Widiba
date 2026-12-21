@@ -524,7 +524,7 @@ const MOLLA="M1187.1,1058.4c-75.7,0-146.2-41.9-185.1-110.6c-93.6-165.4,51.5-411,
    verifiche semestrali con report, dashboard ed export.
    Funzioni tutte globali (regola della suite). Nessuna dipendenza esterna.
    ===================================================================== */
-const APP_VER="1.1";
+const APP_VER="1.1.1";
 const APP_BUILD="2026-12-21";
 const APP_NAME="Siti CF · IVASS";
 const DATA_DIR="siti_cf/";
@@ -658,9 +658,22 @@ function stamp(){return today().replace(/-/g,"")}
 function copyText(t,msg){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast(msg||"Copiato negli appunti")).catch(()=>{prompt("Copia il testo:",t)})}
 
 /* ---------------- GitHub ---------------- */
-function ghCfg(){let c={};try{c=JSON.parse(localStorage.getItem("wdb_gh_cfg")||"{}")||{}}catch(e){}
-  return {token:c.token||c.tok||c.pat||"",owner:c.owner||"senturu",repo:c.repo||"Widiba",branch:c.branch||"main"}}
-function ghSetCfg(o){let c={};try{c=JSON.parse(localStorage.getItem("wdb_gh_cfg")||"{}")||{}}catch(e){}Object.assign(c,o);try{localStorage.setItem("wdb_gh_cfg",JSON.stringify(c))}catch(e){}}
+function ghRaw(k){try{return JSON.parse(localStorage.getItem(k)||"{}")||{}}catch(e){return {}}}
+function ghCfg(){const sh=ghRaw("wdb_gh_cfg"),own=ghRaw("siticf_gh_cfg");const c=Object.assign({},sh,own);
+  return {token:own.token||sh.token||sh.tok||sh.pat||"",owner:c.owner||"senturu",repo:c.repo||"Widiba",branch:c.branch||"main",own:!!own.token}}
+function ghSetCfg(o){const c=ghRaw("siticf_gh_cfg");Object.assign(c,o);if(!c.token)delete c.token;try{localStorage.setItem("siticf_gh_cfg",JSON.stringify(c))}catch(e){}}
+async function ghTest(){const el=$("ghRes");const put=(ok,t)=>{if(el)el.innerHTML=`<div class="tiny" style="margin-top:8px;color:${ok?"#3F7F6F":"#A4475F"}">${t}</div>`};
+  const c=ghCfg();if(!c.token)return put(false,"Nessun token inserito.");put(true,"Verifica in corso…");
+  try{const h=ghHdr();const r=await fetch(`https://api.github.com/repos/${c.owner}/${c.repo}`,{headers:h,cache:"no-store"});
+    if(r.status===401)return put(false,"✗ Token non valido o scaduto.");if(!r.ok)return put(false,"✗ La repo "+c.owner+"/"+c.repo+" non è raggiungibile con questo token ("+r.status+").");
+    const j=await r.json();const w=j.permissions&&j.permissions.push;
+    const a=await fetch(`https://api.github.com/repos/${c.owner}/${c.repo}/actions/workflows`,{headers:h,cache:"no-store"});let wf=[];if(a.ok)wf=((await a.json()).workflows||[]).map(x=>x.path.split("/").pop());
+    const need=[WF_VERIFICA,WF_STATO,WF_RUI];const miss=need.filter(x=>!wf.includes(x));
+    const L=[w?"✓ Salvataggio: permesso di scrittura sulla repo":"✗ Salvataggio: il token non ha Contents in scrittura",
+      a.ok?"✓ Automazioni: permesso Actions":"✗ Automazioni: il token non ha il permesso Actions",
+      a.ok?(miss.length?"✗ Nella repo mancano i workflow: "+miss.join(", ")+" (carica il pacchetto)":"✓ Workflow Siti CF presenti nella repo"):""].filter(Boolean);
+    put(w&&a.ok&&!miss.length,L.join("<br>")+(w&&a.ok&&!miss.length?"<br><b>Tutto pronto.</b> La chiave Claude non si vede da qui: se manca, la verifica automatica darà errore su GitHub.":""))}
+  catch(e){put(false,"✗ Errore di rete: "+esc(e.message))}}
 function ghHdr(){const c=ghCfg();const h={"Accept":"application/vnd.github+json"};if(c.token)h.Authorization="Bearer "+c.token;return h}
 async function ghGet(path){const c=ghCfg();
   const r=await fetch(`https://api.github.com/repos/${c.owner}/${c.repo}/contents/${path}?ref=${encodeURIComponent(c.branch)}&t=${Date.now()}`,{headers:ghHdr(),cache:"no-store"});
@@ -1361,10 +1374,10 @@ function viewImp(){const c=ghCfg();
   return `<div class="ph"><div><h1>Impostazioni</h1><hr class="hair"><div class="sub">Utente, archivio, aggiornamento dei dati, automazioni</div></div></div>
   <div class="setg">
    <div class="panel"><div class="pt">Utente</div><label class="lb" style="margin-top:0">Il tuo nome (compare nello storico)</label><input class="inp" id="uName" value="${esc(userName())}"><div class="acts" style="margin-top:10px"><button class="btn sm primary" onclick="lsSet('user',$('uName').value.trim());renderHeader();toast('Nome salvato')">Salva</button></div></div>
-   <div class="panel"><div class="pt">Archivio su GitHub</div><div class="tiny">Stesso token dei converter (salvato solo in questo browser). Serve per salvare e per avviare le verifiche automatiche: permessi <b>Contents</b> e <b>Actions</b> in lettura e scrittura sulla repo.</div>
+   <div class="panel"><div class="pt">Archivio su GitHub</div><div class="tiny">Il token resta solo in questo browser. Serve per salvare e per avviare le verifiche automatiche: permessi <b>Contents</b> e <b>Actions</b> in lettura e scrittura sulla repo. Viene salvato solo per Siti CF: il token degli altri tool non cambia.${c.token&&!c.own?" Ora sta usando il token degli altri tool.":""}</div>
      <div class="row2"><div><label class="lb">Owner</label><input class="inp" id="gOwner" value="${esc(c.owner)}"></div><div><label class="lb">Repository</label><input class="inp" id="gRepo" value="${esc(c.repo)}"></div></div>
      <div class="row2"><div><label class="lb">Branch</label><input class="inp" id="gBr" value="${esc(c.branch)}"></div><div><label class="lb">Token</label><input class="inp" id="gTok" type="password" value="${esc(c.token)}" placeholder="github_pat_…"></div></div>
-     <div class="acts" style="margin-top:10px"><button class="btn sm primary" onclick="ghSetCfg({owner:$('gOwner').value.trim(),repo:$('gRepo').value.trim(),branch:$('gBr').value.trim(),token:$('gTok').value.trim()});toast('Impostazioni salvate');renderSync()">Salva</button><button class="btn sm ghost" onclick="reloadAll()">Ricarica dati</button></div>
+     <div class="acts" style="margin-top:10px"><button class="btn sm primary" onclick="ghSetCfg({owner:$('gOwner').value.trim(),repo:$('gRepo').value.trim(),branch:$('gBr').value.trim(),token:$('gTok').value.trim()});toast('Impostazioni salvate');renderSync();ghTest()">Salva</button><button class="btn sm ghost" onclick="ghTest()">Verifica token</button><button class="btn sm ghost" onclick="reloadAll()">Ricarica dati</button></div><div id="ghRes"></div>
      <div class="tiny" style="margin-top:8px">File: <b>${esc(DATA_PATH)}</b> · caricato da: ${esc(SRC)}</div></div>
    <div class="panel"><div class="pt">Archivio come file (OneDrive)</div><div class="tiny">Senza token puoi lavorare su un file: scaricalo, salvalo su OneDrive e riaprilo da qui.</div>
      <div class="acts" style="margin-top:10px"><button class="btn sm ghost" onclick="downloadArchive()">${ICO.dl}Scarica archivio (.json)</button><button class="btn sm ghost" onclick="pickArchive()">Apri archivio…</button><button class="btn sm ghost" onclick="exportAll()">${ICO.dl}Tutto in Excel</button></div></div>
