@@ -1,0 +1,437 @@
+{
+ "siteId": "a_507b7146",
+ "url": "paolonavacchia.com",
+ "at": "2026-12-21T15:11:28",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://paolonavacchia.com/",
+  "https://paolonavacchia.com/consulente-paolo-navacchia/",
+  "https://paolonavacchia.com/consulente-finanziario-ravenna-settori-lavoro/",
+  "https://paolonavacchia.com/polizza-sulla-vita/",
+  "https://paolonavacchia.com/blog/",
+  "https://paolonavacchia.com/contatti-navacchia-paolo/",
+  "https://paolonavacchia.com/consulente-finanziario-paolo-navacchia-prenota-una-consulenza/",
+  "https://paolonavacchia.com/consulente-finanziario-paolo-navacchia-pianificazione-finanziaria-ravenna/"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [
+   "_GRECAPTCHA",
+   "__cf_bm"
+  ],
+  "tracker": [
+   "Google Maps",
+   "Google Tag Manager"
+  ],
+  "cmp": true,
+  "iframe": [
+   "consentcdn.cookiebot.com",
+   "google.com",
+   "googletagmanager.com"
+  ],
+  "immagini_marchi": [],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://paolonavacchia.com/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "L'autorizzazione di Comunicazione Rete non è verificabile dal sito: da riscontrare in archivio interno.",
+   "ev": "Home: nessun riferimento ad autorizzazione; verifica interna"
+  },
+  "A2": {
+   "v": "si",
+   "note": "Il sito è riferito al solo consulente Paolo Navacchia, con contatti e P.IVA personali. Nota: la pagina Polizza Vita riporta una sede operativa a Cesena, incoerente con Ravenna.",
+   "ev": "Home: «Navacchia Paolo – Copyright 2026 – P.IVA 02560090397»"
+  },
+  "A3": {
+   "v": "parz",
+   "note": "Nessun acquisto online, ma i servizi sono presentati in modo promozionale (collocamento diretto) e c'è il pulsante «Chiedi consulenza» con richiesta di iscrizione per ricevere aggiornamenti. Rischio di sollecitazione.",
+   "ev": "Home: «collocamento diretto di prodotti multibrand»; Contatti: «iscriviti per rimanere sempre aggiornato!»"
+  },
+  "B1": {
+   "v": "parz",
+   "note": "Indica «Consulente Finanziario iscritto all'albo OCF al nr 588» e «mandato BANCA WIDIBA SPA», ma non usa la denominazione regolamentare «abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.». Nella pagina Chi sono compare solo in forma narrativa.",
+   "ev": "Home: «Consulente Finanziario iscritto all'albo OCF al nr 588 dal 29 maggio 2014 mandato BANCA WIDIBA SPA»"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Banca Widiba è citata come «mandato» e «Partner Banca Mandataria»; il termine «partner» è improprio. Nella pagina Polizza Vita compare la formula ambigua «Intermediario soggetto alla vigilanza IVASS e Consob» senza separare qualifica CF, preponente e attività assicurativa. Non c'è un footer chiaro con la denominazione completa.",
+   "ev": "Chi sono: «Partner Banca Mandataria: Banca Widiba»; Polizza vita: «INTERMEDIARIO SOGGETTO ALLA VIGILANZA IVASS E CONSOB»"
+  },
+  "B3": {
+   "v": "na",
+   "note": "Numero OCF 588 e matricola RUI E000556662 riportati, ma la verifica sul registro ufficiale non è possibile dal sito: da riscontrare su Albo OCF.",
+   "ev": "Home: «OCF al nr 588 dal 29 maggio 2014»; Polizza vita: «E000556662»"
+  },
+  "B4": {
+   "v": "si",
+   "note": "Non si presenta come indipendente né con qualifiche non possedute. Da verificare la dicitura «libera professione», che può suggerire autonomia rispetto al mandato.",
+   "ev": "Home: «ho deciso di intraprendere la libera professione»"
+  },
+  "B5": {
+   "v": "si",
+   "note": "Partita IVA presente nel footer di tutte le pagine, inclusa la home.",
+   "ev": "Home: «P.IVA 02560090397»"
+  },
+  "C1": {
+   "v": "si",
+   "note": "Nessun logo Widiba rilevato (immagini_marchi vuoto); Widiba è citata solo testualmente.",
+   "ev": "Segnali tecnici: immagini_marchi []"
+  },
+  "C2": {
+   "v": "si",
+   "note": "Nessun logo di altri intermediari o emittenti rilevato.",
+   "ev": "Segnali tecnici: immagini_marchi []"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Il sito è chiaramente personale (nome del consulente, copyright personale) e non confondibile con il sito della Banca. Si raccomanda comunque un disclaimer esplicito.",
+   "ev": "Home: «Navacchia Paolo – Copyright 2026»"
+  },
+  "C4": {
+   "v": "parz",
+   "note": "Presenta come proprio un «modello di consulenza» e «Il mio metodo» con «architettura aperta e collocamento diretto di prodotti multibrand» e la certificazione UNI-ISO WISE come processo proprio, senza ricondurli al modello Widiba. Rischio di neologismi/descrizione non allineata al modello della Banca.",
+   "ev": "Home: «Il modello di consulenza… un modello basato su architettura aperta e collocamento diretto di prodotti multibrand»"
+  },
+  "D1": {
+   "v": "si",
+   "note": "Nessuna ipotesi di asset allocation o rendimenti specifici rilevata.",
+   "ev": "Tutte le pagine lette"
+  },
+  "D2": {
+   "v": "no",
+   "note": "Il sito suggerisce l'adeguatezza di prodotti e servizi in forma generalizzata («la polizza migliore per te», «le soluzioni migliori», «tutte le migliori alternative di investimento») e presenta la polizza come investimento.",
+   "ev": "Home: «offro ai clienti tutte le migliori alternative di investimento»; Chi sono: «insieme troveremo le soluzioni migliori per le tue esigenze»; Settori: «Ti aiuterò a stilare la polizza migliore per te»"
+  },
+  "D3": {
+   "v": "si",
+   "note": "Nessuna lista di operazioni da effettuare o non effettuare.",
+   "ev": "Tutte le pagine lette"
+  },
+  "D4": {
+   "v": "no",
+   "note": "Le pagine descrivono e promuovono prodotti (fondi e Sicav, pensione integrativa, polizze vita con garanzie) con call to action, configurando offerta/sollecitazione. In particolare la pagina Polizza Vita pubblicizza garanzie e invita alla stipula.",
+   "ev": "Polizza vita: «Le mie garanzie… Decesso… Invalidità totale permanente… Complementare infortuni»; Settori: «Sono in grado di offrirvi una vasta gamma di soluzioni di investimento e strategie»"
+  },
+  "D5": {
+   "v": "no",
+   "note": "Claim che suggeriscono risultati certi o rassicuranti: «in totale sicurezza», «non saranno più un problema», «non dovrai più preoccuparti», «potenzialmente molto redditizia», «vero investimento… far fruttare i propri risparmi». Nessuna avvertenza sul rischio di perdita.",
+   "ev": "Chi sono: «investimento per il tuo capitale in totale sicurezza e trasparenza»; «Non dovrai più preoccuparti»; Settori: «forma di investimento, potenzialmente molto redditizia»"
+  },
+  "D6": {
+   "v": "parz",
+   "note": "Nessun commento sulla Banca, ma sulla pagina Polizza Vita sono riportati contenuti sulla Banca (sede, modalità reclami, link al sito Widiba) e una sede operativa non coerente con il consulente.",
+   "ev": "Polizza vita: «Banca Widiba sede legale via Messina, 38 - Torre D - MILANO; sede operativa consulente: via G. Finali 60 - Cesena»"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "La home propone «Dopo 30 anni di lavoro presso un istituto di credito di primaria importanza» (riferimento implicito ad altro intermediario, accettabile come CV ma da non enfatizzare) e «le migliori alternative di investimento» implica un confronto con altri prodotti. Nessun commento esplicito su terzi.",
+   "ev": "Home: «Dopo 30 anni di lavoro presso un istituto di credito di primaria importanza, a livello nazionale ed internazionale»"
+  },
+  "D8": {
+   "v": "si",
+   "note": "Nessun dato di bilancio o informativa finanziaria non prevista.",
+   "ev": "Tutte le pagine lette"
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Oltre a profilo e CV sono presenti pagine di descrizione di prodotti/servizi finanziari e assicurativi con contenuti promozionali; il blog risulta vuoto e la pagina «Lezioni» non è stata letta.",
+   "ev": "Settori d'interesse: «Fondi e Sicav… Polizza Vita… Pensione Integrativa»; Blog: nessun articolo"
+  },
+  "E2": {
+   "v": "na",
+   "note": "Il blog non contiene articoli e non ci sono notizie da valutare; la pagina Lezioni non è stata letta.",
+   "ev": "Blog: pagina vuota"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "Certificazione ISO-WISE dichiarata con riferimenti a norme UNI TS 11348:2010 e UNI ISO 22222:2008 (possibili obsolete); incoerenze anagrafiche: «30 anni» (Home) vs «36 anni» (Chi sono) vs «40 anni di lavoro». Verificare aggiornamento e possesso della certificazione.",
+   "ev": "Home: «Dopo 30 anni di lavoro»; Chi sono: «Dopo aver lavorato per 36 anni»; contatore «40 Anni di lavoro»"
+  },
+  "E4": {
+   "v": "na",
+   "note": "Non verificabile dal testo la titolarità di immagini e contenuti; la pagina di errore 404 mostra testo template in inglese, segno di contenuti non rifiniti.",
+   "ev": "Pagina 404: «This is somewhat embarrassing, isn't it?»"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale, ordine pubblico o legato ad attività politiche/religiose.",
+   "ev": "Tutte le pagine lette"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Nessun canale social collegato rilevato.",
+   "ev": "Nessun link social nel testo"
+  },
+  "F1": {
+   "v": "parz",
+   "note": "L'informativa privacy è richiamata nei form («Acconsento alla vostra informativa sulla privacy. Leggi tutto») ma la pagina non è tra quelle lette: titolare, finalità, basi giuridiche, conservazione e diritti non verificabili.",
+   "ev": "Contatti: «*Acconsento alla vostra informativa sulla privacy. Leggi tutto»"
+  },
+  "F2": {
+   "v": "no",
+   "note": "Prima del consenso risultano cookie _GRECAPTCHA e __cf_bm; sono caricati Google Tag Manager e Google Maps. Il banner ha Rifiuta ma il testo dichiara condivisione con partner di analisi, pubblicità e social media (Marketing) non coerente con i soli servizi osservati. Verificare che GTM e Maps non partano prima del consenso.",
+   "ev": "Segnali tecnici: cookie_prima_del_consenso [_GRECAPTCHA, __cf_bm]; tracker [Google Maps, Google Tag Manager]"
+  },
+  "F3": {
+   "v": "parz",
+   "note": "Nessun dato personale di clienti pubblicato. Il form ha richiamo all'informativa, ma contiene una casella preselezionata o proposta per email promozionali («Voglio ricevere email promozionali… prodotti, l'azienda») con possibile profilo di marketing non ammesso/da chiarire.",
+   "ev": "Contatti: «Voglio ricevere email promozionali che riguardano i prodotti, l'azienda e altro.»"
+  },
+  "G1": {
+   "v": "si",
+   "note": "Il sito promuove polizze vita; dominio presente nel RUI come da dato fornito. La pagina «IVASS e reclami» da sola non lo prova, ma il riscontro sul RUI è positivo. Nota: il consulente è dichiarato iscritto con matricola E000556662.",
+   "ev": "Dato di input: «Dominio presente nel RUI IVASS: sì»; Polizza vita: «E000556662»"
+  },
+  "G2": {
+   "v": "parz",
+   "note": "Presenti matricola RUI, link RUI, reclami (Banca, PEC, IVASS/Consob) e rinvio ai DIP aggiuntivi. Mancano: l'indicazione dell'attività assicurativa esercitata e l'impresa/prodotto distribuito, la segnalazione di eventuali conflitti, l'Arbitro Assicurativo (ACF/IVASS) aggiornato, e la sede operativa indicata (Cesena) è incoerente con Ravenna. Formula ambigua sull'intermediario.",
+   "ev": "Polizza vita: «Qualora non dovesse ritenersi soddisfatto… rivolgersi all'IVASS o alla Consob»; «sede operativa consulente: via G. Finali 60 - Cesena»"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online, HTTP 200, HTTPS attivo.",
+   "ev": "Segnali tecnici: https true, stato online, http 200"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Una pagina del sito (consulente-finanziario-paolo-navacchia-pianificazione-finanziaria-ravenna) restituisce 404 con testo in inglese. Servizi terzi: Cookiebot (CMP), Google Tag Manager, Google Maps, reCAPTCHA; sito realizzato da MG Group Italia (hosting non rilevato). Coerenza con informativa da verificare.",
+   "ev": "Pagina 404: «NOT FOUND»; Segnali tecnici: iframe consentcdn.cookiebot.com, google.com, googletagmanager.com"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "D5",
+   "sez": "Home / Chi sono",
+   "testo": "investimento per il tuo capitale in totale sicurezza e trasparenza",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Presentare gli obiettivi di consulenza senza promettere sicurezza: «Ti accompagno nella valutazione della tua situazione economico-patrimoniale, nel rispetto della normativa e con trasparenza su costi e rischi. Ogni investimento comporta rischi, inclusa la possibile perdita del capitale.»",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/consulente-paolo-navacchia/"
+  },
+  {
+   "req": "D5",
+   "sez": "Chi sono",
+   "testo": "Non dovrai più preoccuparti, perché insieme troveremo le soluzioni migliori per le tue esigenze.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "«Con un confronto professionale approfondiremo le tue esigenze, secondo gli strumenti e i servizi offerti da Banca Widiba, tenendo conto di profilo, obiettivi e rischi.»",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/consulente-paolo-navacchia/"
+  },
+  {
+   "req": "D5",
+   "sez": "Chi sono",
+   "testo": "Il checkup finanziario, le pensioni integrative, le polizze vita, i fondi Sicav e la pianificazione finanziaria non saranno più un problema se seguirai le mie indicazioni.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "«Mi occupo di checkup finanziario, previdenza integrativa, polizze vita, fondi e Sicav e pianificazione finanziaria, aiutando i clienti a comprendere caratteristiche, costi e rischi.»",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/consulente-paolo-navacchia/"
+  },
+  {
+   "req": "D5",
+   "sez": "Settori d'interesse",
+   "testo": "Si tratta di una forma di investimento, potenzialmente molto redditizia.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare il riferimento alla redditività. Testo suggerito: «La polizza vita è un contratto assicurativo; alcune tipologie hanno anche componenti di risparmio o investimento, con costi e rischi descritti nella documentazione precontrattuale (DIP/KID).»",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/consulente-finanziario-ravenna-settori-lavoro/"
+  },
+  {
+   "req": "D5",
+   "sez": "Polizza Vita",
+   "testo": "In realtà va considerata come un vero investimento, uno strumento per far fruttare i propri risparmi.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "«La polizza vita è un contratto assicurativo con finalità di protezione; alcune tipologie possono avere componenti di risparmio o investimento, con rischi e costi indicati nei documenti informativi.»",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/polizza-sulla-vita/"
+  },
+  {
+   "req": "D2",
+   "sez": "Home / Settori / Polizza Vita",
+   "testo": "offro ai clienti tutte le migliori alternative di investimento; Ti aiuterò a stilare la polizza migliore per te; vi aiuterò a scegliere il prodotto più adeguato alle vostre necessità",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere l'indicazione di «migliori» soluzioni/prodotti adeguati. Testo suggerito: «Ascolto le tue esigenze e ti illustro, nell'ambito dell'offerta di Banca Widiba, le caratteristiche, i costi e i rischi dei servizi disponibili.»",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/"
+  },
+  {
+   "req": "D4",
+   "sez": "Polizza Vita",
+   "testo": "Le mie garanzie: Decesso… Invalidità totale permanente… Complementare infortuni… viene garantito un risarcimento di capitale pari a due volte il suo valore",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare le «mie garanzie» e la descrizione di prestazioni specifiche, che sono dell'impresa assicurativa. Limitare a una presentazione generale dell'ambito di attività e rinviare alla documentazione ufficiale (DIP/DIP aggiuntivo) dell'impresa.",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/polizza-sulla-vita/"
+  },
+  {
+   "req": "D4",
+   "sez": "Settori d'interesse",
+   "testo": "Sono in grado di offrirvi una vasta gamma di soluzioni di investimento e strategie.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Mi occupo di consulenza in materia di investimenti, nell'ambito dell'offerta di Banca Widiba, previa valutazione del profilo del cliente.»",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/consulente-finanziario-ravenna-settori-lavoro/"
+  },
+  {
+   "req": "A3",
+   "sez": "Home / Contatti",
+   "testo": "collocamento diretto di prodotti multibrand; Richiedi qualsiasi tipo di informazione e iscriviti per rimanere sempre aggiornato!",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare «collocamento diretto di prodotti multibrand» e ogni riferimento a vendita; sostituire con: «Ti presento i servizi di consulenza finanziaria offerti da Banca Widiba.» Sul form, limitare alla richiesta di contatto.",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/"
+  },
+  {
+   "req": "B1",
+   "sez": "Home e footer",
+   "testo": "Consulente Finanziario iscritto all'albo OCF al nr 588 dal 29 maggio 2014 mandato BANCA WIDIBA SPA",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Paolo Navacchia – Consulente finanziario abilitato all'offerta fuori sede, iscritto all'Albo OCF al n. 588 dal 29/05/2014, operante per conto di Banca Widiba S.p.A.»",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/"
+  },
+  {
+   "req": "B2",
+   "sez": "Chi sono / Polizza Vita",
+   "testo": "Partner Banca Mandataria: Banca Widiba; INTERMEDIARIO SOGGETTO ALLA VIGILANZA IVASS E CONSOB",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Inserire un footer unico: «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A. (sede legale via Messina 38, Milano). Iscritto al RUI n. E000556662 per l'attività di distribuzione assicurativa.» Eliminare «Partner» e la formula ambigua.",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/consulente-paolo-navacchia/"
+  },
+  {
+   "req": "C4",
+   "sez": "Home",
+   "testo": "Il modello di consulenza… un modello basato su architettura aperta e collocamento diretto di prodotti multibrand",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Rimuovere la descrizione di un modello proprio e fare riferimento esclusivamente al modello di servizio di Banca Widiba, con le sue denominazioni ufficiali.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://paolonavacchia.com/"
+  },
+  {
+   "req": "D6",
+   "sez": "Polizza Vita",
+   "testo": "Banca Widiba sede legale via Messina, 38 - Torre D - MILANO; sede operativa consulente: via G. Finali 60 - Cesena",
+   "rischio": "basso",
+   "tipo": "obbligatoria",
+   "sost": "Correggere la sede operativa con quella reale (Via Alfredo Oriani 5/7, Ravenna) e mantenere solo i dati identificativi della Banca strettamente necessari (denominazione e rinvio al sito reclami).",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/polizza-sulla-vita/"
+  },
+  {
+   "req": "D7",
+   "sez": "Home",
+   "testo": "Dopo 30 anni di lavoro presso un istituto di credito di primaria importanza, a livello nazionale ed internazionale",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "«Ho maturato oltre trent'anni di esperienza nel settore bancario prima di operare come consulente finanziario abilitato all'offerta fuori sede.»",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/"
+  },
+  {
+   "req": "E1",
+   "sez": "Settori d'interesse",
+   "testo": "Pagine di descrizione di Fondi e Sicav, Pensione Integrativa, Polizza Vita, Checkup Finanziario aziendale",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Ridurre le pagine a profilo/CV/presentazione e a notizie finanziarie con fonte indicata. Eliminare le descrizioni commerciali dei prodotti e il «checkup» per aziende, non coerente con il mandato.",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/consulente-finanziario-ravenna-settori-lavoro/"
+  },
+  {
+   "req": "E3",
+   "sez": "Home / Chi sono",
+   "testo": "Dopo 30 anni di lavoro… 36 anni… 40 Anni di lavoro; certificazione UNI-ISO WISE (UNI TS 11348:2010; UNI ISO 22222:2008)",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Uniformare i dati anagrafici (anni di esperienza) e fornire evidenza della certificazione WISE in corso di validità, con ente certificatore e data; aggiornare o rimuovere i riferimenti normativi UNI.",
+   "funz": "Compliance",
+   "ev": "https://paolonavacchia.com/consulente-paolo-navacchia/"
+  },
+  {
+   "req": "F2",
+   "sez": "Tutto il sito",
+   "testo": "Cookie _GRECAPTCHA e __cf_bm prima del consenso; Google Tag Manager e Google Maps presenti",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Bloccare GTM e Google Maps fino al consenso (blocco preventivo tramite Cookiebot); mantenere prima del consenso solo cookie tecnici documentati nel banner; allineare il testo del banner ai servizi realmente usati (eliminare riferimenti a pubblicità/social se non presenti).",
+   "funz": "Tutela Privacy",
+   "ev": "https://paolonavacchia.com/"
+  },
+  {
+   "req": "F1",
+   "sez": "Contatti / Chiedi consulenza",
+   "testo": "*Acconsento alla vostra informativa sulla privacy. Leggi tutto",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Pubblicare una informativa privacy completa (titolare, finalità, basi giuridiche, conservazione, destinatari, diritti, DPO se presente) e collegarla correttamente dai form e dal footer.",
+   "funz": "Tutela Privacy",
+   "ev": "https://paolonavacchia.com/contatti-navacchia-paolo/"
+  },
+  {
+   "req": "F3",
+   "sez": "Contatti / Chiedi consulenza",
+   "testo": "Voglio ricevere email promozionali che riguardano i prodotti, l'azienda e altro.",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere o rendere separato e facoltativo (non preselezionato) il consenso a comunicazioni promozionali; evitare formulazioni su «prodotti» e «azienda». Testo: «Acconsento a essere ricontattato in merito alla mia richiesta.»",
+   "funz": "Tutela Privacy",
+   "ev": "https://paolonavacchia.com/consulente-finanziario-paolo-navacchia-prenota-una-consulenza/"
+  },
+  {
+   "req": "G2",
+   "sez": "Polizza Vita",
+   "testo": "INTERMEDIARIO SOGGETTO ALLA VIGILANZA IVASS E CONSOB… rivolgersi all'IVASS o alla Consob",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Integrare le informazioni IVASS: indicare chiaramente l'attività assicurativa svolta e per conto di quale intermediario/impresa, la sezione RUI, i riferimenti aggiornati ai sistemi di reclamo e all'Arbitro Assicurativo, e correggere la sede operativa.",
+   "funz": "Legale",
+   "ev": "https://paolonavacchia.com/polizza-sulla-vita/"
+  },
+  {
+   "req": "H2",
+   "sez": "URL consulente-finanziario-paolo-navacchia-pianificazione-finanziaria-ravenna",
+   "testo": "NOT FOUND – This is somewhat embarrassing, isn't it?",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Rimuovere i link interni rotti o ripristinare la pagina; personalizzare la pagina 404 in italiano con link alla home.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://paolonavacchia.com/consulente-finanziario-paolo-navacchia-pianificazione-finanziaria-ravenna/"
+  }
+ ],
+ "sintesi": "Il sito è raggiungibile e riferito a un solo consulente, con RUI e P.IVA presenti, ma presenta rilievi certi e bloccanti sui contenuti: claim che suggeriscono sicurezza e risultati («in totale sicurezza», «non saranno più un problema», «potenzialmente molto redditizia»), presentazione promozionale di prodotti e garanzie assicurative, formule di «soluzioni/polizza migliore per te» che equivalgono a raccomandazioni generalizzate. Sono inoltre certi i rilievi privacy (cookie _GRECAPTCHA e __cf_bm prima del consenso, GTM e Maps, consenso promozionale) e sulla qualifica/denominazione della Banca (non conforme a B1/B2). Da approfondire: autorizzazione A1 in archivio, verifica sul registro OCF/RUI, contenuto della pagina Lezioni e dell'informativa privacy non letti, certificazione WISE.",
+ "richieste": "• Rimuovere o riformulare i claim su sicurezza e risultati (D5) con i testi sostitutivi proposti, senza affidarsi alla sola dicitura di rischio.\n• Eliminare le «Le mie garanzie» e le descrizioni commerciali di fondi/Sicav, pensione integrativa e polizze vita; ridurre il sito a profilo/CV/presentazione e notizie con fonte.\n• Eliminare le espressioni «migliori alternative/polizza migliore per te/prodotto più adeguato» e «collocamento diretto di prodotti multibrand».\n• Adottare la denominazione «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.» in home e footer; eliminare «Partner Banca Mandataria» e la formula «Intermediario soggetto alla vigilanza IVASS e Consob».\n• Correggere la sede operativa (Cesena vs Ravenna) e uniformare gli anni di esperienza (30/36/40).\n• Bloccare GTM e Google Maps fino al consenso, verificare i cookie _GRECAPTCHA e __cf_bm e allineare il testo del banner ai servizi realmente presenti.\n• Pubblicare l'informativa privacy completa e rimuovere/separare il consenso alle email promozionali nei form.\n• Integrare l'informativa assicurativa (attività svolta, impresa, reclami, Arbitro Assicurativo) e fornire evidenza della certificazione WISE.\n• Sistemare la pagina 404 e i link interni rotti; comunicare l'esito dell'autorizzazione A1 di Comunicazione Rete.",
+ "uso": {
+  "input_tokens": 12762,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 10225,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
