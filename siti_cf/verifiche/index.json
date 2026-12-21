@@ -33,5 +33,10 @@
   "at": "2026-12-21T14:23:37",
   "file": "a_fb04dae7.json",
   "url": "www.tradingudine.com"
+ },
+ "a_acc9fdfd": {
+  "at": "2026-12-21T14:29:29",
+  "url": "www.zadropaolo.it",
+  "errore": "Risposta di Claude non leggibile: stop_reason=max_tokens tipi=['thinking', 'text'] testo='{\"risposte\":{\\n\"A1\":{\"v\":\"na\",\"note\":\"L\\'autorizzazione di Comunicazione Rete non è verificabile dal sito. Da controllare in archivio. Non vale come autorizzazione.\",\"ev\":\"Intero sito: nessun riferimento ad aut"
  }
 }
