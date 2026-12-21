@@ -1,0 +1,383 @@
+{
+ "siteId": "a_43711bb0",
+ "url": "mauriziomattei.it",
+ "at": "2026-12-21T15:08:42",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://mauriziomattei.it/",
+  "https://mauriziomattei.it/blog"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [
+   "PHPSESSID",
+   "_GRECAPTCHA",
+   "__cf_bm",
+   "ps_rettime",
+   "ps_returns"
+  ],
+  "tracker": [
+   "Google Maps"
+  ],
+  "cmp": true,
+  "iframe": [
+   "google.com"
+  ],
+  "immagini_marchi": [
+   "https://chart.apis.google.com/chart?cht=qr&chs=200x200&chld=L&choe=UTF-8&chl=BEGIN%3AVCARD%0AVERSION%3A3.0%0AN%3AMattei%"
+  ],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://mauriziomattei.it/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "Autorizzazione interna di Comunicazione Rete non verificabile dal sito: da riscontrare in archivio.",
+   "ev": "Home: nessun elemento verificabile dal sito"
+  },
+  "A2": {
+   "v": "parz",
+   "note": "Il sito è personale (Maurizio Mattei), ma indica due uffici (Medicina e Bologna) con recapiti propri: da verificare che siano uffici dello stesso CF e non di più CF.",
+   "ev": "Blog/Contatti: «Ufficio 1 Via Orlando Argentesi 26/a» e «Ufficio 2 P.zza Galileo, 6 Bologna»"
+  },
+  "A3": {
+   "v": "si",
+   "note": "Nessuna sottoscrizione, acquisto o preventivo online; solo form di contatto per un appuntamento.",
+   "ev": "Blog/Contatti: «Per una prima consulenza, scrivimi! ti contatterò molto presto per concordare data e luogo»"
+  },
+  "B1": {
+   "v": "parz",
+   "note": "Indica iscrizione all'Albo OCF (n. 11776) e mandato Widiba, ma non usa la denominazione regolamentare «abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.».",
+   "ev": "Home: «Consulente Finanziario su mandato di Banca Widiba Spa»; Blog: «Consulente Finanziario Iscritto all'Albo dei Consulenti Finanziari … Numero 11776»"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Banca Widiba compare come sede legale, ma il footer riporta la formula ambigua «Intermediario soggetto alla vigilanza IVASS e CONSOB» senza separare qualifica del CF, preponente e attività assicurativa.",
+   "ev": "Blog/Contatti: «Intermediario soggetto alla vigilanza IVASS e CONSOB; Sede legale: Banca Widiba, via Messina n.38»"
+  },
+  "B3": {
+   "v": "parz",
+   "note": "Numero OCF e data di iscrizione sono riportati con link al sito OCF; la coerenza con l'Albo non è verificabile dal sito e va controllata. Matricola RUI E000070587 coerente con quella indicata.",
+   "ev": "Blog: «Iscrizione Numero 11776 del 07/01/1999 … https://www.organismocf.it»"
+  },
+  "B4": {
+   "v": "no",
+   "note": "Si definisce «indipendente» pur essendo CF monomandatario di Banca Widiba: qualifica non posseduta e fuorviante.",
+   "ev": "Home: «Offro un servizio di consulenza dedicato, professionale e indipendente»"
+  },
+  "B5": {
+   "v": "parz",
+   "note": "La P.IVA è presente (01766771206) ma solo nel footer della pagina Blog/Contatti; nella home analizzata non compare.",
+   "ev": "Blog: «P.Iva 01766771206»; Home: assente"
+  },
+  "C1": {
+   "v": "si",
+   "note": "Nessun logo Widiba rilevato nel testo né tra le immagini; solo il nome della Banca in forma testuale.",
+   "ev": "Segnali tecnici: unica immagine è un QR vCard"
+  },
+  "C2": {
+   "v": "si",
+   "note": "Nessun logo o marchio di altri intermediari o emittenti rilevato.",
+   "ev": "Segnali tecnici immagini_marchi: solo QR chart.apis.google.com"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Il sito è chiaramente personale (nome, studio, recapiti propri) e non riproduce il sito della Banca.",
+   "ev": "Home: «Maurizio Mattei - Personal Advisor»"
+  },
+  "C4": {
+   "v": "parz",
+   "note": "«Personal Advisor» è usato come denominazione dell'attività in luogo della qualifica regolamentare; da verificare se coincide con la terminologia ammessa da Widiba.",
+   "ev": "Home: «maurizio mattei Personal Advisor»"
+  },
+  "D1": {
+   "v": "si",
+   "note": "Nessuna ipotesi di asset allocation o rendimenti. La sezione «I MIEI NUMERI» è vuota nel testo estratto: da verificare online.",
+   "ev": "Home: «I MIEI NUMERI» senza contenuto"
+  },
+  "D2": {
+   "v": "parz",
+   "note": "Offre «soluzioni personalizzate» e «migliori strumenti tecnici» in modo generico, senza raccomandazioni specifiche; il claim è però promozionale (vedi D5).",
+   "ev": "Home: «accompagnarlo al raggiungimento dei suoi progetti di vita attraverso soluzioni personalizzate»"
+  },
+  "D3": {
+   "v": "si",
+   "note": "Nessuna lista di operazioni da fare o non fare.",
+   "ev": "Home e Blog: assente"
+  },
+  "D4": {
+   "v": "si",
+   "note": "Nessuna sollecitazione al pubblico risparmio né offerta di prodotti specifici.",
+   "ev": "Home: disclaimer «Non costituiscono né una richiesta, né un'offerta o raccomandazione»"
+  },
+  "D5": {
+   "v": "no",
+   "note": "Il claim garantisce un risultato («garantisco … la corretta ripartizione … per la protezione e ottimizzazione di tutto il patrimonio»); il disclaimer non lo neutralizza. «Punto di riferimento per ogni esigenza … dalla più semplice alla più complessa» è un'affermazione assoluta.",
+   "ev": "Home: «garantisco, nel tempo, ai miei clienti, la corretta ripartizione delle risorse per la protezione e ottimizzazione di tutto il patrimonio»"
+  },
+  "D6": {
+   "v": "si",
+   "note": "Nessun commento o dato sulla Banca, oltre ai riferimenti istituzionali (sede, reclami).",
+   "ev": "Home e Blog"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "Nessun commento esplicito su altri intermediari, ma il riferimento a «migliori strumenti tecnici disponibili» e «team di professionisti» è un'implicita superiorità non circostanziata.",
+   "ev": "Home: «con l'ausilio dei migliori strumenti tecnici disponibili»"
+  },
+  "D8": {
+   "v": "si",
+   "note": "Nessuna informativa finanziaria (bilanci, dati) pubblicata.",
+   "ev": "Home e Blog"
+  },
+  "E1": {
+   "v": "si",
+   "note": "I contenuti sono profilo, specializzazioni e contatti; il blog è vuoto.",
+   "ev": "Blog: «Sto elaborando il mio primo articolo, torna a trovarmi presto»"
+  },
+  "E2": {
+   "v": "na",
+   "note": "Nessuna notizia o articolo pubblicato; la sezione «Finanza Live» non è stata letta e va verificata.",
+   "ev": "Blog: nessun articolo; menu «FINANZA LIVE» non letto"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "Anzianità (dal 1996) e aree di specializzazione dichiarate; la pagina Curriculum non è stata letta, quindi certificazioni e abilitazioni non verificabili. Voci come «Servizi Fiduciari» e «Gestioni Patrimoniali» vanno ricondotte a ciò che il CF è abilitato a offrire per Widiba.",
+   "ev": "Home: «Le mie principali aree di specializzazione sono: Pianificazione Finanziaria, Passaggio Generazionale, Servizi Fiduciari, Gestioni Patrimoniali…»"
+  },
+  "E4": {
+   "v": "na",
+   "note": "Nessun contenuto protetto rilevato nel testo; immagini e video non verificabili da testo.",
+   "ev": "Home e Blog: nessuna evidenza"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale o con legami politici/religiosi.",
+   "ev": "Home e Blog"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Nessun canale social collegato rilevato.",
+   "ev": "Home e Blog: nessun link social"
+  },
+  "F1": {
+   "v": "parz",
+   "note": "Esiste una casella «Ho letto e compreso l'informativa sulla Privacy», ma il testo dell'informativa (titolare, finalità, basi, conservazione, diritti) non è stato letto: da verificare.",
+   "ev": "Blog/Contatti: «Ho letto e compreso l'informativa sulla Privacy»"
+  },
+  "F2": {
+   "v": "no",
+   "note": "Cookie non tecnici/di terze parti (_GRECAPTCHA, __cf_bm, ps_rettime, ps_returns) risultano impostati prima del consenso; banner con solo «OK», senza «Rifiuta»; Google Maps incorporato.",
+   "ev": "Home: «OK» come unico pulsante; segnali tecnici cookie_prima_del_consenso, tracker Google Maps, iframe google.com"
+  },
+  "F3": {
+   "v": "si",
+   "note": "Nessun dato personale di clienti pubblicato; il form di contatto ha checkbox sull'informativa.",
+   "ev": "Blog: «Ho letto e compreso l'informativa sulla Privacy»"
+  },
+  "G1": {
+   "v": "si",
+   "note": "Il sito parla di attività assicurativa e il dominio è presente nel RUI IVASS (dato fornito).",
+   "ev": "Home: «Opero nel settore finanziario e assicurativo»; dato: dominio presente nel RUI"
+  },
+  "G2": {
+   "v": "parz",
+   "note": "Sono riportati reclami e rinvio a IVASS/Consob, ma non l'Arbitro Assicurativo né dati completi sull'intermediario assicurativo (sezioni RUI, ruolo, impresa/e).",
+   "ev": "Blog: «il contraente ha facoltà di rivolgersi all'IVASS o alla Consob»"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online, HTTP 200 e HTTPS attivo.",
+   "ev": "Segnali tecnici: https true, http 200"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Google Maps/iframe Google e reCAPTCHA incorporati; coerenza con l'informativa/cookie policy non verificata. Piattaforma «Powered by PromoBulls». QR code generato tramite chart.apis.google.com (servizio deprecato).",
+   "ev": "Segnali tecnici: tracker Google Maps, iframe google.com; footer «Powered by PromoBulls»"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "B4",
+   "sez": "Home - Chi sono",
+   "testo": "Offro un servizio di consulenza dedicato, professionale e indipendente.",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Offro un servizio di consulenza dedicato e professionale, quale consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.",
+   "funz": "Compliance",
+   "ev": "https://mauriziomattei.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home - Chi sono",
+   "testo": "Solo in questo modo garantisco, nel tempo, ai miei clienti, la corretta ripartizione delle risorse per la protezione e ottimizzazione di tutto il patrimonio, finanziario e non",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Mi impegno a supportare i miei clienti nell'analisi della loro situazione e nella valutazione delle scelte più coerenti con obiettivi, esigenze e profilo di rischio, senza alcuna garanzia di risultato.",
+   "funz": "Compliance",
+   "ev": "https://mauriziomattei.it/"
+  },
+  {
+   "req": "D5",
+   "sez": "Home - Chi sono",
+   "testo": "per essere il punto di riferimento per ogni esigenza finanziaria, assicurativa e previdenziale, dalla più semplice alla più complessa",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "per offrire un servizio di consulenza aggiornato sulle esigenze finanziarie, assicurative e previdenziali della clientela.",
+   "funz": "Compliance",
+   "ev": "https://mauriziomattei.it/"
+  },
+  {
+   "req": "F2",
+   "sez": "Banner cookie / tutto il sito",
+   "testo": "Banner con solo «OK»; cookie _GRECAPTCHA, __cf_bm, ps_rettime, ps_returns presenti prima del consenso; Google Maps incorporato",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Banner con pulsanti «Accetta» e «Rifiuta» di pari evidenza; blocco preventivo di mappe e cookie non tecnici fino al consenso; classificazione dei cookie nella cookie policy.",
+   "funz": "Tutela Privacy",
+   "ev": "https://mauriziomattei.it/"
+  },
+  {
+   "req": "B1",
+   "sez": "Home e footer Contatti",
+   "testo": "Consulente Finanziario su mandato di Banca Widiba Spa",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Consulente finanziario abilitato all'offerta fuori sede, iscritto all'Albo OCF n. 11776, operante per conto di Banca Widiba S.p.A.",
+   "funz": "Compliance",
+   "ev": "https://mauriziomattei.it/"
+  },
+  {
+   "req": "B2",
+   "sez": "Footer Contatti",
+   "testo": "Intermediario soggetto alla vigilanza IVASS e CONSOB",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Consulente finanziario abilitato all'offerta fuori sede per conto di Banca Widiba S.p.A. (Banca soggetta alla vigilanza di Banca d'Italia e Consob). Attività di distribuzione assicurativa svolta per conto di Banca Widiba S.p.A., iscritta al RUI sezione D; il CF è iscritto al RUI con matricola E000070587.",
+   "funz": "Compliance",
+   "ev": "https://mauriziomattei.it/blog"
+  },
+  {
+   "req": "B3",
+   "sez": "Footer Contatti",
+   "testo": "Iscrizione Numero 11776 del 07/01/1999",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare dati OCF e RUI sui registri ufficiali e mantenere i link attivi.",
+   "funz": "Compliance",
+   "ev": "https://mauriziomattei.it/blog"
+  },
+  {
+   "req": "B5",
+   "sez": "Home",
+   "testo": "P.Iva presente solo nel footer di Blog/Contatti",
+   "rischio": "basso",
+   "tipo": "obbligatoria",
+   "sost": "Inserire «P.IVA 01766771206» nel footer della home page.",
+   "funz": "Compliance",
+   "ev": "https://mauriziomattei.it/"
+  },
+  {
+   "req": "A2",
+   "sez": "Footer Contatti",
+   "testo": "Ufficio 1 Via Orlando Argentesi, 26/a Medicina; Ufficio 2 P.zza Galileo, 6 Bologna",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "Chiarire che entrambe sono sedi operative dello stesso consulente (es. «Sedi di Maurizio Mattei») e verificarne la regolarità.",
+   "funz": "Compliance",
+   "ev": "https://mauriziomattei.it/blog"
+  },
+  {
+   "req": "C4",
+   "sez": "Header",
+   "testo": "Personal Advisor",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Affiancare sempre «Personal Advisor» alla qualifica regolamentare completa, se la denominazione è consentita da Widiba.",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://mauriziomattei.it/"
+  },
+  {
+   "req": "D2",
+   "sez": "Home - Chi sono",
+   "testo": "accompagnarlo al raggiungimento dei suoi progetti di vita attraverso soluzioni personalizzate",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Riformulare in termini descrittivi del servizio, evitando promesse di soluzioni su misura sul sito.",
+   "funz": "Compliance",
+   "ev": "https://mauriziomattei.it/"
+  },
+  {
+   "req": "D7",
+   "sez": "Home - Chi sono",
+   "testo": "con l'ausilio dei migliori strumenti tecnici disponibili e di team di professionisti",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "con l'ausilio degli strumenti e dei servizi messi a disposizione dalla Banca.",
+   "funz": "Compliance",
+   "ev": "https://mauriziomattei.it/"
+  },
+  {
+   "req": "E3",
+   "sez": "Home - Specializzazioni",
+   "testo": "Servizi Fiduciari, Gestioni Patrimoniali, Passaggio Generazionale",
+   "rischio": "medio",
+   "tipo": "miglioramento",
+   "sost": "Limitare l'elenco ai servizi effettivamente erogati per conto di Widiba e alle certificazioni documentabili.",
+   "funz": "Compliance",
+   "ev": "https://mauriziomattei.it/"
+  },
+  {
+   "req": "F1",
+   "sez": "Footer/form di contatto",
+   "testo": "Ho letto e compreso l'informativa sulla Privacy",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Collegare un'informativa completa ex artt. 13-14 GDPR (titolare, finalità, basi giuridiche, conservazione, diritti) e verificarne il contenuto.",
+   "funz": "Tutela Privacy",
+   "ev": "https://mauriziomattei.it/blog"
+  },
+  {
+   "req": "G2",
+   "sez": "Footer Contatti",
+   "testo": "Informazioni sugli strumenti di tutela del contraente (solo IVASS/Consob)",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Integrare con riferimento all'Arbitro Assicurativo e con i dati dell'intermediario assicurativo (sezione RUI, impresa/banca per conto della quale opera).",
+   "funz": "Legale",
+   "ev": "https://mauriziomattei.it/blog"
+  },
+  {
+   "req": "H2",
+   "sez": "Tutto il sito",
+   "testo": "Google Maps, iframe Google, reCAPTCHA, QR generato da chart.apis.google.com",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Elencare i servizi terzi nella cookie policy e sostituire il QR con immagine statica locale.",
+   "funz": "Tutela Privacy",
+   "ev": "https://mauriziomattei.it/"
+  }
+ ],
+ "sintesi": "Rilievi certi: la qualifica «indipendente» (B4) e la formula «garantisco … protezione e ottimizzazione del patrimonio» (D5) sono bloccanti da correggere. Il banner cookie (solo «OK», cookie e Google Maps prima del consenso) viola le Linee guida del Garante (F2). Da approfondire: denominazione regolamentare del CF e dell'intermediario (B1/B2), autorizzazione interna A1, due uffici (A2), informativa privacy e cookie policy, e le pagine non lette (Servizi, Curriculum, Finanza Live, Consulenza, sezione «I miei numeri»).",
+ "richieste": "• Rimuovere «indipendente» e adottare la denominazione «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.».\n• Sostituire la frase «garantisco … protezione e ottimizzazione di tutto il patrimonio» e il claim «punto di riferimento per ogni esigenza» con i testi proposti.\n• Adeguare il banner cookie con «Accetta» e «Rifiuta», bloccando Google Maps e cookie non tecnici fino al consenso.\n• Correggere il footer: separare qualifica del CF, banca preponente e attività assicurativa; eliminare «Intermediario soggetto alla vigilanza IVASS e CONSOB».\n• Inserire la P.IVA nel footer della home page.\n• Pubblicare l'informativa privacy completa e aggiornare la cookie policy con i servizi terzi.\n• Integrare le informazioni assicurative (Arbitro Assicurativo, dati intermediario/RUI).\n• Chiarire lo status dei due uffici e la regolarità delle denominazioni usate («Personal Advisor», «Servizi Fiduciari»).\n• Inviare le pagine Servizi, Curriculum, Finanza Live, Consulenza e la sezione «I miei numeri» per la verifica completa.\n• Comunicazione Rete: verificare in archivio l'autorizzazione del sito (A1).",
+ "uso": {
+  "input_tokens": 7032,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 7001,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
