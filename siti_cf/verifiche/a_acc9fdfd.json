@@ -1,0 +1,431 @@
+{
+ "siteId": "a_acc9fdfd",
+ "url": "www.zadropaolo.it",
+ "at": "2026-12-21T14:54:30",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.1",
+ "pagine": [
+  "https://www.zadropaolo.it/",
+  "https://www.zadropaolo.it/servizi/",
+  "https://www.zadropaolo.it/contatti/",
+  "https://www.zadropaolo.it/privacy/",
+  "https://www.zadropaolo.it/mission/",
+  "https://www.zadropaolo.it/competenze/",
+  "https://www.zadropaolo.it/certificazioni-di-qualita/",
+  "https://www.zadropaolo.it/category/aggiornamento-continuo/"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [],
+  "tracker": [
+   "Google Maps"
+  ],
+  "cmp": false,
+  "iframe": [
+   "google.com"
+  ],
+  "immagini_marchi": [],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://www.zadropaolo.it/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "L'autorizzazione di Comunicazione Rete non è verificabile dal sito: occorre cercarla in archivio. Il sito risulta online dal 2014 (© 2014), quindi non è un sito nuovo.",
+   "ev": "Footer di tutte le pagine: «© 2014 Paolo Zadro P.I. 03160390278»"
+  },
+  "A2": {
+   "v": "si",
+   "note": "Sito riferito a un solo consulente, senza indicazioni di ufficio o di altri CF.",
+   "ev": "Contatti: «PAOLO ZADRO – European Financial Advisor EFPA»"
+  },
+  "A3": {
+   "v": "si",
+   "note": "Nessuna sottoscrizione, acquisto o preventivo online. Il form di contatto serve solo a richiedere informazioni.",
+   "ev": "Servizi: «è necessario un incontro dal vivo»; Privacy: dati usati «esclusivamente allo scopo di rispondere alle richieste d'informazione»"
+  },
+  "B1": {
+   "v": "no",
+   "note": "Il sito non riporta la denominazione regolamentare di consulente finanziario abilitato all'offerta fuori sede né l'iscrizione all'Albo OCF. Cita solo la vecchia iscrizione all'Albo dei Consulenti Finanziari Abilitati (1999) e l'APF, che è un organismo non più operativo. Presenta le certificazioni EFPA e ISO 22222 come qualifica principale.",
+   "ev": "Competenze: «ottenuto l'iscrizione all'Albo dei Consulenti Finanziari Abilitati»; Home e Contatti: «European Financial Advisor EFPA»"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Widiba è citata solo come «Banca mandante» in una frase della pagina Competenze. Manca un footer con la denominazione completa «Banca Widiba S.p.A.» e la formula «per conto di».",
+   "ev": "Competenze: «ho scelto come Banca mandante Widiba»"
+  },
+  "B3": {
+   "v": "no",
+   "note": "Il sito non riporta numero di iscrizione OCF né matricola RUI, quindi l'iscrizione non è verificabile dal sito. Il riferimento all'APF è obsoleto. La matricola RUI E000232169 è nota solo dal data sheet e va verificata sul registro ufficiale.",
+   "ev": "Certificazioni: «APF – Organismo per la tenuta dell'Albo dei Promotori Finanziari www.albopf.it»"
+  },
+  "B4": {
+   "v": "parz",
+   "note": "Non si presenta come indipendente o autonomo. Il titolo «European Financial Advisor» e il testo EFPA (definita «associazione indipendente») possono però far apparire come qualifica primaria una certificazione privata, soprattutto in assenza della qualifica regolamentare. Nella pagina Certificazioni il consulente viene presentato come figura che offre pianificazione integrata di tutte le esigenze della famiglia, che lo avvicina a un ruolo più ampio di quello abilitato.",
+   "ev": "Home: «Paolo Zadro | European Financial Advisor EFPA»; Certificazioni: «Efpa è associazione indipendente preposta alla certificazione di qualità»"
+  },
+  "B5": {
+   "v": "si",
+   "note": "Partita IVA presente nel footer della home.",
+   "ev": "Home: «P.I. 03160390278»"
+  },
+  "C1": {
+   "v": "si",
+   "note": "Nessun logo o marchio Widiba rilevato nelle immagini (immagini_marchi vuoto). Widiba è citata solo in testo.",
+   "ev": "Segnali tecnici: immagini_marchi []"
+  },
+  "C2": {
+   "v": "parz",
+   "note": "Gli automatismi non rilevano marchi nelle immagini, ma le pagine Aggiornamento continuo contengono molte immagini/gallerie (eventi Anima, UBS Asset Management, M&G, Top Private) che non si possono escludere contengano loghi di emittenti. Inoltre sono nominati esplicitamente emittenti e intermediari. Da verificare visivamente.",
+   "ev": "Aggiornamento continuo: «ANIMA è previdente – 26 febbraio 2025 Milano», «UBS Asset Management – 05 aprile 2024 Milano», «M&G strategie di investimento – 26 marzo 2019 Udine»"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Il sito è chiaramente personale e non può essere scambiato per un sito della Banca.",
+   "ev": "Home: «Paolo Zadro | European Financial Advisor EFPA»"
+  },
+  "C4": {
+   "v": "parz",
+   "note": "Il percorso di servizio è presentato con una sequenza propria («Ascolto dedicato, Analisi situazione esistente, Piano di lavoro, Monitoraggio, Consulenza») che richiama un metodo proprietario di consulenza. Non è chiaramente un neologismo ma va valutato.",
+   "ev": "Servizi: «ASCOLTO DEDICATO / ANALISI SITUAZIONE ESISTENTE / PIANO DI LAVORO / MONITORAGGIO / CONSULENZA»"
+  },
+  "D1": {
+   "v": "no",
+   "note": "Nessuna ipotesi di asset allocation o rendimenti rilevata nelle pagine lette. Le pagine News (finanziarie, previdenziali, tutela patrimoniale) e Partner non sono state lette: da verificare.",
+   "ev": "Pagine lette: Home, Servizi, Contatti, Privacy, Mission, Competenze, Certificazioni, Aggiornamento continuo"
+  },
+  "D2": {
+   "v": "parz",
+   "note": "Il teaser news rivolto a un target (imprenditore) e frasi come «trovare la soluzione che gli serve» e «Al fine di cogliere al meglio le opportunità che si presentano sui mercati…» suggeriscono impostazione consulenziale. Da approfondire il testo completo degli articoli, non letto.",
+   "ev": "Home (News): «Al fine di cogliere al meglio le opportunità che si presentano sui mercati…»; Servizi: «trovare la soluzione che gli serve in una certa fase della sua vita»"
+  },
+  "D3": {
+   "v": "no",
+   "note": "Nessuna lista di operazioni da fare o non fare nelle pagine lette.",
+   "ev": "Pagine lette: nessun elenco di operazioni"
+  },
+  "D4": {
+   "v": "no",
+   "note": "Nessuna sollecitazione o offerta al pubblico risparmio nelle pagine lette.",
+   "ev": "Pagine lette: nessuna offerta di prodotti"
+  },
+  "D5": {
+   "v": "no",
+   "note": "Claim che suggeriscono risultati o protezione certa: «GARANTIRE SERENITA' ALLA TUA VITA», «trovare la soluzione che gli serve», «DEVI FARE OGGI» e il messaggio sul «faidate» come soluzione meno vantaggiosa e potenzialmente dannosa. Il messaggio sul «faidate» sminuisce l'investitore autonomo e implica che solo il consulente garantisca stabilità. Non è presente dicitura di rischio.",
+   "ev": "Servizi: «GARANTIRE SERENITA' ALLA TUA VITA»; Certificazioni: «la maniera meno vantaggiosa di affrontare il tema è quella del 'faidate'… si potrebbe, addirittura, compromettere la stabilità e lo sviluppo economico-patrimoniale futuro della nostra famiglia»; Mission: «CI SONO DELLE SCELTE CHE DEVI FARE OGGI»"
+  },
+  "D6": {
+   "v": "parz",
+   "note": "Widiba è citata solo come banca mandante, senza commenti. Da escludere però commenti nelle news non lette.",
+   "ev": "Competenze: «ho scelto come Banca mandante Widiba»"
+  },
+  "D7": {
+   "v": "no",
+   "note": "Nella pagina Aggiornamento continuo si commentano emittenti e gestori in modo elogiativo («prestigiose case di gestione», «principale banca privata in Europa», «prima casa di gestione europea a credere nel Giappone»), con indicazione di settori con «potenziale» per i prossimi anni. Costituisce commento su altri intermediari/emittenti e su strumenti.",
+   "ev": "Aggiornamento continuo (Riflessioni finanziarie: qui Tokio): «Pictet è la principale banca privata in Europa, ed è stata la prima casa di gestione europea a credere nel Giappone negli anni '80»; «alcuni settori continueranno ad avere nei prossimi anni» potenziale"
+  },
+  "D8": {
+   "v": "no",
+   "note": "Nessun dato di bilancio nelle pagine lette. Si rilevano però informazioni su selezione aziende e potenziale settoriale (cfr. D7).",
+   "ev": "Aggiornamento continuo: «selezionare le aziende su cui investire guardando alla qualità del loro business e al potenziale di generazione di cash flow»"
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Gran parte dei contenuti è nel perimetro (profilo, CV, certificazioni). Il resoconto del viaggio a Tokyo con commenti su gestori e settori, e la pagina sul «faidate», eccedono il perimetro di sola presentazione personale e notizie con fonte.",
+   "ev": "Aggiornamento continuo: «Riflessioni finanziarie: qui Tokio»; Certificazioni: «la maniera meno vantaggiosa… è quella del 'faidate'»"
+  },
+  "E2": {
+   "v": "no",
+   "note": "I teaser delle news in home non riportano fonte. L'articolo sul viaggio a Tokyo è un contenuto autoprodotto con riferimenti a gestori, ma senza fonte per le affermazioni su mercati e settori. Il testo della pagina Certificazioni riprende descrizioni di APF, EFPA e UNI ISO 22222 senza indicare fonte o link puntuale.",
+   "ev": "Home: «L'imprenditore che ha costruito la sua azienda da zero, la considera il bene…»; Certificazioni: «Efpa è la prima Organizzazione non governativa (ONG)…»"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "Le informazioni professionali sono dettagliate ma in parte obsolete o imprecise: il riferimento all'«Albo dei Consulenti Finanziari Abilitati» e all'APF non riflette l'attuale Albo OCF; «promotori finanziari» è terminologia superata. Tesi e percorso sono datati.",
+   "ev": "Competenze: «iscrizione all'Albo dei Consulenti Finanziari Abilitati»; Certificazioni: «APF – Organismo per la tenuta dell'Albo dei Promotori Finanziari»"
+  },
+  "E4": {
+   "v": "parz",
+   "note": "Le descrizioni di APF, EFPA e UNI ISO 22222 sembrano riprese testualmente da fonti terze, e le gallerie di Aggiornamento continuo possono contenere foto e materiali di eventi di terzi. Titolo non verificabile dal testo.",
+   "ev": "Certificazioni: «Efpa è la prima Organizzazione non governativa (ONG) che prevede standard professionali, etici, di formazione…»"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale o ordine pubblico, né legami politici o religiosi rilevati.",
+   "ev": "Pagine lette"
+  },
+  "E6": {
+   "v": "na",
+   "note": "Nessun canale social collegato rilevato nelle pagine lette.",
+   "ev": "Pagine lette: nessun link social"
+  },
+  "F1": {
+   "v": "no",
+   "note": "L'informativa privacy è incompleta e obsoleta: richiama il D.Lgs. 196/2003 e non il GDPR, mancano basi giuridiche, tempi di conservazione, diritti dell'interessato, destinatari e contatto del titolare per i diritti. Titolare con sede e P.IVA diversi da quelli del footer (P.IVA 03075840276 vs 03160390278). Il form prevede una newsletter non descritta nell'informativa.",
+   "ev": "Privacy: «ai sensi dell'art 13 del D.Lgs. 196/2003»; «P.IVA 03075840276»; Home footer: «P.I. 03160390278»"
+  },
+  "F2": {
+   "v": "no",
+   "note": "Il sito incorpora Google Maps (iframe google.com) senza CMP né banner di consenso, mentre l'informativa dichiara solo cookie tecnici. Nessun cookie rilevato prima del consenso, ma l'incorporamento di servizi terzi non è dichiarato e manca il banner Accetta/Rifiuta.",
+   "ev": "Segnali tecnici: tracker [\"Google Maps\"], cmp false, iframe [\"google.com\"]; Privacy: «non utilizza cookie di profilazione ma solo cookie tecnici»"
+  },
+  "F3": {
+   "v": "parz",
+   "note": "Non risultano dati di clienti pubblicati. Il form di contatto rimanda a un'informativa privacy ma questa è incompleta (cfr. F1) e per la newsletter il consenso è separato solo in apparenza.",
+   "ev": "Contatti: «Dichiaro di aver letto ed accettato l'informativa sulla privacy»; «Iscrizione alla newsletter: acconsento»"
+  },
+  "G1": {
+   "v": "na",
+   "note": "Non risulta promozione di polizze o attività di distribuzione assicurativa nelle pagine lette (esiste una sezione Previdenziali e Tutela patrimoniale non letta). Dominio non presente nel RUI: se le sezioni trattano prodotti assicurativi diventa bloccante.",
+   "ev": "Menu: «PREVIDENZIALI», «TUTELA PATRIMONIALE» (pagine non lette); data sheet: dominio non presente nel RUI IVASS"
+  },
+  "G2": {
+   "v": "na",
+   "note": "Nessun prodotto assicurativo promosso nelle pagine lette; da riverificare per la sezione Tutela patrimoniale.",
+   "ev": "Pagine lette: nessuna promozione assicurativa"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online e raggiungibile in HTTPS, risposta 200.",
+   "ev": "Segnali tecnici: https true, http 200, stato online"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Sito raggiungibile ma con servizio terzo incorporato (Google Maps) non dichiarato nell'informativa. Non è stato indicato l'hosting o il CMS. Funzionamento dei link non verificato nel dettaglio.",
+   "ev": "Segnali tecnici: tracker [\"Google Maps\"], iframe [\"google.com\"]"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "B1",
+   "sez": "Competenze / Home / Contatti",
+   "testo": "«Consulente Finanziario – certificato EFA»; «ottenuto l'iscrizione all'Albo dei Consulenti Finanziari Abilitati»; «European Financial Advisor EFPA»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Paolo Zadro – Consulente finanziario abilitato all'offerta fuori sede, iscritto all'Albo OCF, operante per conto di Banca Widiba S.p.A. (matricola OCF n. […]). Certificazioni: EFPA European Financial Advisor; UNI ISO 22222.",
+   "funz": "Compliance",
+   "ev": "https://www.zadropaolo.it/competenze/"
+  },
+  {
+   "req": "B2",
+   "sez": "Competenze / Footer",
+   "testo": "«ho scelto come Banca mandante Widiba»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Inserire nel footer di ogni pagina: «Paolo Zadro – Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.», tenendo distinta l'eventuale attività assicurativa.",
+   "funz": "Compliance",
+   "ev": "https://www.zadropaolo.it/competenze/"
+  },
+  {
+   "req": "B3",
+   "sez": "Certificazioni / Competenze",
+   "testo": "«APF – Organismo per la tenuta dell'Albo dei Promotori Finanziari www.albopf.it»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Sostituire con: «Iscritto all'Albo unico dei consulenti finanziari tenuto da OCF (n. […]) – www.organismocf.it». Aggiornare la terminologia da «promotore finanziario» a «consulente finanziario abilitato all'offerta fuori sede».",
+   "funz": "Compliance",
+   "ev": "https://www.zadropaolo.it/certificazioni-di-qualita/"
+  },
+  {
+   "req": "B4",
+   "sez": "Home / Certificazioni",
+   "testo": "«European Financial Advisor EFPA»; «Efpa è associazione indipendente preposta alla certificazione di qualità»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Presentare le certificazioni come titoli aggiuntivi subordinati alla qualifica regolamentare: «Consulente finanziario abilitato all'offerta fuori sede per conto di Banca Widiba S.p.A.; in possesso della certificazione EFPA EFA».",
+   "funz": "Compliance",
+   "ev": "https://www.zadropaolo.it/"
+  },
+  {
+   "req": "C2",
+   "sez": "Aggiornamento continuo",
+   "testo": "Gallerie fotografiche di eventi «ANIMA è previdente», «UBS Asset Management», «M&G strategie di investimento»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere immagini con loghi di emittenti e intermediari; sostituire i titoli con diciture neutre (es. «Evento di formazione – Milano, 26 febbraio 2025»), senza nominare case prodotto.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.zadropaolo.it/category/aggiornamento-continuo/"
+  },
+  {
+   "req": "C4",
+   "sez": "Servizi",
+   "testo": "«ASCOLTO DEDICATO / ANALISI SITUAZIONE ESISTENTE / PIANO DI LAVORO / MONITORAGGIO / CONSULENZA»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Descrivere il rapporto con il cliente senza denominazioni proprietarie, in linea con i servizi della Banca: «Incontro conoscitivo con il cliente per raccogliere le sue esigenze, nel rispetto della normativa e dei servizi offerti da Banca Widiba S.p.A.»",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://www.zadropaolo.it/servizi/"
+  },
+  {
+   "req": "D2",
+   "sez": "Home (News) / Servizi",
+   "testo": "«Al fine di cogliere al meglio le opportunità che si presentano sui mercati…»; «trovare la soluzione che gli serve in una certa fase della sua vita sociale e professionale»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Per comprendere le esigenze del cliente è necessario un incontro dal vivo; eventuali servizi saranno valutati nel rispetto della normativa vigente e della valutazione di adeguatezza.» Verificare gli articoli completi delle News e togliere ogni indicazione di opportunità di investimento.",
+   "funz": "Compliance",
+   "ev": "https://www.zadropaolo.it/servizi/"
+  },
+  {
+   "req": "D5",
+   "sez": "Servizi",
+   "testo": "«GARANTIRE SERENITA' ALLA TUA VITA»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "«Ascolto delle tue esigenze e supporto nelle scelte patrimoniali, nel rispetto del profilo di rischio e senza garanzia di risultato.»",
+   "funz": "Compliance",
+   "ev": "https://www.zadropaolo.it/servizi/"
+  },
+  {
+   "req": "D5",
+   "sez": "Certificazioni",
+   "testo": "«la maniera meno vantaggiosa di affrontare il tema è quella del 'faidate'; infatti, facendo da sé si potrebbe, addirittura, compromettere la stabilità e lo sviluppo economico-patrimoniale futuro della nostra famiglia»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "«La gestione del risparmio richiede competenze specifiche. Le certificazioni professionali possono aiutare a valutare la preparazione di un consulente; ogni scelta resta soggetta a rischi e non vi sono garanzie di risultato.»",
+   "funz": "Compliance",
+   "ev": "https://www.zadropaolo.it/certificazioni-di-qualita/"
+  },
+  {
+   "req": "D5",
+   "sez": "Mission",
+   "testo": "«Se vuoi che il tuo futuro sia il risultato di decisioni prese da altri… DEVI SOLO ASPETTARE E NON FARE NIENTE. Se invece preferisci essere l'artefice del tuo futuro CI SONO DELLE SCELTE CHE DEVI FARE OGGI.»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "«Ogni persona ha obiettivi diversi per il proprio futuro e per quello dei propri cari. Il mio lavoro parte dall'ascolto delle tue esigenze.» (eliminare il tono di urgenza e l'implicita sollecitazione a investire)",
+   "funz": "Compliance",
+   "ev": "https://www.zadropaolo.it/mission/"
+  },
+  {
+   "req": "D6",
+   "sez": "Competenze",
+   "testo": "«ho scelto come Banca mandante Widiba»",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "«Opero per conto di Banca Widiba S.p.A.» (formula neutra, senza valutazioni sulla scelta della Banca).",
+   "funz": "Compliance",
+   "ev": "https://www.zadropaolo.it/competenze/"
+  },
+  {
+   "req": "D7",
+   "sez": "Aggiornamento continuo – Riflessioni finanziarie: qui Tokio",
+   "testo": "«Pictet è la principale banca privata in Europa, ed è stata la prima casa di gestione europea a credere nel Giappone negli anni '80»; «tre prestigiose case di gestione»; «alcuni settori continueranno ad avere nei prossimi anni» potenziale",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere l'articolo o riscriverlo come semplice resoconto di partecipazione a un corso di formazione, senza nomi di gestori né giudizi su emittenti, settori o prospettive di mercato: «Nel novembre 2023 ho partecipato a un corso di formazione a Tokyo.»",
+   "funz": "Compliance",
+   "ev": "https://www.zadropaolo.it/category/aggiornamento-continuo/"
+  },
+  {
+   "req": "D8",
+   "sez": "Aggiornamento continuo",
+   "testo": "«selezionare le aziende su cui investire guardando alla qualità del loro business e al potenziale di generazione di cash flow»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare ogni riferimento a criteri di selezione di aziende e a valutazioni di business o settori.",
+   "funz": "Compliance",
+   "ev": "https://www.zadropaolo.it/category/aggiornamento-continuo/"
+  },
+  {
+   "req": "E1",
+   "sez": "Aggiornamento continuo / Certificazioni",
+   "testo": "«Riflessioni finanziarie: qui Tokio»; testo sul «faidate»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Limitare i contenuti a profilo, CV e notizie finanziarie con fonte; spostare il testo sulle certificazioni su un piano descrittivo, senza confronto con l'operare autonomo.",
+   "funz": "Compliance",
+   "ev": "https://www.zadropaolo.it/category/aggiornamento-continuo/"
+  },
+  {
+   "req": "E2",
+   "sez": "Home (News) / Certificazioni",
+   "testo": "«L'imprenditore che ha costruito la sua azienda da zero, la considera il bene…»; descrizioni di APF/EFPA/UNI ISO 22222",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Per ogni notizia indicare fonte e data («Fonte: […], data»); per le descrizioni delle certificazioni citare l'ente e il link ufficiale.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.zadropaolo.it/"
+  },
+  {
+   "req": "E3",
+   "sez": "Competenze / Certificazioni",
+   "testo": "«Albo dei Consulenti Finanziari Abilitati»; «Albo dei Promotori Finanziari»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiornare qualifiche e terminologia all'Albo unico OCF e alla denominazione regolamentare vigente; verificare date e stato delle certificazioni (EFA, ISO 22222).",
+   "funz": "Compliance",
+   "ev": "https://www.zadropaolo.it/competenze/"
+  },
+  {
+   "req": "E4",
+   "sez": "Certificazioni / Aggiornamento continuo",
+   "testo": "Descrizioni di APF, EFPA e UNI ISO 22222; gallerie di eventi",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Riformulare i testi con parole proprie o citare la fonte con link; confermare di avere titolo all'uso di immagini e materiali degli eventi.",
+   "funz": "Legale",
+   "ev": "https://www.zadropaolo.it/certificazioni-di-qualita/"
+  },
+  {
+   "req": "F1",
+   "sez": "Privacy",
+   "testo": "«ai sensi dell'art 13 del D.Lgs. 196/2003»; «P.IVA 03075840276» (diversa dal footer 03160390278)",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Riscrivere l'informativa ai sensi degli artt. 13-14 GDPR: titolare e contatti, finalità (risposta alle richieste, newsletter), basi giuridiche, destinatari, conservazione, diritti dell'interessato e reclamo al Garante, servizi terzi (Google Maps). Allineare P.IVA e sede.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.zadropaolo.it/privacy/"
+  },
+  {
+   "req": "F2",
+   "sez": "Contatti / sito",
+   "testo": "Google Maps incorporato (iframe google.com) senza CMP; «non utilizza cookie di profilazione ma solo cookie tecnici»",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Introdurre un banner con Accetta/Rifiuta e caricare Google Maps solo dopo il consenso (o sostituirlo con un link o immagine statica); aggiornare la cookie policy elencando il servizio terzo.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.zadropaolo.it/contatti/"
+  },
+  {
+   "req": "F3",
+   "sez": "Contatti",
+   "testo": "«Dichiaro di aver letto ed accettato l'informativa sulla privacy»; «Iscrizione alla newsletter: acconsento»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Collegare il form a un'informativa GDPR completa; separare il consenso alla newsletter (facoltativo, non preselezionato) dalla presa visione dell'informativa e descrivere la newsletter nell'informativa.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.zadropaolo.it/contatti/"
+  },
+  {
+   "req": "H2",
+   "sez": "Contatti / sito",
+   "testo": "Google Maps incorporato non dichiarato nell'informativa",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Dichiarare nell'informativa tutti i servizi terzi incorporati e annotare hosting/CMS del sito.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.zadropaolo.it/contatti/"
+  }
+ ],
+ "sintesi": "Rilievi certi: l'assenza della denominazione regolamentare e dell'iscrizione OCF (B1/B3, con riferimenti obsoleti ad APF e «promotori finanziari»), claim di garanzia e di svalutazione dell'investimento autonomo (D5), l'articolo su Tokyo con commenti su gestori e settori (D7/D8), l'informativa privacy non conforme al GDPR e con P.IVA incoerente, e Google Maps incorporato senza banner di consenso (F1/F2). Da approfondire: le pagine News, Partner, Progetti, Eventi, Previdenziali e Tutela patrimoniale non sono state lette (possibili rilievi su D1-D4 e sul perimetro assicurativo G1/G2, dato che il dominio non risulta nel RUI), l'eventuale presenza di loghi di emittenti nelle gallerie fotografiche e l'autorizzazione A1, da cercare in archivio.",
+ "richieste": "• Aggiornare la qualifica con la denominazione regolamentare «Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A.», indicando numero di iscrizione all'Albo OCF e togliendo i riferimenti all'APF e ai «promotori finanziari».\n• Inserire un footer chiaro con intermediario preponente (Banca Widiba S.p.A.), qualifica e P.IVA, separando eventuale attività assicurativa.\n• Sostituire i claim «GARANTIRE SERENITA' ALLA TUA VITA», il testo sul «faidate» e il tono di urgenza della pagina Mission con le formulazioni proposte.\n• Rimuovere o riscrivere l'articolo «Riflessioni finanziarie: qui Tokio» e i titoli degli eventi, eliminando nomi di gestori, giudizi su emittenti e settori e le immagini con loghi di terzi.\n• Indicare la fonte di ogni notizia e articolo e fornire il testo completo delle News in home per la verifica.\n• Riscrivere l'informativa privacy ai sensi del GDPR, allineando titolare, sede e P.IVA, e descrivere la newsletter e i servizi terzi.\n• Installare un banner cookie con Accetta/Rifiuta e caricare Google Maps solo dopo il consenso, oppure sostituirlo con un link.\n• Fornire accesso alle pagine non lette (News finanziarie/previdenziali/tutela patrimoniale, Partner, Progetti, Eventi, Collaborazioni) per completare la verifica; se si trattano prodotti assicurativi, comunicare il dominio a IVASS e farlo risultare nel RUI.\n• Fornire l'autorizzazione di Comunicazione Rete (A1) oppure avviare l'iter autorizzativo, anche per l'eventuale uso del logo Widiba.",
+ "uso": {
+  "input_tokens": 11623,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 10668,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
