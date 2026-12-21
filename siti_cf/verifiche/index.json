@@ -22,9 +22,10 @@
   "url": "stefanodarin.it"
  },
  "a_41367058": {
-  "at": "2026-12-21T14:23:03",
+  "at": "2026-12-21T14:51:16",
   "url": "www.pianificareilfuturo.it",
-  "errore": "Esito precedente non valido (pagina anti-bot, manutenzione o sito non raggiungibile): rilancia la verifica automatica"
+  "errore": "Sito non raggiungibile: verifica automatica non possibile, controllalo a mano o con Copilot (Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.pianificareilfuturo.it/\nCall log:\n  - navigating to \"https://www.pianificareilfuturo.it/\", waiting until \"domcontentloaded\"\n)",
+  "stato": "offline"
  },
  "a_071dff61": {
   "at": "2026-12-21T14:23:34",
