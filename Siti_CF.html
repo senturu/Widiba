@@ -541,7 +541,7 @@ const MOLLA="M1187.1,1058.4c-75.7,0-146.2-41.9-185.1-110.6c-93.6-165.4,51.5-411,
    verifiche semestrali con report, dashboard ed export.
    Funzioni tutte globali (regola della suite). Nessuna dipendenza esterna.
    ===================================================================== */
-const APP_VER="1.8";
+const APP_VER="1.9";
 const APP_BUILD="2026-12-21";
 const APP_NAME="Siti CF · IVASS";
 const DATA_DIR="siti_cf/";
@@ -1215,11 +1215,15 @@ function mailGeneric(id){const c=CFX[id];const cc=[c.dmMail,c.amMail].filter(Boo
    VERIFICHE
    ===================================================================== */
 /* ---- comunicazione al consulente dopo la verifica ---- */
-const COMT={preparata:"Mail preparata",inviata:"Mail inviata",sollecito:"Sollecito inviato",risposta:"Risposta ricevuta",corretto:"Correzioni fatte",chiusa:"Pratica chiusa",non_necessaria:"Mail non necessaria"};
+const COMT={preparata:"Mail preparata",inviata:"Mail inviata",sollecito:"Sollecito inviato",risposta:"Risposta ricevuta",corretto:"Correzioni fatte",chiusa:"Pratica chiusa",non_necessaria:"Mail non necessaria",offline_cf:"Sito messo offline per le modifiche",online_di_nuovo:"Sito di nuovo online"};
 function addDaysISO(d,n){const x=new Date(d+"T12:00:00");x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)}
 function comStato(rep){if(!rep||rep.stato!=="conclusa"||rep.esitoMan==="off")return null;const ev=(rep.com&&rep.com.eventi)||[];const has=t=>ev.filter(e=>e.t===t);const last=t=>{const a=has(t);return a.length?a[a.length-1]:null};
   if(last("chiusa"))return {k:"chiusa",l:"Chiusa il "+fmtD(last("chiusa").d),c:"#3F7F6F"};
   if(last("non_necessaria"))return {k:"non_necessaria",l:"Mail non necessaria",c:"#6F6762"};
+  const lastOf=ts=>{for(let i=ev.length-1;i>=0;i--)if(ts.includes(ev[i].t))return ev[i];return null};
+  const lo=lastOf(["offline_cf","online_di_nuovo","corretto"]);
+  if(lo&&lo.t==="offline_cf")return {k:"in_modifica",l:"Offline per le modifiche dal "+fmtD(lo.d),c:"#B7791F"};
+  if(lo&&lo.t==="online_di_nuovo")return {k:"ricontrollo",l:"Di nuovo online dal "+fmtD(lo.d)+": da ricontrollare",c:"#4B778F"};
   if(last("corretto"))return {k:"corretto",l:"Correzioni fatte il "+fmtD(last("corretto").d),c:"#3F7F6F"};
   if(last("risposta"))return {k:"risposta",l:"Risposta il "+fmtD(last("risposta").d),c:"#B7791F"};
   const inv=has("inviata")[0];if(inv){const sc=addDaysISO(inv.d,30);const so=last("sollecito");
@@ -1230,10 +1234,11 @@ function comBadge(rep){const c=comStato(rep);if(!c)return '<span class="tiny">�
 function comPanel(rep){const c=comStato(rep);
   if(!c)return rep.esitoMan==="off"?"":`<div class="panel" style="margin-top:12px"><div class="pt" style="margin-bottom:6px">Comunicazione al consulente</div><div class="tiny">Dopo la conferma della verifica qui tieni traccia di mail, solleciti e risposte.</div></div>`;
   const ev=((rep.com&&rep.com.eventi)||[]).map((e,i)=>({e,i}));
-  const act=k=>`<button class="btn sm ${k==="inviata"||k==="risposta"||k==="corretto"?"primary":"ghost"}" onclick="comAdd('${k}')">${esc(COMT[k])}</button>`;
-  const next={da_inviare:["inviata","non_necessaria"],inviata:["risposta","sollecito"],scaduta:["sollecito","risposta"],risposta:["corretto","chiusa","sollecito"],corretto:["chiusa"],chiusa:[],non_necessaria:[]}[c.k]||[];
+  const act=k=>`<button class="btn sm ${k==="inviata"||k==="risposta"||k==="corretto"||k==="online_di_nuovo"?"primary":"ghost"}" onclick="comAdd('${k}')">${esc(COMT[k])}</button>`;
+  const next={da_inviare:["inviata","non_necessaria"],inviata:["risposta","offline_cf","sollecito"],scaduta:["sollecito","risposta","offline_cf"],risposta:["corretto","offline_cf","chiusa","sollecito"],in_modifica:["online_di_nuovo","chiusa"],ricontrollo:["corretto","offline_cf","chiusa"],corretto:["chiusa"],chiusa:[],non_necessaria:[]}[c.k]||[];
   return `<div class="panel" style="margin-top:12px"><div class="pt" style="margin-bottom:8px">Comunicazione al consulente</div>
    <div class="bd" style="color:${c.c};white-space:normal;line-height:1.3"><span class="d"></span>${esc(c.l)}</div>
+   ${c.k==="in_modifica"?'<div class="tiny" style="margin-top:6px">Il CF ha tolto il sito per correggerlo. Quando torna online premi «Sito di nuovo online» e ricontrolla le correzioni. Se resta offline a lungo IVASS può cancellarlo dal RUI: in quel caso il tool lo segnerà «da ricomunicare» quando torna online.</div>':c.k==="ricontrollo"?'<div class="tiny" style="margin-top:6px">Riapri il sito e verifica che le correzioni richieste siano state fatte, poi premi «Correzioni fatte» o, se manca qualcosa, invia un nuovo sollecito.</div>':""}
    ${next.length?`<div class="row2" style="margin-top:10px"><div><label class="lb" style="margin-top:0">Data</label><input type="date" class="inp" id="comD" value="${today()}"></div><div><label class="lb" style="margin-top:0">Nota</label><input class="inp" id="comN" placeholder="facoltativa"></div></div><div class="acts" style="margin-top:8px;flex-wrap:wrap">${next.map(act).join("")}</div>`:`<div class="acts" style="margin-top:8px"><button class="btn sm ghost" onclick="comAdd('risposta')">Aggiungi risposta</button></div><input type="hidden" id="comD" value="${today()}"><input type="hidden" id="comN" value="">`}
    ${ev.length?`<div class="tiny" style="margin-top:12px;border-top:1px solid var(--line,#E6DFD0);padding-top:8px">${ev.slice().reverse().map(({e,i})=>`<div style="display:flex;gap:6px;align-items:flex-start;margin:4px 0"><b style="min-width:70px">${esc(fmtD(e.d))}</b><span style="flex:1">${esc(COMT[e.t]||e.t)}${e.n?" · "+esc(e.n):""}<br><span style="color:#958B87">${esc(e.by||"")}</span></span><a href="#" title="Elimina" style="color:#A4475F;text-decoration:none" onclick="comDel(${i});return false">×</a></div>`).join("")}</div>`:""}</div>`}
 function comPersist(msg){const {siteId,rep}=REP;const s=SITX[siteId];const v=(s.verifiche||[]).find(x=>x.id===rep.id);
@@ -1247,7 +1252,7 @@ function comDel(i){const rep=REP.rep;if(!rep.com||!confirm("Eliminare questa voc
 function verRows(){return A.siti.filter(s=>s.tipo==="auto"&&(CFX[s.cf]||{}).attivo)}
 let VERF="";
 function viewVer(){const all=verRows();const cs=s=>{const v=verStatus(s,PER);return v.v?comStato(v.v):null};
-  const cnt={da_inviare:0,inviata:0,scaduta:0,risposta:0};all.forEach(s=>{const c=cs(s);if(c&&cnt[c.k]!=null)cnt[c.k]++});
+  const cnt={da_inviare:0,inviata:0,scaduta:0,risposta:0,in_modifica:0,ricontrollo:0};all.forEach(s=>{const c=cs(s);if(c&&cnt[c.k]!=null)cnt[c.k]++});
   const rows=all.filter(s=>{if(!VERF)return true;const c=cs(s);return c&&(VERF==="attesa"?["inviata","scaduta"].includes(c.k):c.k===VERF)}).sort((a,b)=>{const o={todo:0,draft:1,ok:2};return o[verStatus(a,PER).k]-o[verStatus(b,PER).k]||(CFX[a.cf].nome).localeCompare(CFX[b.cf].nome)});
   const vs=rows.map(s=>verStatus(s,PER));const done=vs.filter(v=>v.k==="ok").length,draft=vs.filter(v=>v.k==="draft").length;
   const scores=vs.filter(v=>v.k==="ok"&&v.v&&!NVK(esitoOf(v.v).k)).map(v=>v.v.score);const avg=scores.length?Math.round(scores.reduce((a,b)=>a+b,0)/scores.length):null;
@@ -1258,7 +1263,7 @@ function viewVer(){const all=verRows();const cs=s=>{const v=verStatus(s,PER);ret
   <div class="kpis"><div class="kpi" style="--kc:#3F7F6F"><div class="kl">Fatte</div><div class="kv">${done}<small>/ ${rows.length}</small></div><div class="bar"><i style="width:${pct(done,rows.length)}%"></i></div><div class="ks">Scadenza ${due}</div></div>
     <div class="kpi" style="--kc:#B7791F"><div class="kl">In bozza</div><div class="kv">${draft}</div></div><div class="kpi" style="--kc:#D03F65"><div class="kl">Da fare</div><div class="kv">${rows.length-done-draft}</div></div>
     <div class="kpi" style="--kc:${semaforo(avg,0)}"><div class="kl">Voto medio</div><div class="kv">${avg==null?"—":avg}<small>${avg==null?"":"/100"}</small></div></div></div>
-  <div class="chips" style="margin:4px 0 10px">${[["","Tutte",all.length],["da_inviare","Mail da inviare",cnt.da_inviare],["attesa","In attesa di risposta",cnt.inviata+cnt.scaduta],["scaduta","Senza risposta da 30 giorni",cnt.scaduta],["risposta","Risposta da gestire",cnt.risposta]].map(([k,l,n])=>`<button class="chip${VERF===k?" on":""}" onclick="VERF='${k}';renderView()">${l} <b>${n}</b></button>`).join("")}</div>
+  <div class="chips" style="margin:4px 0 10px">${[["","Tutte",all.length],["da_inviare","Mail da inviare",cnt.da_inviare],["attesa","In attesa di risposta",cnt.inviata+cnt.scaduta],["scaduta","Senza risposta da 30 giorni",cnt.scaduta],["risposta","Risposta da gestire",cnt.risposta],["in_modifica","Offline per modifiche",cnt.in_modifica],["ricontrollo","Da ricontrollare",cnt.ricontrollo]].map(([k,l,n])=>`<button class="chip${VERF===k?" on":""}" onclick="VERF='${k}';renderView()">${l} <b>${n}</b></button>`).join("")}</div>
   <div class="resmeta"><span><b>${rows.length}</b> siti autofinanziati di CF in Rete</span><span class="r"><button class="btn sm dark" onclick="bulkClaude()">${ICO.bolt}Verifica automatica dei siti da fare</button><button class="btn sm ghost" onclick="dispatchSimple(WF_STATO,'Controllo online dei siti')">Controlla se sono online</button></span></div>
   <div class="tblwrap"><table class="tb cards"><thead><tr><th class="ns">Consulente</th><th class="ns">Sito</th><th class="ns">Online</th><th class="ns">Autorizzato</th><th class="ns">${esc(periodLabel(PER))}</th><th class="ns">Voto</th><th class="ns">Comunicazione</th><th class="ns">Ultima verifica</th><th class="ns"></th></tr></thead><tbody>
   ${rows.map(s=>{const c=CFX[s.cf];const v=verStatus(s,PER);const lv=lastVer(s);const auto=machVerFor(s);
