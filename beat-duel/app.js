@@ -51,12 +51,12 @@ function act(f){snap();const k=key();f();const n=key()!==k;if(n)reset();commit()
 const sendS=u=>Net.send({k:'s',f:N.id,q:N.seq,u:!!u,S,T:{left:left(),end:T.end}},true);
 const say=(k,o={})=>Net.send({k,f:N.id,...o});
 function link(){
- const n=N;
+ const n=N;N.t0=Date.now();
  Net.open(N.code,N.role,{status:bar,ready(){bar();if(n!==N)return;
    if(N.mate){sendS();ping()}else if(N.role&&N.ask)ask()},
   msg(m){if(N===n&&m&&m.f!==N.id)got(m)}}).catch(()=>{N=null;V='home';draw();note('Questo browser non permette il collegamento. Apri l’app da un indirizzo https.')});
 }
-const ask=()=>say('join',{team:S.teams[1]}),ping=()=>say('ping',{a:Date.now()});
+const ask=()=>say('join',{team:S.teams[1]}),ping=()=>say('ping',{a:Date.now(),q:N.seq,w:N.rtt==null||(N.pc=(N.pc||0)+1)%8===0});
 function got(m){
  const mate=N.mate&&m.f===N.mate;if(mate){N.seen=Date.now();bar()}
  if(m.k==='join'&&N.role===0){
@@ -67,7 +67,7 @@ function got(m){
  else if(m.k==='ok'&&N.role===1&&!N.mate&&m.to===N.id){const my=S.teams[1];N.mate=m.f;N.seq=int(m.q,0,1e9);N.seen=Date.now();S=norm(m.S);S.teams[1]=my;H=[];V='';reset();say('team',{t:my});ping();draw();scrollTo(0,0)}
  else if(m.k==='no'&&m.to===N.id&&!N.mate){drop();V='join';draw();note(m.full?'La partita ha già due squadre.':'L’altra squadra non ha accettato la richiesta.')}
  else if(!mate)return;
- else if(m.k==='ping')say('pong',{a:m.a,b:Date.now()});
+ else if(m.k==='ping'){if(int(m.q,0,1e9)<N.seq)sendS();if(m.w)say('pong',{a:m.a,b:Date.now()})}
  else if(m.k==='pong'){const t=Date.now(),r=t-m.a;if(r>=0&&r<=(N.rtt??1e9)+20){N.rtt=r;N.off=num(m.b,0,1e15,t)-(m.a+t)/2}}
  else if(m.k==='team'){S.teams[1-N.role]=team(m.t,1-N.role);draw()}
  else if(m.k==='bye'){drop();note('L’altra squadra ha chiuso il collegamento. La partita continua su questo telefono.')}
@@ -78,15 +78,18 @@ function got(m){
   if(m.u)H.pop();else if(S.v!=='setup'&&JSON.stringify(s.log)+s.round+s.sub+JSON.stringify(s.g)!==JSON.stringify(S.log)+S.round+S.sub+JSON.stringify(norm(S).g)){snap();peerAt=Date.now()}
   if(s.v==='setup')s.teams[N.role]=S.teams[N.role];
   if(s.v!=='setup'&&S.v==='setup')H=[];
+  if(s.v!=='game'||s.sub==='intro')OV='';
   S=s;N.seq=q;V='';beep=-1;
   T=m.T?.end>0?{left:0,end:num(m.T.end,0,1e15)-(N.off||0)}:{left:num(m.T?.left,0,180,dur()),end:0};
   draw();if(key()!==k)scrollTo(0,0)}
 }
 function drop(){if(N)Net.close();N=null;V=V==='host'||V==='join'?V:'';OV='';draw()}
 function leave(){if(duo())say('bye').then(drop);else drop()}
-function bar(){const e=$('#link');if(!e||!duo())return;const ok=Net.up(),on=ok&&Date.now()-(N.seen||0)<13000;
+function bar(){const e=$('#link');if(!e||!N)return;
+ if(!duo()){const up=Net.up();e.className=up?'on':'';e.textContent=up?(N.role?'Collegato. In attesa della conferma…':'Collegato. In attesa dell’altra squadra…'):Date.now()-(N.t0||0)<9000?'Mi collego…':'Non riesco a collegarmi. Controlla la rete e, se hai una VPN, prova a spegnerla.';return}
+ const ok=Net.up(),on=ok&&Date.now()-(N.seen||0)<16000;
  e.className=on?'on':'';e.textContent=on?'Collegati':ok?'L’altro telefono è in pausa':'Mi ricollego…'}
-setInterval(()=>{if(!N)return;if(N.mate)ping();else if(N.role&&N.ask)ask();bar()},4000);
+setInterval(()=>{if(!N)return;if(N.mate)ping();else if(N.role&&N.ask)ask();bar()},5000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){if(N)Net.wake();awake();}});
 
 /* ---------- timer e suoni ---------- */
@@ -143,7 +146,7 @@ const A={
  opt(){sheet('opt')},
  stp(e){const[k,d]=e.dataset.v.split(',');const m=k==='k'?[1,30]:[5,180];S.c[k]=Math.min(m[1],Math.max(m[0],S.c[k]+ +d));if(!run()&&S.sub!=='play')reset();commit();sheet('opt')},
  snd(){S.c.snd=!S.c.snd;commit();sheet('opt')},
- go(){H=[];S.v='game';S.log=[];S.first=Math.random()*2|0;intro(1);reset();V='';commit();scrollTo(0,0);awake()},
+ go(){H=[];OV='';S.v='game';S.log=[];S.first=Math.random()*2|0;intro(1);reset();V='';commit();scrollTo(0,0);awake()},
  swap(){S.start=1-S.start;if(S.round===1)S.first=S.start;commit()},
  begin(){act(begin)},
  toggle(){awake();if(run())T={left:left(),end:0};else{if(T.left<=0)T.left=dur();T.end=Date.now()+T.left*1000;beep=-1;tone(660,.15)}commit()},
@@ -189,10 +192,10 @@ function home(){return `<section class="hero"><canvas data-m="duel"></canvas>${l
  <section class="pad">${DUO?`${b('host','Crea una partita','big dark')}${b('join','Entra con un codice','big fill t1')}<p class="c">Un telefono per squadra, collegati tra loro.</p>${b('solo','Usa un telefono solo')}`:`${b('solo','Prepara la partita','big dark')}<p class="c">Qui si gioca con un telefono solo. La sfida con due telefoni funziona nella versione su GitHub Pages.</p>`}</section>`}
 function qr(){try{const q=qrcode(0,'M');q.addData(url());q.make();return q.createSvgTag({cellSize:4,margin:8,scalable:true})}catch(e){return ''}}
 const head=(t,p)=>`<header class="top">${b('home','Indietro')}<div class="mini">${BOLT}</div></header><div class="ttl"><h2>${t}</h2><p>${p}</p></div>`;
-const host=()=>`${head('Invita l’altra squadra','Fai inquadrare il QR o detta il codice. Poi accetti tu chi entra.')}<section class="pad"><div class="code">${N.code.slice(0,3)} ${N.code.slice(3)}</div><div class="qr">${qr()}</div>${b('share','Manda l’invito','big dark')}<p class="c">In attesa dell’altra squadra…</p></section>${panel(0)}`;
-const join=()=>N?`${head('Richiesta inviata','Chi ha creato la partita deve accettarvi sul suo telefono.')}<section class="hero short"><canvas data-m="duel"></canvas></section><section class="pad"><div class="code">${N.code.slice(0,3)} ${N.code.slice(3)}</div>${b('stop','Cambia codice')}</section>`
+const host=()=>`${head('Invita l’altra squadra','Fai inquadrare il QR o detta il codice. Poi accetti tu chi entra.')}<section class="pad"><div class="code">${N.code.slice(0,3)} ${N.code.slice(3)}</div><div class="qr">${qr()}</div>${b('share','Manda l’invito','big dark')}<div id="link"></div></section>${panel(0)}`;
+const join=()=>N?`${head('Richiesta inviata','Chi ha creato la partita deve accettarvi sul suo telefono.')}<section class="hero short"><canvas data-m="duel"></canvas></section><section class="pad"><div class="code">${N.code.slice(0,3)} ${N.code.slice(3)}</div><div id="link"></div>${b('stop','Cambia codice')}</section>`
  :`${head('Entra in una partita','Scrivi il codice che vedi sull’altro telefono.')}<section class="pad"><input id="code" class="code" maxlength="7" placeholder="ABC 234" aria-label="Codice partita" autocomplete="off" autocapitalize="characters" spellcheck="false" value="${esc(V2)}">${b('ask','Chiedi di entrare','big dark')}</section>${panel(1)}`;
-let V2='';
+let V2='',tt;
 function panel(i){const t=S.teams[i],n=t.p.length;return `<section class="team t${i}"><input class="nm" id="nm${i}" maxlength="22" value="${esc(t.n)}" aria-label="Nome squadra ${i+1}"><div class="set"><span>Giocatori</span><div class="step"><button type="button" data-a="num" data-v="${i},-1" aria-label="Un giocatore in meno" ${n<2?'disabled':''}>−</button><b>${n}</b><button type="button" data-a="num" data-v="${i},1" aria-label="Un giocatore in più" ${n>9?'disabled':''}>+</button></div></div>${b('names',t.o?'Nascondi i nomi':'Nomi dei giocatori (facoltativi)','ghost',i)}${t.o?`<div class="names">${t.p.map((p,j)=>`<input id="pl${i}-${j}" maxlength="18" value="${esc(p)}" placeholder="Giocatore ${j+1}" aria-label="Nome giocatore ${j+1}" autocomplete="off">`).join('')}</div>`:''}</section>`}
 const other=i=>`<section class="team t${i}"><span>Avversari</span><h2>${nm(i)}</h2><p>${S.teams[i].p.length} ${S.teams[i].p.length>1?'giocatori':'giocatore'}</p></section>`;
 function setup(){const n=S.teams.map(t=>t.p.length),any=S.teams.some(t=>t.p.some(x=>x)),d=duo();
@@ -203,7 +206,7 @@ function setup(){const n=S.teams.map(t=>t.p.length),any=S.teams.some(t=>t.p.some
 const watch=t=>`<div class="stack"><p class="tip">${t}</p>${b('over','Segna da questo telefono','ghost')}</div>`;
 function play(){const g=S.g,t=turn(),r=S.round,c=ctrl(),d=duo(),mine=d&&t===me();
  const T1=(a,b)=>`<div><h2>${a}</h2><p>${b}</p></div>`;
- if(r===1)return T1(mine?'Rispondete voi!':d?'Leggete le domande':'Risponde '+nm(t),`Giuste ${g.s[0]}, saltate ${g.s[1]}`)+timer(t,c)+(c?`<div class="stack t${t}"><div class="row">${b('sk1','Salta','big')}${b('ok1','Giusta +1','big fill')}</div>${b('nx1',g.i?'Chiudi il round':'Passa a '+nm(1-t),!run()&&left()<=0?'dark':'ghost')}</div>`:watch('Rispondete a voce: gli avversari leggono le carte e segnano i punti.'));
+ if(r===1)return T1(mine?'Rispondete voi!':d?'Leggete le domande':'Risponde '+nm(t),`${mine?nm(1-t)+' legge, avvia il tempo e segna':d?'Risponde '+nm(t)+': voi avviate il tempo e segnate':nm(1-t)+' legge le domande e segna'}<br>Giuste ${g.s[0]}, saltate ${g.s[1]}`)+timer(t,c)+(c?`<div class="stack t${t}"><div class="row">${b('sk1','Salta','big')}${b('ok1','Giusta +1','big fill')}</div>${b('nx1',g.i?'Chiudi il round':'Passa a '+nm(1-t),!run()&&left()<=0?'dark':'ghost')}</div>`:watch('Rispondete a voce: gli avversari leggono le carte e segnano i punti.'));
  if(r===2)return T1(mine?'Ascoltate bene!':d?'Fate partire la musica':'Indovina '+nm(t),`Canzone ${g.n+1} di 5: titolo e artista`)+`<div class="dots">${[0,1,2,3,4].map(i=>{const x=g.res[t][i];return `<i class="${x===1?'y':x===0?'n':''}">${x===1?'✓':x===0?'×':i+1}</i>`}).join('')}</div>`+timer(t)+(c?`<div class="stack t${t}"><div class="row">${b('r2','Mancata','big',0)}${b('r2','Indovinata','big fill',1)}</div><a class="ghost" href="https://open.spotify.com" target="_blank" rel="noopener">Apri Spotify</a></div>`:watch('Avviate voi il timer appena parte la canzone.'));
  if(r===3){const w=who(),has=S.teams[t].p[w];
   if(g.ph==='steal')return T1(d&&!mine?'Potete rubare!':nm(1-t)+' può rubare!','Un solo tentativo: titolo e artista')+(c?`<div class="stack t${1-t}">${b('st3','Rubata +1','big fill',1)}${b('st3','Nessun punto','big',0)}</div>`:watch('Dite la vostra risposta: chi ha la carta conferma.'));
@@ -223,7 +226,7 @@ function draw(){
  else{const t=turn(),g=S.v==='game';
  app.innerHTML=`<header class="score">${[0,1].map(i=>`<button type="button" data-a="fix" class="t${i} ${t===i?'on':''}" aria-label="${nm(i)}: ${tot(i)}. Correggi"><span>${nm(i)}${duo()&&i===me()?' (voi)':''}</span><span class="d">${tot(i)}</span></button>`).join('')}</header>
  <nav class="bar">${g?b('menu','Round '+S.round+' di 4'):'<span></span>'}<span>${g&&S.sub!=='intro'?b('rules','Regole'):''}<button type="button" data-a="undo" ${H.length?'':'disabled'}>Annulla</button></span></nav>${duo()?'<div id="link"></div>':''}
- <section class="main r${g?S.round:1}">${!g?end():S.sub==='play'?play():S.sub==='done'?done():`<h2 class="xl">${R[S.round].n}</h2>${rules()}<div class="stack"><div class="set t${S.start}" ${S.round<4?'':'hidden'}><span>Comincia <b>${nm(S.start)}</b></span>${b('swap','Cambia')}</div>${b('begin','Si parte','big dark')}</div>`}</section>`}
+ <section class="main r${g?S.round:1}">${!g?end():S.sub==='play'?play():S.sub==='done'?done():`<h2 class="xl">${R[S.round].n}</h2>${rules()}<div class="stack"><div class="set t${S.start}" ${S.round<4?'':'hidden'}><span>${S.round===1?'Risponde per prima':'Comincia'} <b>${nm(S.start)}</b>${S.round===1?`<br>Legge e segna ${nm(1-S.start)}`:''}</span>${b('swap','Cambia')}</div>${b('begin','Si parte','big dark')}</div>`}</section>`}
  if(id){const e=document.getElementById(id);if(e&&e!==document.activeElement){e.focus({preventScroll:true});try{if(sel!=null)e.setSelectionRange(sel,sel)}catch(x){}}}
  paint();bar();if(still.matches)eq();save()}
 document.addEventListener('click',e=>{try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state!=='running')ac.resume()}catch(x){}
@@ -232,7 +235,7 @@ document.addEventListener('click',e=>{try{ac=ac||new(window.AudioContext||window
  if(Date.now()-peerAt<900&&/^(k4|begin|next|end|go|extra|swap)$/.test(x.dataset.a))return;A[x.dataset.a](x)});
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 app.addEventListener('input',e=>{const i=e.target.id,m=/^nm(\d)$/.exec(i),q=/^pl(\d)-(\d)$/.exec(i);if(i==='code')V2=e.target.value;if(!m&&!q)return;
- const t=+(m||q)[1];if(m)S.teams[t].n=e.target.value;else S.teams[t].p[q[2]]=e.target.value.trim();if(duo()&&t===me())say('team',{t:S.teams[t]});save()});
+ const t=+(m||q)[1];if(m)S.teams[t].n=e.target.value;else S.teams[t].p[q[2]]=e.target.value.trim();if(duo()&&t===me()){clearTimeout(tt);tt=setTimeout(()=>duo()&&say('team',{t:S.teams[t]}),350)}save()});
 app.addEventListener('keydown',e=>{if(e.key==='Enter'){if(e.target.id==='code')A.ask();else if(e.target.matches('input'))e.target.blur()}});
 function invite(){const c=code(location.hash.slice(1));if(!DUO||c.length!==6)return false;history.replaceState(null,'',location.pathname);if(N&&N.code===c)return false;if(N)drop();V2=c.slice(0,3)+' '+c.slice(3);S.v='setup';V='join';return true}
 addEventListener('hashchange',()=>{if(invite())draw()});
