@@ -1,0 +1,2 @@
+{"name":"Beat Duel","short_name":"Beat Duel","description":"Segnapunti e timer per sfide musicali a squadre","lang":"it","id":"./","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#121016","theme_color":"#121016",
+"icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
