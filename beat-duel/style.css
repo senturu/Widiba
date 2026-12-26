@@ -65,3 +65,4 @@ main .tile{display:grid;justify-items:center;gap:8px;padding:12px 8px;line-heigh
 @media(prefers-reduced-motion:reduce){.ray{animation:none}*{transition:none!important}}
 dialog .qr{width:min(70vw,300px)}
 @media(max-height:720px){.hero:not(.short){min-height:206px;padding-top:calc(8px + var(--st));padding-bottom:88px}.hero:not(.short) canvas{height:84px}.hero .logo{font-size:min(23vw,120px)}main .tile{padding:8px}.tile svg{height:72px}}
+.btn{display:grid;place-items:center;min-height:48px;padding:10px 16px;border-radius:14px;background:var(--paper);color:inherit;font-weight:800;text-decoration:none}

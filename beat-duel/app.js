@@ -138,9 +138,9 @@ const A={
  stop(){drop();V='join';draw()},
  yes(){const t=N.reqT;if(!t)return;N.mate=N.req;N.seen=Date.now();if(t.n===S.teams[0].n)t.n=t.n===DEF[1]?DEF[0]:DEF[1];S.teams[1]=t;S.v='setup';V='';N.seq=1;dlg.close();say('ok',{to:N.mate,S,q:1});sendS();ping();draw();scrollTo(0,0)},
  nope(){N.no=N.req;say('no',{to:N.req});N.req='';dlg.close()},
- app(){sheet('app')},send(){return A.share(0,site(),'Apri Beat Duel, il segnapunti per la sfida musicale:')},
- async share(e,u=url(),t='Sfidaci a Beat Duel! Codice '+N.code){try{if(navigator.share)return await navigator.share({title:'Beat Duel',text:t,url:u})}catch(e){if(e.name==='AbortError')return}
-  try{await navigator.clipboard.writeText(t+' '+u);note('Link copiato: incollalo in chat.')}catch(e){note(u)}},
+ app(){sheet('app')},
+ async share(e){const[t,u]=msg(e.dataset.v);try{await navigator.share({title:'Beat Duel',text:t,url:u})}catch(x){}},
+ async copy(e){const[t,u]=msg(e.dataset.v);try{await navigator.clipboard.writeText(t+' '+u);e.textContent='Copiato!'}catch(x){note(u)}},
  num(e){const[t,d]=own(e),p=S.teams[t].p;if(d>0){if(p.length<10)p.push('')}else if(p.length>1)p.pop();teamCh(t)},
  names(e){const t=S.teams[+e.dataset.v];t.o=!t.o;draw()},
  mix(){const a=shuf([...S.teams[0].p,...S.teams[1].p]),h=S.teams[0].p.length;S.teams[0].p=a.slice(0,h);S.teams[1].p=a.slice(h);draw()},
@@ -170,6 +170,9 @@ const A={
  jump(e){const r=+e.dataset.v;dlg.close();act(()=>intro(r))},
  quit(){dlg.close();A.re()},alone(){dlg.close();leave()},
  wipe(){S.wins=[0,0];commit()},close(){dlg.close()}};
+// Testo e link da condividere: l'app oppure l'invito alla partita in corso
+const msg=k=>k==='app'?['Scarica Beat Duel, il segnapunti per la sfida musicale:',site()]:['Sfidaci a Beat Duel! Codice '+N.code+':',url()];
+const via=k=>`${navigator.share?b('share','Condividi link via…','big dark',k):''}<div class="row"><a class="btn" href="https://wa.me/?text=${encodeURIComponent(msg(k).join(' '))}" target="_blank" rel="noopener">WhatsApp</a>${b('copy','Copia link','',k)}</div>`;
 const sum=r=>r.reduce((x,y)=>x+y,0),code=s=>String(s).toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6),site=()=>location.href.split(/[?#]/)[0].replace(/index\.html$/,''),url=()=>site()+'#'+N.code;
 
 /* ---------- schermate ---------- */
@@ -193,21 +196,21 @@ function note(t){dlg.innerHTML=`<div class="stack"><p>${esc(t)}</p>${b('close','
 function sheet(k){
  const step=(l,id,u,d)=>`<div class="set"><span>${l}</span><div class="step">${b('stp','−','',id+','+-d)}<b>${S.c[id]}${u}</b>${b('stp','+','',id+','+d)}</div></div>`;
  const X={
- app:()=>`<h2>Apri Beat Duel</h2><p>Inquadra il QR con la fotocamera dell’altro telefono.</p><div class="qr">${qr(site())}</div>${b('send','Manda il link')}`,
+ app:()=>`<h2>Scarica Beat Duel</h2><p>Inquadra il QR con la fotocamera, poi aggiungi l’app alla schermata Home dal menu del browser.</p><div class="qr">${qr(site())}</div>${via('app')}`,
  req:()=>`<h2>${esc(N.reqT.n)} vuole entrare</h2><p>Giocatori: ${N.reqT.p.length}. Accetti la sfida?</p><div class="row">${b('nope','Rifiuta','big')}${b('yes','Accetta','big dark')}</div>`,
  opt:()=>`<h2>Impostazioni</h2>${step('Quiz, a squadra','t1',' s',5)}${step('Ascolto, a canzone','t2',' s',5)}${step('Canticchia o mima','t3',' s',5)}${step('Carte karaoke','k','',1)}<div class="set"><span>Suoni del timer</span>${b('snd',S.c.snd?'Attivi':'Spenti')}</div>`,
  fix:()=>`<h2>Correggi il punteggio</h2>${[0,1].map(t=>`<div class="set t${t}"><span>${nm(t)}</span><div class="step">${b('adj','−','fill',t+',-1')}<b class="d" style="font-size:38px">${tot(t)}</b>${b('adj','+','fill',t+',1')}</div></div>`).join('')}${table()}`,
  rules:()=>`<h2>${R[S.round].n}</h2>${rules()}`,
  menu:()=>`<h2>Partita</h2><p>Vai a un round. Se lo rigiochi, i suoi punti ripartono da zero.</p>${[1,2,3,4].map(r=>b('jump',`Round ${r}: ${R[r].n}`,r===S.round?'dark':'',r)).join('')}${b('opt','Tempi e suoni')}${duo()?b('alone','Continua solo su questo telefono'):''}${b('quit','Chiudi la partita e torna alle squadre','ghost')}`};
- dlg.innerHTML=`<div class="stack r${S.v==='game'?S.round:1}">${X[k]()}${k==='req'?'':b('close','Fatto','dark')}</div>`;if(!dlg.open)dlg.showModal()}
+ dlg.innerHTML=`<div class="stack r${S.v==='game'?S.round:1}">${X[k]()}${k==='req'?'':b('close',k==='app'?'Chiudi':'Fatto',k==='app'?'ghost':'dark')}</div>`;if(!dlg.open)dlg.showModal()}
 const rules=()=>`<ul>${R[S.round].r(S).map(x=>`<li>${x}</li>`).join('')}</ul>`;
 function table(){const c=S.log.some(l=>!l.r);return `<table><tr><th>Round</th><th>${nm(0)}</th><th>${nm(1)}</th></tr>${[1,2,3,4,...(c?[0]:[])].map(r=>`<tr><td>${r?R[r].n:'Correzioni'}</td><td>${rt(r,0)}</td><td>${rt(r,1)}</td></tr>`).join('')}</table>`}
 const timer=(t,can=true)=>`<button type="button" data-a="toggle" ${can?'':'disabled'} class="timer t${t}" aria-label="${run()?'Metti in pausa':'Avvia il timer'}"><canvas data-m="${t}"></canvas><span class="d" id="sec"></span><small>${!can?(run()?'Tempo in corso':left()<=0?'Tempo!':'In attesa'):run()?'Tocca per la pausa':left()<=0?'Tempo! Tocca per ripartire':left()<dur()?'Tocca per riprendere':'Tocca per avviare'}</small><i><i id="prog"></i></i></button>`;
 function home(){return `<section class="hero"><canvas data-m="duel"></canvas>${logo}<p>Sfida musicale a squadre</p></section>
- <section class="pad">${DUO?`${b('host','Crea una partita','big dark')}${b('join','Entra con un codice','big fill t1')}<p class="c">Un telefono per squadra, collegati.</p><div class="row">${b('solo',HOST+'<span>Un telefono solo<small>Conduce uno per tutti</small></span>','tile')}${b('app',SCAN+'<span>Scan me<small>Per l’altro telefono</small></span>','tile')}</div>`:`${b('solo','Prepara la partita','big dark')}<p class="c">Qui si gioca con un telefono solo. La sfida con due telefoni funziona nella versione su GitHub Pages.</p>`}</section>`}
+ <section class="pad">${DUO?`${b('host','Crea una partita','big dark')}${b('join','Entra con un codice','big fill t1')}<p class="c">Un telefono per squadra, collegati.</p><div class="row">${b('solo',HOST+'<span>Un telefono solo<small>Conduce uno per tutti</small></span>','tile')}${b('app',SCAN+'<span>Scan me<small>Scarica l’app</small></span>','tile')}</div>`:`${b('solo','Prepara la partita','big dark')}<p class="c">Qui si gioca con un telefono solo. La sfida con due telefoni funziona nella versione su GitHub Pages.</p>`}</section>`}
 function qr(u=url()){try{const q=qrcode(0,'M');q.addData(u);q.make();return q.createSvgTag({cellSize:4,margin:8,scalable:true})}catch(e){return ''}}
 const head=(t,p)=>`<header class="top">${b('home','Indietro')}<div class="mini">${BOLT}</div></header><div class="ttl"><h2>${t}</h2><p>${p}</p></div>`;
-const host=()=>`${head('Invita l’altra squadra','Fai inquadrare il QR o detta il codice. Poi accetti tu chi entra.')}<section class="pad"><div class="code">${N.code.slice(0,3)} ${N.code.slice(3)}</div><div class="qr">${qr()}</div>${b('share','Manda l’invito','big dark')}<div id="link"></div></section>${panel(0)}`;
+const host=()=>`${head('Invita l’altra squadra','Fai inquadrare il QR o detta il codice. Poi accetti tu chi entra.')}<section class="pad"><div class="code">${N.code.slice(0,3)} ${N.code.slice(3)}</div><div class="qr">${qr()}</div>${via('game')}<div id="link"></div></section>${panel(0)}`;
 const join=()=>N?`${head('Richiesta inviata','Chi ha creato la partita deve accettarvi sul suo telefono.')}<section class="hero short"><canvas data-m="duel"></canvas></section><section class="pad"><div class="code">${N.code.slice(0,3)} ${N.code.slice(3)}</div><div id="link"></div>${b('stop','Cambia codice')}</section>`
  :`${head('Entra in una partita','Scrivi il codice che vedi sull’altro telefono.')}<section class="pad"><input id="code" class="code" maxlength="7" placeholder="ABC 234" aria-label="Codice partita" autocomplete="off" autocapitalize="characters" spellcheck="false" value="${esc(V2)}">${b('ask','Chiedi di entrare','big dark')}</section>${panel(1)}`;
 let V2='',tt;
