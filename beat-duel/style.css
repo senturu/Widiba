@@ -16,7 +16,7 @@ button:active{transform:translateY(2px)}button:disabled{opacity:.45;cursor:defau
 .ghost{background:none;text-decoration:underline;text-underline-offset:4px;font-weight:800;color:inherit;display:block;text-align:center;padding:10px}
 .big{font:400 28px/1 Bebas,Impact,sans-serif;min-height:66px}
 #app{min-height:100%;max-width:560px;margin:auto;display:flex;flex-direction:column}
-.hero{position:relative;flex:1;min-height:330px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:calc(20px + var(--st)) 16px 45%;overflow:hidden}
+.hero{position:relative;flex:1;min-height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:calc(20px + var(--st)) 16px 45%;overflow:hidden}
 .hero canvas{position:absolute;inset:auto 0 0;height:52%}.hero p{font-weight:700;font-size:18px}
 .short{min-height:200px;padding:0}.short canvas{height:100%}
 .logo{display:flex;align-items:center;font-size:min(25vw,140px);line-height:.85}
@@ -60,4 +60,8 @@ td,th{padding:9px 12px}td:nth-child(n+2),th:nth-child(n+2){text-align:right;font
 .win{height:150px}
 dialog{border:0;border-radius:22px;padding:20px;width:min(92vw,440px);max-height:86%;background:#1c1823;color:var(--ink)}
 dialog::backdrop{background:#000b}.stack{display:grid;gap:12px}dialog h2{font-size:36px}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+main .tile{display:grid;justify-items:center;gap:8px;padding:12px 8px;line-height:1.2}.tile svg{height:84px;width:auto;display:block}.tile small{display:block;margin-top:3px;font-size:13px;font-weight:500}
+.ray{animation:ray 2.2s ease-in-out infinite alternate}@keyframes ray{from{transform:translateY(-26px)}to{transform:translateY(26px)}}
+@media(prefers-reduced-motion:reduce){.ray{animation:none}*{transition:none!important}}
+dialog .qr{width:min(70vw,300px)}
+@media(max-height:720px){.hero:not(.short){min-height:206px;padding-top:calc(8px + var(--st));padding-bottom:88px}.hero:not(.short) canvas{height:84px}.hero .logo{font-size:min(23vw,120px)}main .tile{padding:8px}.tile svg{height:72px}}

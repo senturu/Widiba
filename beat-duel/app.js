@@ -138,8 +138,9 @@ const A={
  stop(){drop();V='join';draw()},
  yes(){const t=N.reqT;if(!t)return;N.mate=N.req;N.seen=Date.now();if(t.n===S.teams[0].n)t.n=t.n===DEF[1]?DEF[0]:DEF[1];S.teams[1]=t;S.v='setup';V='';N.seq=1;dlg.close();say('ok',{to:N.mate,S,q:1});sendS();ping();draw();scrollTo(0,0)},
  nope(){N.no=N.req;say('no',{to:N.req});N.req='';dlg.close()},
- async share(){const u=url(),t='Sfidaci a Beat Duel! Codice '+N.code;try{if(navigator.share)return await navigator.share({title:'Beat Duel',text:t,url:u})}catch(e){if(e.name==='AbortError')return}
-  try{await navigator.clipboard.writeText(t+' '+u);note('Invito copiato: incollalo in chat.')}catch(e){note(u)}},
+ app(){sheet('app')},send(){return A.share(0,site(),'Apri Beat Duel, il segnapunti per la sfida musicale:')},
+ async share(e,u=url(),t='Sfidaci a Beat Duel! Codice '+N.code){try{if(navigator.share)return await navigator.share({title:'Beat Duel',text:t,url:u})}catch(e){if(e.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(t+' '+u);note('Link copiato: incollalo in chat.')}catch(e){note(u)}},
  num(e){const[t,d]=own(e),p=S.teams[t].p;if(d>0){if(p.length<10)p.push('')}else if(p.length>1)p.pop();teamCh(t)},
  names(e){const t=S.teams[+e.dataset.v];t.o=!t.o;draw()},
  mix(){const a=shuf([...S.teams[0].p,...S.teams[1].p]),h=S.teams[0].p.length;S.teams[0].p=a.slice(0,h);S.teams[1].p=a.slice(h);draw()},
@@ -169,16 +170,30 @@ const A={
  jump(e){const r=+e.dataset.v;dlg.close();act(()=>intro(r))},
  quit(){dlg.close();A.re()},alone(){dlg.close();leave()},
  wipe(){S.wins=[0,0];commit()},close(){dlg.close()}};
-const sum=r=>r.reduce((x,y)=>x+y,0),code=s=>String(s).toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6),url=()=>location.href.split('#')[0]+'#'+N.code;
+const sum=r=>r.reduce((x,y)=>x+y,0),code=s=>String(s).toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6),site=()=>location.href.split(/[?#]/)[0].replace(/index\.html$/,''),url=()=>site()+'#'+N.code;
 
 /* ---------- schermate ---------- */
 const BOLT='<svg class="bolt" viewBox="0 0 60 100" aria-hidden="true"><path d="M41 1 6 57h21L17 99l37-58H32z"/></svg>';
+// Presentatore con microfono e cartoncino
+const HOST=`<svg viewBox="0 0 96 84" aria-hidden="true"><path d="M12 84 33 0h30l21 84z" fill="#ffdc3e" opacity=".16"/>
+<path d="M20 84c0-19 9-28 28-28s28 9 28 28z" fill="#ff62ab"/><path d="m39 56 9 13 9-13-9-3z" fill="#fff"/><path d="m48 62-8-5v10zm0 0 8-5v10z" fill="#121016"/>
+<path d="M42 44h12v11q-6 5-12 0z" fill="#e9a982"/><path d="M34 27q0-15 14-15t14 15v6q0 15-14 15T34 33z" fill="#ffc9a3"/>
+<path d="M32 30q-3-22 17-23 18 0 15 23-3-3-4-10-13 2-21-4-1 9-7 14z" fill="#5b3fa8"/>
+<circle cx="42" cy="30" r="2" fill="#121016"/><circle cx="54" cy="30" r="2" fill="#121016"/><path d="M41 37h14q-1 7-7 7t-7-7z" fill="#fff"/>
+<path d="m72 82 4-20" stroke="#ff62ab" stroke-width="10" stroke-linecap="round"/><path d="m79 66-8-20" stroke="#cfc8dd" stroke-width="5" stroke-linecap="round"/><circle cx="76" cy="60" r="6" fill="#ffc9a3"/><circle cx="69" cy="41" r="7" fill="#35cdb6"/>
+<path d="m14 60 15-4 5 19-15 4z" fill="#fff"/><path d="m18 65 8-2m-7 6 9-2" stroke="#35cdb6" stroke-width="2.500"/><circle cx="31" cy="76" r="5" fill="#ffc9a3"/></svg>`;
+// Mirino della fotocamera su un piccolo QR stilizzato
+const SCAN=`<svg viewBox="0 0 96 84" aria-hidden="true"><path d="M12 22V10q0-6 6-6h12M66 4h12q6 0 6 6v12M84 62v12q0 6-6 6H66M30 80H18q-6 0-6-6V62" fill="none" stroke="#35cdb6" stroke-width="5" stroke-linecap="round"/>
+<g fill="none" stroke="#fff" stroke-width="4"><path d="M26 16h14v14H26zM56 16h14v14H56zM26 54h14v14H26z"/></g>
+<path d="M31 21h4v4h-4zM61 21h4v4h-4zM31 59h4v4h-4zM46 14h5v7h-5zM46 25h5v7h-5zM24 47h7v-5h-7zM54 52h7v7h-7zM65 52h7v5h-7zM60 62h6v8h-6zM48 63h6v7h-6zM68 63h4v7h-4zM44 50h6v6h-6z" fill="#fff"/>
+<path class="ray" d="M8 41h80" stroke="#ff62ab" stroke-width="5" stroke-linecap="round"/></svg>`;
 const b=(a,l,c='',v='')=>`<button type="button" data-a="${a}" data-v="${v}" class="${c}">${l}</button>`;
 const logo=`<h1 class="logo" aria-label="Beat Duel"><span>Beat</span>${BOLT}<span>Duel</span></h1>`;
 function note(t){dlg.innerHTML=`<div class="stack"><p>${esc(t)}</p>${b('close','Ho capito','dark')}</div>`;if(!dlg.open)dlg.showModal()}
 function sheet(k){
  const step=(l,id,u,d)=>`<div class="set"><span>${l}</span><div class="step">${b('stp','−','',id+','+-d)}<b>${S.c[id]}${u}</b>${b('stp','+','',id+','+d)}</div></div>`;
  const X={
+ app:()=>`<h2>Apri Beat Duel</h2><p>Inquadra il QR con la fotocamera dell’altro telefono.</p><div class="qr">${qr(site())}</div>${b('send','Manda il link')}`,
  req:()=>`<h2>${esc(N.reqT.n)} vuole entrare</h2><p>Giocatori: ${N.reqT.p.length}. Accetti la sfida?</p><div class="row">${b('nope','Rifiuta','big')}${b('yes','Accetta','big dark')}</div>`,
  opt:()=>`<h2>Impostazioni</h2>${step('Quiz, a squadra','t1',' s',5)}${step('Ascolto, a canzone','t2',' s',5)}${step('Canticchia o mima','t3',' s',5)}${step('Carte karaoke','k','',1)}<div class="set"><span>Suoni del timer</span>${b('snd',S.c.snd?'Attivi':'Spenti')}</div>`,
  fix:()=>`<h2>Correggi il punteggio</h2>${[0,1].map(t=>`<div class="set t${t}"><span>${nm(t)}</span><div class="step">${b('adj','−','fill',t+',-1')}<b class="d" style="font-size:38px">${tot(t)}</b>${b('adj','+','fill',t+',1')}</div></div>`).join('')}${table()}`,
@@ -189,8 +204,8 @@ const rules=()=>`<ul>${R[S.round].r(S).map(x=>`<li>${x}</li>`).join('')}</ul>`;
 function table(){const c=S.log.some(l=>!l.r);return `<table><tr><th>Round</th><th>${nm(0)}</th><th>${nm(1)}</th></tr>${[1,2,3,4,...(c?[0]:[])].map(r=>`<tr><td>${r?R[r].n:'Correzioni'}</td><td>${rt(r,0)}</td><td>${rt(r,1)}</td></tr>`).join('')}</table>`}
 const timer=(t,can=true)=>`<button type="button" data-a="toggle" ${can?'':'disabled'} class="timer t${t}" aria-label="${run()?'Metti in pausa':'Avvia il timer'}"><canvas data-m="${t}"></canvas><span class="d" id="sec"></span><small>${!can?(run()?'Tempo in corso':left()<=0?'Tempo!':'In attesa'):run()?'Tocca per la pausa':left()<=0?'Tempo! Tocca per ripartire':left()<dur()?'Tocca per riprendere':'Tocca per avviare'}</small><i><i id="prog"></i></i></button>`;
 function home(){return `<section class="hero"><canvas data-m="duel"></canvas>${logo}<p>Sfida musicale a squadre</p></section>
- <section class="pad">${DUO?`${b('host','Crea una partita','big dark')}${b('join','Entra con un codice','big fill t1')}<p class="c">Un telefono per squadra, collegati tra loro.</p>${b('solo','Usa un telefono solo')}`:`${b('solo','Prepara la partita','big dark')}<p class="c">Qui si gioca con un telefono solo. La sfida con due telefoni funziona nella versione su GitHub Pages.</p>`}</section>`}
-function qr(){try{const q=qrcode(0,'M');q.addData(url());q.make();return q.createSvgTag({cellSize:4,margin:8,scalable:true})}catch(e){return ''}}
+ <section class="pad">${DUO?`${b('host','Crea una partita','big dark')}${b('join','Entra con un codice','big fill t1')}<p class="c">Un telefono per squadra, collegati.</p><div class="row">${b('solo',HOST+'<span>Un telefono solo<small>Conduce uno per tutti</small></span>','tile')}${b('app',SCAN+'<span>Scan me<small>Per l’altro telefono</small></span>','tile')}</div>`:`${b('solo','Prepara la partita','big dark')}<p class="c">Qui si gioca con un telefono solo. La sfida con due telefoni funziona nella versione su GitHub Pages.</p>`}</section>`}
+function qr(u=url()){try{const q=qrcode(0,'M');q.addData(u);q.make();return q.createSvgTag({cellSize:4,margin:8,scalable:true})}catch(e){return ''}}
 const head=(t,p)=>`<header class="top">${b('home','Indietro')}<div class="mini">${BOLT}</div></header><div class="ttl"><h2>${t}</h2><p>${p}</p></div>`;
 const host=()=>`${head('Invita l’altra squadra','Fai inquadrare il QR o detta il codice. Poi accetti tu chi entra.')}<section class="pad"><div class="code">${N.code.slice(0,3)} ${N.code.slice(3)}</div><div class="qr">${qr()}</div>${b('share','Manda l’invito','big dark')}<div id="link"></div></section>${panel(0)}`;
 const join=()=>N?`${head('Richiesta inviata','Chi ha creato la partita deve accettarvi sul suo telefono.')}<section class="hero short"><canvas data-m="duel"></canvas></section><section class="pad"><div class="code">${N.code.slice(0,3)} ${N.code.slice(3)}</div><div id="link"></div>${b('stop','Cambia codice')}</section>`
