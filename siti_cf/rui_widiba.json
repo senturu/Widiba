@@ -1,0 +1,4662 @@
+{
+ "aggiornato": "2026-12-28T14:47:46",
+ "fonte": "RUI pubblico IVASS (GitHub Actions)",
+ "intermediario": "D000495877",
+ "collaboratori": [
+  {
+   "m": "E000027968",
+   "n": "REBONATO FLAVIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "flaviorebonato.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000030600",
+   "n": "BOSI GIANFRANCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "gianfrancobosi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000030680",
+   "n": "SANTANGELO RAFFAELE",
+   "liv": "1",
+   "ini": "17/12/2015",
+   "d": []
+  },
+  {
+   "m": "E000030784",
+   "n": "CIPRIANI MATTEO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000030869",
+   "n": "ALFARANO ISABELLA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "isabellaalfarano.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000030971",
+   "n": "CASTAGNA DARIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "dariocastagna.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000040905",
+   "n": "PERRI VITO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "vitoperri.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000041056",
+   "n": "SANTOSUOSSO ELIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "eliasantosuosso.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000041529",
+   "n": "ZAGAGLIA VALTER",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "valterzagaglia.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000041597",
+   "n": "TEMPRA ENRICO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "enricotempra.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000041942",
+   "n": "FRANCO MARTINO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "martinofranco.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000042002",
+   "n": "ZAPPA FEDERICO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "federicozappa.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000042358",
+   "n": "PALLUOTTO EMILIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "emiliopalluotto.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000044109",
+   "n": "MENSI MARCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "marcomensi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000044137",
+   "n": "GUANELLA PIERLUIGI",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "pierluigiguanella.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000044297",
+   "n": "MAGRI ENRICO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "enricomagri.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000044793",
+   "n": "LIMONGI GIOVANNI",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giovannilimongi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000044887",
+   "n": "DE MAESTRI GIANLUCA",
+   "liv": "1",
+   "ini": "06/08/2015",
+   "d": [
+    "gianlucademaestri.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000044930",
+   "n": "SPINOSA SALVATORE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "salvatorespinosa.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000044991",
+   "n": "LODA LIONELLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "lionelloloda.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000045112",
+   "n": "COVIELLO CARMINA MORETTA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000045663",
+   "n": "BARBIERO CARMELO",
+   "liv": "1",
+   "ini": "24/12/2019",
+   "d": [
+    "carmelobarbiero.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000046412",
+   "n": "MAGRI' ANTONELLA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000046413",
+   "n": "BELLO FABRIZIO",
+   "liv": "1",
+   "ini": "02/01/2015",
+   "d": []
+  },
+  {
+   "m": "E000050941",
+   "n": "RUSSO GIUSEPPE",
+   "liv": "1",
+   "ini": "09/11/2022",
+   "d": [
+    "giusepperusso.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000052810",
+   "n": "IENUSO VINCENZO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "vincenzoienuso.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000070587",
+   "n": "MATTEI MAURIZIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "https://mauriziomattei.it",
+    "mauriziomattei.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000075096",
+   "n": "GASPERINI SILVIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "silviagasperini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000079624",
+   "n": "RINALDI TOMMASO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "tommasorinaldi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000089401",
+   "n": "CARTIERI DOMENICO ANTONIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "domenicoantoniocartieri.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000089666",
+   "n": "LEPORE PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "paololepore.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000090893",
+   "n": "PACI FRANCESCO",
+   "liv": "1",
+   "ini": "06/08/2015",
+   "d": [
+    "francescopaci.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000091649",
+   "n": "DE MARZO MARILENA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "marilenademarzo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000092594",
+   "n": "CALOVI MAURO",
+   "liv": "1",
+   "ini": "30/12/2019",
+   "d": []
+  },
+  {
+   "m": "E000092599",
+   "n": "CAMMILLI FRANCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "francocammilli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000092678",
+   "n": "CHIMENTI PASQUALE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000092812",
+   "n": "EPIFANI GERARDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "gerardoepifani.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000092916",
+   "n": "GIUSTI LUCA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000092966",
+   "n": "LATTANZI GRAZIELLA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "graziellalattanzi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000093280",
+   "n": "GABRIELE SABATINO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "sabatinogabriele.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000093657",
+   "n": "ANGELINI LISA",
+   "liv": "1",
+   "ini": "02/08/2019",
+   "d": [
+    "lisaangelini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000093701",
+   "n": "BERGAMASCHI DANILO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "danilobergamaschi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000094082",
+   "n": "CASTAGNOLI CARLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "carlocastagnoli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000094255",
+   "n": "CORRADO RAFFAELE",
+   "liv": "1",
+   "ini": "22/08/2018",
+   "d": []
+  },
+  {
+   "m": "E000094863",
+   "n": "GALASSI ANDREA",
+   "liv": "1",
+   "ini": "27/03/2024",
+   "d": []
+  },
+  {
+   "m": "E000095640",
+   "n": "PALANTONE DONATO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "donatopalantone.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000101897",
+   "n": "OLIVIERI STEFANO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "stefanoolivieri.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000104777",
+   "n": "BARBLAN MASSIMO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "massimobarblan.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000104852",
+   "n": "BIZZOTTO NICOLA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "nicolabizzotto.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000105094",
+   "n": "DANIELE VINCENZO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "vincenzodaniele.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000105260",
+   "n": "FERRI FABRIZIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "fabrizioferri.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000105261",
+   "n": "FERRO FEDERICO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "federicoferro.consulente.widiba.it",
+    "https://www.federicoferro.it/"
+   ]
+  },
+  {
+   "m": "E000105284",
+   "n": "FONTANINI ROBERTO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "robertofontanini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000105349",
+   "n": "GERI LORENA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "lorenageri.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000105828",
+   "n": "PIROZZI ANTONIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "antoniopirozzi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000106560",
+   "n": "BERGAMINI CRISTINA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "cristinabergamini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000106664",
+   "n": "DESTEFANIS ROBERTO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000106726",
+   "n": "GONELLA MASSIMO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "massimogonella.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000106765",
+   "n": "MAGRO MARILISA",
+   "liv": "1",
+   "ini": "28/03/2024",
+   "d": []
+  },
+  {
+   "m": "E000110825",
+   "n": "MISERRAFITI GIOVANNI BRUNO",
+   "liv": "1",
+   "ini": "18/04/2018",
+   "d": [
+    "giovannimiserrafiti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000111796",
+   "n": "AUSERETTI MAURO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "mauroauseretti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000111845",
+   "n": "BATTAGLINI RICCARDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "riccardobattaglini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000112432",
+   "n": "FLOCCARI GIOVANNI",
+   "liv": "1",
+   "ini": "03/07/2017",
+   "d": [
+    "giovannifloccari.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000112464",
+   "n": "FRAZZITTA FIORENZA ANGELA RITA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000112824",
+   "n": "MATTII FERNANDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "fernandomattii.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000113012",
+   "n": "PAVONI KATIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "katiapavoni.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000118090",
+   "n": "SCOGNAMIGLIO GIUSEPPE FEDERICO MA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000121953",
+   "n": "CIOLLI ROBERTO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "robertociolli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000131070",
+   "n": "CAMOIRANO CLAUDIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000131095",
+   "n": "FACELLI DANILO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "danilofacelli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135952",
+   "n": "ABBATE FILIPPO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "filippoabbate.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135954",
+   "n": "AGRIPPA MAURIZIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "maurizioagrippa.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135964",
+   "n": "ANGELUCCI SANDRO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "sandroangelucci.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135965",
+   "n": "ANNUNZIATA ANTONIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "antonioannunziata.consulente.widiba.it",
+    "www.antonioannunziata.it"
+   ]
+  },
+  {
+   "m": "E000135971",
+   "n": "ARCOLESSE GIORGIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giorgioarcolesse.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135973",
+   "n": "ARIENZO PIETRO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "pietroarienzo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135974",
+   "n": "ARTINI FRANCESCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "francescoartini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135975",
+   "n": "ASSELTA RICCARDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "riccardoasselta.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135983",
+   "n": "BARONTINI SABINA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "sabinabarontini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135984",
+   "n": "BARRESI GIUSEPPE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giuseppebarresi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135987",
+   "n": "BASANISI GIOVANNI CARLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giovannicarlobasanisi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135989",
+   "n": "BATTENTI FEDERICA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "federicabattenti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135995",
+   "n": "BERSANI ELENA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "elenabersani.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135996",
+   "n": "BERTAGGIA PATRIZIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "patriziobertaggia.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135997",
+   "n": "BERTONE LUCA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "lucabertone.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000135999",
+   "n": "BIANCHI ALESSANDRA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "alessandrabianchi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136000",
+   "n": "BIANCO ALESSIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "alessiobianco.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136003",
+   "n": "BISOGNO GIOVANNI",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giovannibisogno.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136008",
+   "n": "BONIFACIO LUCA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "lucabonifacio.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136009",
+   "n": "BONSIGNORI GIAN PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "gianpaolobonsignori.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136011",
+   "n": "BOTTALICO MATTIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "mattiabottalico.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136013",
+   "n": "BOVE ENZO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "enzobove.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136015",
+   "n": "BRASOLIN STEFANO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136016",
+   "n": "BREDA ALESSANDRO ROBERTO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "alessandrorobertobreda.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136019",
+   "n": "BROLLO BARBARA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "barbarabrollo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136031",
+   "n": "CALABRO' MICHELE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "michelecalabro.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136035",
+   "n": "CAMILLONI RUBENS",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "rubenscamilloni.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136037",
+   "n": "CANDOTTI CLAUDIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "claudiocandotti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136039",
+   "n": "CAPACCIOLI ALESSANDRO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "alessandrocapaccioli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136042",
+   "n": "CAPPUCCIO DIEGO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "diegocappuccio.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136045",
+   "n": "CAPUTO GIUSEPPE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136050",
+   "n": "CARCELLI GIUSEPPE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giuseppecarcelli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136060",
+   "n": "CASERTA ALESSANDRO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "alessandrocaserta.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136063",
+   "n": "CASTRO FRANCESCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "francescocastro.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136065",
+   "n": "CATINO MASSIMO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "massimocatino.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136066",
+   "n": "CATTANEO DARIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "dariacattaneo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136067",
+   "n": "CATTANI PIETRO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "pietrocattani.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136075",
+   "n": "CECCOTTI DONATELLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "donatelloceccotti.consulente.widiba.it",
+    "https://www.donatelloceccotti.it/"
+   ]
+  },
+  {
+   "m": "E000136076",
+   "n": "CECI DANIELA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "danielaceci.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136084",
+   "n": "CHIRCHIANO ROSANNA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136089",
+   "n": "CIAVARELLA TOMMASO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "tommasociavarella.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136101",
+   "n": "COMPAGNUCCI MARIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "mariocompagnucci.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136111",
+   "n": "CORTELLESSA PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "paolocortellessa.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136114",
+   "n": "COSTA ROBERTO DONATO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "robertocosta.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136116",
+   "n": "COSTANTINO MATTEO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136118",
+   "n": "COZZIO LUISA MARIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "luisamariacozzio.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136124",
+   "n": "DA RIN STEFANO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "https://www.stefanodarin.com/",
+    "stefanodarin.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136127",
+   "n": "DALL'OLIO CARLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136128",
+   "n": "DAMIANI RICCARDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "riccardodamiani.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136132",
+   "n": "D'AURIA FABIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "fabiodauria.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136135",
+   "n": "DE BACCO DANIELE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136144",
+   "n": "DE PASCALIS FRANCESCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "francescodepascalis.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136148",
+   "n": "DE ROSSO PATRIZIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "patrizioderosso.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136162",
+   "n": "DI GIUSEPPE ALVARO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "alvarodigiuseppe.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136165",
+   "n": "DI MARIA DOMENICO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "domenicodimaria.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136166",
+   "n": "DI MARIO ROBERTO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "robertodimario.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136179",
+   "n": "ESPOSITO ROCCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "roccoesposito.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136180",
+   "n": "FABBRO GIORGIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giorgiafabbro.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136187",
+   "n": "FARINETTI MAURIZIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "mauriziofarinetti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136194",
+   "n": "FESTUCCIA CLAUDIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "claudiofestuccia.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136197",
+   "n": "FINOCCHIO CATIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "catiafinocchio.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136198",
+   "n": "FIORELLA MICHELE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "michelefiorella.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136200",
+   "n": "FOLCHI TIBERIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136204",
+   "n": "FRANCIOSI FERNANDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "fernandofranciosi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136208",
+   "n": "FRESE PASQUALE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "pasqualefrese.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136209",
+   "n": "FRIGERIO LUCA MARIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "lucamariafrigerio.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136223",
+   "n": "GARDI MICHELE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "michelegardi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136227",
+   "n": "GENCO GIUSEPPE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giuseppegenco.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136230",
+   "n": "GIACOMARDO PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136237",
+   "n": "GIGLI PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "paologigli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136239",
+   "n": "GIORGETTI MARCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "marcogiorgetti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136241",
+   "n": "GIRONIMO FRANCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "francogironimo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136246",
+   "n": "MANDRILLO ALESSIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "alessiomandrillo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136247",
+   "n": "MANGIONE SERGIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "sergiomangione.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136248",
+   "n": "MANZOTTI PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "paolomanzotti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136249",
+   "n": "MARANO MARINA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "marinamarano.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136253",
+   "n": "MARCONI SANDRA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "sandramarconi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136255",
+   "n": "MARINACCIO ANTONIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "antoniomarinaccio.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136256",
+   "n": "MARINO FRANCESCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "francescomarino.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136261",
+   "n": "MARRA ROCCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "roccomarra.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136269",
+   "n": "MASIELLO GUGLIELMO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "guglielmomasiello.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136271",
+   "n": "MASSARI SILVIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "silviamassari.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136276",
+   "n": "MIALE GIOVANNI",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giovannimiale.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136278",
+   "n": "MILITE ANTONIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "antoniomilite.consulente.widiba.it",
+    "www.antoniomilite.com"
+   ]
+  },
+  {
+   "m": "E000136281",
+   "n": "MINICHIELLO MASSIMO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "massimominichiello.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136295",
+   "n": "NESTA MARIA ANGELA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "mariangelanesta.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136297",
+   "n": "NICOSIA MAURIZIO PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "maurizionicosia.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136299",
+   "n": "NIGRO GIUSEPPE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giuseppenigro.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136300",
+   "n": "NINIVAGGI ANGELA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "angelaninivaggi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136307",
+   "n": "ORIENTE SERGIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "sergiooriente.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136309",
+   "n": "PADUANO FAUSTO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "faustopaduano.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136311",
+   "n": "PAGLIAROLI PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "paolopagliaroli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136322",
+   "n": "PASQUALINO SALVATORE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136327",
+   "n": "PAVANI PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "paolopavani.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136329",
+   "n": "PEDONE MARCELLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "marcellopedone.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136333",
+   "n": "PERRUCCI CARMELA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "carmelaperrucci.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136336",
+   "n": "PETRUZZELLI NICOLA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "nicolapetruzzelli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136338",
+   "n": "PEZZUTO MARIA ASSUNTA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "mariaassuntapezzuto.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136339",
+   "n": "PIANTONI FRANCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "francopiantoni.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136340",
+   "n": "PIAZZA ALESSANDRO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "alessandropiazza.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136341",
+   "n": "PICA TIZIANA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "tizianapica.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136342",
+   "n": "PICARO ALFONSO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "alfonsopicaro.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136344",
+   "n": "PIERACCIANI STEFANO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "stefanopieracciani.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136348",
+   "n": "PINNA NICOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136354",
+   "n": "POLICRITI DOMENICO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "domenicopolicriti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136358",
+   "n": "POVEROMO MICHELE ANTONIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136365",
+   "n": "PULZONE ANTONIETTA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "antonellapulzone.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136368",
+   "n": "RAFFAELLI SAMUELE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "samueleraffaelli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136371",
+   "n": "RASCAZZO CRISTIANO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "cristianorascazzo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136372",
+   "n": "RAVAZZA NUNZIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "nunzioravazza.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136377",
+   "n": "RESCINA RAFFAELE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "raffaelerescina.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136378",
+   "n": "RESTA NUNZIATO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "nunziatoresta.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136391",
+   "n": "ROSSETTI ANDREA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "andrearossetti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136393",
+   "n": "ROSSI STEFANO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "stefanorossi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136394",
+   "n": "ROSSI PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "paolorossi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136401",
+   "n": "RUOTOLO FELICE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "feliceruotolo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136403",
+   "n": "RUSSO GERARDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "gerardorusso.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136405",
+   "n": "SACCHITELLO GIUSEPPE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giuseppesacchitello.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136406",
+   "n": "SACCUCCI CLAUDIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "claudiosaccucci.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136407",
+   "n": "SALATINO GIUSEPPE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giuseppesalatino.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136409",
+   "n": "SALVATELLI BRUNO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "brunosalvatelli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136412",
+   "n": "SANTANTONIO AMATO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "amatosantantonio.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136417",
+   "n": "SAPORITO GAETANO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "gaetanosaporito.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136423",
+   "n": "SAVARIS FLAVIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "flaviasavaris.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136425",
+   "n": "SCANDURRA ADOLFO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "adolfoscandurra.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136427",
+   "n": "SCHIATTINO BIAGIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "biagioschiattino.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136431",
+   "n": "SCHIRANO GIANCARLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136432",
+   "n": "SCICCHITANO GIUSEPPEANTONIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136436",
+   "n": "BORGIA SELLINI ANDREA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136438",
+   "n": "SERGI GIUSEPPE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giuseppesergi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136440",
+   "n": "SERIO GIUSEPPINA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giuseppinaserio.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136442",
+   "n": "SESSA VINCENZO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "vincenzosessa.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136447",
+   "n": "SIANO MAURIZIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "mauriziosiano.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136455",
+   "n": "SMERAGLIUOLO MARILISA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "marilisasmeragliuolo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136457",
+   "n": "SOLIMEO COSIMO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "cosimosolimeo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136465",
+   "n": "STRAPAZZINI BARBARA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "barbarastrapazzini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136466",
+   "n": "STROBELT RICCARDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "riccardostrobelt.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136470",
+   "n": "SUTERA MASSIMILIANO VINCENZ",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "massimilianosutera.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136474",
+   "n": "TARICIOTTI GIANNI",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giannitariciotti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136487",
+   "n": "TREBBI ROBERTO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "robertotrebbi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136489",
+   "n": "TURSI MARTINO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "martinotursi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136495",
+   "n": "VALLERIANI EMILIANO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "emilianovalleriani.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136496",
+   "n": "VALLETTA FERNANDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "fernandovalletta.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136499",
+   "n": "VARRIALE DANIELE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "danielevarriale.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136500",
+   "n": "VASIENTO NICOLA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "nicolavasiento.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136504",
+   "n": "VIANI FABIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "fabioviani.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136505",
+   "n": "VILLANI STEFANO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "stefanovillani.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136506",
+   "n": "VIOLA ROCCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "roccoviola.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136510",
+   "n": "VISIONE MARIA LUISA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "http://marialuisavisione.it/",
+    "marialuisavisione.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136514",
+   "n": "VOZZA ANNA MARIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "annamariavozza.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136515",
+   "n": "VUOLO MARIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "mariovuolo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136521",
+   "n": "ZILIO MASSIMILIANO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "massimilianozilio.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136526",
+   "n": "ZUGNONI MARINA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "marinazugnoni.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136527",
+   "n": "ZULIANI MANLIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "manliozuliani.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136530",
+   "n": "GRASSIA DOMENICO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "domenicograssia.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136531",
+   "n": "GRASSO ALDO ANGELO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136534",
+   "n": "GRISOLIA FABRIZIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "fabriziogrisolia.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136535",
+   "n": "GUALDI ANDREA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "andreagualdi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136536",
+   "n": "GUARINIELLO FRANCESCO PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000136550",
+   "n": "IZZO ISACCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "isaccoizzo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136556",
+   "n": "LANDOLFI FRANCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "francolandolfi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136557",
+   "n": "LANGELLOTTI STEFANO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "stefanolangellotti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136560",
+   "n": "LATORRACA MICHELE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "michelelatorraca.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136564",
+   "n": "LIZZIO GABRIELLA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "gabriellalizzio.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136565",
+   "n": "LO BOSCO GIOVANNI BATTISTA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giovannibattistalobosco.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136567",
+   "n": "LO FRANCO FABIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "fabiolofranco.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136569",
+   "n": "LODI RIZZINI DAVIDE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "davidelodirizzini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000136577",
+   "n": "LOSITO ANTONIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "antoniolosito.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000139597",
+   "n": "COTTINI FRANCESCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "francescocottini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000139606",
+   "n": "PARZIALE GIANLUCA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "gianlucaparziale.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000139610",
+   "n": "RASADOR GIANPIERO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "gianpierorasador.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000141150",
+   "n": "BERNASCONI DAVIDE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000141378",
+   "n": "PAULUZZI SERGIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "sergiopauluzzi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000143426",
+   "n": "BADIALE SILVIANA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "silvianabadiale.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000146468",
+   "n": "BRONZI ORFEO",
+   "liv": "1",
+   "ini": "02/09/2019",
+   "d": []
+  },
+  {
+   "m": "E000148571",
+   "n": "ASCHERI SILVIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000148573",
+   "n": "ASFALDA NUNZIO",
+   "liv": "1",
+   "ini": "13/01/2022",
+   "d": []
+  },
+  {
+   "m": "E000148584",
+   "n": "AZZI ANNALISA",
+   "liv": "1",
+   "ini": "11/11/2026",
+   "d": []
+  },
+  {
+   "m": "E000148781",
+   "n": "CARIDEO VINCENZO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "vincenzocarideo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000149081",
+   "n": "FERRAIOLO SALVATORE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "salvatoreferraiolo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000149150",
+   "n": "GALLERI ANDREA",
+   "liv": "1",
+   "ini": "09/01/2018",
+   "d": [
+    "andreagalleri.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000149164",
+   "n": "GARGIULO CHERINDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "cherindogargiulo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000149196",
+   "n": "GIANOLIO LUCA GIORGIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000149224",
+   "n": "GORACCI ALFREDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "alfredogoracci.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000149346",
+   "n": "RIGAMONTI PAOLO MARIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "paolorigamonti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000149408",
+   "n": "SABATINO DOMENICO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "domenicosabatino.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000149535",
+   "n": "AGRETTI OTTAVIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000149662",
+   "n": "GUARNERI GIACOMO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giacomoguarneri.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000149685",
+   "n": "IMBIMBO LORENZO",
+   "liv": "1",
+   "ini": "15/10/2015",
+   "d": [
+    "lorenzoimbimbo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000149774",
+   "n": "MAISANO UGO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000150274",
+   "n": "ZUPPIROLI MAURIZIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "mauriziozuppiroli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000159602",
+   "n": "BELLINI CLAUDIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "claudiabellini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000159753",
+   "n": "CIALONE LUCA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000160061",
+   "n": "MILANI DOMENICO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000160402",
+   "n": "MARANDOLA EDOARDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000160463",
+   "n": "ROMITO MAURO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "mauroromito.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000160618",
+   "n": "DE VECCHI CATERINA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "caterinadevecchi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000167825",
+   "n": "TOGNAZZI GIANCARLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000188710",
+   "n": "BERTI ANDREA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "andreaberti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000188718",
+   "n": "BRASOLIN RICCARDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "riccardobrasolin.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000188777",
+   "n": "GUIDUCCI EMANUELE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000188866",
+   "n": "MAZZETTO PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000188896",
+   "n": "PIGNI MARIA GRAZIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "mariagraziapigni.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000188910",
+   "n": "ROSI BERNARDINI GIANCARLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000188926",
+   "n": "SOLMI FRANCESCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "francescosolmi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000190267",
+   "n": "BRAGLIA SIMONE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000190268",
+   "n": "CAPUANO ARMANDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "armandocapuano.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000190278",
+   "n": "SPAMPINATO CHRISTIAN",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "christianspampinato.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000190974",
+   "n": "NOVARESE PAOLA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "paolanovarese.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000192483",
+   "n": "TARICONE EUGENIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "eugeniotaricone.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000193091",
+   "n": "TOLLI FRANCESCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "francescotolli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000195388",
+   "n": "ALBANESE ALESSANDRO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000195390",
+   "n": "ALESSI LUCA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "lucaalessi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000195408",
+   "n": "BALSAMO LUCIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "luciabalsamo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000195618",
+   "n": "MARANGONI PATRIZIA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "patriziamarangoni.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000195888",
+   "n": "DENARO GIUSEPPE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giuseppedenaro.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000200346",
+   "n": "BERNASCONI GIOVANNI",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giovannibernasconi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000203444",
+   "n": "SOLDATINI FILIPPO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "filipposoldatini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000203949",
+   "n": "DE MARZO MARIA ANNA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000232164",
+   "n": "FANTIN MASSIMO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "https://www.massimofantin.it/",
+    "massimofantin.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000232169",
+   "n": "ZADRO PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "paolozadro.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000233794",
+   "n": "CAMPAGNUCCI PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "paolocampagnucci.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000234149",
+   "n": "ZITO GIUSEPPE",
+   "liv": "1",
+   "ini": "31/10/2016",
+   "d": []
+  },
+  {
+   "m": "E000234748",
+   "n": "MANTOAN ANDREA",
+   "liv": "1",
+   "ini": "14/09/2022",
+   "d": [
+    "andreamantoan.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000236489",
+   "n": "MOSCATO CARMELO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "carmelomoscato.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000253473",
+   "n": "THIELLA GIAN BATTISTA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "gianbattistathiella.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000261060",
+   "n": "MAIO GIOVANNI",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giovannimaio.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000268378",
+   "n": "MINONNE GIUSEPPE",
+   "liv": "1",
+   "ini": "02/03/2016",
+   "d": [
+    "giuseppeminonne.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000284774",
+   "n": "ZANELLA EMANUELA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "emanuelazanella.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000287643",
+   "n": "SFONDRINI GIANCARLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giancarlosfondrini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000294129",
+   "n": "MANONI SABRINA",
+   "liv": "1",
+   "ini": "05/01/2024",
+   "d": []
+  },
+  {
+   "m": "E000294729",
+   "n": "ABBONDANZA MARZIO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "marzioabbondanza.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000294765",
+   "n": "FORTUNATO AGOSTINO STEFANO",
+   "liv": "1",
+   "ini": "03/03/2017",
+   "d": []
+  },
+  {
+   "m": "E000307953",
+   "n": "GIUSTI ROSSANNA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "rossanagiusti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000320407",
+   "n": "SALVI GIANFRANCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "gianfrancosalvi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000330453",
+   "n": "LEONI ERNESTO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "ernestoleoni.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000331351",
+   "n": "STRUFALDI ELISABETTA",
+   "liv": "1",
+   "ini": "25/09/2017",
+   "d": []
+  },
+  {
+   "m": "E000340995",
+   "n": "FERRARI ANDREA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "andreaferrari.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000345103",
+   "n": "TOMMASINI PAOLO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000368232",
+   "n": "ZECCHINEL DANIEL",
+   "liv": "1",
+   "ini": "07/09/2022",
+   "d": [
+    "danielzecchinel.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000372279",
+   "n": "MUSTO VITO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "vitomusto.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000377291",
+   "n": "MESSULAM MAURO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "mauromessulam.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000396734",
+   "n": "MILLA MARIA",
+   "liv": "1",
+   "ini": "08/05/2018",
+   "d": []
+  },
+  {
+   "m": "E000398041",
+   "n": "ANSOVINI SIMONE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "simoneansovini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000406582",
+   "n": "PANETTA LUCA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "lucapanetta.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000406585",
+   "n": "TAGLIABUE ROBERTO GIUSEPPE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000426867",
+   "n": "GIONTA ERNESTO",
+   "liv": "1",
+   "ini": "12/12/2023",
+   "d": []
+  },
+  {
+   "m": "E000433291",
+   "n": "SPALIERNO MATTEO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "matteospalierno.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000438183",
+   "n": "BARONE PASQUALE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "pasqualebarone.consulente.widiba.it",
+    "www.pasqualebarone.it"
+   ]
+  },
+  {
+   "m": "E000444522",
+   "n": "CERCHIA GUIDO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "guidocerchia.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000445078",
+   "n": "BANTI FILIPPO",
+   "liv": "1",
+   "ini": "31/08/2016",
+   "d": []
+  },
+  {
+   "m": "E000484748",
+   "n": "NISTRI LEONARDO",
+   "liv": "1",
+   "ini": "02/02/2015",
+   "d": [
+    "leonardonistri.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000488701",
+   "n": "GIGLI FEDERICO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "federicogigli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000497234",
+   "n": "SCARPATO ANTONIO",
+   "liv": "1",
+   "ini": "22/04/2016",
+   "d": [
+    "antonioscarpato.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000498008",
+   "n": "ABBATANGELO GIUSEPPE",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "giuseppeabbatangelo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000499875",
+   "n": "RUSCIO FRANCESCO",
+   "liv": "1",
+   "ini": "02/03/2017",
+   "d": []
+  },
+  {
+   "m": "E000504182",
+   "n": "INVERNIZZI ANGELINI GIANFRANCO",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": []
+  },
+  {
+   "m": "E000505804",
+   "n": "MATTIOLI ANDREA",
+   "liv": "1",
+   "ini": "22/12/2014",
+   "d": [
+    "andreamattioli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000508773",
+   "n": "FIORE MARIA",
+   "liv": "1",
+   "ini": "16/09/2016",
+   "d": []
+  },
+  {
+   "m": "E000511526",
+   "n": "MASSETTI VALENTINI FRANCESCA",
+   "liv": "1",
+   "ini": "02/02/2015",
+   "d": []
+  },
+  {
+   "m": "E000511527",
+   "n": "ANGELUCCI EMILIANO",
+   "liv": "1",
+   "ini": "02/02/2015",
+   "d": []
+  },
+  {
+   "m": "E000514793",
+   "n": "BERTI LORENZO",
+   "liv": "1",
+   "ini": "23/03/2015",
+   "d": [
+    "lorenzoberti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000527072",
+   "n": "SANTAGATI VINCENZO",
+   "liv": "1",
+   "ini": "27/07/2015",
+   "d": []
+  },
+  {
+   "m": "E000527073",
+   "n": "NICODEMO GIOVANNI",
+   "liv": "1",
+   "ini": "27/07/2015",
+   "d": [
+    "giovanninicodemo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000527080",
+   "n": "FRANCIOSI SOFIA",
+   "liv": "1",
+   "ini": "27/07/2015",
+   "d": [
+    "sofiafranciosi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000532112",
+   "n": "FLORIANO NICOLINA",
+   "liv": "1",
+   "ini": "05/10/2015",
+   "d": [
+    "nicolinafloriano.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000536241",
+   "n": "PANDOLFI VALENTINA",
+   "liv": "1",
+   "ini": "30/11/2015",
+   "d": []
+  },
+  {
+   "m": "E000538598",
+   "n": "MASTELLI DAIGO",
+   "liv": "1",
+   "ini": "22/12/2015",
+   "d": [
+    "daigomastelli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000540392",
+   "n": "MATTEUCCI PAOLO",
+   "liv": "1",
+   "ini": "19/01/2016",
+   "d": [
+    "paolomatteucci.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000540393",
+   "n": "GANGEMI ROBERTO",
+   "liv": "1",
+   "ini": "19/01/2016",
+   "d": [
+    "robertogangemi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000541543",
+   "n": "MINCIOTTI ANNA",
+   "liv": "1",
+   "ini": "08/02/2016",
+   "d": [
+    "annaminciotti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000542385",
+   "n": "ROMAN MARCO",
+   "liv": "1",
+   "ini": "19/02/2016",
+   "d": [
+    "marcoroman.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000543852",
+   "n": "GISOTTI MARCELLO",
+   "liv": "1",
+   "ini": "03/03/2016",
+   "d": []
+  },
+  {
+   "m": "E000543865",
+   "n": "LIGUORI LUCIANO",
+   "liv": "1",
+   "ini": "03/03/2016",
+   "d": [
+    "lucianoliguori.consulente.widiba.it",
+    "www.lucianoliguori.it"
+   ]
+  },
+  {
+   "m": "E000545813",
+   "n": "RAIA GIULIO ALESSIO",
+   "liv": "1",
+   "ini": "29/03/2016",
+   "d": [
+    "https://www.giulioalessioraia.com/"
+   ]
+  },
+  {
+   "m": "E000546346",
+   "n": "CUTOLO COSTANTINO",
+   "liv": "1",
+   "ini": "07/04/2016",
+   "d": [
+    "costantinocutolo.consulente.widiba.it",
+    "https://www.costantinocutolo.com/"
+   ]
+  },
+  {
+   "m": "E000548260",
+   "n": "CARRARETTO MARCO",
+   "liv": "1",
+   "ini": "28/04/2016",
+   "d": [
+    "marcocarraretto.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000551241",
+   "n": "BARONE ANTONIO",
+   "liv": "1",
+   "ini": "14/06/2016",
+   "d": []
+  },
+  {
+   "m": "E000554442",
+   "n": "MANZO FEDERICA",
+   "liv": "1",
+   "ini": "28/07/2016",
+   "d": [
+    "federicamanzo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000556225",
+   "n": "GIOVANNOLI JACOPO",
+   "liv": "1",
+   "ini": "31/08/2016",
+   "d": [
+    "jacopogiovannoli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000556308",
+   "n": "CONTI MARCO",
+   "liv": "1",
+   "ini": "31/08/2016",
+   "d": [
+    "marcoconti.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000556662",
+   "n": "NAVACCHIA PAOLO",
+   "liv": "1",
+   "ini": "14/09/2016",
+   "d": [
+    "https://paolonavacchia.com/",
+    "paolonavacchia.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000558949",
+   "n": "BENEDETTINI STEFANO",
+   "liv": "1",
+   "ini": "21/10/2016",
+   "d": [
+    "stefanobenedettini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000559920",
+   "n": "D'AVINO MARIO",
+   "liv": "1",
+   "ini": "14/11/2016",
+   "d": []
+  },
+  {
+   "m": "E000560953",
+   "n": "CATALFAMO MARCO",
+   "liv": "1",
+   "ini": "17/11/2016",
+   "d": []
+  },
+  {
+   "m": "E000561544",
+   "n": "ANGELONI DANIELE",
+   "liv": "1",
+   "ini": "30/11/2016",
+   "d": [
+    "danieleangeloni.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000561545",
+   "n": "BORTOLUS FAUSTO AUGUSTO",
+   "liv": "1",
+   "ini": "30/11/2016",
+   "d": [
+    "faustoaugustobortolus.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000563178",
+   "n": "CARGNELUTTI LUCA",
+   "liv": "1",
+   "ini": "19/12/2016",
+   "d": []
+  },
+  {
+   "m": "E000563867",
+   "n": "CANGIALOSI ARTURO",
+   "liv": "1",
+   "ini": "05/01/2017",
+   "d": [
+    "arturocangialosi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000565117",
+   "n": "SESTILLI MARCO",
+   "liv": "1",
+   "ini": "18/01/2017",
+   "d": [
+    "marcosestilli.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000565118",
+   "n": "CORSI FRANCESCA",
+   "liv": "1",
+   "ini": "18/01/2017",
+   "d": [
+    "francescacorsi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000565119",
+   "n": "REINA BIAGIO",
+   "liv": "1",
+   "ini": "18/01/2017",
+   "d": [
+    "biagioreina.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000575047",
+   "n": "NOBILI IDA",
+   "liv": "1",
+   "ini": "28/07/2023",
+   "d": []
+  },
+  {
+   "m": "E000578016",
+   "n": "NARDELLA RAFFAELE",
+   "liv": "1",
+   "ini": "22/06/2017",
+   "d": []
+  },
+  {
+   "m": "E000578438",
+   "n": "ALCARO ALONSO",
+   "liv": "1",
+   "ini": "03/07/2017",
+   "d": []
+  },
+  {
+   "m": "E000583104",
+   "n": "ROSSI VINCENZO",
+   "liv": "1",
+   "ini": "27/09/2017",
+   "d": []
+  },
+  {
+   "m": "E000590366",
+   "n": "FILIPPINI SIMONE",
+   "liv": "1",
+   "ini": "09/01/2018",
+   "d": [
+    "simonefilippini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000592021",
+   "n": "BOGA CHOUGARA KENZA",
+   "liv": "1",
+   "ini": "06/02/2018",
+   "d": [
+    "https://www.kenzaboga.com/",
+    "kenzabogachougara.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000595577",
+   "n": "NESI  NICCOLO' GIOVANNI",
+   "liv": "1",
+   "ini": "12/03/2018",
+   "d": []
+  },
+  {
+   "m": "E000597909",
+   "n": "FRASCHETTA VALENTINA",
+   "liv": "1",
+   "ini": "05/04/2018",
+   "d": [
+    "https://valentinafraschetta.com/",
+    "valentinafraschetta.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000603550",
+   "n": "TRIACCA CARLA",
+   "liv": "1",
+   "ini": "07/06/2018",
+   "d": []
+  },
+  {
+   "m": "E000604731",
+   "n": "BOLLINI RICCARDO",
+   "liv": "1",
+   "ini": "25/06/2018",
+   "d": []
+  },
+  {
+   "m": "E000605495",
+   "n": "DONATO LETTERIO",
+   "liv": "1",
+   "ini": "06/07/2018",
+   "d": [
+    "letteriodonato.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000608970",
+   "n": "FELICETTI VIRNA",
+   "liv": "1",
+   "ini": "10/09/2018",
+   "d": []
+  },
+  {
+   "m": "E000610523",
+   "n": "DE SOUZA MARIA SONIA",
+   "liv": "1",
+   "ini": "01/10/2018",
+   "d": [
+    "mariasoniadesouza.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000611897",
+   "n": "VALERI RAFFAELA",
+   "liv": "1",
+   "ini": "19/10/2018",
+   "d": []
+  },
+  {
+   "m": "E000622242",
+   "n": "STANGANELLI PASQUALE",
+   "liv": "1",
+   "ini": "21/02/2019",
+   "d": []
+  },
+  {
+   "m": "E000636208",
+   "n": "IPPOLITI ALESSANDRO",
+   "liv": "1",
+   "ini": "05/09/2019",
+   "d": []
+  },
+  {
+   "m": "E000637007",
+   "n": "RIZZO MARCO",
+   "liv": "1",
+   "ini": "19/09/2019",
+   "d": [
+    "https://www.cfmarcorizzo.net/",
+    "marcorizzo.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000637305",
+   "n": "MINGOLLA ARIANNA",
+   "liv": "1",
+   "ini": "24/09/2019",
+   "d": []
+  },
+  {
+   "m": "E000639009",
+   "n": "PEZONE NICOLA",
+   "liv": "1",
+   "ini": "15/10/2019",
+   "d": []
+  },
+  {
+   "m": "E000646050",
+   "n": "FASOLI RICCARDO",
+   "liv": "1",
+   "ini": "17/01/2020",
+   "d": []
+  },
+  {
+   "m": "E000646058",
+   "n": "SCARANO LUIGI",
+   "liv": "1",
+   "ini": "17/01/2020",
+   "d": [
+    "luigiscarano.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000654698",
+   "n": "VINCIGUERRA ROBERTO",
+   "liv": "1",
+   "ini": "14/04/2020",
+   "d": [
+    "robertovinciguerra.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000656038",
+   "n": "LITRENTA ALESSANDRO",
+   "liv": "1",
+   "ini": "03/09/2024",
+   "d": []
+  },
+  {
+   "m": "E000664406",
+   "n": "SALVI EDOARDO",
+   "liv": "1",
+   "ini": "21/09/2020",
+   "d": []
+  },
+  {
+   "m": "E000666796",
+   "n": "LANZON STEFANO",
+   "liv": "1",
+   "ini": "19/10/2020",
+   "d": [
+    "stefanolanzon.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000667244",
+   "n": "MUGNAINI  GIANNI",
+   "liv": "1",
+   "ini": "23/10/2020",
+   "d": []
+  },
+  {
+   "m": "E000667306",
+   "n": "MENICATTI MARCO",
+   "liv": "1",
+   "ini": "26/10/2020",
+   "d": []
+  },
+  {
+   "m": "E000669846",
+   "n": "DESIDERIO ENRICO",
+   "liv": "1",
+   "ini": "19/11/2020",
+   "d": []
+  },
+  {
+   "m": "E000671357",
+   "n": "SPANO' GIUSEPPE",
+   "liv": "1",
+   "ini": "30/04/2026",
+   "d": []
+  },
+  {
+   "m": "E000671376",
+   "n": "GIGLI TOMMASO",
+   "liv": "1",
+   "ini": "09/12/2020",
+   "d": []
+  },
+  {
+   "m": "E000672103",
+   "n": "DI MARIO FRANCA",
+   "liv": "1",
+   "ini": "16/12/2020",
+   "d": []
+  },
+  {
+   "m": "E000672154",
+   "n": "FONTANINI SOFIA",
+   "liv": "1",
+   "ini": "16/12/2020",
+   "d": [
+    "sofiafontanini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000672943",
+   "n": "CAMELIN FEDERICO",
+   "liv": "1",
+   "ini": "29/12/2020",
+   "d": [
+    "federicocamelin.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000672944",
+   "n": "DI GIACOMO ANGELA",
+   "liv": "1",
+   "ini": "29/12/2020",
+   "d": []
+  },
+  {
+   "m": "E000674131",
+   "n": "BEVERELLI LUIGI",
+   "liv": "1",
+   "ini": "15/01/2021",
+   "d": []
+  },
+  {
+   "m": "E000677428",
+   "n": "MAZZARELLA ROBERTO",
+   "liv": "1",
+   "ini": "18/02/2021",
+   "d": []
+  },
+  {
+   "m": "E000680313",
+   "n": "GARZONI DI ADORGNANO GIUSEPPE",
+   "liv": "1",
+   "ini": "19/03/2021",
+   "d": [
+    "giuseppegarzoni.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000680602",
+   "n": "DI COSOLA NICOLA",
+   "liv": "1",
+   "ini": "23/03/2021",
+   "d": []
+  },
+  {
+   "m": "E000682990",
+   "n": "AZZOLINI  ASIA",
+   "liv": "1",
+   "ini": "16/04/2021",
+   "d": [
+    "asiaazzolini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000682991",
+   "n": "CALOVI CHIARA",
+   "liv": "1",
+   "ini": "16/04/2021",
+   "d": []
+  },
+  {
+   "m": "E000683164",
+   "n": "CAVALLI NATALINA",
+   "liv": "1",
+   "ini": "20/04/2021",
+   "d": []
+  },
+  {
+   "m": "E000685561",
+   "n": "D'AMBROSIO DANIELE",
+   "liv": "1",
+   "ini": "17/05/2021",
+   "d": []
+  },
+  {
+   "m": "E000686298",
+   "n": "NAPOLITANO MARIA",
+   "liv": "1",
+   "ini": "27/05/2021",
+   "d": []
+  },
+  {
+   "m": "E000686411",
+   "n": "MARCONI SIMONE",
+   "liv": "1",
+   "ini": "28/05/2021",
+   "d": [
+    "simonemarconi.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000689249",
+   "n": "MONTENEGRO SAVERIO",
+   "liv": "1",
+   "ini": "09/07/2021",
+   "d": [
+    "saveriomontenegro.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000690694",
+   "n": "PASCALI ANTONIO GIOVANNI",
+   "liv": "1",
+   "ini": "05/08/2021",
+   "d": []
+  },
+  {
+   "m": "E000690979",
+   "n": "MORSIANI  ETTORE DENIS",
+   "liv": "1",
+   "ini": "16/08/2021",
+   "d": [
+    "ettoremorsiani.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000692076",
+   "n": "CHIAPPA GABRIELE",
+   "liv": "1",
+   "ini": "16/09/2021",
+   "d": [
+    "gabrielechiappa.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000694631",
+   "n": "FERRARI MARCO",
+   "liv": "1",
+   "ini": "02/11/2021",
+   "d": []
+  },
+  {
+   "m": "E000695130",
+   "n": "TESTA MATTEO",
+   "liv": "1",
+   "ini": "09/11/2021",
+   "d": [
+    "https://testamatteo.it/",
+    "matteotesta.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000697008",
+   "n": "BERTI FRANCESCO",
+   "liv": "1",
+   "ini": "03/12/2021",
+   "d": [
+    "https://www.berti-investments.com/"
+   ]
+  },
+  {
+   "m": "E000697216",
+   "n": "CAPPELLO WALTER",
+   "liv": "1",
+   "ini": "09/12/2021",
+   "d": []
+  },
+  {
+   "m": "E000697497",
+   "n": "BACCHIERI EMANUELE",
+   "liv": "1",
+   "ini": "14/12/2021",
+   "d": []
+  },
+  {
+   "m": "E000699450",
+   "n": "COMPAGNUCCI PIERFRANCESCO",
+   "liv": "1",
+   "ini": "04/01/2022",
+   "d": []
+  },
+  {
+   "m": "E000699674",
+   "n": "PODDA ALESSANDRA",
+   "liv": "1",
+   "ini": "10/01/2022",
+   "d": []
+  },
+  {
+   "m": "E000700110",
+   "n": "DE PRISCO LUIGI",
+   "liv": "1",
+   "ini": "18/01/2022",
+   "d": []
+  },
+  {
+   "m": "E000700130",
+   "n": "DALIA GIOACCHINO",
+   "liv": "1",
+   "ini": "18/01/2022",
+   "d": []
+  },
+  {
+   "m": "E000700131",
+   "n": "PENTANGELO MARIAROSARIA",
+   "liv": "1",
+   "ini": "18/01/2022",
+   "d": []
+  },
+  {
+   "m": "E000700404",
+   "n": "RESCIGNO PIETRO",
+   "liv": "1",
+   "ini": "21/01/2022",
+   "d": []
+  },
+  {
+   "m": "E000701148",
+   "n": "RINALDI CONCETTINA",
+   "liv": "1",
+   "ini": "02/02/2022",
+   "d": []
+  },
+  {
+   "m": "E000701226",
+   "n": "DE ROSA GAETANO",
+   "liv": "1",
+   "ini": "03/02/2022",
+   "d": []
+  },
+  {
+   "m": "E000701487",
+   "n": "CORRADUCCI RITA",
+   "liv": "1",
+   "ini": "07/02/2022",
+   "d": []
+  },
+  {
+   "m": "E000701807",
+   "n": "ZANTA VANIA",
+   "liv": "1",
+   "ini": "11/02/2022",
+   "d": []
+  },
+  {
+   "m": "E000708015",
+   "n": "MARCHINI LUCA",
+   "liv": "1",
+   "ini": "06/05/2022",
+   "d": [
+    "lucamarchini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000708895",
+   "n": "FRUSTACI GALILEO",
+   "liv": "1",
+   "ini": "23/05/2022",
+   "d": []
+  },
+  {
+   "m": "E000709685",
+   "n": "RODARI LUCA",
+   "liv": "1",
+   "ini": "06/06/2022",
+   "d": [
+    "lucarodari.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000711369",
+   "n": "SUMMA FRANCESCO SAVERIO",
+   "liv": "1",
+   "ini": "08/07/2022",
+   "d": [
+    "francescosumma.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000711370",
+   "n": "DE GENNARO LUIGI",
+   "liv": "1",
+   "ini": "08/07/2022",
+   "d": []
+  },
+  {
+   "m": "E000711371",
+   "n": "BENCARDINO DANIELA",
+   "liv": "1",
+   "ini": "08/07/2022",
+   "d": []
+  },
+  {
+   "m": "E000713161",
+   "n": "AUGELLO ANTONELLA",
+   "liv": "1",
+   "ini": "08/08/2022",
+   "d": []
+  },
+  {
+   "m": "E000713767",
+   "n": "RANIERI MARIA",
+   "liv": "1",
+   "ini": "01/09/2022",
+   "d": []
+  },
+  {
+   "m": "E000718070",
+   "n": "MAGNETTI MASSIMILIANO",
+   "liv": "1",
+   "ini": "16/11/2022",
+   "d": []
+  },
+  {
+   "m": "E000718201",
+   "n": "MACCHIONI GOTTI RICCARDO",
+   "liv": "1",
+   "ini": "18/11/2022",
+   "d": []
+  },
+  {
+   "m": "E000718404",
+   "n": "BERTUCCI VITANTONIO",
+   "liv": "1",
+   "ini": "16/09/2026",
+   "d": []
+  },
+  {
+   "m": "E000718454",
+   "n": "VIAZZO SILVIO",
+   "liv": "1",
+   "ini": "22/11/2022",
+   "d": []
+  },
+  {
+   "m": "E000719441",
+   "n": "TOLINO ROSA",
+   "liv": "1",
+   "ini": "01/12/2022",
+   "d": [
+    "rosatolino.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000720033",
+   "n": "PARISE STEFANO",
+   "liv": "1",
+   "ini": "12/12/2022",
+   "d": [
+    "stefanoparise.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000720219",
+   "n": "VINELLA LUCA",
+   "liv": "1",
+   "ini": "14/12/2022",
+   "d": []
+  },
+  {
+   "m": "E000721714",
+   "n": "ALU' TIZIANA",
+   "liv": "1",
+   "ini": "10/01/2023",
+   "d": []
+  },
+  {
+   "m": "E000722260",
+   "n": "MUCEDERO GRAZIANO ANDREA",
+   "liv": "1",
+   "ini": "18/01/2023",
+   "d": []
+  },
+  {
+   "m": "E000722722",
+   "n": "SCARDOVELLI ANDREA",
+   "liv": "1",
+   "ini": "24/01/2023",
+   "d": []
+  },
+  {
+   "m": "E000723903",
+   "n": "BUSSONE CARMINE",
+   "liv": "1",
+   "ini": "07/02/2023",
+   "d": []
+  },
+  {
+   "m": "E000724550",
+   "n": "FERRARA LORIS",
+   "liv": "1",
+   "ini": "15/02/2023",
+   "d": [
+    "lorisferrara.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000724554",
+   "n": "DI CRISTOFARO ANDREA",
+   "liv": "1",
+   "ini": "15/02/2023",
+   "d": []
+  },
+  {
+   "m": "E000725403",
+   "n": "BADIELLO PIETRO",
+   "liv": "1",
+   "ini": "01/03/2023",
+   "d": []
+  },
+  {
+   "m": "E000726231",
+   "n": "BADIELLO GIOVANNI",
+   "liv": "1",
+   "ini": "14/03/2023",
+   "d": []
+  },
+  {
+   "m": "E000727109",
+   "n": "PESARO FRANCESCO",
+   "liv": "1",
+   "ini": "23/03/2023",
+   "d": [
+    "francescopesaro.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000729429",
+   "n": "BOVE GIANLUCA",
+   "liv": "1",
+   "ini": "03/05/2023",
+   "d": []
+  },
+  {
+   "m": "E000729565",
+   "n": "MORELLO FRANCESCO",
+   "liv": "1",
+   "ini": "04/05/2023",
+   "d": []
+  },
+  {
+   "m": "E000729872",
+   "n": "MASINO ANDREA",
+   "liv": "1",
+   "ini": "11/05/2023",
+   "d": []
+  },
+  {
+   "m": "E000730164",
+   "n": "VETTORI FABIO",
+   "liv": "1",
+   "ini": "16/05/2023",
+   "d": []
+  },
+  {
+   "m": "E000731003",
+   "n": "DE SANTO LUIGINA",
+   "liv": "1",
+   "ini": "31/05/2023",
+   "d": []
+  },
+  {
+   "m": "E000732438",
+   "n": "GIUSTI MONICA",
+   "liv": "1",
+   "ini": "30/06/2023",
+   "d": []
+  },
+  {
+   "m": "E000734841",
+   "n": "PELLEGRINI ANGELO",
+   "liv": "1",
+   "ini": "16/08/2023",
+   "d": []
+  },
+  {
+   "m": "E000735105",
+   "n": "CARLET MARCO",
+   "liv": "1",
+   "ini": "01/09/2023",
+   "d": []
+  },
+  {
+   "m": "E000737135",
+   "n": "GASTALDI CAMILLO",
+   "liv": "1",
+   "ini": "04/10/2023",
+   "d": []
+  },
+  {
+   "m": "E000737753",
+   "n": "BOTTONI MASSIMO",
+   "liv": "1",
+   "ini": "11/10/2023",
+   "d": []
+  },
+  {
+   "m": "E000738170",
+   "n": "INVERNIZZI ANGELINI ANDREA",
+   "liv": "1",
+   "ini": "16/10/2023",
+   "d": []
+  },
+  {
+   "m": "E000738568",
+   "n": "POLO BRUNO",
+   "liv": "1",
+   "ini": "23/10/2023",
+   "d": []
+  },
+  {
+   "m": "E000738804",
+   "n": "ARU FEDERICO",
+   "liv": "1",
+   "ini": "27/10/2023",
+   "d": []
+  },
+  {
+   "m": "E000739209",
+   "n": "LEONE LUCREZIA",
+   "liv": "1",
+   "ini": "03/11/2023",
+   "d": []
+  },
+  {
+   "m": "E000739873",
+   "n": "BONAGURA GIUSEPPE",
+   "liv": "1",
+   "ini": "15/11/2023",
+   "d": []
+  },
+  {
+   "m": "E000741136",
+   "n": "MAGRINI ALFREDO",
+   "liv": "1",
+   "ini": "01/12/2023",
+   "d": []
+  },
+  {
+   "m": "E000741735",
+   "n": "MARRAPODI PAOLO",
+   "liv": "1",
+   "ini": "12/12/2023",
+   "d": []
+  },
+  {
+   "m": "E000741989",
+   "n": "LEONE LEONARDO",
+   "liv": "1",
+   "ini": "14/12/2023",
+   "d": []
+  },
+  {
+   "m": "E000742559",
+   "n": "PULCINI FABIO",
+   "liv": "1",
+   "ini": "28/12/2023",
+   "d": []
+  },
+  {
+   "m": "E000742715",
+   "n": "MIRABILE ANTONIO",
+   "liv": "1",
+   "ini": "04/01/2024",
+   "d": []
+  },
+  {
+   "m": "E000742722",
+   "n": "DE PRA' LUCA",
+   "liv": "1",
+   "ini": "05/01/2024",
+   "d": []
+  },
+  {
+   "m": "E000743988",
+   "n": "LAUDATI ANTONIO",
+   "liv": "1",
+   "ini": "23/01/2024",
+   "d": []
+  },
+  {
+   "m": "E000744053",
+   "n": "MATTIAZZI CRISTIAN",
+   "liv": "1",
+   "ini": "24/01/2024",
+   "d": []
+  },
+  {
+   "m": "E000744142",
+   "n": "TRENCHI GIUSEPPE",
+   "liv": "1",
+   "ini": "24/01/2024",
+   "d": []
+  },
+  {
+   "m": "E000745594",
+   "n": "MANONI DANIELA",
+   "liv": "1",
+   "ini": "20/02/2024",
+   "d": []
+  },
+  {
+   "m": "E000747435",
+   "n": "CAPPARELLA ALESSANDRA",
+   "liv": "1",
+   "ini": "13/03/2024",
+   "d": []
+  },
+  {
+   "m": "E000747864",
+   "n": "SAGLIA GIOVANNI",
+   "liv": "1",
+   "ini": "20/03/2024",
+   "d": []
+  },
+  {
+   "m": "E000748612",
+   "n": "BIASINI GIORGIO",
+   "liv": "1",
+   "ini": "03/04/2024",
+   "d": []
+  },
+  {
+   "m": "E000748912",
+   "n": "MINIERI ANTONIO",
+   "liv": "1",
+   "ini": "05/04/2024",
+   "d": []
+  },
+  {
+   "m": "E000748928",
+   "n": "PAZIENTI ALESSANDRO",
+   "liv": "1",
+   "ini": "05/04/2024",
+   "d": []
+  },
+  {
+   "m": "E000749342",
+   "n": "ROMANELLI ABRAMO",
+   "liv": "1",
+   "ini": "10/04/2024",
+   "d": []
+  },
+  {
+   "m": "E000749431",
+   "n": "LA TORRE AURORA",
+   "liv": "1",
+   "ini": "11/04/2024",
+   "d": []
+  },
+  {
+   "m": "E000751356",
+   "n": "PAPADIA DANILO",
+   "liv": "1",
+   "ini": "30/04/2024",
+   "d": []
+  },
+  {
+   "m": "E000751420",
+   "n": "LENOCI MICHELE",
+   "liv": "1",
+   "ini": "30/04/2024",
+   "d": []
+  },
+  {
+   "m": "E000751726",
+   "n": "GIULIANO FRANCESCO",
+   "liv": "1",
+   "ini": "02/05/2024",
+   "d": []
+  },
+  {
+   "m": "E000751886",
+   "n": "CIPRIANI BARBARA",
+   "liv": "1",
+   "ini": "03/05/2024",
+   "d": []
+  },
+  {
+   "m": "E000752429",
+   "n": "ROMANINI VERONICA",
+   "liv": "1",
+   "ini": "07/06/2024",
+   "d": []
+  },
+  {
+   "m": "E000755545",
+   "n": "MACARIO RICCARDO",
+   "liv": "1",
+   "ini": "11/07/2024",
+   "d": []
+  },
+  {
+   "m": "E000755565",
+   "n": "GERACI LORETANA",
+   "liv": "1",
+   "ini": "11/07/2024",
+   "d": []
+  },
+  {
+   "m": "E000755623",
+   "n": "MORETTI MICHELE",
+   "liv": "1",
+   "ini": "11/07/2024",
+   "d": []
+  },
+  {
+   "m": "E000758140",
+   "n": "CORBINO ELVIRA",
+   "liv": "1",
+   "ini": "03/09/2024",
+   "d": []
+  },
+  {
+   "m": "E000758157",
+   "n": "DEGIORGIS GIORGIO",
+   "liv": "1",
+   "ini": "03/09/2024",
+   "d": []
+  },
+  {
+   "m": "E000760803",
+   "n": "FERRARI ALESSANDRO",
+   "liv": "1",
+   "ini": "09/10/2024",
+   "d": []
+  },
+  {
+   "m": "E000761674",
+   "n": "NOBILI EMMANUEL",
+   "liv": "1",
+   "ini": "18/10/2024",
+   "d": []
+  },
+  {
+   "m": "E000761989",
+   "n": "ANDREOZZI FABRIZIO",
+   "liv": "1",
+   "ini": "23/10/2024",
+   "d": []
+  },
+  {
+   "m": "E000762386",
+   "n": "FERRANTE PAOLA",
+   "liv": "1",
+   "ini": "28/10/2024",
+   "d": []
+  },
+  {
+   "m": "E000762743",
+   "n": "Transcom Worldwide Italy",
+   "liv": "1",
+   "ini": "04/11/2024",
+   "d": []
+  },
+  {
+   "m": "E000762769",
+   "n": "TOMMASI FABIO ULISSE",
+   "liv": "1",
+   "ini": "04/11/2024",
+   "d": []
+  },
+  {
+   "m": "E000764506",
+   "n": "ALETTA LUCA",
+   "liv": "1",
+   "ini": "25/11/2024",
+   "d": []
+  },
+  {
+   "m": "E000764957",
+   "n": "GENTILI LUCA GIUSEPPE",
+   "liv": "1",
+   "ini": "29/11/2024",
+   "d": []
+  },
+  {
+   "m": "E000765825",
+   "n": "DE ROSA ELISABETTA",
+   "liv": "1",
+   "ini": "10/12/2024",
+   "d": []
+  },
+  {
+   "m": "E000766348",
+   "n": "GRZUNOV EDI",
+   "liv": "1",
+   "ini": "16/12/2024",
+   "d": []
+  },
+  {
+   "m": "E000767697",
+   "n": "DRAGONE ANDREA",
+   "liv": "1",
+   "ini": "09/01/2025",
+   "d": []
+  },
+  {
+   "m": "E000767807",
+   "n": "GATTA STEFANIA",
+   "liv": "1",
+   "ini": "10/01/2025",
+   "d": []
+  },
+  {
+   "m": "E000767819",
+   "n": "BOMBARDIERE  LUIGI",
+   "liv": "1",
+   "ini": "10/01/2025",
+   "d": []
+  },
+  {
+   "m": "E000768963",
+   "n": "GAUDIO ANTONIO",
+   "liv": "1",
+   "ini": "24/01/2025",
+   "d": []
+  },
+  {
+   "m": "E000769258",
+   "n": "BOLOGNA FRANCESCA",
+   "liv": "1",
+   "ini": "28/01/2025",
+   "d": []
+  },
+  {
+   "m": "E000769604",
+   "n": "ORLANDO ROBERTO",
+   "liv": "1",
+   "ini": "31/01/2025",
+   "d": []
+  },
+  {
+   "m": "E000770790",
+   "n": "CORSI MASSIMILIANO",
+   "liv": "1",
+   "ini": "12/02/2025",
+   "d": []
+  },
+  {
+   "m": "E000770791",
+   "n": "SIMONAZZI MAURO",
+   "liv": "1",
+   "ini": "12/02/2025",
+   "d": []
+  },
+  {
+   "m": "E000772202",
+   "n": "RITA BIAGIO",
+   "liv": "1",
+   "ini": "25/02/2025",
+   "d": []
+  },
+  {
+   "m": "E000772262",
+   "n": "DI STASIO NICOLA",
+   "liv": "1",
+   "ini": "26/02/2025",
+   "d": []
+  },
+  {
+   "m": "E000772848",
+   "n": "RUSSO NICOLA",
+   "liv": "1",
+   "ini": "03/03/2025",
+   "d": []
+  },
+  {
+   "m": "E000773423",
+   "n": "SERAFINI VALERIO",
+   "liv": "1",
+   "ini": "07/03/2025",
+   "d": []
+  },
+  {
+   "m": "E000773514",
+   "n": "IACUVELLE ANNA",
+   "liv": "1",
+   "ini": "10/03/2025",
+   "d": []
+  },
+  {
+   "m": "E000773533",
+   "n": "LISANDRO GABRIELE",
+   "liv": "1",
+   "ini": "10/03/2025",
+   "d": []
+  },
+  {
+   "m": "E000774927",
+   "n": "PIRONE ANTONELLA",
+   "liv": "1",
+   "ini": "24/03/2025",
+   "d": []
+  },
+  {
+   "m": "E000774928",
+   "n": "VITI ALFRED",
+   "liv": "1",
+   "ini": "24/03/2025",
+   "d": []
+  },
+  {
+   "m": "E000774930",
+   "n": "BORGHESE GAETANO FRANCESCO",
+   "liv": "1",
+   "ini": "24/03/2025",
+   "d": []
+  },
+  {
+   "m": "E000774931",
+   "n": "ROLLA GUIDO",
+   "liv": "1",
+   "ini": "24/03/2025",
+   "d": []
+  },
+  {
+   "m": "E000775493",
+   "n": "FORASSIEPI ENRICO",
+   "liv": "1",
+   "ini": "28/03/2025",
+   "d": []
+  },
+  {
+   "m": "E000775685",
+   "n": "LONGOBARDI MARIA ROSARIA",
+   "liv": "1",
+   "ini": "31/03/2025",
+   "d": []
+  },
+  {
+   "m": "E000776092",
+   "n": "PRESICCE MAURO",
+   "liv": "1",
+   "ini": "02/04/2025",
+   "d": []
+  },
+  {
+   "m": "E000777533",
+   "n": "CALAMAI GIACOMO",
+   "liv": "1",
+   "ini": "16/04/2025",
+   "d": []
+  },
+  {
+   "m": "E000779035",
+   "n": "DELLA GATTA FEDERICO",
+   "liv": "1",
+   "ini": "05/05/2025",
+   "d": []
+  },
+  {
+   "m": "E000779478",
+   "n": "PEZZOTTI PAOLO",
+   "liv": "1",
+   "ini": "08/05/2025",
+   "d": []
+  },
+  {
+   "m": "E000780174",
+   "n": "NESCI  ALEXIS NICOLAY",
+   "liv": "1",
+   "ini": "14/05/2025",
+   "d": []
+  },
+  {
+   "m": "E000781642",
+   "n": "CANNIZZARO MARTINA",
+   "liv": "1",
+   "ini": "27/05/2025",
+   "d": []
+  },
+  {
+   "m": "E000784080",
+   "n": "CALABRESE NICCOLO'",
+   "liv": "1",
+   "ini": "19/06/2025",
+   "d": []
+  },
+  {
+   "m": "E000784146",
+   "n": "D'ALESSANDRO ALESSANDRO",
+   "liv": "1",
+   "ini": "20/06/2025",
+   "d": []
+  },
+  {
+   "m": "E000784147",
+   "n": "SILANI PIERLUIGI",
+   "liv": "1",
+   "ini": "20/06/2025",
+   "d": []
+  },
+  {
+   "m": "E000791468",
+   "n": "LODI NICOLA",
+   "liv": "1",
+   "ini": "03/09/2025",
+   "d": []
+  },
+  {
+   "m": "E000791629",
+   "n": "ZAMPATTI GABRIELE",
+   "liv": "1",
+   "ini": "22/12/2025",
+   "d": []
+  },
+  {
+   "m": "E000792897",
+   "n": "COPPOLA MATTEO",
+   "liv": "1",
+   "ini": "15/09/2025",
+   "d": []
+  },
+  {
+   "m": "E000793016",
+   "n": "CAIONE MARIA ANTONIETTA",
+   "liv": "1",
+   "ini": "16/09/2025",
+   "d": []
+  },
+  {
+   "m": "E000798034",
+   "n": "SACCHITELLO ALESSIO",
+   "liv": "1",
+   "ini": "16/10/2025",
+   "d": []
+  },
+  {
+   "m": "E000799707",
+   "n": "CROCETTI MASSIMO",
+   "liv": "1",
+   "ini": "30/10/2025",
+   "d": []
+  },
+  {
+   "m": "E000799826",
+   "n": "RUGGIERI FRANCESCO",
+   "liv": "1",
+   "ini": "31/10/2025",
+   "d": []
+  },
+  {
+   "m": "E000801080",
+   "n": "RITA ALBERTO",
+   "liv": "1",
+   "ini": "12/11/2025",
+   "d": []
+  },
+  {
+   "m": "E000803460",
+   "n": "MERLAT VALTER",
+   "liv": "1",
+   "ini": "03/12/2025",
+   "d": []
+  },
+  {
+   "m": "E000803461",
+   "n": "MENEGHELLO CLETO",
+   "liv": "1",
+   "ini": "03/12/2025",
+   "d": []
+  },
+  {
+   "m": "E000804509",
+   "n": "BIANCHI MASSIMO",
+   "liv": "1",
+   "ini": "16/12/2025",
+   "d": []
+  },
+  {
+   "m": "E000805163",
+   "n": "ZANON MICHELE",
+   "liv": "1",
+   "ini": "19/12/2025",
+   "d": []
+  },
+  {
+   "m": "E000805547",
+   "n": "POGGI GUIDO",
+   "liv": "1",
+   "ini": "29/12/2025",
+   "d": []
+  },
+  {
+   "m": "E000806449",
+   "n": "LIOTTA RACHELE",
+   "liv": "1",
+   "ini": "13/01/2026",
+   "d": []
+  },
+  {
+   "m": "E000809424",
+   "n": "MICCOLI EVA",
+   "liv": "1",
+   "ini": "20/01/2026",
+   "d": []
+  },
+  {
+   "m": "E000809935",
+   "n": "DI BERTO SERGIO",
+   "liv": "1",
+   "ini": "22/01/2026",
+   "d": []
+  },
+  {
+   "m": "E000812372",
+   "n": "DI BERTO   ANDREA",
+   "liv": "1",
+   "ini": "12/02/2026",
+   "d": []
+  },
+  {
+   "m": "E000812373",
+   "n": "VIANELLI FAUSTO",
+   "liv": "1",
+   "ini": "12/02/2026",
+   "d": []
+  },
+  {
+   "m": "E000813525",
+   "n": "ARCADI VINCENZO",
+   "liv": "1",
+   "ini": "24/02/2026",
+   "d": []
+  },
+  {
+   "m": "E000813526",
+   "n": "DESANTIS FABIO",
+   "liv": "1",
+   "ini": "24/02/2026",
+   "d": []
+  },
+  {
+   "m": "E000813527",
+   "n": "GUIDUCCI MATTIA",
+   "liv": "1",
+   "ini": "24/02/2026",
+   "d": []
+  },
+  {
+   "m": "E000817164",
+   "n": "FUSTINONI MAURIZIO",
+   "liv": "1",
+   "ini": "25/03/2026",
+   "d": []
+  },
+  {
+   "m": "E000818931",
+   "n": "SOLIMES ANDREA",
+   "liv": "1",
+   "ini": "10/04/2026",
+   "d": []
+  },
+  {
+   "m": "E000819953",
+   "n": "SETTI MATTEO",
+   "liv": "1",
+   "ini": "22/04/2026",
+   "d": []
+  },
+  {
+   "m": "E000820073",
+   "n": "GULLI'                                   VINCENZO",
+   "liv": "1",
+   "ini": "23/04/2026",
+   "d": []
+  },
+  {
+   "m": "E000820927",
+   "n": "DE GOYZUETA GIANCARLO",
+   "liv": "1",
+   "ini": "30/04/2026",
+   "d": []
+  },
+  {
+   "m": "E000824852",
+   "n": "RUSSO FRANCESCO",
+   "liv": "1",
+   "ini": "04/06/2026",
+   "d": []
+  },
+  {
+   "m": "E000825211",
+   "n": "GOFFI GIANLUIGI",
+   "liv": "1",
+   "ini": "08/06/2026",
+   "d": []
+  },
+  {
+   "m": "E000825221",
+   "n": "GAGLIOZZI MANOEL",
+   "liv": "1",
+   "ini": "08/06/2026",
+   "d": []
+  },
+  {
+   "m": "E000827659",
+   "n": "SIMONINI TOMMASO",
+   "liv": "1",
+   "ini": "06/07/2026",
+   "d": []
+  },
+  {
+   "m": "E000830691",
+   "n": "LONGOBARDI SALVATORE",
+   "liv": "1",
+   "ini": "07/08/2026",
+   "d": []
+  },
+  {
+   "m": "E000832241",
+   "n": "BENEDETTI GIANLUCA",
+   "liv": "1",
+   "ini": "03/09/2026",
+   "d": []
+  },
+  {
+   "m": "E000832988",
+   "n": "GALANTINI GABRIELE",
+   "liv": "1",
+   "ini": "09/09/2026",
+   "d": [
+    " gabrielegalantini.consulente.widiba.it"
+   ]
+  },
+  {
+   "m": "E000833633",
+   "n": "CIFONE MANUEL",
+   "liv": "1",
+   "ini": "14/09/2026",
+   "d": []
+  },
+  {
+   "m": "E000836170",
+   "n": "SARPA CINZIA",
+   "liv": "1",
+   "ini": "09/10/2026",
+   "d": []
+  },
+  {
+   "m": "E000838304",
+   "n": "MOSTARDA MATTEO",
+   "liv": "1",
+   "ini": "29/10/2026",
+   "d": []
+  },
+  {
+   "m": "E000839607",
+   "n": "FONTANA CRISTIAN",
+   "liv": "1",
+   "ini": "09/11/2026",
+   "d": []
+  },
+  {
+   "m": "E000839608",
+   "n": "FIORELLA MASSIMO",
+   "liv": "1",
+   "ini": "09/11/2026",
+   "d": [
+    "https://www.massimofiorella.it/",
+    "https://massimofiorella.consulente.widiba.it/"
+   ]
+  },
+  {
+   "m": "E000841639",
+   "n": "FERRARO MICHELE",
+   "liv": "1",
+   "ini": "27/11/2026",
+   "d": []
+  },
+  {
+   "m": "E000842192",
+   "n": "ZANFORLIN LUCIANO",
+   "liv": "1",
+   "ini": "02/12/2026",
+   "d": []
+  },
+  {
+   "m": "E000793016",
+   "n": "CAIONE MARIA ANTONIETTA",
+   "liv": "2",
+   "ini": "19/09/2025",
+   "d": []
+  }
+ ],
+ "letture_fallite": []
+}
