@@ -193,7 +193,8 @@ function tiSlug(s){ return (s||"tool").toLowerCase().normalize("NFD").replace(/[
 · Ogni testo si ridimensiona senza cambiare gli altri
 · Menu riordinato in schede, un solo comando per ogni funzione
 · Annulla e ripeti
-· Tornano invio all'Editor, icone Tool CF e pagina invito">v3.1</em><span class="sp"></span>
+· Tornano invio all'Editor, icone Tool CF e pagina invito
+· 3.2: «Crea il webinar» porta visual e dati nell'Editor Comunicazioni">v3.2</em><span class="sp"></span>
 <button class="hb" id="undo" title="Annulla (Cmd/Ctrl+Z)" aria-label="Annulla"><svg viewBox="0 0 24 24"><path d="M8 5L4 9l4 4M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
 <button class="hb" id="redo" title="Ripeti (Cmd/Ctrl+Maiusc+Z)" aria-label="Ripeti"><svg viewBox="0 0 24 24"><path d="M16 5l4 4-4 4M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
 <button class="hb" id="goSave">Salva preset</button><button class="hb pri" id="goExp">Esporta</button></header>
@@ -933,7 +934,7 @@ function build(){
     <h4>Formati</h4><div id="fmts"></div>
     <h4>Invia all'Editor CF HUB</h4><div class="hint" id="hubNote"></div><label>Formato<select id="hubFmt"></select></label>
     <label class="chk" data-m="ld fgp"><input type="checkbox" id="hubWeb" checked> Includi i dati del webinar</label>
-    <button class="btn sm" id="hubToEd">Invia all'Editor CF HUB</button><div id="hubMsg" class="hint"></div>`)
+    <button class="btn sm" id="hubToEd">Invia all'Editor CF HUB</button><div data-m="ld fgp"><h4>Continua con il webinar</h4><div class="hint">Titolo, data, link e loghi passano nell'Editor Comunicazioni: da lì escono mail, app, invito, calendario e registrazione.</div><button class="btn sm" id="hubToWeb">Crea il webinar</button></div><div id="hubMsg" class="hint"></div>`)
   +section('ti',`<h2>Icone Tool CF</h2><div class="hint">Le due icone (tool e converter) nel formato di Tool CF: 400×400, card chiara, simbolo e nome sotto. Non dipendono dal visual aperto.</div>
     <label>Nome del tool<input type="text" id="tiName" value="Nuovo tool" maxlength="40"></label>
     <label>Simbolo<select id="tiGlyph">${Object.entries(TI_GLYPHS).map(([k,g])=>`<option value="${k}">${g.lab}</option>`).join('')}<option value="__img">Immagine mia…</option></select></label><label id="tiImgL">Immagine<input type="file" id="tiImg" accept="image/*"></label>
@@ -1166,6 +1167,7 @@ document.addEventListener('click',async e=>{const t=e.target.closest('button');i
     const b2=await new Promise(r=>tiRender(Object.assign({},o,{variant:'converter'})).toBlob(r,'image/png'));setTimeout(()=>dl(b2,n+'_converter.png'),400)}
   else if(t.id==='tiSend'){const o=tiOpts(),m=$('#tiMsg');if(!(window.WDBHUB&&WDBHUB.inHub)){m.innerHTML='Apri il Visual Studio da <b>CF HUB Studio</b> per inviare a Tool CF, oppure scarica le icone.';return}
     WDBHUB.send('to-toolcf',{what:'icone «'+(o.name||'tool')+'»',name:o.name,tool:tiRender(Object.assign({},o,{variant:'tool'})).toDataURL('image/png'),conv:tiRender(Object.assign({},o,{variant:'converter'})).toDataURL('image/png')},'toolcf');m.textContent='Icone inviate a Tool CF: scegli il tool e salva.'}
+  else if(t.id==='hubToWeb'){const m=$('#hubMsg');if(!(window.WDBHUB&&WDBHUB.inHub)){m.innerHTML='Apri il Visual Studio da <b>CF HUB Studio</b> per creare il webinar.';return}WDBHUB.send('to-mail',{what:'webinar «'+(plainT(S.title)||'senza titolo')+'»',state:JSON.parse(JSON.stringify(S))},'mail');m.textContent='Webinar creato nell’Editor Comunicazioni.'}
   else if(t.id==='hubToEd'||t.id==='hubDl'){const m=$('#hubMsg'),id=$('#hubFmt').value||S.fmt;m.textContent='Preparo l’immagine…';
     try{const p=await hubPng(id),name=hubName(id);
       if(t.id==='hubDl'){const b=await (await fetch(p.url)).blob();dl(b,name);m.textContent='PNG scaricato.';return}
