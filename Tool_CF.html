@@ -1,7 +1,43 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="it" data-hub-app="toolcf">
 <head>
-<meta charset="UTF-8">
+<meta charset="UTF-8"><script>
+/* ===== CF HUB Studio · ponte tra le app (Visual Studio, Editor CF HUB, Tool CF) =====
+   Quando l'app è aperta dentro CF HUB Studio parla con il guscio tramite postMessage:
+   - "ready"            l'app è pronta (il guscio le manda la configurazione GitHub e i messaggi in attesa)
+   - "gh-config"        il guscio passa la configurazione GitHub condivisa (wdb_gh_cfg)
+   - "gh-config-set"    l'app ha salvato una nuova configurazione: il guscio la gira alle altre
+   - qualsiasi altro tipo con "to" viene consegnato dal guscio all'app indicata.
+   Fuori dal guscio non fa nulla (WDBHUB.inHub = false). */
+(function(){
+  var APP=document.documentElement.getAttribute("data-hub-app")||"";
+  var inHub=false; try{ inHub=window.parent!==window; }catch(e){ inHub=true; }
+  var H={};
+  var api={
+    inHub:inHub, app:APP,
+    on:function(t,f){ (H[t]=H[t]||[]).push(f); },
+    send:function(type,payload,to){ if(!inHub) return false; window.parent.postMessage({wdbHub:1,type:type,payload:payload,to:to||"",from:APP},"*"); return true; }
+  };
+  window.WDBHUB=api;
+  window.addEventListener("message",function(e){
+    var d=e.data; if(!d||d.wdbHub!==1||e.source!==window.parent) return;
+    (H[d.type]||[]).forEach(function(f){ try{ f(d.payload,d); }catch(err){ console.error(err); } });
+  });
+  /* configurazione GitHub condivisa: la stessa chiave usata da converter, Tool CF e Visual Studio */
+  var K="wdb_gh_cfg", applying=false;
+  api.on("gh-config",function(c){ if(!c) return; try{ applying=true; var cur={}; try{ cur=JSON.parse(localStorage.getItem(K)||"{}"); }catch(e){}
+    var n=Object.assign({},cur,c); if(!c.token&&cur.token) n.token=cur.token; localStorage.setItem(K,JSON.stringify(n)); }catch(e){} finally{ applying=false; } });
+  try{ var orig=Storage.prototype.setItem;
+    Storage.prototype.setItem=function(k,v){ orig.call(this,k,v); if(inHub&&!applying&&k===K){ try{ if(this===window.localStorage) api.send("gh-config-set",JSON.parse(v)); }catch(e){} } };
+  }catch(e){}
+  if(inHub){
+    document.documentElement.classList.add("in-hub");
+    var go=function(){ api.send("ready",{app:APP,title:document.title}); };
+    if(document.readyState==="complete") setTimeout(go,0); else window.addEventListener("load",go);
+  }
+})();
+
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Widiba · Tool CF</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTU0MCAyMTYwIDIxNjAiPjxwYXRoIGZpbGw9IiNEMDNGNjUiIGQ9Ik0xMTg3LjEsMTA1OC40Yy03NS43LDAtMTQ2LjItNDEuOS0xODUuMS0xMTAuNmMtOTMuNi0xNjUuNCw1MS41LTQxMSwzNDUuMS01ODMuOCBjMzMuNi0xOS44LDY3LjktMzcuNiwxMDIuMi01My40Yy0xMy41LTU1LjYtMzQuNS0xMDUuMS02My4zLTE0Ny42Yy00OC41LTcxLjctMTI0LjUtODIuNS0xNjUuNC04Mi41IGMtMTMzLjQsMC0yOTkuMSw4My4zLTQ1Mi45LDIyMS44YzQ4LjQsODguNSw3NC40LDE4Mi4xLDc5LjMsMjg1LjJjNy44LDE2NS0zNi42LDMxOS4xLTExNS45LDQwMi4xYy0zOS43LDQxLjYtODYuNyw2My42LTEzNiw2My42IGMtMTEyLjIsMC0xOTYuOC05OS40LTE5Ni44LTIzMS4xYzAtMTUzLjcsMTAyLjItMzUyLjEsMjY2LjctNTE4YzQuNC00LjUsOC45LTguOSwxMy40LTEzLjNjLTQyLjMtNTMuNi0xMDAuNC03NS41LTE0MC43LTc1LjUgYy0xNTEuNCwwLTMzMi4yLDE4Ny42LTQzOS42LDQ1Mi45Yy03LjIsMTcuOC0yNy41LDI2LjQtNDUuMywxOS4yYy0xNy44LTcuMi0yNi40LTI3LjUtMTkuMi00NS4zIGMxMTkuNi0yOTUuNSwzMjIuMi00OTQuMSw1MDQuMS00OTQuMWM1NS40LDAsMTM0LjMsMjUuNywxOTEuNyw5NS4zQzg5My44LDk4LjEsMTA3My4xLDEzLjMsMTIyMC42LDEzLjNjOTMsMCwxNzQuMyw0MC44LDIyMi45LDExMiBjMzEuNyw0Ni40LDU1LjIsOTguOCw3MC43LDE1OC4xYzE4Ni45LTcxLjYsMzY5LjctODEsNDc5LjQtMTcuN2M0MS43LDIyLjMsNzMuNSw2NC40LDgyLjYsODRjMzkuNSw3My42LDQ1LjYsMTgyLDE2LjcsMjk3LjcgYy01MSwyMDQuMS0xNzMuOSwzNDEuMS0zMDUuOCwzNDEuMWMtNTcuMSwwLTExNi4xLTM5LjItMTQzLjUtOTUuMmMtMTcuNS0zNi0zNi43LTEwOS41LDMyLTE5Ny4zYzYwLTc2LjcsMTc2LjEtMTMzLjMsMzE4LjUtMTU1LjMgYzAsMCw0NS4zLTYuNyw0Ni40LTYuN2MyLTM0LDAuMS02Ni41LTUuNy05NC45Yy00LjUtMjIuMS0xMS4zLTQyLTIwLjQtNTguOWwtMS42LTMuNGMtMy40LTcuNC0yNi0zNy44LTUzLTUyLjQgYy05NC01NC42LTI2MS4yLTM5LjItNDMxLjUsMjguM2M4LDUzLjcsMTAuNSwxMTIuNCw3LjYsMTc2LjNjLTEzLjEsMjg2LjYtMTY2LjgsNTI0LjEtMzQyLjYsNTI5LjQgQzExOTEuMywxMDU4LjMsMTE4OS4yLDEwNTguNCwxMTg3LjEsMTA1OC40eiBNMTQ2Mi4xLDM4MS42Yy0yNi44LDEyLjgtNTMuNCwyNy03OS42LDQyLjRjLTI1MS4xLDE0Ny44LTM5MS42LDM2NC4xLTMxOS45LDQ5MS41IGMzMi41LDU3LjYsODcuNyw3Ni43LDEyOC42LDc1LjZjMTM3LjktNC4yLDI2NC0yMTguNSwyNzUuMi00NjUuM0MxNDY4LjgsNDczLjcsMTQ2Ny40LDQyNS43LDE0NjIuMSwzODEuNnogTTcxNS41LDM1Mi4yIGMtMC4zLDAuMy0wLjcsMC43LTEsMUM1NjIuNCw1MDYuNSw0NjcuOSw2ODYuNyw0NjcuOSw4MjMuM2MwLDgwLjcsNDMuNywxNjIuNCwxMjcuMywxNjIuNGMzMC4yLDAsNTkuMS0xNC4yLDg1LjctNDIuMiBjNjUuNi02OS4xLDEwMy41LTIwNy41LDk2LjctMzUyLjZDNzczLjQsNTAzLjIsNzUzLjUsNDI2LjgsNzE1LjUsMzUyLjJ6IE0yMDMxLjEsNjA1LjRsLTI2LjUsMy45IGMtMTIzLjEsMTkuMS0yMjYuMyw2Ny42LTI3NC45LDEyOS44Yy0zNC4yLDQzLjctNDIuNiw4Ni43LTI0LjMsMTI0LjJjMTcuOCwzNi41LDU1LjEsNTYuMiw4MS4xLDU2LjIgYzk4LjEsMCwxOTYuNS0xMTkuNCwyMzguOS0yODkuMkMyMDI3LjUsNjIyLDIwMjkuNCw2MTMuNywyMDMxLjEsNjA1LjR6Ii8+PC9zdmc+">
@@ -93,7 +129,7 @@ body{margin:0;background:var(--avorio);font-family:'WidibaBook',system-ui,sans-s
   <div id="top">
     <div class="brandrow">
       <svg class="molla" viewBox="0 0 2160 1080"><path fill="#D03F65" d="M1187.1,1058.4c-75.7,0-146.2-41.9-185.1-110.6c-93.6-165.4,51.5-411,345.1-583.8 c33.6-19.8,67.9-37.6,102.2-53.4c-13.5-55.6-34.5-105.1-63.3-147.6c-48.5-71.7-124.5-82.5-165.4-82.5 c-133.4,0-299.1,83.3-452.9,221.8c48.4,88.5,74.4,182.1,79.3,285.2c7.8,165-36.6,319.1-115.9,402.1c-39.7,41.6-86.7,63.6-136,63.6 c-112.2,0-196.8-99.4-196.8-231.1c0-153.7,102.2-352.1,266.7-518c4.4-4.5,8.9-8.9,13.4-13.3c-42.3-53.6-100.4-75.5-140.7-75.5 c-151.4,0-332.2,187.6-439.6,452.9c-7.2,17.8-27.5,26.4-45.3,19.2c-17.8-7.2-26.4-27.5-19.2-45.3 c119.6-295.5,322.2-494.1,504.1-494.1c55.4,0,134.3,25.7,191.7,95.3C893.8,98.1,1073.1,13.3,1220.6,13.3c93,0,174.3,40.8,222.9,112 c31.7,46.4,55.2,98.8,70.7,158.1c186.9-71.6,369.7-81,479.4-17.7c41.7,22.3,73.5,64.4,82.6,84c39.5,73.6,45.6,182,16.7,297.7 c-51,204.1-173.9,341.1-305.8,341.1c-57.1,0-116.1-39.2-143.5-95.2c-17.5-36-36.7-109.5,32-197.3c60-76.7,176.1-133.3,318.5-155.3 c0,0,45.3-6.7,46.4-6.7c2-34,0.1-66.5-5.7-94.9c-4.5-22.1-11.3-42-20.4-58.9l-1.6-3.4c-3.4-7.4-26-37.8-53-52.4 c-94-54.6-261.2-39.2-431.5,28.3c8,53.7,10.5,112.4,7.6,176.3c-13.1,286.6-166.8,524.1-342.6,529.4 C1191.3,1058.3,1189.2,1058.4,1187.1,1058.4z M1462.1,381.6c-26.8,12.8-53.4,27-79.6,42.4c-251.1,147.8-391.6,364.1-319.9,491.5 c32.5,57.6,87.7,76.7,128.6,75.6c137.9-4.2,264-218.5,275.2-465.3C1468.8,473.7,1467.4,425.7,1462.1,381.6z M715.5,352.2 c-0.3,0.3-0.7,0.7-1,1C562.4,506.5,467.9,686.7,467.9,823.3c0,80.7,43.7,162.4,127.3,162.4c30.2,0,59.1-14.2,85.7-42.2 c65.6-69.1,103.5-207.5,96.7-352.6C773.4,503.2,753.5,426.8,715.5,352.2z M2031.1,605.4l-26.5,3.9 c-123.1,19.1-226.3,67.6-274.9,129.8c-34.2,43.7-42.6,86.7-24.3,124.2c17.8,36.5,55.1,56.2,81.1,56.2 c98.1,0,196.5-119.4,238.9-289.2C2027.5,622,2029.4,613.7,2031.1,605.4z"/></svg>
-      <div><span class="logotype">BANCA<b>WIDIBA</b></span><div class="up">Tool CF · v2.1</div></div>
+      <div><span class="logotype">BANCA<b>WIDIBA</b></span><div class="up">Tool CF · v2.2</div></div>
       <button class="gearbtn" onclick="openSettings()" aria-label="Impostazioni">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.9l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.9-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1-1.6 1.7 1.7 0 00-1.9.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.9 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1 1.7 1.7 0 00-.3-1.9l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.9.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.9-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.9V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>
       </button>
@@ -182,7 +218,7 @@ function tiSlug(s){ return (s||"tool").toLowerCase().normalize("NFD").replace(/[
    - "tools": elenco completo e ordinato (formato v2)
    - "links": chiave -> {tool, converter} (formato v1, mantenuto per compatibilità)
    Il file si scarica o si pubblica direttamente su GitHub dalle Impostazioni, come prima. */
-const APP_VER="2.1";
+const APP_VER="2.2";
 const LINKS_FILE="tool_cf_links.json";
 const GH_PAGES="https://senturu.github.io/Widiba/";
 const DEFAULT_TOOLS=[
@@ -312,7 +348,7 @@ function settingsListHTML(){
     <label>Icona</label>
     <select onchange="setIcon(${i},this)">${iconOptions(t.icon)}</select>
     <input type="file" accept="image/*" multiple id="tiup_${i}" style="display:none" onchange="onIconUpload(${i},this)">
-    <div class="opt" style="font-size:11px;color:var(--grigio);margin-top:5px">Le icone nel formato giusto si creano nell'Editor CF HUB (pulsante «Icone Tool CF»): carica insieme i due file _tool e _converter.</div>
+    <div class="opt" style="font-size:11px;color:var(--grigio);margin-top:5px">Le icone nel formato giusto si creano nel Visual Studio (sezione «8 · Icone Tool CF»): da CF HUB Studio arrivano qui con «Invia a Tool CF», altrimenti carica insieme i due file _tool e _converter.</div>
   </div>`).join("");
 }
 function openSettings(addNew){
@@ -569,6 +605,19 @@ const GH=(function(){
 })();
 if(typeof document!=="undefined") GH_ready_hook();
 function GH_ready_hook(){ const go=()=>{ try{ GH.fab(); }catch(e){} }; if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",go); else go(); }
+
+/* ============ CF HUB Studio: icone che arrivano dal Visual Studio ============ */
+if(window.WDBHUB) WDBHUB.on("to-toolcf",async p=>{
+  if(!p||!p.tool) return;
+  openSettings();
+  const nm=String(p.name||"").trim().toLowerCase();
+  let i=DRAFT.findIndex(t=>(t.name||"").trim().toLowerCase()===nm);
+  if(i<0){ DRAFT.push({key:"",name:p.name||"Nuovo tool",icon:"glyph:doc",tool:"",converter:""}); i=DRAFT.length-1; }
+  DRAFT[i].icon=p.tool; DRAFT[i].iconConv=p.conv||await deriveConverter(p.tool);
+  redrawList();
+  setTimeout(()=>{ const el=document.getElementById("ti_"+i); if(el){ el.scrollIntoView({block:"center",behavior:"smooth"}); el.style.boxShadow="0 0 0 2px #D03F65"; setTimeout(()=>el.style.boxShadow="",2600); } },80);
+  toast(nm&&DRAFT[i].key?"Icone di «"+p.name+"» aggiornate: controlla e salva":"Nuovo tool «"+(p.name||"")+"» con le icone: completa i link e salva");
+});
 </script>
 <style id="applook">
 /* ===== Stile app Widiba: pulsanti-card con ombra e ricerca bianca (v. app Banca Widiba) ===== */
