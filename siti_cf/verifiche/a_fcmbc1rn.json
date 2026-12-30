@@ -1,0 +1,369 @@
+{
+ "siteId": "a_fcmbc1rn",
+ "url": "www.andreamasino.it",
+ "at": "2026-12-30T23:40:22",
+ "modello": "claude-sonnet-5-5",
+ "checklist": "1.3",
+ "pagine": [
+  "https://www.andreamasino.it/it/",
+  "https://www.andreamasino.it/it/privacy/",
+  "https://www.andreamasino.it/it/cookie/",
+  "https://www.andreamasino.it/it/",
+  "https://www.andreamasino.it/it/ivass/"
+ ],
+ "tecnico": {
+  "https": true,
+  "cookie_prima_del_consenso": [],
+  "tracker": [],
+  "cmp": false,
+  "iframe": [],
+  "immagini_marchi": [],
+  "lettura": "browser",
+  "stato": "online",
+  "http": 200,
+  "motivo": "",
+  "url_finale": "https://www.andreamasino.it/it/"
+ },
+ "risposte": {
+  "A1": {
+   "v": "na",
+   "note": "L'autorizzazione di Comunicazione Rete è un atto interno, non verificabile dal sito. Da verificare in archivio.",
+   "ev": "Non verificabile dal sito"
+  },
+  "A2": {
+   "v": "si",
+   "note": "Sito riferito al solo Andrea Masino, in prima persona.",
+   "ev": "Home: «Andrea Masino, consulente finanziario a Voghera» / «Ti aiuto a mettere ordine nei tuoi risparmi»"
+  },
+  "A3": {
+   "v": "si",
+   "note": "Nessuna sottoscrizione, acquisto o preventivo online; il sito non ha moduli e propone solo la prenotazione di un incontro.",
+   "ev": "Privacy: «Il sito non ha moduli e non raccoglie nulla da te»; Home: «Prenota un primo incontro»"
+  },
+  "B1": {
+   "v": "parz",
+   "note": "Nell'hero compare solo «Consulente finanziario abilitato all'offerta fuori sede» e «Per conto di Banca Widiba». La denominazione completa compare solo nel footer.",
+   "ev": "Home, hero: «Consulente finanziario abilitato all'offerta fuori sede»; footer: «iscritto all'Albo unico dei Consulenti Finanziari… operante per conto di Banca Widiba S.p.A.»"
+  },
+  "B2": {
+   "v": "parz",
+   "note": "Nel footer è indicato «operante per conto di Banca Widiba S.p.A.», ma non la formula «incaricato da». Il footer mescola qualifica CF, banca e attività assicurativa senza separarli chiaramente.",
+   "ev": "Home, footer: «operante per conto di Banca Widiba S.p.A. Iscritto al RUI nella sezione E…»"
+  },
+  "B3": {
+   "v": "parz",
+   "note": "Indicata la matricola OCF 630602, ma non il numero di delibera di iscrizione all'Albo. Coerenza con l'Albo non verificabile dal sito.",
+   "ev": "Home, footer: «matricola OCF 630602»"
+  },
+  "B4": {
+   "v": "si",
+   "note": "Non si presenta come indipendente o autonomo né con qualifiche non possedute.",
+   "ev": "Home: «Consulente finanziario abilitato all'offerta fuori sede»"
+  },
+  "B5": {
+   "v": "si",
+   "note": "P. IVA presente nel footer della home.",
+   "ev": "Home, footer: «P. IVA 02904930183»"
+  },
+  "B6": {
+   "v": "no",
+   "note": "Nessuna dichiarazione del possesso dei requisiti di onorabilità e professionalità (D.M. 472/1998).",
+   "ev": "Tutte le pagine: assente"
+  },
+  "B7": {
+   "v": "si",
+   "note": "Riporta iscrizione al RUI sezione E con numero E000729872, coincidente con la matricola RUI del CF. Il dominio però non risulta nel RUI (vedi G1).",
+   "ev": "Home, footer: «Iscritto al RUI nella sezione E al n. E000729872 per l'attività di distribuzione assicurativa»"
+  },
+  "B8": {
+   "v": "si",
+   "note": "Indicate sede legale della Banca e modalità di reclamo con link alla pagina reclami Widiba.",
+   "ev": "/it/ivass/: «Sede legale: Via Messina, 38 Torre D, 20154 Milano»; «https://www.widiba.it/banca/online/it/reclami»"
+  },
+  "C1": {
+   "v": "si",
+   "note": "Il logo Widiba non compare; la Banca è citata solo a testo. Nessuna immagine-marchio rilevata.",
+   "ev": "Segnali tecnici: immagini_marchi vuoto"
+  },
+  "C2": {
+   "v": "si",
+   "note": "Nessun logo di altri intermediari o emittenti.",
+   "ev": "Segnali tecnici: immagini_marchi vuoto; contenuti lette"
+  },
+  "C3": {
+   "v": "si",
+   "note": "Il sito ha identità propria (nome, dominio personale, © Andrea Masino) e non è confondibile con un sito Widiba.",
+   "ev": "Home, footer: «© 2026 Andrea Masino»"
+  },
+  "C4": {
+   "v": "parz",
+   "note": "Nessun neologismo per il modello Widiba, ma «Metodo in 5 passaggi / Dalla persona alla strategia» è un nome proprio del metodo di lavoro. Da verificare che sia coerente con il modello di consulenza della Banca. Il riferimento a «clienti gestiti digitalmente» è tra le domande, non sviluppato.",
+   "ev": "Home: «Metodo in 5 passaggi», «Cinque passaggi, dalla persona alla strategia»"
+  },
+  "D1": {
+   "v": "no",
+   "note": "Le testimonianze riportano performance di portafoglio a periodo specifico (da 10,01% a 19,20%), assimilabili a rendimenti di portafogli reali. Non ci sono asset allocation dettagliate.",
+   "ev": "Home, Cosa dicono di me: «Performance del portafoglio dall'1/1/2024 al 16/11/2025: 19,20%*»"
+  },
+  "D2": {
+   "v": "parz",
+   "note": "La testimonianza cita la «strategia di scala per avere liquidità ricorrente», richiamo a una strategia specifica che può essere letto come indicazione di operatività. Il riferimento ad avvocati e notai è solo posizionamento ammesso: l'adeguatezza non discende dalla professione. «Investimenti su misura» e «Strategie d'investimento personalizzate» descrivono il servizio, ma sul sito non sono ammessi richiami a consulenza personalizzata.",
+   "ev": "Home, testimonianza: «Grazie per avermi insegnato la strategia di scala per avere liquidità ricorrente»; Servizi: «Strategie d'investimento personalizzate»"
+  },
+  "D3": {
+   "v": "si",
+   "note": "Nessuna lista di operazioni da effettuare o evitare.",
+   "ev": "Contenuti letti nelle 5 pagine"
+  },
+  "D4": {
+   "v": "si",
+   "note": "Nessuna sollecitazione al pubblico risparmio. Presente disclaimer «non costituiscono offerta, sollecitazione all'investimento».",
+   "ev": "Home, footer: «hanno carattere illustrativo e non costituiscono offerta, sollecitazione all'investimento»"
+  },
+  "D5": {
+   "v": "no",
+   "note": "Le performance a rendimento (19,20%, 10,29%, 10,01%, 17,39%) affiancate alle testimonianze suggeriscono risultati ottenibili; l'asterisco che dice «non garantiti» non neutralizza il claim. Anche «Prima capisci. Poi decidi.» e «mi sento più tranquillo e non più condizionato dalle notizie dei mercati» sono accettabili, ma i dati di rendimento no.",
+   "ev": "Home, Cosa dicono di me: «Performance del portafoglio dall'1/1/2024 al 16/11/2025: 19,20%*»"
+  },
+  "D6": {
+   "v": "si",
+   "note": "Nessun dato, notizia o commento sulla Banca oltre alle informazioni obbligatorie.",
+   "ev": "Contenuti letti nelle 5 pagine"
+  },
+  "D7": {
+   "v": "parz",
+   "note": "Riferimento critico implicito alle banche tradizionali e alla «vecchia filiale» (domande); la frase sulle banche tradizionali è un confronto implicito con altri intermediari.",
+   "ev": "Home, Con chi lavoro: «Molti arrivano da anni di rapporto con una banca tradizionale e vogliono finalmente guardare il proprio patrimonio nel suo insieme»"
+  },
+  "D8": {
+   "v": "si",
+   "note": "Nessuna informativa finanziaria (dati di bilancio ecc.).",
+   "ev": "Contenuti letti nelle 5 pagine"
+  },
+  "E1": {
+   "v": "parz",
+   "note": "Il sito va oltre profilo/CV: sezioni «Servizi», «Metodo», «Investimenti su misura» e testimonianze con rendimenti descrivono attività e risultati, non solo presentazione personale. Nessuna notizia finanziaria con fonte.",
+   "ev": "Home: sezioni «Servizi», «Metodo», «Cosa dicono di me»"
+  },
+  "E2": {
+   "v": "na",
+   "note": "Non sono presenti notizie o articoli finanziari da attribuire a una fonte.",
+   "ev": "Contenuti letti nelle 5 pagine"
+  },
+  "E3": {
+   "v": "parz",
+   "note": "Qualifiche e CV indicati (laurea in giurisprudenza, pratica forense, dal 2023 CF). Coerenza con Albo OCF non verificabile; la data «Ultimo aggiornamento: 19 dicembre 2026» è successiva al © 2026 / date performance 2025: verificare.",
+   "ev": "Home, La mia storia: «Dal 2023 sono consulente finanziario abilitato all'offerta fuori sede»; Privacy: «Ultimo aggiornamento: 19 dicembre 2026»"
+  },
+  "E4": {
+   "v": "na",
+   "note": "Titolo sui contenuti protetti non verificabile dal testo (immagini e video non valutabili); non rilevati contenuti terzi.",
+   "ev": "Segnali tecnici: iframe vuoto; testo"
+  },
+  "E5": {
+   "v": "si",
+   "note": "Nessun contenuto contrario a morale o legato ad attività politiche/religiose.",
+   "ev": "Contenuti letti nelle 5 pagine"
+  },
+  "E6": {
+   "v": "parz",
+   "note": "Collegati i canali LinkedIn, Facebook, Instagram, TikTok: autorizzazione alla promozione non verificabile dal sito.",
+   "ev": "Home, footer: «LinkedIn Facebook Instagram TikTok»"
+  },
+  "F1": {
+   "v": "si",
+   "note": "Informativa presente e completa: titolare, finalità, basi giuridiche, conservazione, destinatari, diritti, reclamo al Garante.",
+   "ev": "/it/privacy/: sezioni 1-8"
+  },
+  "F2": {
+   "v": "si",
+   "note": "Nessun cookie né tracker prima del consenso; nessun cookie installato, quindi banner non necessario; coerente con la cookie policy.",
+   "ev": "Segnali tecnici: cookie_prima_del_consenso [], tracker [], cmp false; Cookie policy: «Questo sito non installa alcun cookie»"
+  },
+  "F3": {
+   "v": "si",
+   "note": "Nessun dato personale di clienti pubblicato (testimonianze anonime) e il sito non ha moduli di contatto.",
+   "ev": "Home: «Cliente, dirigente»; Privacy: «Il sito non ha moduli»"
+  },
+  "G1": {
+   "v": "no",
+   "note": "Il sito promuove attività di distribuzione assicurativa (RUI E, «analisi dei rischi e tutela», «Previdenza») ma il dominio non risulta presente nel RUI IVASS. La pagina «IVASS e reclami» non prova l'adempimento.",
+   "ev": "Home, footer: «Iscritto al RUI… per l'attività di distribuzione assicurativa»; dato RUI: dominio assente"
+  },
+  "G2": {
+   "v": "si",
+   "note": "Presenti informazioni su intermediario, banca mandante, reclami (Banca, IVASS, Consob) e rinvio a sistemi alternativi di risoluzione. Non citato esplicitamente l'Arbitro assicurativo (ammesso il rinvio ai DIP aggiuntivi).",
+   "ev": "/it/ivass/: sezioni 1-3"
+  },
+  "H1": {
+   "v": "si",
+   "note": "Sito online, HTTP 200, HTTPS attivo.",
+   "ev": "Segnali tecnici: https true, http 200, stato online"
+  },
+  "H2": {
+   "v": "parz",
+   "note": "Nessun analytics, pixel o incorporamento, coerente con l'informativa. Funzionamento dei link non verificato; hosting Aruba dichiarato in privacy. Link ai social e a Google Maps presenti ma esterni.",
+   "ev": "Segnali tecnici: tracker [], iframe []; Privacy §4: «Aruba S.p.A.»"
+  }
+ },
+ "rilievi": [
+  {
+   "req": "D5",
+   "sez": "Home, sezione «Cosa dicono di me»",
+   "testo": "Performance del portafoglio dall'1/1/2024 al 16/11/2025: 19,20%* (e analoghe 10,29%, 10,01%, 17,39%)",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Rimuovere le righe di performance e mantenere solo il contenuto qualitativo delle testimonianze, ad es.: «Mi hai guidata con spiegazioni semplici e precise, aiutandomi a valutare le opzioni e a prendere decisioni più informate.» Eliminare anche il rinvio all'asterisco relativo ai risultati.",
+   "funz": "Compliance",
+   "ev": "https://www.andreamasino.it/it/"
+  },
+  {
+   "req": "D1",
+   "sez": "Home, sezione «Cosa dicono di me»",
+   "testo": "Performance del portafoglio dall'1/1/2024 al 16/11/2025: 19,20%*",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare i rendimenti di portafoglio dal sito; nessun dato di performance, anche se riferito a clienti reali.",
+   "funz": "Compliance",
+   "ev": "https://www.andreamasino.it/it/"
+  },
+  {
+   "req": "D2",
+   "sez": "Home, testimonianza cliente lavoratrice autonoma e sezione Servizi",
+   "testo": "«Grazie per avermi insegnato la strategia di scala per avere liquidità ricorrente»; «Strategie d'investimento personalizzate»",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Eliminare il riferimento alla «strategia di scala» e riformulare: «Trovo che spieghi in modo semplice e chiaro argomenti finanziari che prima mi sembravano troppo tecnici e complessi.» Sostituire «Strategie d'investimento personalizzate» con «Un percorso costruito a partire dalla tua situazione, da verificare nel tempo.»",
+   "funz": "Compliance",
+   "ev": "https://www.andreamasino.it/it/"
+  },
+  {
+   "req": "D7",
+   "sez": "Home, Con chi lavoro",
+   "testo": "Molti arrivano da anni di rapporto con una banca tradizionale e vogliono finalmente guardare il proprio patrimonio nel suo insieme.",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Molti clienti desiderano avere una visione d'insieme del proprio patrimonio.",
+   "funz": "Compliance",
+   "ev": "https://www.andreamasino.it/it/"
+  },
+  {
+   "req": "G1",
+   "sez": "Intero sito / footer / pagina IVASS",
+   "testo": "Iscritto al RUI nella sezione E al n. E000729872 per l'attività di distribuzione assicurativa (dominio assente dal RUI)",
+   "rischio": "alto",
+   "tipo": "obbligatoria",
+   "sost": "Comunicare il dominio andreamasino.it a IVASS e farlo registrare nel RUI; fino alla registrazione, rimuovere dal sito i riferimenti alla promozione dell'attività assicurativa (es. «Analisi dei rischi e tutela», «Esigenze di tutela della famiglia») oppure sospendere il sito.",
+   "funz": "Legale",
+   "ev": "https://www.andreamasino.it/it/ivass/"
+  },
+  {
+   "req": "B6",
+   "sez": "Footer / home",
+   "testo": "(assente)",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Aggiungere nel footer: «In possesso dei requisiti di onorabilità e professionalità (D.M. 472 del 11/11/1998)».",
+   "funz": "Compliance",
+   "ev": "https://www.andreamasino.it/it/"
+  },
+  {
+   "req": "B1",
+   "sez": "Home, hero e footer",
+   "testo": "Consulente finanziario abilitato all'offerta fuori sede / Per conto di Banca Widiba",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Consulente finanziario abilitato all'offerta fuori sede, operante per conto di Banca Widiba S.p.A. (da riportare anche in testata/hero).",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.andreamasino.it/it/"
+  },
+  {
+   "req": "B2",
+   "sez": "Footer",
+   "testo": "operante per conto di Banca Widiba S.p.A. Iscritto al RUI nella sezione E…",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Consulente Finanziario abilitato all'offerta fuori sede, incaricato da Banca Widiba S.p.A. Separare in righe distinte: qualifica del CF e iscrizione Albo OCF; intermediario preponente; attività assicurativa (RUI).",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.andreamasino.it/it/"
+  },
+  {
+   "req": "B3",
+   "sez": "Footer",
+   "testo": "matricola OCF 630602",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Iscrizione all'Albo unico dei consulenti finanziari con delibera n. [numero delibera OCF], matricola OCF 630602.",
+   "funz": "Compliance",
+   "ev": "https://www.andreamasino.it/it/"
+  },
+  {
+   "req": "C4",
+   "sez": "Home, sezione Metodo",
+   "testo": "Metodo in 5 passaggi / Dalla persona alla strategia",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare con Brand e Customer Experience che la denominazione descrittiva non sia percepita come nuovo nome del modello di consulenza Widiba; in caso, usare «Il mio modo di lavorare in cinque passaggi».",
+   "funz": "Brand e Customer Experience",
+   "ev": "https://www.andreamasino.it/it/"
+  },
+  {
+   "req": "E1",
+   "sez": "Home, Servizi e Cosa dicono di me",
+   "testo": "Sezioni descrittive dei servizi e testimonianze con risultati",
+   "rischio": "medio",
+   "tipo": "obbligatoria",
+   "sost": "Ricondurre i contenuti a profilo, CV e presentazione personale; ridurre la descrizione dei servizi a una presentazione generale del ruolo, senza elenchi di attività/strumenti di consulenza.",
+   "funz": "Compliance",
+   "ev": "https://www.andreamasino.it/it/"
+  },
+  {
+   "req": "E3",
+   "sez": "Pagine legali",
+   "testo": "Ultimo aggiornamento: 19 dicembre 2026",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare e correggere la data di ultimo aggiornamento (incoerente con le date di performance e di navigazione) e aggiornare/verificare la correttezza delle informazioni professionali.",
+   "funz": "Compliance",
+   "ev": "https://www.andreamasino.it/it/privacy/"
+  },
+  {
+   "req": "E6",
+   "sez": "Footer",
+   "testo": "LinkedIn Facebook Instagram TikTok",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Verificare con Comunicazione Rete l'autorizzazione all'uso promozionale dei canali social collegati; in assenza, rimuovere i link dal sito.",
+   "funz": "Comunicazione Rete",
+   "ev": "https://www.andreamasino.it/it/"
+  },
+  {
+   "req": "H2",
+   "sez": "Intero sito",
+   "testo": "Link a social e Google Maps; hosting Aruba",
+   "rischio": "basso",
+   "tipo": "miglioramento",
+   "sost": "Testare il funzionamento di tutti i link (social, Maps, reclami Widiba, RUI) e annotare hosting (Aruba) e servizi terzi nel registro dei controlli.",
+   "funz": "Tutela Privacy",
+   "ev": "https://www.andreamasino.it/it/"
+  }
+ ],
+ "sintesi": "Il sito è tecnicamente in ordine (HTTPS, nessun cookie/tracker, informativa privacy completa), ma presenta rilievi certi e bloccanti: pubblicazione di performance di portafoglio (19,20%, 10,29%, 10,01%, 17,39%) nelle testimonianze (D1, D5), che l'asterisco di cautela non neutralizza, e dominio non presente nel RUI a fronte di contenuti su tutela e attività assicurativa (G1). Rilievi da approfondire: ampiezza dei contenuti rispetto al perimetro ammesso (E1), richiamo a strategie operative nelle testimonianze (D2), mancanza di dichiarazione dei requisiti D.M. 472/1998 e del n. di delibera OCF (B6, B3), e verifica in archivio dell'autorizzazione di Comunicazione Rete (A1) e dei social (E6).",
+ "richieste": "• Rimuovere da tutte le testimonianze le righe «Performance del portafoglio…» e ogni dato di rendimento, mantenendo solo il testo qualitativo.\n• Eliminare il riferimento alla «strategia di scala» nella testimonianza e riformulare «Strategie d'investimento personalizzate».\n• Comunicare il dominio andreamasino.it a IVASS per l'inserimento nel RUI; fino ad allora togliere o ridimensionare i contenuti di tutela/assicurativi o sospendere il sito.\n• Aggiungere nel footer la dichiarazione dei requisiti di onorabilità e professionalità (D.M. 472 del 11/11/1998) e il numero di delibera di iscrizione all'Albo OCF.\n• Riportare la denominazione regolamentare completa («incaricato da Banca Widiba S.p.A.») anche nell'hero e separare nel footer qualifica CF, preponente e attività assicurativa.\n• Attenuare il riferimento alle «banche tradizionali» ed evitare confronti impliciti con altri intermediari.\n• Ricondurre i contenuti al perimetro profilo/CV/presentazione, riducendo la descrizione dei servizi.\n• Correggere la data «Ultimo aggiornamento: 19 dicembre 2026» nelle pagine legali.\n• Confermare con Comunicazione Rete l'autorizzazione del sito e l'uso dei canali social collegati.\n• Verificare il funzionamento dei link e annotare hosting e fornitori.",
+ "uso": {
+  "input_tokens": 21140,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 7644,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
