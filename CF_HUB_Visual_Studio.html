@@ -192,7 +192,7 @@ function tiSlug(s){ return (s||"tool").toLowerCase().normalize("NFD").replace(/[
 · Ogni testo si ridimensiona senza cambiare gli altri
 · Menu riordinato in schede, un solo comando per ogni funzione
 · Annulla e ripeti
-· Tornano invio all'Editor, icone Tool CF e pagina invito">v3.0</em><span class="sp"></span>
+· Tornano invio all'Editor, icone Tool CF e pagina invito">v3.0.1</em><span class="sp"></span>
 <button class="hb" id="undo" title="Annulla (Cmd/Ctrl+Z)" aria-label="Annulla"><svg viewBox="0 0 24 24"><path d="M8 5L4 9l4 4M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
 <button class="hb" id="redo" title="Ripeti (Cmd/Ctrl+Maiusc+Z)" aria-label="Ripeti"><svg viewBox="0 0 24 24"><path d="M16 5l4 4-4 4M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
 <button class="hb" id="goSave">Salva preset</button><button class="hb pri" id="goExp">Esporta</button></header>
@@ -215,6 +215,7 @@ function tiSlug(s){ return (s||"tool").toLowerCase().normalize("NFD").replace(/[
     <div class="row" data-c="block"><label>Larghezza casella %<input type="number" id="ptw" step="5" min="5" max="150"></label><label>Interlinea<input type="number" id="ptld" step="5"></label></div>
     <label data-c="thick">Spessore tratto %<input type="number" id="ptth" step="5" min="10"></label>
     <label class="chk" data-c="part"><input type="checkbox" id="pthide"> Nascondi questo elemento</label>
+    <button class="btn sm" id="ptInd" title="In questo lavoro, salvato con una versione vecchia, ingrandire un testo rimpicciolisce gli altri">Rendi indipendenti le dimensioni dei testi</button>
     <button class="btn sm" id="ptReset" data-c="part">Riporta l'elemento all'originale</button>
     <label>Trascinando sul visual si sposta<select id="dragMode"><option value="part">un elemento alla volta</option><option value="group">tutto il blocco testi</option></select></label>
     <label class="chk"><input type="checkbox" id="guides"> Mostra margini e guide (non si esportano)</label>
@@ -832,7 +833,7 @@ function build(){
     <select id="pre" aria-label="Visual già pronti"><option value="">Scegli…</option>${Object.keys(PRESETS).map(p=>`<option>${p}</option>`).join('')}</select>
     <h4>I miei preset</h4>
     <div class="row"><select id="upSel" aria-label="I miei preset"></select><button class="btn sm" id="upDel" style="flex:0 0 auto">Elimina</button></div>
-    <div class="row"><input type="text" id="upName" placeholder="Nome del preset" aria-label="Nome del preset"><button class="btn sm" id="upSave" style="flex:0 0 auto">Salva</button></div>
+    <div class="row"><input type="text" id="upName" name="wdb-nome-preset" autocomplete="off" placeholder="Nome del preset" aria-label="Nome del preset"><button class="btn sm" id="upSave" style="flex:0 0 auto">Salva</button></div>
     <div class="hint">Restano in questo browser. Loghi e foto caricati vanno ricaricati.</div>
     <details class="more"><summary>Salva o apri un file</summary><div><button class="btn sm" id="saveJ">Scarica la configurazione</button><label>Apri una configurazione<input type="file" id="loadJ" accept=".json"></label></div></details>`)
   +section('txt',`<h2>Testi</h2>
@@ -910,7 +911,7 @@ function build(){
     <h4>Pagina invito: un solo link per tutti</h4><div class="hint">Dall'iPhone apre il calendario del telefono, da PC Outlook, da Android Google. È il link da mettere nell'App CF HUB.</div>
     <div class="hint" id="calImgI"></div><div class="row3"><label class="btn sm" style="display:block">Carica card<input type="file" id="calImgF" accept="image/*" hidden></label><button class="btn sm" id="calImgCur">Usa questa</button><button class="btn sm" id="calImgX">Togli</button></div>
     <div class="row"><button class="btn pri" id="calPub">Pubblica pagina invito</button><button class="btn sm" id="calGhCfg" style="flex:0 0 auto">GitHub</button></div>
-    <div id="calGh" hidden style="border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff;"><div class="row"><label>Owner<input type="text" id="ghOwner"></label><label>Repository<input type="text" id="ghRepo"></label></div><label>Branch<input type="text" id="ghBranch"></label><label>Token (resta solo in questo browser)<input type="password" id="ghToken" autocomplete="off"></label><button class="btn sm" id="ghSave" style="margin-top:8px">Salva</button></div>
+    <div id="calGh" hidden style="border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff;"><div class="row"><label>Owner<input type="text" id="ghOwner"></label><label>Repository<input type="text" id="ghRepo"></label></div><label>Branch<input type="text" id="ghBranch"></label><label>Token (resta solo in questo browser)<input type="text" id="ghToken" name="wdb-gh-chiave" autocomplete="off" autocapitalize="off" spellcheck="false" style="-webkit-text-security:disc"></label><button class="btn sm" id="ghSave" style="margin-top:8px">Salva</button></div>
     <div id="calPubMsg" class="hint"></div><label>Link per l'App CF HUB<textarea id="calPageT" rows="2" readonly placeholder="compare dopo la pubblicazione"></textarea></label><button class="btn sm" id="calPageCopy">Copia il link</button>
     <details class="more"><summary>Link singoli e file .ics</summary><div><div class="row3"><button class="btn sm" id="calOut">Outlook</button><button class="btn sm" id="calGoo">Google</button><button class="btn sm" id="calIcs">.ics</button></div><label>Link Outlook<textarea id="calOutT" rows="3" readonly></textarea></label></div></details>`)
   +section('exp',`<h2>Esporta</h2><div class="row"><button class="btn pri" id="zip">Scarica tutti i formati (ZIP)</button></div>
@@ -1243,6 +1244,11 @@ teIn.addEventListener('keydown',e=>{if(!TE.on||e.isComposing)return;
   if(e.key==='ArrowUp'||e.key==='ArrowDown'){if(e.metaKey||e.ctrlKey)n=e.key==='ArrowUp'?0:cp(teIn.value).length;else{const c=caretAt(G,f),j=c.l+(e.key==='ArrowUp'?-1:1);n=j<0?0:j>=G.ln.length?cp(teIn.value).length:hitLine(G,j,c.x)}}
   else if(e.key==='Home'||(e.key==='ArrowLeft'&&e.metaKey))n=G.ln[caretAt(G,f).l].s;else if(e.key==='End'||(e.key==='ArrowRight'&&e.metaKey))n=G.ln[caretAt(G,f).l].e;
   if(n!==null){e.preventDefault();if(e.shiftKey){const an=TE.anc;teSet(an,n,true);TE.anc=an}else teSet(n,n);drawOverlay();ctxSync()}});
+/* lavori vecchi: passa alle dimensioni indipendenti tenendo gli stessi pixel in ogni formato impaginato a parte */
+async function indep(){commitEdit();const ids=['kicker','title','sub'],px=async(f,eng)=>{const c=document.createElement('canvas');c.width=f.w;c.height=f.h;const x=c.getContext('2d');x.__prev=true;await render(x,f.w,f.h,{...S,eng});return x.__rb.fs};
+  const L=[[S.base,S.sel.find(i=>!S.fo[i])||S.fmt],...Object.entries(S.fo).map(([k,v])=>[v,k])],set=[];
+  for(const[v,id]of L){const f=FORMATS.find(x=>x.id===id)||customF(id);if(!f)continue;const a=await px(f,2),b=await px(f,3);ids.forEach(k=>{if(a[k]&&b[k]&&Math.abs(a[k]-b[k])>.05)set.push([v,k,a[k]/b[k]])})}
+  set.forEach(([v,k,r])=>{v.pt=v.pt||{};const p=v.pt[k]=v.pt[k]||{};p.sz=Math.round((p.sz>0?p.sz:100)*r*100)/100});S.eng=3;loadEdit(S.fo[S.fmt]?S.fmt:null);sync();await refresh();toast('Fatto: ora ogni testo si ridimensiona da solo.')}
 function doBreak(here){let id,k;if(TE.on){id=TE.id;if(TE.a!==TE.b){const c=cp(teIn.value);c.splice(TE.a,TE.b-TE.a);editPlain(id,c.join(''))}k=TE.a}else if(LASTF){id=LASTF.id;k=LASTF.a}else return;
   if(insBreak(id,k,here)){const v=plainF(id);if(TE.on){teIn.value=v;const same=v[c2u(v,k)]!=='\n';teSet(same?k:k+1,same?k:k+1);teIn.focus({preventScroll:true})}else LASTF={id,a:k+1,b:k+1};sync();refresh(true)}}
 function stepSize(d){const t=target();if(!t){if(OV.sel<0){const c=pt(OV.part).sz||100;setPart('sz',Math.max(10,Math.round(c*(d>0?1.08:1/1.08))))}return}
@@ -1269,7 +1275,7 @@ function ctxSync(){const sel=$('#ptSel'),L=ptList(),el=OV.sel>=0?S.els[OV.sel]:n
   const t=target(),r=t?runOf(t):[];const same=f=>r.length&&r.every(o=>f(o)===f(r[0]))?f(r[0]):undefined;
   if(tx){setv('tW',same(o=>o.w||'')||'');$('#tI').classList.toggle('on',!!same(o=>o.i||0));const k=same(o=>o.k||'');$$('#tCol .c').forEach(b=>b.classList.toggle('on',b.dataset.k===k));setv('tTr',t&&t.sel?(same(o=>o.t||0)??''):(p.tr||0));const br=(TE.on||(LASTF&&LASTF.id===id))&&!single(id);$('#brA').disabled=$('#brO').disabled=!br}
   if(!el&&id!=='line'){if(tx){const px=t?curPx(t):0;setv('tPx',px?Math.round(px):'');const pc=t&&t.sel?(same(szOf)):(p.sz>0?p.sz:100);$('#tPc').textContent='px'+(pc&&Math.round(pc)!==100?' · '+Math.round(pc)+'%':'')}else{setv('tPx',id==='icon'?iconPc():Math.round(p.sz>0?p.sz:100));$('#tPc').textContent='%'}$('#tPx').title=tx?'Dimensione in pixel':'Dimensione %'}
-  Object.entries(PTK).forEach(([i,k])=>setv(i,(k==='th'||k==='w')?(p[k]>0?p[k]:100):(p[k]||0)));$('#pthide').checked=!!p.hide;
+  Object.entries(PTK).forEach(([i,k])=>setv(i,(k==='th'||k==='w')?(p[k]>0?p[k]:100):(p[k]||0)));$('#pthide').checked=!!p.hide;$('#ptInd').hidden=S.eng===3||!tx;
   const box=$('#elIns');if(el){const kk=el.t+OV.sel;if(box.dataset.k!==kk||!box.firstChild){box.dataset.k=kk;const f=(c,l,st)=>`<span class="cap">${l}</span><input type="number" data-el="${OV.sel}" data-p="${c}" step="${st}" aria-label="${l}">`;box.innerHTML=f('x','X %',.5)+f('y','Y %',.5)+f('l',el.t==='v'?'Altezza %':el.t==='h'?'Lunghezza %':'Dimensione %',.5)+(el.t==='molla'?'':f('th','Spessore',.5))+`<select data-el="${OV.sel}" data-p="col" aria-label="Colore">${opt([['auto','Automatico'],['mag','Magenta'],['white','Bianco'],['navy','Navy'],['pink','Rosa'],['iv','Avorio']],el.col)}</select><button data-ed="dup" data-i="${OV.sel}">Duplica</button><button data-ed="del" data-i="${OV.sel}">Elimina</button>`}
     box.querySelectorAll('[data-p]').forEach(q=>{if(document.activeElement!==q)q.value=el[q.dataset.p]})}else{box.dataset.k='';box.innerHTML=''}}
 /* la barra non deve far perdere la selezione */
@@ -1279,6 +1285,7 @@ $('#ctx').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)
   if(id==='tI')doStyle('i');else if(t.dataset.k!==undefined)doStyle('k',t.dataset.k);else if(id==='tX'){const g=target();if(g&&!g.sel){const p=pt(g.id);delete p.sz;delete p.tr}doStyle('x')}
   else if(id==='szM')stepSize(-1);else if(id==='szP')stepSize(1);else if(id==='brA')doBreak(false);else if(id==='brO')doBreak(true);
   else if(id==='popB'){const o=$('#pop').classList.toggle('on');t.setAttribute('aria-expanded',o)}
+  else if(id==='ptInd')indep();
   else if(id==='ptReset'){OV.multi.forEach(i=>delete S.pt[i]);sync();refresh()}
   else if(t.dataset.ed)elAct(t)});
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('#pop')){$('#pop').classList.remove('on');$('#popB').setAttribute('aria-expanded',false)}});
