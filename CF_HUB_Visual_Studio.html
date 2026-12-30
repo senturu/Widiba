@@ -186,13 +186,14 @@ function tiSlug(s){ return (s||"tool").toLowerCase().normalize("NFD").replace(/[
 })();
 
 </script>
-<header><h1>CF HUB Visual Studio</h1><em id="ver" title="3.0 · 30/12/2026
+<header><h1>CF HUB Visual Studio</h1><em id="ver" title="3.1 · 30/12/2026
+· Sfondo: «Sfuma» crea la sfumatura partendo dal colore scelto
 · Si scrive direttamente sul visual (doppio clic), con dimensione, peso, colore e spazio per parola o riga
 · A capo ovunque o solo in un formato
 · Ogni testo si ridimensiona senza cambiare gli altri
 · Menu riordinato in schede, un solo comando per ogni funzione
 · Annulla e ripeti
-· Tornano invio all'Editor, icone Tool CF e pagina invito">v3.0.1</em><span class="sp"></span>
+· Tornano invio all'Editor, icone Tool CF e pagina invito">v3.1</em><span class="sp"></span>
 <button class="hb" id="undo" title="Annulla (Cmd/Ctrl+Z)" aria-label="Annulla"><svg viewBox="0 0 24 24"><path d="M8 5L4 9l4 4M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
 <button class="hb" id="redo" title="Ripeti (Cmd/Ctrl+Maiusc+Z)" aria-label="Ripeti"><svg viewBox="0 0 24 24"><path d="M16 5l4 4-4 4M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
 <button class="hb" id="goSave">Salva preset</button><button class="hb pri" id="goExp">Esporta</button></header>
@@ -359,7 +360,7 @@ const DEF={model:'news',fmt:'1200x600',sel:['2200x600','1200x600'],
  bg:'avorio',custom0:'#2C2E39',custom1:'',veil:0.9,veilCol:'iv',rings:false,ldRx:null,ldRy:null,
  border:'none',line:true,molla:false,
  icon:{t:'svg',svg:'scadenze',glyph:'E002',tint:true},scale:1,iconCol:'auto',accCol:'auto',frame:'auto',
- badge:'none',badgeText:'',fo:{},edit:null,base:null,pt:{},dragMode:'part',tx:{fs:100,h:'auto',v:'auto',al:'auto',m:6,dx:0,dy:0,pton:false,px:50,py:50,ax:'c',ay:'m'},els:[],eng:3,guides:false,ldType:'casa',when:'',ldLabel:'CON',ldLogos:[],gLogos:[],gPos:'br',gSize:100,gCol:'auto',ldCol:'white',ldCut:40,pill:'MENSILE',pattern:'rings',logo:'none',logoFrame:'none',bokehCol:'#204B52',seed:7,panel:'p3'};
+ badge:'none',badgeText:'',fo:{},edit:null,base:null,pt:{},dragMode:'part',tx:{fs:100,h:'auto',v:'auto',al:'auto',m:6,dx:0,dy:0,pton:false,px:50,py:50,ax:'c',ay:'m'},els:[],eng:3,guides:false,ldType:'casa',when:'',ldLabel:'CON',ldLogos:[],gLogos:[],gPos:'br',gSize:100,gCol:'auto',ldCol:'white',ldCut:40,pill:'MENSILE',pattern:'rings',logo:'none',logoFrame:'none',bokehCol:'#204B52',seed:7,panel:'p3',fd:false,fdV:'',fdK:50,fdI:false};
 let S=JSON.parse(JSON.stringify(DEF));
 let PHOTO=null,UPIMG=null,UPLOGO=null;
 const BGEL={};const BGREADY=Promise.all(Object.entries(BGIMG).map(([k,v])=>imgP('data:image/jpeg;base64,'+v).then(i=>{BGEL[k]=i})));
@@ -450,8 +451,16 @@ function drawBlock(ctx,blk,x,top,align,widthBox){
     it.lines.forEach(l=>{const z=it.sz*l.k;y+=z*it.lh;drawT(ctx,l,x+ox,y-(it.lh-0.74)*z*0.5-z*0.04+oy,it.tr,align);wm=Math.max(wm,mw(ctx,l,it.tr))});RB.cur=null;
     if(it.id&&isPrv(ctx)){RB.fs[it.id]=it.sz;const L=align==='center'?x-wm/2:align==='right'?x-wm:x;const WL=(align==='center'?x-it.ww/2:align==='right'?x-it.ww:x)+ox;RB.box[it.id]={L:L+ox,R:L+wm+ox,T:y0+oy,B:y+oy,g:!!ctx._o,WL,WR:WL+it.ww,mx:it.mx,al:align}}})}
 /* ---------- sfondo ---------- */
+/* sfumatura ricavata dal colore scelto: stessa tinta, piu scura o piu chiara. fdV vuoto = verso automatico */
+const fadeDir=(c,st)=>st.fdV||(lum(c)<.3?'l':'d');
+function fadeOf(hex,v,k){let[r,g,b]=hex2(hex).map(x=>x/255);const M=Math.max(r,g,b),m=Math.min(r,g,b),d=M-m;let h=0,l=(M+m)/2,s=d?d/(1-Math.abs(2*l-1)):0;
+  if(d)h=M===r?((g-b)/d+6)%6:M===g?(b-r)/d+2:(r-g)/d+4;const q=Math.max(0,Math.min(100,k))/100;l=v==='l'?l+(1-l)*q*.7:l*(1-q*.8);
+  const c=(1-Math.abs(2*l-1))*s,x=c*(1-Math.abs(h%2-1)),n=l-c/2,t=[[c,x,0],[x,c,0],[0,c,x],[0,x,c],[x,0,c],[c,0,x]][Math.floor(h)%6];
+  return '#'+t.map(w=>Math.round((w+n)*255).toString(16).padStart(2,'0')).join('')}
+const canFade=st=>{if(BGIMG[st.bg]||st.bg==='bokeh'||st.bg==='photo')return 0;const b=BGS.find(x=>x.id===st.bg)||BGS[0];return(b.id==='custom'?st.custom1:b.c1)?-1:1};
 function bgInfo(st){if(BGIMG[st.bg])return{img:st.bg,dark:true,c0:'#2C2E39'};if(st.bg==='bokeh')return{bokeh:true,dark:true,c0:st.bokehCol};
   const b=BGS.find(x=>x.id===st.bg)||BGS[0];let c0=b.c0,c1=b.c1;if(b.id==='custom'){c0=st.custom0;c1=st.custom1||null}
+  if(st.fd&&!c1&&b.id!=='photo'){const f=fadeOf(c0,fadeDir(c0,st),st.fdK==null?50:st.fdK);if(st.fdI){c1=c0;c0=f}else c1=f}
   const dark=b.id==='photo'?(st.veilCol==='navy'):(lum(c1?mixHex(c0,c1):c0)<0.52);return{c0,c1,dark,photo:b.id==='photo'}}
 function mixHex(a,b){const A=hex2(a),B=hex2(b);return '#'+A.map((v,i)=>Math.round((v+B[i])/2).toString(16).padStart(2,'0')).join('')}
 function rng(seed){let t=seed>>>0;return()=>{t+=0x6D2B79F5;let r=Math.imul(t^t>>>15,1|t);r^=r+Math.imul(r^r>>>7,61|r);return((r^r>>>14)>>>0)/4294967296}}
@@ -859,6 +868,11 @@ function build(){
      <div id="ptBox" style="display:grid;gap:10px"><div class="row"><label>Punto X %<input type="number" id="txpx" step=".5"></label><label>Punto Y %<input type="number" id="txpy" step=".5"></label></div><div class="row"><label>Parte del testo<select id="txax">${opt([['l','Sinistra'],['c','Centro'],['r','Destra']],'c')}</select></label><label>Altezza<select id="txay">${opt([['t','Alto'],['m','Medio'],['b','Basso']],'m')}</select></label></div></div>
      <button class="btn sm" id="resetTx">Riporta il blocco all'originale</button></div></details></div>`)
   +section('bg',`<h2>Sfondo</h2><div class="sw" id="sw">${BGS.filter(b=>!['photo','custom','bokeh'].includes(b.id)).map(b=>`<button data-v="${b.id}" title="${b.l}" aria-label="${b.l}" style="background:${b.c1?`linear-gradient(135deg,${b.c0},${b.c1})`:b.c0}"></button>`).join('')}</div>
+    <div id="fdBox" style="display:grid;gap:10px"><label class="chk"><input type="checkbox" id="fd"> Sfuma partendo dal colore scelto</label>
+    <div id="fdOpt" style="display:grid;gap:10px"><div class="seg" id="fdV"><button data-v="d">Verso il più scuro</button><button data-v="l">Verso il più chiaro</button></div>
+    <label>Intensità<input type="range" id="fdK" min="10" max="100" step="2"></label>
+    <label class="chk"><input type="checkbox" id="fdI"> Inverti la direzione</label></div></div>
+    <div class="hint" id="fdNo">Questo colore è già sfumato. Per usare «Sfuma» scegli una tinta unita.</div>
     <h4>Sfondi master</h4><div class="sw" id="swm">${MASTER.map(([id,l])=>`<button data-v="${id}" title="${l}" aria-label="${l}" style="background:center/cover url(data:image/jpeg;base64,${BGIMG[id]})"></button>`).join('')}</div>
     <h4>Bokeh</h4><div class="row"><select id="bokehCol" aria-label="Colore del bokeh">${opt(BOKEH,'#204B52')}</select><button class="btn sm" id="newSeed">Nuova variante</button></div>
     <h4>Colore libero</h4><div class="row"><label>Colore<input type="color" id="c0" value="#2C2E39"></label><label>Secondo colore<input type="color" id="c1" value="#5a6a7a"></label></div>
@@ -946,9 +960,12 @@ function lgSync(){const L=S[lgKey()]||[];$$('#lgGrid button').forEach(b=>b.class
 const TF=['kicker','title','sub','when'];
 function setv(id,v){const el=$('#'+id);if(el&&document.activeElement!==el&&el.value!==String(v==null?'':v))el.value=v==null?'':v}
 function plainF(id){return projT(parseT(S[id]),curFmt().id).map(e=>e.c).join('')}
+function fdSync(){const c=canFade(S),b=bgInfo({...S,fd:false});$('#fdBox').hidden=c!==1;$('#fdNo').hidden=c!==-1;$('#fd').checked=!!S.fd;$('#fdOpt').hidden=!S.fd;$('#fdI').checked=!!S.fdI;setv('fdK',S.fdK==null?50:S.fdK);
+  if(c===1)$$('#fdV button').forEach(x=>x.classList.toggle('on',x.dataset.v===fadeDir(b.c0,S)));
+  $$('#sw button').forEach(x=>{const g=BGS.find(y=>y.id===x.dataset.v);if(g.c1)return;const i=bgInfo({...S,bg:g.id});x.style.background=i.c1?`linear-gradient(45deg,${i.c0},${i.c1})`:i.c0})}
 function sync(){
   vis();$$('#mod button').forEach(b=>b.classList.toggle('on',b.dataset.v===S.model));
-  $$('#sw button,#swm button').forEach(b=>b.classList.toggle('on',b.dataset.v===S.bg));$$('#ict button').forEach(b=>b.classList.toggle('on',b.dataset.v===S.icon.t));
+  $$('#sw button,#swm button').forEach(b=>b.classList.toggle('on',b.dataset.v===S.bg));fdSync();$$('#ict button').forEach(b=>b.classList.toggle('on',b.dataset.v===S.icon.t));
   $$('#icSvg button').forEach(b=>b.classList.toggle('on',S.icon.t==='svg'&&b.dataset.v===S.icon.svg));
   ['badgeText','veilCol','badge','iconCol','accCol','frame','border','pill','pattern','logo','logoFrame','bokehCol','ldLabel','ldType','ldCol','ldCut','veil'].forEach(id=>setv(id,S[id]));
   TF.forEach(id=>{const el=$('#'+id),v=plainF(id);if(el.value!==v){const a=el.selectionStart,b=el.selectionEnd,f=document.activeElement===el;el.value=v;if(f)el.setSelectionRange(Math.min(a,v.length),Math.min(b,v.length))}el.rows=Math.max(id==='title'||id==='sub'?2:1,Math.min(6,v.split('\n').length))});
@@ -1418,6 +1435,7 @@ function bind(){
     if(t.dataset.es!==undefined){OV.sel=+t.dataset.es;OV.show=true}
     else if(t.closest('#mod'))setModel(t.dataset.v);
     else if(t.closest('#sw')||t.closest('#swm'))S.bg=t.dataset.v;
+    else if(t.closest('#fdV'))S.fdV=t.dataset.v;
     else if(t.closest('#lgGrid')){const k=t.dataset.k,key=lgKey(),L=S[key]=S[key]||[],i=L.indexOf(k);if(i>=0)L.splice(i,1);else if(isLD()||L.length<3)L.push(k);else{toast('Qui stanno al massimo tre loghi.');return}}
     else if(t.dataset.rm!==undefined)S[lgKey()].splice(+t.dataset.rm,1);
     else if(id==='lgClear')S[lgKey()]=[];
@@ -1429,7 +1447,7 @@ function bind(){
     else if(id==='resetTx'){S.tx=clone(DEF.tx)}else if(id==='newSeed'){S.bg='bokeh';S.seed=Math.floor(Math.random()*1e6)}
     else if(t.closest('#ict')){S.icon.t=t.dataset.v}else if(t.closest('#icSvg')){S.icon.t='svg';S.icon.svg=t.dataset.v}
     else if(id==='ldRauto'){S.ldRx=null;S.ldRy=null}
-    else if(id==='useC'){S.bg='custom';S.custom0=$('#c0').value;S.custom1=''}else if(id==='useC1'){S.bg='custom';S.custom0=$('#c0').value;S.custom1=$('#c1').value}
+    else if(id==='useC'){S.bg='custom';S.custom0=$('#c0').value;S.custom1='';S.fd=false}else if(id==='useC1'){S.bg='custom';S.custom0=$('#c0').value;S.custom1=$('#c1').value}
     else if(id==='cadd'){const w=+$('#cw').value,h=+$('#ch').value;if(!(w>=50&&h>=50&&w<=6000&&h<=6000)){toast('Scrivi larghezza e altezza tra 50 e 6000 px.');return}const f=w+'x'+h;if(!FORMATS.find(x=>x.id===f)){FORMATS.push({g:'Personalizzati',id:f,w,h,l:`${w}×${h}`});build()}if(!S.sel.includes(f))S.sel.push(f);goFmt(f);return}
     else{calClick(id);
       if(id==='openGl')openGl();else if(id==='zip')doZip();
@@ -1442,6 +1460,7 @@ function bind(){
     if(TF.includes(id)){teOff();const v=t.value,k=u2c(v,t.selectionStart);editPlain(id,v);if(plainF(id)!==v){t.value=plainF(id);t.setSelectionRange(c2u(t.value,k),c2u(t.value,k))}ovSchedule();ctxSync();if(id==='when')calFill();return}
     if(id==='lgQ'){lgRebuild();lgSync();return}
     if(id==='c0'){if(S.model==='chat'||S.bg==='custom'){S.bg='custom';S.custom0=t.value;if(S.model==='chat')S.custom1='';lt=true}else return}
+    else if(id==='fd'||id==='fdI')S[id]=t.checked;else if(id==='fdK'){S.fdK=+t.value;lt=true}
     else if(id==='c1'){if(S.bg==='custom'&&S.custom1){S.custom1=t.value;lt=true}else return}
     else if(id==='iconCus'){S.iconCus=t.value;S.iconCol='cus';lt=true}
     else if(['badgeText','veilCol','badge','iconCol','accCol','frame','border','pill','pattern','logo','logoFrame','ldLabel','ldCol','gPos','gCol'].includes(id)){S[id]=t.value;lt=t.tagName==='INPUT'}
