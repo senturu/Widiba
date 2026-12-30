@@ -36,6 +36,21 @@ button{font:inherit;color:inherit;cursor:pointer}
 .navlab{font-family:WLight;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#9EA0B4;padding:6px 12px 2px}
 #rail .grow{flex:1}
 .railfoot{font-size:11px;color:#9EA0B4;padding:8px 12px 0;line-height:1.4}
+/* menu che scorre, con l'elenco dei tool */
+#navs{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;display:flex;flex-direction:column;gap:2px;margin:0 -12px;padding:0 12px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.22) transparent}
+#navs .nav{padding:8px 12px;flex:0 0 auto}
+.navlab{flex:0 0 auto}
+.navt{display:flex;align-items:center;border-radius:10px;position:relative;flex:0 0 auto}
+.navt:hover{background:rgba(255,255,255,.06)}
+.navt.on{background:rgba(255,255,255,.10)}
+.navt.on:before{content:"";position:absolute;left:-12px;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--mag)}
+.navt button{border:0;background:none;color:#D9DAE6;border-radius:10px}
+.navt .n1{flex:1;min-width:0;text-align:left;padding:8px 2px 8px 12px;font-family:WMed;font-size:13.5px;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.navt.on .n1,.navt .n1:hover{color:#fff}
+.navt .n2{flex:0 0 auto;font-size:10.5px;letter-spacing:.02em;color:#B9BBCD;padding:6px 7px;margin-right:3px;border-radius:7px;font-family:WMed}
+.navt .n2:hover{background:rgba(255,255,255,.12);color:#fff}
+.navt .n2.on{background:var(--mag);color:#fff}
+#rail button:focus{outline:none}#rail button:focus-visible{outline:2px solid #fff;outline-offset:-2px}
 /* barra nascondibile (solo computer) */
 #railTog{display:none}
 @media (min-width:861px){
@@ -104,7 +119,10 @@ h1{font-family:WBold;font-weight:normal;font-size:34px;line-height:1.1;margin:0 
 @media (max-width:860px){
   #app{flex-direction:column-reverse}
   #rail{width:auto;flex-direction:row;padding:6px 6px calc(6px + env(safe-area-inset-bottom));gap:2px;justify-content:space-around}
-  .brand,.navsep,.navlab,.railfoot,#rail .grow{display:none}
+  .brand,.navsep,.navlab,.railfoot,.navt{display:none}
+  #navs{flex-direction:row;margin:0;padding:0;overflow-x:auto;overflow-y:hidden;gap:2px}
+  #navs .nav{flex:1 0 64px;padding:7px 4px}
+  #ghBtn{flex:0 0 58px}
   .nav{flex-direction:column;gap:3px;font-size:10.5px;padding:7px 4px;text-align:center;justify-content:center;flex:1}
   .nav.on:before{left:20%;right:20%;top:-6px;bottom:auto;width:auto;height:3px;border-radius:0 0 3px 3px}
   .nav .dot{display:none}
@@ -118,18 +136,23 @@ h1{font-family:WBold;font-weight:normal;font-size:34px;line-height:1.1;margin:0 
   <nav id="rail">
     <button id="railTog" type="button" title="Nascondi la barra (Ctrl/Cmd + \\)" aria-label="Nascondi o mostra la barra laterale"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
     <div class="brand"><svg class="molla" viewBox="0 0 2160 1080" aria-hidden="true"><path fill="#D03F65" d="M1187.1,1058.4c-75.7,0-146.2-41.9-185.1-110.6c-93.6-165.4,51.5-411,345.1-583.8 c33.6-19.8,67.9-37.6,102.2-53.4c-13.5-55.6-34.5-105.1-63.3-147.6c-48.5-71.7-124.5-82.5-165.4-82.5 c-133.4,0-299.1,83.3-452.9,221.8c48.4,88.5,74.4,182.1,79.3,285.2c7.8,165-36.6,319.1-115.9,402.1c-39.7,41.6-86.7,63.6-136,63.6 c-112.2,0-196.8-99.4-196.8-231.1c0-153.7,102.2-352.1,266.7-518c4.4-4.5,8.9-8.9,13.4-13.3c-42.3-53.6-100.4-75.5-140.7-75.5 c-151.4,0-332.2,187.6-439.6,452.9c-7.2,17.8-27.5,26.4-45.3,19.2c-17.8-7.2-26.4-27.5-19.2-45.3 c119.6-295.5,322.2-494.1,504.1-494.1c55.4,0,134.3,25.7,191.7,95.3C893.8,98.1,1073.1,13.3,1220.6,13.3c93,0,174.3,40.8,222.9,112 c31.7,46.4,55.2,98.8,70.7,158.1c186.9-71.6,369.7-81,479.4-17.7c41.7,22.3,73.5,64.4,82.6,84c39.5,73.6,45.6,182,16.7,297.7 c-51,204.1-173.9,341.1-305.8,341.1c-57.1,0-116.1-39.2-143.5-95.2c-17.5-36-36.7-109.5,32-197.3c60-76.7,176.1-133.3,318.5-155.3 c0,0,45.3-6.7,46.4-6.7c2-34,0.1-66.5-5.7-94.9c-4.5-22.1-11.3-42-20.4-58.9l-1.6-3.4c-3.4-7.4-26-37.8-53-52.4 c-94-54.6-261.2-39.2-431.5,28.3c8,53.7,10.5,112.4,7.6,176.3c-13.1,286.6-166.8,524.1-342.6,529.4 C1191.3,1058.3,1189.2,1058.4,1187.1,1058.4z M1462.1,381.6c-26.8,12.8-53.4,27-79.6,42.4c-251.1,147.8-391.6,364.1-319.9,491.5 c32.5,57.6,87.7,76.7,128.6,75.6c137.9-4.2,264-218.5,275.2-465.3C1468.8,473.7,1467.4,425.7,1462.1,381.6z M715.5,352.2 c-0.3,0.3-0.7,0.7-1,1C562.4,506.5,467.9,686.7,467.9,823.3c0,80.7,43.7,162.4,127.3,162.4c30.2,0,59.1-14.2,85.7-42.2 c65.6-69.1,103.5-207.5,96.7-352.6C773.4,503.2,753.5,426.8,715.5,352.2z M2031.1,605.4l-26.5,3.9 c-123.1,19.1-226.3,67.6-274.9,129.8c-34.2,43.7-42.6,86.7-24.3,124.2c17.8,36.5,55.1,56.2,81.1,56.2 c98.1,0,196.5-119.4,238.9-289.2C2027.5,622,2029.4,613.7,2031.1,605.4z"/></svg><div><b>CF HUB Studio</b><span>Banca Widiba</span></div></div>
+    <div id="navs">
     <button class="nav on" data-go="home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</button>
     <div class="navlab">App</div>
     <button class="nav" data-go="vs"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.6"/></svg>Visual Studio<i class="dot"></i></button>
     <button class="nav" data-go="editor"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M9 7h6M9 11h6M9 15h3"/></svg>Editor CF HUB<i class="dot"></i></button>
+    <button class="nav" data-go="mail"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.2"/><path d="M3.5 7.5l8.500 6 8.500-6"/></svg>Editor Mail<i class="dot"></i></button>
+    <button class="nav" data-web><svg viewBox="0 0 24 24"><rect x="3" y="6" width="12.5" height="12" rx="2.2"/><path d="M15.5 10.500l5.500-3v9l-5.500-3"/></svg>Webinar</button>
     <button class="nav" data-go="toolcf"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Tool CF<i class="dot"></i></button>
     <button class="nav" data-go="evento"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.4" fill="currentColor" stroke="none"/></svg>Eventi<i class="dot"></i></button>
     <button class="nav" data-go="regadmin"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="2.2"/><path d="M10 8.6v4.8l4.2-2.4z"/><path d="M8 21h8M12 17.5V21"/></svg>Admin Webinar<i class="dot"></i></button>
     <button class="nav" data-go="siti"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="M3.5 11h15M11 3.5c2.2 2.1 3.2 4.6 3.2 7.5s-1 5.4-3.2 7.5c-2.2-2.1-3.2-4.6-3.2-7.5s1-5.4 3.2-7.5z"/><path d="M15.5 19.2l2 2 3.6-4"/></svg>Siti CF<i class="dot"></i></button>
-    <div class="grow"></div>
+    <div class="navlab" style="padding-top:12px">Tool e converter</div>
+    <div id="navTools" style="display:contents"></div>
+    </div>
     <div class="navsep"></div>
     <button class="nav" id="ghBtn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>GitHub</button>
-    <div class="railfoot">v1.4 · 22/12/2026<br>Comunicazione Rete</div>
+    <div class="railfoot">v1.7 · 30/12/2026<br>Comunicazione Rete</div>
   </nav>
   <main id="main">
     <section class="view on" id="home"><div class="wrap">
@@ -139,6 +162,8 @@ h1{font-family:WBold;font-weight:normal;font-size:34px;line-height:1.1;margin:0 
       <div class="apps">
         <button class="appcard" data-go="vs"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.6"/></svg></span><h3>Visual Studio</h3><p>Card, visual, Linea Diretta e Flash GP, invito al calendario, icone di Tool CF.</p><span class="go">Apri ›</span></button>
         <button class="appcard" data-go="editor"><span class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></span><h3>Editor CF HUB</h3><p>Pagine e articoli dell'App CF HUB: blocchi, card, Strumenti in Focus, pacchetto per il backoffice.</p><span class="go">Apri ›</span></button>
+        <button class="appcard" data-go="mail"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.2"/><path d="M3.5 7.5l8.500 6 8.500-6"/></svg></span><h3>Editor Comunicazioni</h3><p>Le mail alla Rete sul template ufficiale: testi, immagini, tabelle, infografiche e uscita verso Outlook.</p><span class="go">Apri ›</span></button>
+        <button class="appcard" data-web><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="12.5" height="12" rx="2.2"/><path d="M15.5 10.500l5.500-3v9l-5.500-3"/></svg></span><h3>Webinar</h3><p>Linea Diretta e Flash GP in un flusso unico: dai dati a visual, mail, app, invito, calendario, pagina e registrazione.</p><span class="go">Apri ›</span></button>
         <button class="appcard" data-go="toolcf"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><h3>Tool CF</h3><p>L'elenco dei tool e dei converter, le loro icone e la pubblicazione su GitHub.</p><span class="go">Apri ›</span></button>
         <button class="appcard" data-go="evento"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.4" fill="currentColor" stroke="none"/></svg></span><h3>Evento calendario</h3><p>Incontri WAN, formatori, comodatari e altri eventi: file .ics, pagina con i pulsanti per il calendario e link da mettere nell'app.</p><span class="go">Apri ›</span></button>
         <button class="appcard" data-go="regadmin"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="13" rx="2.2"/><path d="M10 8.6v4.8l4.2-2.4z"/><path d="M8 21h8M12 17.5V21"/></svg></span><h3>Admin Webinar</h3><p>Il backend delle registrazioni di Linea Diretta e Flash GP: aggiungi, modifica e pubblica i link alle registrazioni.</p><span class="go">Apri ›</span></button>
@@ -147,6 +172,8 @@ h1{font-family:WBold;font-weight:normal;font-size:34px;line-height:1.1;margin:0 
       <div class="sect">Come si parlano le app</div>
       <div class="flows">
         <div class="flow"><b>Visual Studio → Editor CF HUB</b>Una card o un visual va nella pagina come immagine, nel blocco scelto o in uno nuovo.</div>
+        <div class="flow"><b>Visual Studio → Webinar → Editor CF HUB</b>Dal visual nasce il webinar nell'Editor Comunicazioni; la pagina dell'app arriva nell'Editor CF HUB già montata.</div>
+        <div class="flow"><b>Webinar → Archivio</b>Video, PDF e argomenti si pubblicano dallo stesso flusso e compaiono anche in Admin Webinar.</div>
         <div class="flow"><b>Webinar → Editor CF HUB</b>Titolo, data e pagina «Aggiungi al calendario» diventano una card o un pulsante.</div>
         <div class="flow"><b>Visual Studio → Tool CF</b>Le icone tool e converter arrivano nella scheda del tool, pronte da salvare.</div>
         <div class="flow"><b>Evento calendario → App CF HUB</b>Pubblichi la pagina dell'invito e copi il link da mettere nell'app.</div>
@@ -161,15 +188,31 @@ h1{font-family:WBold;font-weight:normal;font-size:34px;line-height:1.1;margin:0 
 </div>
 <div id="toast"></div>
 <script>
-const VER="1.4";
+const VER="1.7";
 const APPS={
   vs:{name:"Visual Studio",file:"CF_HUB_Visual_Studio.html"},
   editor:{name:"Editor CF HUB",file:"Editor_CFHUB.html"},
+  mail:{name:"Editor Comunicazioni",file:"Editor_Comunicazioni.html"},
   toolcf:{name:"Tool CF",file:"Tool_CF.html"},
   evento:{name:"Evento calendario",file:"Evento_Calendario.html"},
   regadmin:{name:"Admin Webinar",file:"Registrazioni_Admin.html"},
   siti:{name:"Siti CF",file:"Siti_CF.html"}
 };
+/* tool e converter: l'elenco vero e' tool_cf_links.json (si gestisce da Tool CF); questo vale finche' non si carica o da cartella */
+const TOOLS_FB=[{"key": "sinottica", "name": "Tabella Sinottica", "tool": "Sinottica_Interno.html", "converter": "Sinottica_Converter.html"}, {"key": "fondietf", "name": "Analitica Fondi & ETF", "tool": "Analitica_Fondi_ETF_Interno.html", "converter": "Analitica_Fondi_ETF_Converter.html"}, {"key": "etcetn", "name": "Analitica ETC & ETN", "tool": "Analitica_ETC_ETN_Interno.html", "converter": "Analitica_ETC_ETN_Converter.html"}, {"key": "bond", "name": "Analitica Bond", "tool": "Analitica_Bond_Interno.html", "converter": "Analitica_Bond_Converter.html"}, {"key": "azioni", "name": "Analitica Azioni", "tool": "Analitica_Azioni_Interno.html", "converter": "Analitica_Azioni_Converter.html"}, {"key": "focus", "name": "Strumenti in Focus", "tool": "Strumenti_in_Focus_Interno.html", "converter": "Strumenti_in_Focus_Converter.html"}, {"key": "portafogli", "name": "Portafogli Modello", "tool": "Portafogli_Modello_Interno.html", "converter": "Portafogli_Modello_Converter.html"}, {"key": "editor", "name": "Editor CF HUB", "tool": "Editor_CFHUB.html", "converter": ""}, {"key": "focuslink", "name": "Link Strumenti in Focus", "tool": "Strumenti_in_Focus_Link.html", "converter": ""}, {"key": "webinar", "name": "Webinar", "tool": "Registrazioni.html", "converter": "Registrazioni_Admin.html"}, {"key": "parolechecontano", "name": "Parole che contano", "tool": "Parole_che_contano.html", "converter": "Parole_che_contano.html#admin"}, {"key": "siticf", "name": "Siti CF", "tool": "Siti_CF.html", "converter": ""}];
+let TOOLS=[];
+const absU=u=>{ try{ return new URL(u,document.baseURI).href; }catch(e){ return ""; } };
+const pageOf=u=>absU(u).split("/").pop().replace(/[?#].*$/,"").replace(/\.html$/,"").toLowerCase();
+function setTools(list){
+  const own=Object.keys(APPS).filter(k=>!APPS[k].auto).map(k=>pageOf(APPS[k].file));
+  TOOLS=list.filter(t=>t.tool||t.converter).map(t=>{ const web=u=>/^https?:|^file:/.test(absU(u))?u:""; return {key:"t-"+String(t.key||t.name).toLowerCase().replace(/[^a-z0-9]+/g,"-"),name:t.key==="webinar"?"Archivio webinar":t.name,tool:web(t.tool||""),converter:web(t.converter||"")}; }).filter(t=>!(t.tool&&own.includes(pageOf(t.tool))));
+  TOOLS.forEach(t=>{ const put=(k,n,f)=>{ if(f&&!(APPS[k]&&F[k])) APPS[k]={name:n,file:f,auto:true}; }; put(t.key,t.name,t.tool); if(t.converter&&!own.includes(pageOf(t.converter))) put(t.key+"-conv",t.name+" · "+convLab(t),t.converter); });
+  $("#navTools").innerHTML=TOOLS.map(t=>`<div class="navt" data-t="${esc(t.key)}"><button class="n1" data-go="${esc(t.tool?t.key:t.key+"-conv")}" title="${esc(t.name)}">${esc(t.name)}</button>${APPS[t.key+"-conv"]?`<button class="n2" data-go="${esc(t.key)}-conv" title="${esc(convLab(t)+" di "+t.name)}" aria-label="${esc(convLab(t)+" di "+t.name)}">${convLab(t).replace("Converter","Conv.")}</button>`:""}</div>`).join("");
+  $("#tools").innerHTML=TOOLS.map(t=>`<div class="tool"><b>${esc(t.name)}</b><div class="lnk">${t.tool?`<a href="#${esc(t.key)}">Apri</a>`:""}${APPS[t.key+"-conv"]?`<a class="c" href="#${esc(t.key)}-conv">${convLab(t)}</a>`:""}${t.tool?`<a class="c" href="${esc(absU(t.tool))}" target="_blank" rel="noopener">In una nuova scheda ↗</a>`:""}</div></div>`).join("");
+  markTools();
+}
+const convLab=t=>/#admin/.test(t.converter)?"Admin":"Converter";
+function markTools(){ $$(".navt").forEach(d=>{ const k=d.dataset.t; d.classList.toggle("on",CUR===k||CUR===k+"-conv"); const c=d.querySelector(".n2"); if(c) c.classList.toggle("on",CUR===k+"-conv"); }); }
 const KIND={"to-editor":"immagine","to-toolcf":"icone"};
 const F={}, READY={}, QUEUE={}; let CUR="home";
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
@@ -187,6 +230,7 @@ function show(k){
   CUR=k; if(k!=="home") frame(k);
   $$(".view").forEach(v=>v.classList.toggle("on",v.id===(k==="home"?"home":"v_"+k)));
   $$(".nav[data-go]").forEach(b=>b.classList.toggle("on",b.dataset.go===k));
+  markTools();
   document.title=(k==="home"?"":APPS[k].name+" · ")+"CF HUB Studio";
   if(location.hash.slice(1)!==(k==="home"?"":k)) history.replaceState(null,"",k==="home"?location.pathname+location.search:"#"+k);
 }
@@ -203,7 +247,7 @@ window.addEventListener("message",e=>{
   const d=e.data; if(!d||d.wdbHub!==1) return;
   const k=keyOf(e.source); if(!k) return;
   if(d.type==="ready"){
-    READY[k]=true; $(`.nav[data-go="${k}"]`).classList.add("loaded");
+    READY[k]=true; const nb=$(`.nav[data-go="${k}"]`); if(nb) nb.classList.add("loaded");
     const c=gh(); if(c) post(k,{type:"gh-config",payload:c});
     (QUEUE[k]||[]).forEach(m=>post(k,m)); QUEUE[k]=[];
     return;
@@ -221,7 +265,7 @@ window.addEventListener("message",e=>{
     toast("Inviato a "+APPS[d.to].name);
   }
 });
-document.addEventListener("click",e=>{ const b=e.target.closest("[data-go]"); if(b) show(b.dataset.go); });
+document.addEventListener("click",e=>{ if(e.target.closest("[data-web]")){ deliver("mail",{type:"webinar",payload:{},from:"home"}); show("mail"); return; } const b=e.target.closest("[data-go]"); if(b) show(b.dataset.go); });
 /* barra laterale nascondibile, scelta ricordata nel browser */
 function setRail(off){ document.body.classList.toggle("railoff",off); const t=$("#railTog"); if(t) t.title=off?"Mostra la barra (Ctrl/Cmd + \\)":"Nascondi la barra (Ctrl/Cmd + \\)"; try{ localStorage.setItem("wdb_studio_rail",off?"off":"on"); }catch(e){} }
 try{ if(localStorage.getItem("wdb_studio_rail")==="off") setRail(true); }catch(e){}
@@ -246,17 +290,9 @@ $("#ghBtn").addEventListener("click",()=>{
       for(const o in F) if(READY[o]) post(o,{type:"gh-config",payload:n});
       close(); toast("GitHub salvato per tutte le app"); } });
 });
-/* elenco tool dal file di Tool CF nella stessa cartella */
-(async function(){
-  const box=$("#tools");
-  try{
-    const r=await fetch(new URL("tool_cf_links.json",document.baseURI).href,{cache:"no-store"}); if(!r.ok) throw 0;
-    const j=await r.json(); const L=(j.tools||[]).filter(t=>t.tool||t.converter);
-    if(!L.length) throw 0;
-    const abs=u=>{ try{ return new URL(u,document.baseURI).href; }catch(e){ return u; } };
-    box.innerHTML=L.map(t=>`<div class="tool"><b>${esc(t.name)}</b><div class="lnk">${t.tool?`<a href="${esc(abs(t.tool))}" target="_blank" rel="noopener">Apri il tool ↗</a>`:""}${t.converter?`<a class="c" href="${esc(abs(t.converter))}" target="_blank" rel="noopener">Converter ↗</a>`:""}</div></div>`).join("");
-  }catch(e){ box.innerHTML=`<div class="empty">L'elenco compare quando CF HUB Studio è aperto da GitHub Pages o da una cartella con <b>tool_cf_links.json</b>. Intanto lo trovi in Tool CF.</div>`; }
-})();
+/* elenco tool dal file di Tool CF nella stessa cartella: quello che aggiungi li' compare qui */
+setTools(TOOLS_FB);
+fetch(absU("tool_cf_links.json"),{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{ if((j.tools||[]).length){ setTools(j.tools); const h=location.hash.slice(1); if(h&&h!==CUR&&APPS[h]) show(h); } }).catch(()=>{});
 show(location.hash.slice(1)||"home");
 </script>
 </body>
