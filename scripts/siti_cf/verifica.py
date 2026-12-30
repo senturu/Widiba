@@ -294,7 +294,12 @@ def main():
     for sid in ids:
         s = sx.get(sid)
         if not s:
-            print("Sito non trovato:", sid)
+            msg = "Sito non ancora salvato nell'archivio su GitHub: premi Salva nel tool e rilancia la verifica"
+            print("  ✗", sid, msg, flush=True)
+            errori.append(f"{sid}: {msg}")
+            index[sid] = {"at": now(), "url": sid, "errore": msg}
+            save_json("verifiche/index.json", index)
+            git_push(f"Siti CF: {sid} non trovato")
             continue
         cf = cfx.get(s["cf"], {})
         print("Verifico", s["url"], "·", cf.get("nome"), flush=True)
