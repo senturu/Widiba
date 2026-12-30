@@ -91,6 +91,29 @@ details.more{border:1px solid var(--line);border-radius:10px;background:#fff}det
 /* ============ Widiba · icone Tool CF (formato 400×400, condiviso tra Tool CF ed Editor CF HUB) ============
    Stesso stile delle icone dei tool: fondo grigio caldo, card chiara con ombra, simbolo blu con filetto magenta,
    nome in maiuscolo sotto. Variante "converter": simbolo attenuato e badge ↻ in alto a sinistra. */
+/* ===== Libreria icone Widiba sottili: finestra di scelta e disegno, uguale in tutti i tool ===== */
+const WICO=(()=>{
+  let docs=null,last={col:'#D03F65',shape:'none',bg:'#F5F1E9'};const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const COL=[['#D03F65','Magenta'],['#2C2E39','Navy'],['#7F2330','Bordeaux'],['#91805D','Oro'],['#5C758B','Blu'],['#57947E','Verde'],['#FFFFFF','Bianco']],BG=[['#F5F1E9','Avorio'],['#E4C9DA','Rosa'],['#FFFFFF','Bianco'],['#2C2E39','Navy'],['#D03F65','Magenta'],['#D5C39E','Sabbia']];
+  const ready=()=>document.fonts.load('100px WidibaIconsThin','\ue002').catch(()=>{});
+  const D=()=>docs||(docs=IKW.map(([c,n,t])=>IKS.make(c,n,t)));
+  /* disegna l'icona centrata; peso = tratto aggiunto in px */
+  function draw(g,code,cx,cy,box,col,peso){const ch=String.fromCodePoint(parseInt(code,16));g.save();g.font='1000px WidibaIconsThin';g.textAlign='left';g.textBaseline='alphabetic';let m=g.measureText(ch);const w=m.actualBoundingBoxLeft+m.actualBoundingBoxRight,h=m.actualBoundingBoxAscent+m.actualBoundingBoxDescent,k=Math.min((box-(peso||0))/Math.max(w,h,1),box/1000*1.02);
+    g.font=1000*k+'px WidibaIconsThin';m=g.measureText(ch);const W=m.actualBoundingBoxLeft+m.actualBoundingBoxRight,H=m.actualBoundingBoxAscent+m.actualBoundingBoxDescent,x=cx-W/2+m.actualBoundingBoxLeft,y=cy+H/2-m.actualBoundingBoxDescent;g.fillStyle=g.strokeStyle=col;g.fillText(ch,x,y);if(peso){g.lineWidth=peso;g.lineJoin=g.lineCap='round';g.strokeText(ch,x,y)}g.restore()}
+  async function canvas(o){await ready();const S=o.size||512,c=document.createElement('canvas');c.width=c.height=S;const g=c.getContext('2d'),p=o.shape&&o.shape!=='none';if(p){g.fillStyle=o.bg;g.beginPath();o.shape==='circle'?g.arc(S/2,S/2,S/2,0,7):g.roundRect(0,0,S,S,o.shape==='round'?S*.17:0);g.fill()}draw(g,o.g,S/2,S/2,p?S*.6:S*.94,o.col);return c}
+  function css(){if(document.getElementById('wicCss'))return;const s=document.createElement('style');s.id='wicCss';s.textContent=`.wic{position:fixed;inset:0;z-index:99999;background:rgba(44,46,58,.55);display:flex;align-items:center;justify-content:center;padding:16px;font-family:WidibaBook,'Widiba Rounded',system-ui,sans-serif;color:#2C2E39}.wic *{box-sizing:border-box}.wic .wb{background:#fff;border-radius:16px;width:min(880px,100%);max-height:min(760px,94vh);display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.3)}.wic header{display:flex!important;align-items:center;gap:10px;padding:14px 18px 10px;background:none!important;color:inherit!important;position:static!important;height:auto!important;border:0!important;box-shadow:none!important;margin:0!important}.wic header b{flex:1;font:17px WidibaMedium,'Widiba Rounded',system-ui,sans-serif}.wic button{font:inherit;cursor:pointer;color:#2C2E39;margin:0;box-shadow:none;min-height:0;text-transform:none;letter-spacing:0}.wic .wx{border:1px solid #D6CFC0;background:#fff;border-radius:99px;padding:7px 15px;font-size:13px}.wic .wq{margin:0 18px;padding:10px 13px;border:1.5px solid #D6CFC0;border-radius:10px;font:15px WidibaBook,'Widiba Rounded',system-ui,sans-serif;color:#2C2E39;background:#fff;width:calc(100% - 36px)}.wic .wq:focus{outline:0;border-color:#D03F65}.wic .wn{padding:9px 18px 6px;font-size:12.5px;color:#6B6763}.wic .wg{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:6px;padding:2px 18px 14px;overflow:auto;flex:1;align-content:start}.wic .wg button{border:1.5px solid #E6DFD0;background:#fff;border-radius:10px;height:82px;padding:7px 4px 4px;display:flex;flex-direction:column;align-items:center;gap:5px;overflow:hidden}.wic .wg i{font:normal 33px/36px WidibaIconsThin;font-style:normal;color:#2C2E39}.wic .wg span{font-size:10.5px;line-height:1.1;color:#6B6763;text-align:center;max-height:24px;overflow:hidden}.wic .wg button:hover,.wic .wg button:focus-visible{border-color:#D03F65;outline:0}.wic .wg button.on{border-color:#D03F65;background:#FBEFF2}.wic .wo{border-top:1px solid #E6DFD0;padding:12px 18px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:12.5px}.wic .wo>div{display:flex;gap:5px;align-items:center}.wic .wc{width:24px;height:24px;border-radius:50%;border:2px solid #fff!important;box-shadow:0 0 0 1px #CFC5B5!important;padding:0}.wic .wc.on{box-shadow:0 0 0 2.5px #D03F65!important}.wic .ws{border:1px solid #D6CFC0;background:#fff;border-radius:8px;padding:5px 10px;font-size:12.5px}.wic .ws.on{border-color:#D03F65;background:#FBEFF2}.wic .wp{width:52px;height:52px;background:repeating-conic-gradient(#EEE9DE 0 25%,#fff 0 50%) 0 0/12px 12px;border-radius:8px}.wic .wy{margin-left:auto;border:0;background:#D03F65;color:#fff!important;border-radius:99px;padding:10px 20px;font-size:14px}.wic .wy:disabled{opacity:.4;cursor:default}`;document.head.appendChild(s)}
+  /* pick({title,style:true|false,cur}) -> {g,col,shape,bg} oppure null */
+  function pick(o={}){css();ready();return new Promise(res=>{let sel=o.cur||'';const st={...last},el=document.createElement('div');el.className='wic';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label',o.title||'Libreria icone');
+    const sw=(k,L)=>L.map(([c,n])=>`<button class="wc" data-k="${k}" data-v="${c}" title="${n}" aria-label="${n}" style="background:${c}"></button>`).join('');
+    el.innerHTML=`<div class="wb"><header><b>${E(o.title||'Libreria icone Widiba')}</b><button class="wx" type="button">Chiudi</button></header><input class="wq" type="search" autocomplete="off" placeholder="Cerca: polizza, pensione, premio, crescita…" aria-label="Cerca un'icona"><div class="wn"></div><div class="wg"></div>${o.style?`<div class="wo"><div>Colore ${sw('col',COL)}</div><div>Sfondo ${[['none','No'],['circle','Cerchio'],['round','Tondo'],['sq','Quadro']].map(x=>`<button class="ws" type="button" data-k="shape" data-v="${x[0]}">${x[1]}</button>`).join('')}</div><div class="wbg">${sw('bg',BG)}</div><canvas class="wp" width="104" height="104"></canvas><button class="wy" type="button" disabled>Usa questa icona</button></div>`:''}</div>`;
+    const $=s=>el.querySelector(s),q=$('.wq');const end=v=>{document.removeEventListener('keydown',key,true);el.remove();res(v)};const ok=()=>{if(!sel)return;if(o.style)last={...st};end({g:sel,...st})};
+    const key=e=>{if(e.key==='Escape'){e.stopPropagation();e.preventDefault();end(null)}else if(e.key==='Enter'&&e.target===q){e.preventDefault();e.stopPropagation();const b=$('.wg button');if(b&&q.value.trim()){sel=b.dataset.g;ok()}}else if(el.contains(e.target))e.stopPropagation()};
+    const list=()=>{const t=q.value.trim(),r=t?IKS.search(D(),t):null,l=t?r.items.slice(0,240).map(d=>d.id):IKW.map(x=>x[0]);$('.wn').textContent=!t?IKW.length+' icone':!l.length?'Nessuna icona per «'+t+'»: prova con una parola più semplice, per esempio «casa», «euro», «premio».':r.near?'Nessun risultato esatto per «'+t+'». Forse cercavi:':l.length+(l.length>1?' icone':' icona')+' per «'+t+'»';$('.wg').innerHTML=l.map(g=>`<button type="button" data-g="${g}" class="${g===sel?'on':''}" title="${E(IKN[g])} · ${g}"><i>&#x${g};</i><span>${E(IKN[g])}</span></button>`).join('');$('.wg').scrollTop=0};
+    const sty=async()=>{if(!o.style)return;el.querySelectorAll('[data-k]').forEach(b=>b.classList.toggle('on',st[b.dataset.k]===b.dataset.v));$('.wbg').style.visibility=st.shape==='none'?'hidden':'';$('.wy').disabled=!sel;const c=$('.wp').getContext('2d');c.clearRect(0,0,104,104);if(sel){const v=await canvas({g:sel,...st,size:104});c.clearRect(0,0,104,104);c.drawImage(v,0,0)}};
+    q.oninput=list;$('.wx').onclick=()=>end(null);el.onmousedown=e=>{if(e.target===el)end(null)};$('.wg').onclick=e=>{const b=e.target.closest('[data-g]');if(!b)return;sel=b.dataset.g;if(!o.style)return ok();el.querySelectorAll('.wg button').forEach(x=>x.classList.toggle('on',x===b));sty()};$('.wg').ondblclick=ok;
+    if(o.style){$('.wo').onclick=e=>{const b=e.target.closest('[data-k]');if(b){st[b.dataset.k]=b.dataset.v;sty()}};$('.wy').onclick=ok}
+    document.addEventListener('keydown',key,true);document.body.appendChild(el);list();sty();q.focus()})}
+  return{ready,draw,canvas,pick}})();
 const TI_GLYPHS={
   table:{lab:"Tabella",d:"M52 56h96a8 8 0 018 8v72a8 8 0 01-8 8H52a8 8 0 01-8-8V64a8 8 0 018-8z M44 82h112 M44 108h112 M44 126h112 M82 82v62 M120 82v62"},
   chart:{lab:"Grafico",d:"M48 148V60 M48 148h108 M58 128l26-30 22 18 36-44 M147 72a5 5 0 1 1-10 0a5 5 0 1 1 10 0"},
@@ -128,11 +151,11 @@ function tiRender(opts){
     const im=opts.image, pad=34, bw=260-2*pad, bh=250-2*pad, r=Math.min(bw/im.width,bh/im.height), w=im.width*r, h=im.height*r;
     g.globalAlpha=conv?.6:1; g.drawImage(im,70+(260-w)/2,42+(250-h)/2,w,h); g.globalAlpha=1;
   } else {
-    const gl=TI_GLYPHS[opts.glyph]||TI_GLYPHS.doc, s=1.45;
+    const wi=/^wi:(E\d{3})$/.exec(opts.glyph||""), gl=TI_GLYPHS[opts.glyph]||TI_GLYPHS.doc, s=1.45;
     g.translate(200,170); g.scale(s,s); g.translate(-100,-100);
     g.fillStyle=conv?"#7A3B50":"#D03F65"; tiRoundRect(g,44,30,112,9,4.5); g.fill();
     g.globalAlpha=conv?.6:1; g.strokeStyle="#2C2E39"; g.lineWidth=6.5; g.lineCap="round"; g.lineJoin="round";
-    g.stroke(new Path2D(gl.d)); g.globalAlpha=1;
+    if(wi) WICO.draw(g,wi[1],100,101,106,"#2C2E39",2.7); else g.stroke(new Path2D(gl.d)); g.globalAlpha=1;
   }
   g.restore();
   if(conv) tiBadge(g);
@@ -196,7 +219,8 @@ function tiSlug(s){ return (s||"tool").toLowerCase().normalize("NFD").replace(/[
 · Annulla e ripeti
 · Tornano invio all'Editor, icone Tool CF e pagina invito
 · 3.2: «Crea il webinar» porta visual e dati nell'Editor Comunicazioni
-· 3.3: libreria Widiba Icons a tratto sottile (l'originale resta a scelta) e ricerca per parole chiave">v3.3</em><span class="sp"></span>
+· 3.3: libreria Widiba Icons a tratto sottile (l'originale resta a scelta) e ricerca per parole chiave
+· 3.4: libreria icone anche per i webinar e in «Icone Tool CF»">v3.4</em><span class="sp"></span>
 <button class="hb" id="undo" title="Annulla (Cmd/Ctrl+Z)" aria-label="Annulla"><svg viewBox="0 0 24 24"><path d="M8 5L4 9l4 4M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
 <button class="hb" id="redo" title="Ripeti (Cmd/Ctrl+Maiusc+Z)" aria-label="Ripeti"><svg viewBox="0 0 24 24"><path d="M16 5l4 4-4 4M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
 <button class="hb" id="goSave">Salva preset</button><button class="hb pri" id="goExp">Esporta</button></header>
@@ -1531,7 +1555,7 @@ async function ldM(ctx,W,H,st,b){
   await LDREADY;const fg=st.model==='fgp';LDFG=fg;const land=W/H>=1.45,mn=Math.min(W,H),u=land?H:mn,T=st.ldType,isTav=!fg&&T==='tavola',pre=(!fg&&T==='speciale')?'SPECIALE ':'',wh='#FFFFFF',hasTag=isTav||fg;
   const hasIcon=st.icon.t!=='none',sc=st.scale||1,logos=await ldLogos(st),up=t=>st.upper?UP(t):(t||'');
   const when=hasT(st.when)?oneLine(up(st.when)):'',label=up(st.ldLabel||'').trim();
-  let iconH=(land?.3*H:Math.min(.2*H,.36*W))*sc;if(isTav)iconH*=land?.85:.72;const iconW=isTav?1.2*iconH:fg?1.05*iconH:.64*iconH;
+  let iconH=(land?.3*H:Math.min(.2*H,.36*W))*sc;if(isTav)iconH*=land?.85:.72;const iconW=st.ldIc?iconH:isTav?1.2*iconH:fg?1.05*iconH:.64*iconH;
   const colW=land?Math.min(W*.6,H*2.4):W*.8;let x0,cw=colW,gap=.09*H;
   if(land){cw=Math.min(colW,W*.86);x0=(W-cw)/2}else x0=(W-cw)/2;
   const align=land?'left':'center',ax=land?x0:W/2;
@@ -1552,7 +1576,7 @@ async function ldM(ctx,W,H,st,b){
   const hx=st.ldRx!=null?st.ldRx/100*W:gx,hy=st.ldRy!=null?st.ldRy/100*H:(land?H/2:H*.3);if(isPrv(ctx))RB.ldrc={x:hx,y:hy};const g=ctx.createRadialGradient(hx,hy,0,hx,hy,Math.hypot(W,H)*.65);g.addColorStop(0,'rgba(255,255,255,.13)');g.addColorStop(1,'rgba(0,0,0,.14)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
   const sp=ctx.getImageData(Math.max(0,Math.min(W-1,Math.round(gx))),Math.max(0,Math.min(H-1,Math.round(gy))),1,1).data;const bgc=`rgb(${sp[0]},${sp[1]},${sp[2]})`;
   if(hasIcon){if(st.ldRings!==false){ctx.save();ctx.lineWidth=Math.max(1.5,u*.0035);const R=Math.hypot(W,H);let i=0;for(let r=iconH*.62;r<R;r+=u*.085,i++){const a=.2-i*.018;if(a<=0)break;ctx.strokeStyle=`rgba(255,255,255,${a})`;ctx.beginPath();ctx.arc(hx,hy,r,0,7);ctx.stroke()}ctx.restore();}
-    const ilw=sbase*thm('icon');PT(ctx,'icon',gx,gy,()=>{if(fg)tgDraw(ctx,gx,gy,iconH,wh,ilw);else if(isTav)peopleDraw(ctx,gx,gy,iconH,wh,ilw);else micDraw(ctx,gx,gy,iconH,wh,ilw);return{L:gx-iconW/2,R:gx+iconW/2,T:gy-iconH/2,B:gy+iconH/2}})}
+    const ilw=sbase*thm('icon');PT(ctx,'icon',gx,gy,()=>{if(st.ldIc)WICO.draw(ctx,st.ldIc,gx,gy,iconH,wh,Math.max(0,ilw-sbase));else if(fg)tgDraw(ctx,gx,gy,iconH,wh,ilw);else if(isTav)peopleDraw(ctx,gx,gy,iconH,wh,ilw);else micDraw(ctx,gx,gy,iconH,wh,ilw);return{L:gx-iconW/2,R:gx+iconW/2,T:gy-iconH/2,B:gy+iconH/2}})}
   if(!land&&hasIcon)y+=iconTop;
   ctx=TGb(ctx,W,H,st);
   /* wordmark + filetto */
@@ -1668,7 +1692,7 @@ function build(){
     <div class="row" data-m="ld fgp"><label>Centro X %<input type="number" id="ldRx" min="-50" max="150" step="1" placeholder="auto"></label><label>Centro Y %<input type="number" id="ldRy" min="-50" max="150" step="1" placeholder="auto"></label><button class="btn sm" id="ldRauto">Automatico</button></div>
     <div class="hint" data-m="ld fgp">Puoi anche trascinare il quadratino bianco al centro dei cerchi.</div></div>`)
   +section('ico',`<h2>Icona</h2><div class="seg" id="ict"><button data-v="svg">Illustrate</button><button data-v="glyph">Widiba Icons</button><button data-v="img">Carica la tua</button><button data-v="none">Nessuna</button></div>
-    <div class="hint" data-m="ld fgp">Linea Diretta e Flash GP hanno la loro icona: qui puoi solo toglierla o cambiarne la dimensione.</div>
+    <div class="hint" data-m="ld fgp" id="ldIcN"></div>
     <div id="icSvg" class="icons"></div>
     <div id="icGl"><button class="btn" id="openGl">Apri la libreria (<span id="glc"></span>)</button><div class="hint" id="glsel"></div><label style="margin:10px 0 6px;display:block">Tratto</label><div class="seg" id="icW"><button data-w="s">Sottile</button><button data-w="o">Originale</button></div></div>
     <div id="icImg" style="display:grid;gap:8px"><input type="file" id="up" accept="image/*" aria-label="Logo o immagine"><label class="chk"><input type="checkbox" id="tint"> Colora in tinta unita</label></div>
@@ -1718,7 +1742,7 @@ function build(){
     <button class="btn sm" id="hubToEd">Invia all'Editor CF HUB</button><div data-m="ld fgp"><h4>Continua con il webinar</h4><div class="hint">Titolo, data, link e loghi passano nell'Editor Comunicazioni: da lì escono mail, app, invito, calendario e registrazione.</div><button class="btn sm" id="hubToWeb">Crea il webinar</button></div><div id="hubMsg" class="hint"></div>`)
   +section('ti',`<h2>Icone Tool CF</h2><div class="hint">Le due icone (tool e converter) nel formato di Tool CF: 400×400, card chiara, simbolo e nome sotto. Non dipendono dal visual aperto.</div>
     <label>Nome del tool<input type="text" id="tiName" value="Nuovo tool" maxlength="40"></label>
-    <label>Simbolo<select id="tiGlyph">${Object.entries(TI_GLYPHS).map(([k,g])=>`<option value="${k}">${g.lab}</option>`).join('')}<option value="__img">Immagine mia…</option></select></label><label id="tiImgL">Immagine<input type="file" id="tiImg" accept="image/*"></label>
+    <label>Simbolo<select id="tiGlyph">${Object.entries(TI_GLYPHS).map(([k,g])=>`<option value="${k}">${g.lab}</option>`).join('')}<option value="__img">Immagine mia…</option></select></label><button class="btn sm" id="tiLib" type="button">Scegli tra le 754 icone Widiba</button><label id="tiImgL">Immagine<input type="file" id="tiImg" accept="image/*"></label>
     <label class="chk"><input type="checkbox" id="tiLabel" checked> Mostra il nome sotto l'icona</label>
     <div class="row">${[['tiC1','Tool'],['tiC2','Converter']].map(([i,l])=>`<figure style="margin:0;text-align:center;font-size:12px"><canvas id="${i}" width="400" height="400" style="width:100%;border-radius:10px"></canvas><figcaption>${l}</figcaption></figure>`).join('')}</div>
     <div class="row"><button class="btn sm" id="tiDl">Scarica icone</button><button class="btn sm" id="tiSend">Invia a Tool CF</button></div><div id="tiMsg" class="hint"></div>`);
@@ -1755,7 +1779,7 @@ function sync(){
   setv('ldRx',S.ldRx!=null?Math.round(S.ldRx):'');setv('ldRy',S.ldRy!=null?Math.round(S.ldRy):'');setv('gPos',S.gPos||'br');setv('gCol',S.gCol||'auto');setv('gSize',S.gSize||100);
   setv('scale',iconPc()/100);calFill();lgSync();syncTx();elRebuild();hubFmtFill();
   const ld=isLD();$('#icSvg').hidden=ld||S.icon.t!=='svg';$('#icGl').hidden=ld||S.icon.t!=='glyph';$('#icImg').hidden=ld||S.icon.t!=='img';$('#icOpt').hidden=S.icon.t==='none';$('#icusL').hidden=S.iconCol!=='cus';$('#accL').hidden=S.icon.t!=='svg';
-  $('#ict').querySelectorAll('button').forEach(b=>{b.hidden=ld&&(b.dataset.v==='glyph'||b.dataset.v==='img');if(b.dataset.v==='svg')b.textContent=ld?'Icona del format':'Illustrate'});if(ld)$('#ict [data-v="svg"]').classList.toggle('on',S.icon.t!=='none');
+  $('#ict').querySelectorAll('button').forEach(b=>{b.hidden=ld&&b.dataset.v==='img';if(b.dataset.v==='svg')b.textContent=ld?'Icona del format':'Illustrate'});if(ld){$('#ict [data-v="svg"]').classList.toggle('on',S.icon.t!=='none'&&!S.ldIc);$('#ict [data-v="glyph"]').classList.toggle('on',S.icon.t!=='none'&&!!S.ldIc)}$('#ldIcN').textContent=ld&&S.ldIc?'Icona scelta: '+(IKN[S.ldIc]||S.ldIc)+'. Premi «Widiba Icons» per cambiarla o «Icona del format» per tornare a quella di sempre.':'Linea Diretta e Flash GP hanno la loro icona. Con «Widiba Icons» puoi sostituirla con una delle 754 della libreria.';
   $('#glsel').textContent=S.icon.glyph?`Selezionata: ${IKN[S.icon.glyph]||''} (${S.icon.glyph})`:'';$$('#icW button').forEach(b=>b.classList.toggle('on',b.dataset.w===(S.icon.w==='o'?'o':'s')));$('#btl').hidden=S.model!=='alert'||S.badge!=='custom';$('#logoUpBox').hidden=S.logo!=='upload';$('#veilBox').hidden=S.bg!=='photo';$('#ptBox').hidden=!S.tx.pton;
   $$('#fmts [data-f]').forEach(c=>c.checked=S.sel.includes(c.dataset.f));
   const one=!!S.fo[S.fmt];$('#scAll').classList.toggle('on',!one);$('#scOne').classList.toggle('on',one);$('#fOnlyL').textContent=curFmt().l||S.fmt;$('#scHint').textContent=one?'Questo formato è impaginato a parte. Le parole restano uguali ovunque.':'Doppio clic su un testo per scriverci sopra.';
@@ -1930,6 +1954,7 @@ function ghFill(){const g=ghLoad();$('#ghOwner').value=g.owner;$('#ghRepo').valu
 
 /* ---------- CF HUB Studio: icone Tool CF e invio alle altre app ---------- */
 let TIIMG=null;
+const tiSetLib=(sel,g)=>{let op=[...sel.options].find(x=>x.value==='wi:'+g);if(!op){op=new Option(IKN[g]||g,'wi:'+g);sel.insertBefore(op,sel.firstChild)}sel.value='wi:'+g};
 function tiOpts(){return{name:($('#tiName')||{}).value||'',glyph:($('#tiGlyph')||{}).value||'doc',image:(($('#tiGlyph')||{}).value==='__img')?TIIMG:null,label:!!($('#tiLabel')||{}).checked}}
 function tiSlugN(s){return(s||'tool').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'').slice(0,40)||'tool'}
 async function tiDraw(){const a=$('#tiC1'),b=$('#tiC2');if(!a||!b)return;try{await ensureFonts()}catch(e){}const o=tiOpts();
@@ -1946,6 +1971,7 @@ function hubWebinar(){if(!(S.model==='ld'||S.model==='fgp'))return null;const c=
 document.addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;
   if(t.id==='tiDl'){const o=tiOpts(),n=tiSlugN(o.name);const b1=await new Promise(r=>tiRender(Object.assign({},o,{variant:'tool'})).toBlob(r,'image/png'));dl(b1,n+'_tool.png');
     const b2=await new Promise(r=>tiRender(Object.assign({},o,{variant:'converter'})).toBlob(r,'image/png'));setTimeout(()=>dl(b2,n+'_converter.png'),400)}
+  else if(t.id==='tiLib')WICO.pick({title:'Icona per Tool CF'}).then(r=>{if(r){tiSetLib($('#tiGlyph'),r.g);tiDraw()}});
   else if(t.id==='tiSend'){const o=tiOpts(),m=$('#tiMsg');if(!(window.WDBHUB&&WDBHUB.inHub)){m.innerHTML='Apri il Visual Studio da <b>CF HUB Studio</b> per inviare a Tool CF, oppure scarica le icone.';return}
     WDBHUB.send('to-toolcf',{what:'icone «'+(o.name||'tool')+'»',name:o.name,tool:tiRender(Object.assign({},o,{variant:'tool'})).toDataURL('image/png'),conv:tiRender(Object.assign({},o,{variant:'converter'})).toDataURL('image/png')},'toolcf');m.textContent='Icone inviate a Tool CF: scegli il tool e salva.'}
   else if(t.id==='hubToWeb'){const m=$('#hubMsg');if(!(window.WDBHUB&&WDBHUB.inHub)){m.innerHTML='Apri il Visual Studio da <b>CF HUB Studio</b> per creare il webinar.';return}WDBHUB.send('to-mail',{what:'webinar «'+(plainT(S.title)||'senza titolo')+'»',state:JSON.parse(JSON.stringify(S))},'mail');m.textContent='Webinar creato nell’Editor Comunicazioni.'}
@@ -1978,7 +2004,7 @@ async function makeZip(files){const enc=new TextEncoder();const parts=[],cd=[];l
 async function iconPng(mode){CURPT={};CURWH={W:1,H:1};const sz=1024,c=document.createElement('canvas');c.width=sz;c.height=sz;const x=c.getContext('2d');await ensureFonts();
   const col=mode==='w'?C.white:mode==='k'?'#000000':null;const b=bgInfo(S);const k=cols(S,b.dark);
   const ink=col||(S.iconCol==='auto'?C.navy:k.ink),acc=col||(S.accCol==='auto'?C.mag:k.acc);
-  await drawIcon(x,S,sz/2,sz/2,sz*.9,ink,acc);return blobOf(c,'png')}
+  await drawIcon(x,S,sz/2,sz/2,sz*.9,ink,acc,isLD()&&S.ldIc&&S.icon.t!=='none'?{t:'glyph',glyph:S.ldIc,w:'s'}:undefined);return blobOf(c,'png')}
 async function doZip(){const b=$('#zip');const old=b.textContent;b.textContent='Creo lo zip…';b.disabled=true;
   try{const t=$('#ftype').value;const files=[];const ids=S.sel.length?S.sel:[S.fmt];
     for(const id of ids){const f=FORMATS.find(x=>x.id===id)||customF(id);if(!f)continue;
@@ -2237,7 +2263,8 @@ function bind(){
     else if(id==='upDel'){const n=$('#upSel').value;if(!n)return;const o=upGet();delete o[n];upPut(o);upOpts();toast('Preset «'+n+'» eliminato.');return}
     else if(id==='resetTx'){S.tx=clone(DEF.tx)}else if(id==='newSeed'){S.bg='bokeh';S.seed=Math.floor(Math.random()*1e6)}
     else if(t.closest('#icW'))S.icon.w=t.dataset.w;
-    else if(t.closest('#ict')){S.icon.t=t.dataset.v;if(t.dataset.v==='glyph'&&!S.icon.w)S.icon.w='s'}else if(t.closest('#icSvg')){S.icon.t='svg';S.icon.svg=t.dataset.v}
+    else if(t.closest('#ict')&&isLD()&&t.dataset.v==='glyph'){WICO.pick({title:'Icona del webinar',cur:S.ldIc||''}).then(r=>{if(!r)return;hPush();S.ldIc=r.g;S.icon.t='svg';sync();refresh()});return}
+    else if(t.closest('#ict')){if(isLD())S.ldIc='';S.icon.t=t.dataset.v;if(t.dataset.v==='glyph'&&!S.icon.w)S.icon.w='s'}else if(t.closest('#icSvg')){S.icon.t='svg';S.icon.svg=t.dataset.v}
     else if(id==='ldRauto'){S.ldRx=null;S.ldRy=null}
     else if(id==='useC'){S.bg='custom';S.custom0=$('#c0').value;S.custom1='';S.fd=false}else if(id==='useC1'){S.bg='custom';S.custom0=$('#c0').value;S.custom1=$('#c1').value}
     else if(id==='cadd'){const w=+$('#cw').value,h=+$('#ch').value;if(!(w>=50&&h>=50&&w<=6000&&h<=6000)){toast('Scrivi larghezza e altezza tra 50 e 6000 px.');return}const f=w+'x'+h;if(!FORMATS.find(x=>x.id===f)){FORMATS.push({g:'Personalizzati',id:f,w,h,l:`${w}×${h}`});build()}if(!S.sel.includes(f))S.sel.push(f);goFmt(f);return}
