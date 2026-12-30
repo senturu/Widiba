@@ -152,12 +152,6 @@ a.btn{text-decoration:none}
 table.tb{border-collapse:separate;border-spacing:0;width:100%;font-size:13px}
 table.tb th{position:sticky;top:0;background:var(--avorio2);font-family:var(--tMed);font-weight:normal;color:var(--blu);font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;text-align:left;padding:10px 10px;white-space:nowrap;z-index:2;cursor:pointer;user-select:none;border-bottom:1px solid var(--hair)}
 table.tb th.ns{cursor:default}
-table.tb th{cursor:pointer}
-table.tb td.vh{white-space:nowrap;width:58px}
-table.tb td.vh .grip{cursor:grab;color:var(--grigio,#958B87);font-size:14px;letter-spacing:-2px;margin-right:4px;user-select:none}
-table.tb td.vh .mv{border:0;background:var(--avorio2);border-radius:3px;width:20px;height:22px;margin-left:2px;cursor:pointer;color:var(--blu);font-size:12px;padding:0}
-table.tb td.vh .mv:disabled{opacity:.3;cursor:default}
-table.tb tr.dropv td{box-shadow:inset 0 2px 0 var(--magenta)}
 table.tb th .ar{color:var(--magenta);margin-left:3px}
 table.tb td{padding:9px 10px;border-bottom:1px solid var(--avorio2);vertical-align:middle}
 table.tb tr:hover td{background:#FCFAF6}
@@ -547,8 +541,8 @@ const MOLLA="M1187.1,1058.4c-75.7,0-146.2-41.9-185.1-110.6c-93.6-165.4,51.5-411,
    verifiche semestrali con report, dashboard ed export.
    Funzioni tutte globali (regola della suite). Nessuna dipendenza esterna.
    ===================================================================== */
-const APP_VER="1.10";
-const APP_BUILD="2026-12-30";
+const APP_VER="2.0";
+const APP_BUILD="2026-12-21";
 const APP_NAME="Siti CF · IVASS";
 const DATA_DIR="siti_cf/";
 const DATA_PATH=DATA_DIR+"archivio.json";
@@ -577,7 +571,7 @@ const IV={
   non_dovuto:{l:"Non dovuto",c:"#958B87",f:0,ord:9,h:"Nessuna comunicazione dovuta"}
 };
 const IV_ORDER=["da_comunicare","da_ricomunicare","cancellato","da_rimuovere","comunicato","in_attesa","da_valutare","accettato","rimosso","non_dovuto"];
-const ON={online:{l:"Online",c:"#3F7F6F"},manutenzione:{l:"Manutenzione",c:"#B7791F"},offline:{l:"Non raggiungibile",c:"#A4475F"},sconosciuto:{l:"Da verificare",c:"#958B87"},ssl:{l:"Errore SSL / senza HTTPS",c:"#B7791F"}};
+const ON={online:{l:"Online",c:"#3F7F6F"},manutenzione:{l:"Manutenzione",c:"#B7791F"},offline:{l:"Non raggiungibile",c:"#A4475F"},sconosciuto:{l:"Da verificare",c:"#958B87"}};
 const TIPO={widiba:"Minisito Widiba",auto:"Autofinanziato"};
 
 /* ---------------- checklist verifica siti autofinanziati (v1.0 · 21/12/2026) ---------------- */
@@ -772,22 +766,14 @@ async function loadMachine(){
 /* ---------------- regole automatiche ---------------- */
 function ruiHostsByM(){ if(!MACH.rui||!MACH.rui.collaboratori) return null; const m={};
   MACH.rui.collaboratori.forEach(x=>{(m[x.m]=m[x.m]||new Set());(x.d||[]).forEach(d=>m[x.m].add(host(d)))}); return m}
-/* il controllo automatico raggiunge alcuni siti solo in HTTP: nel browser danno errore di certificato */
-function machOnline(r){return r&&r.s==="online"&&/solo in HTTP|SSL|certificat/i.test(r.why||"")?"ssl":(r&&r.s)}
-function setOnline(id){const s=SITX[id];const st=MACH.stato&&MACH.stato.siti&&MACH.stato.siti[host(s.url)];
-  modal("Stato online · "+s.url,`<label class="lb">Il sito è</label><select class="inp" id="mOnS">${Object.entries(ON).map(([k,v])=>`<option value="${k}"${s.online===k?" selected":""}>${v.l}</option>`).join("")}</select>
-   <label class="lb">Nota (facoltativa)</label><input class="inp" id="mOnN" placeholder="es. il browser segnala certificato non valido">
-   <div class="tiny" style="margin-top:10px">Lo stato scelto qui resta fisso: il controllo automatico non lo cambia più finché non scegli «Torna al controllo automatico».${st?`<br>Ultimo controllo automatico: <b>${esc(ON[machOnline(st)]?ON[machOnline(st)].l:st.s)}</b>${st.why?" · "+esc(st.why):""}`:""}</div>`,
-  [["Annulla","ghost",closeModal]].concat(s.onlineMan?[["Torna al controllo automatico","ghost",()=>{const p={onlineMan:false};if(st){p.online=machOnline(st);p.onlineSrc="Controllo automatico";p.onlineAt=(st.at||"").slice(0,10)}setSite(id,p,"Stato online: torna al controllo automatico");closeModal();commit();rerenderAfter(id)}]]:[]).concat([["Salva","primary",()=>{const v=$("mOnS").value,n=$("mOnN").value.trim();setSite(id,{online:v,onlineMan:true,onlineSrc:"Manuale"+(n?" · "+n:""),onlineAt:today()},"Stato online impostato a mano: "+ON[v].l);closeModal();commit();rerenderAfter(id)}]]))}
-function rerenderAfter(id){if(VIEW==="ver"||VIEW==="siti"||VIEW==="dash")renderView();if($("drawer").classList.contains("show")){if(REP&&REP.siteId===id)renderReport();else if(!REP)openSite(id)}}
 function applyMachine(silent){
   let n=0; const by="Controllo automatico";
   const st=MACH.stato&&MACH.stato.siti?MACH.stato.siti:null, stAt=MACH.stato&&MACH.stato.aggiornato||"";
   const ru=ruiHostsByM(), ruAt=MACH.rui&&MACH.rui.aggiornato||"";
   A.siti.forEach(s=>{
     const h=host(s.url);
-    if(st&&st[h]&&!s.onlineMan&&(!s.onlineAt||(st[h].at||stAt)>s.onlineAt)){
-      const ns=machOnline(st[h]); if(ns&&ns!==s.online){ s.online=ns; s.onlineSrc="Controllo automatico"; s.onlineAt=(st[h].at||stAt).slice(0,10); touch(s,by); n++; }
+    if(st&&st[h]&&(!s.onlineAt||(st[h].at||stAt)>s.onlineAt)){
+      const ns=st[h].s; if(ns&&ns!==s.online){ s.online=ns; s.onlineSrc="Controllo automatico"; s.onlineAt=(st[h].at||stAt).slice(0,10); touch(s,by); n++; }
       else { s.onlineAt=(st[h].at||stAt).slice(0,10); s.onlineSrc="Controllo automatico"; }
     }
     if(ru&&(!s.ruiAt||ruAt.slice(0,10)>=s.ruiAt)){
@@ -955,7 +941,7 @@ function viewDash(){
   const k=(l,v,s,c,bar,clk,sm)=>`<div class="kpi" style="--kc:${c}" onclick="${clk||""}"><div class="kl">${l}</div><div class="kv">${v}${sm?`<small>${sm}</small>`:""}</div>${s?`<div class="ks">${s}</div>`:""}${bar!=null?`<div class="bar"><i style="width:${bar}%"></i></div>`:""}</div>`;
   const ivKeys=IV_ORDER.filter(x=>d.iv(sel,x));
   const donIV=donut(ivKeys.map(x=>({v:d.iv(sel,x),c:IV[x].c,l:IV[x].l,k:x})),sel.length,"siti");
-  const onKeys=["online","ssl","manutenzione","offline","sconosciuto"].filter(x=>sel.filter(s=>s.online===x).length);
+  const onKeys=["online","manutenzione","offline","sconosciuto"].filter(x=>sel.filter(s=>s.online===x).length);
   const donON=donut(onKeys.map(x=>({v:sel.filter(s=>s.online===x).length,c:ON[x].c,l:ON[x].l,k:x})),sel.length,"siti");
   // per area
   const areas={}; sel.forEach(s=>{const c=CFX[s.cf];const a=c.am||"(senza AM)";(areas[a]=areas[a]||{ok:0,com:0,att:0,alt:0,tot:0});const g=areas[a];g.tot++;
@@ -1126,7 +1112,7 @@ function openSite(id){const s=SITX[id];if(!s)return;const c=CFX[s.cf]||{};const 
     ${s.nota?`<div class="notebox warn"><b>Nota</b> · ${esc(s.nota)}</div>`:""}
     <div class="blk"><div class="bh">Situazione</div><div class="kvg">
       <div><div class="k">Stato IVASS</div><div class="v">${bIV(s.ivass)}</div></div><div><div class="k">Azione</div><div class="v" style="color:${az.c}">${esc(az.l)}</div></div>
-      <div><div class="k">Online</div><div class="v">${bON(s.online)} <span class="tiny">${esc(s.onlineSrc||"")} ${esc(fmtD(s.onlineAt))}${s.onlineMan?" · fisso":""}</span> <a href="#" class="tiny" onclick="setOnline('${id}');return false">Cambia</a></div></div><div><div class="k">Nel RUI pubblico</div><div class="v">${s.inRui?"Sì":"No"} <span class="tiny">al ${esc(fmtD(s.ruiAt))}</span></div></div>
+      <div><div class="k">Online</div><div class="v">${bON(s.online)} <span class="tiny">${esc(s.onlineSrc||"")} ${esc(fmtD(s.onlineAt))}</span></div></div><div><div class="k">Nel RUI pubblico</div><div class="v">${s.inRui?"Sì":"No"} <span class="tiny">al ${esc(fmtD(s.ruiAt))}</span></div></div>
       ${s.tipo==="auto"?`<div><div class="k">Autorizzazione Comunicazione Rete</div><div class="v">${s.autorizzato?"Sì"+(s.autData?" · "+esc(fmtD(s.autData)):""):s.autorizzato===false?'<span style="color:var(--neg)">No</span>':"Da verificare"}</div></div><div><div class="k">Verifica ${esc(periodLabel(PER))}</div><div class="v">${esc(verStatus(s,PER).l)}</div></div><div><div class="k">Rimanda al minisito Widiba</div><div class="v">${s.redirWidiba?"Sì"+(s.redirUrl?` · <span class="tiny">${esc(s.redirUrl)}</span>`:""):"No"}</div></div>`:""}
     </div></div>
     <div class="blk"><div class="bh">Azioni IVASS</div><div class="acts">${acts.join("")}</div><div class="tiny" style="margin-top:8px">${esc(IV[s.ivass].h)}</div></div>
@@ -1147,7 +1133,7 @@ function askIvass(id,to){const s=SITX[id];const prot=to==="comunicato"||to==="ri
      setIvass(id,to,n,d,ex);if(to==="cancellato"&&/manutenzione|costruzione/i.test(n))setSite(id,{online:"manutenzione",onlineSrc:"Comunicazione IVASS",onlineAt:d});
      closeModal();commit();openSite(id)}]])}
 function askIvassAny(id){modal("Cambia stato IVASS",`<div class="acts" style="flex-direction:column;align-items:stretch">${IV_ORDER.map(k=>`<button class="btn ghost" style="justify-content:flex-start;white-space:normal;text-align:left" onclick="closeModal();askIvass('${id}','${k}')">${bIV(k)}<span class="tiny" style="margin-left:8px">${esc(IV[k].h)}</span></button>`).join("")}</div>`,[["Chiudi","ghost",closeModal]])}
-function closeOff(id){const s=SITX[id];const m=MACH.ver&&MACH.ver[id];const def=s.online==="ssl"?"ssl":s.online==="manutenzione"||(m&&m.stato==="manutenzione")?"manutenzione":s.online==="offline"?"offline":"irraggiungibile";
+function closeOff(id){const s=SITX[id];const m=MACH.ver&&MACH.ver[id];const def=s.online==="manutenzione"||(m&&m.stato==="manutenzione")?"manutenzione":s.online==="offline"?"offline":"irraggiungibile";
   modal("Chiudi la verifica: sito non online",`<div class="tiny" style="margin-bottom:8px">Il sito non si può verificare perché non è online. Chiudi l'iter del ${esc(periodLabel(PER))} senza voto: la verifica risulta fatta, con esito «Chiusa».</div>
    <label class="lb">Motivo</label><select class="inp" id="mOm">${Object.entries(OFFM).map(([k,v])=>`<option value="${k}"${k===def?" selected":""}>${v.charAt(0).toUpperCase()+v.slice(1)}</option>`).join("")}</select>
    <label class="lb">Nota (facoltativa)</label><textarea class="inp" id="mOn2" placeholder="es. dominio scaduto, chiesto al CF di comunicarne la chiusura">${esc(m&&m.errore?m.errore:"")}</textarea>`,
@@ -1164,7 +1150,7 @@ function toggleAut(id){const s=SITX[id];modal("Autorizzazione del sito",`<label 
   [["Annulla","ghost",closeModal],["Salva","primary",()=>{const v=$("mAut").value;setSite(id,{autorizzato:v===""?null:v==="1",autData:$("mAd").value,autRif:$("mAr").value.trim()},"Autorizzazione aggiornata");closeModal();commit();openSite(id)}]])}
 function editSite(id){const s=SITX[id];modal("Modifica sito",`<label class="lb">Indirizzo</label><input class="inp" id="mUrl" value="${esc(s.url)}"><label class="lb">Tipo</label><select class="inp" id="mTipo"><option value="widiba"${s.tipo==="widiba"?" selected":""}>Minisito Widiba</option><option value="auto"${s.tipo==="auto"?" selected":""}>Autofinanziato</option></select><label class="lb">Online</label><select class="inp" id="mOn">${Object.entries(ON).map(([k,v])=>`<option value="${k}"${s.online===k?" selected":""}>${v.l}</option>`).join("")}</select>
   <div class="tiny" style="margin-top:12px">Per eliminare un sito usa lo stato «Rimosso» o «Non dovuto»: lo storico resta.</div>`,
-  [["Annulla","ghost",closeModal],["Salva","primary",()=>{const u=$("mUrl").value.trim().replace(/^https?:\/\//,"").replace(/\/$/,"");const on=$("mOn").value;const p={url:u,tipo:$("mTipo").value};if(on!==s.online)Object.assign(p,{online:on,onlineMan:true,onlineSrc:"Manuale",onlineAt:today()});
+  [["Annulla","ghost",closeModal],["Salva","primary",()=>{const u=$("mUrl").value.trim().replace(/^https?:\/\//,"").replace(/\/$/,"");const on=$("mOn").value;const p={url:u,tipo:$("mTipo").value};if(on!==s.online)Object.assign(p,{online:on,onlineSrc:"Manuale",onlineAt:today()});
     if(p.tipo==="auto"&&!s.verifiche)p.verifiche=[];setSite(id,p,"Sito modificato");closeModal();commit();openSite(id)}]])}
 function openNewSite(cfId){const opts=A.cf.filter(c=>c.attivo).sort((a,b)=>a.nome.localeCompare(b.nome)).map(c=>`<option value="${c.id}"${c.id===cfId?" selected":""}>${esc(c.nome)}</option>`).join("");
   modal("Nuovo sito",`<label class="lb">Consulente</label><select class="inp" id="mCf">${opts}</select><label class="lb">Indirizzo del sito</label><input class="inp" id="mUrl" placeholder="es. www.nomecognome.it"><label class="lb">Tipo</label><select class="inp" id="mTipo"><option value="auto">Autofinanziato</option><option value="widiba">Minisito Widiba</option></select><label class="lb">Online</label><select class="inp" id="mOn">${Object.entries(ON).map(([k,v])=>`<option value="${k}"${k==="online"?" selected":""}>${v.l}</option>`).join("")}</select><label class="lb">Stato IVASS iniziale</label><select class="inp" id="mIv">${IV_ORDER.map(k=>`<option value="${k}"${k==="da_comunicare"?" selected":""}>${IV[k].l}</option>`).join("")}</select>`,
@@ -1264,30 +1250,11 @@ function comAdd(t,quiet){const rep=REP.rep;if(rep.stato!=="conclusa"){toast("Con
   if(comPersist(COMT[t]+(n?" · "+n:""))){renderReport();if(!quiet)toast(COMT[t]+" · ricordati di salvare")}}
 function comDel(i){const rep=REP.rep;if(!rep.com||!confirm("Eliminare questa voce?"))return;rep.com.eventi.splice(i,1);if(comPersist())renderReport()}
 function verRows(){return A.siti.filter(s=>s.tipo==="auto"&&(CFX[s.cf]||{}).attivo)}
-/* ordine della lista verifiche: per colonna (ricordato in questo browser) oppure personale (salvato nell'archivio) */
-let VSORT=lsGet("verSort",{k:"stato",d:1});
-function verOrdStato(s){return {todo:0,draft:1,ok:2}[verStatus(s,PER).k]}
-function verSortRows(rows){const k=VSORT.k,d=VSORT.d,nm=s=>(CFX[s.cf]||{nome:""}).nome;
-  if(k==="man"){const pos={};(A.impostazioni.verOrd||[]).forEach((id,i)=>pos[id]=i);
-    return rows.sort((a,b)=>{const x=pos[a.id],y=pos[b.id];if(x!=null&&y!=null)return x-y;if(x!=null)return -1;if(y!=null)return 1;return verOrdStato(a)-verOrdStato(b)||nm(a).localeCompare(nm(b))})}
-  const v=s=>{const st=verStatus(s,PER);switch(k){case "nome":return nm(s).toLowerCase();case "sito":return String(s.url).toLowerCase();case "online":return (ON[s.online]||{l:""}).l;
-    case "aut":return s.autorizzato?0:s.autorizzato===false?2:1;case "voto":return st.v&&!NVK(esitoOf(st.v).k)?st.v.score:-1;case "com":{const c=st.v?comStato(st.v):null;return c?c.l:"~"}case "ultima":{const l=lastVer(s);return l?l.data:""}default:return verOrdStato(s)}};
-  return rows.sort((a,b)=>{const x=v(a),y=v(b);return (x<y?-1:x>y?1:0)*d||nm(a).localeCompare(nm(b))})}
-function setVSort(k){VSORT=k==="man"?{k:"man",d:1}:{k,d:VSORT.k===k?-VSORT.d:1};lsSet("verSort",VSORT);
-  if(k==="man"&&!(A.impostazioni.verOrd||[]).length){VSORT={k:"stato",d:1};A.impostazioni.verOrd=verSortRows(verRows()).map(s=>s.id);VSORT={k:"man",d:1};saveVerOrd(A.impostazioni.verOrd)}
-  renderView()}
-function saveVerOrd(ids){A.impostazioni.verOrd=ids;DIRTY.imp=true;markDirtyUI()}
-function moveVer(id,to){const ids=verSortRows(verRows()).map(s=>s.id);const i=ids.indexOf(id);if(i<0)return;ids.splice(i,1);
-  to=Math.max(0,Math.min(ids.length,to));ids.splice(to,0,id);saveVerOrd(ids);renderView()}
-const verIdx=id=>verSortRows(verRows()).findIndex(s=>s.id===id);
-let DRAGV=null;
-function dragV(e,id){DRAGV=id;e.dataTransfer.effectAllowed="move";try{e.dataTransfer.setData("text/plain",id)}catch(_){}}
-function dropV(e,id){e.preventDefault();document.querySelectorAll("tr.dropv").forEach(t=>t.classList.remove("dropv"));if(!DRAGV||DRAGV===id)return;
-  const ids=verSortRows(verRows()).map(s=>s.id);const to=ids.indexOf(id);moveVer(DRAGV,to);DRAGV=null}
-let VERF="";
+let VERF="",VERQ="";
 function viewVer(){const all=verRows();const cs=s=>{const v=verStatus(s,PER);return v.v?comStato(v.v):null};
   const cnt={da_inviare:0,inviata:0,scaduta:0,risposta:0,in_modifica:0,ricontrollo:0};all.forEach(s=>{const c=cs(s);if(c&&cnt[c.k]!=null)cnt[c.k]++});
-  const rows=verSortRows(all.filter(s=>{if(!VERF)return true;const c=cs(s);return c&&(VERF==="attesa"?["inviata","scaduta"].includes(c.k):c.k===VERF)}));const MAN=VSORT.k==="man";
+  const qn=VERQ.trim().toLowerCase();
+  const rows=all.filter(s=>{if(qn){const c=CFX[s.cf]||{};if(![c.nome,c.dm,c.am,c.mail,c.rui,s.url,c.regione].join(" ").toLowerCase().includes(qn))return false}if(!VERF)return true;const c=cs(s);return c&&(VERF==="attesa"?["inviata","scaduta"].includes(c.k):c.k===VERF)}).sort((a,b)=>{const o={todo:0,draft:1,ok:2};return o[verStatus(a,PER).k]-o[verStatus(b,PER).k]||(CFX[a.cf].nome).localeCompare(CFX[b.cf].nome)});
   const vs=rows.map(s=>verStatus(s,PER));const done=vs.filter(v=>v.k==="ok").length,draft=vs.filter(v=>v.k==="draft").length;
   const scores=vs.filter(v=>v.k==="ok"&&v.v&&!NVK(esitoOf(v.v).k)).map(v=>v.v.score);const avg=scores.length?Math.round(scores.reduce((a,b)=>a+b,0)/scores.length):null;
   const due=PER.endsWith("H1")?"30/06/"+PER.slice(0,4):"31/12/"+PER.slice(0,4);
@@ -1297,16 +1264,16 @@ function viewVer(){const all=verRows();const cs=s=>{const v=verStatus(s,PER);ret
   <div class="kpis"><div class="kpi" style="--kc:#3F7F6F"><div class="kl">Fatte</div><div class="kv">${done}<small>/ ${rows.length}</small></div><div class="bar"><i style="width:${pct(done,rows.length)}%"></i></div><div class="ks">Scadenza ${due}</div></div>
     <div class="kpi" style="--kc:#B7791F"><div class="kl">In bozza</div><div class="kv">${draft}</div></div><div class="kpi" style="--kc:#D03F65"><div class="kl">Da fare</div><div class="kv">${rows.length-done-draft}</div></div>
     <div class="kpi" style="--kc:${semaforo(avg,0)}"><div class="kl">Voto medio</div><div class="kv">${avg==null?"—":avg}<small>${avg==null?"":"/100"}</small></div></div></div>
+  <div class="fbar" style="margin:6px 0 4px"><div class="search">${ICO.search}<input id="qV" placeholder="Cerca consulente, sito, DM, AM, matricola…" value="${esc(VERQ)}" oninput="VERQ=this.value;KEEPF='qV';renderView()" autocomplete="off"></div></div>
   <div class="chips" style="margin:4px 0 10px">${[["","Tutte",all.length],["da_inviare","Mail da inviare",cnt.da_inviare],["attesa","In attesa di risposta",cnt.inviata+cnt.scaduta],["scaduta","Senza risposta da 30 giorni",cnt.scaduta],["risposta","Risposta da gestire",cnt.risposta],["in_modifica","Offline per modifiche",cnt.in_modifica],["ricontrollo","Da ricontrollare",cnt.ricontrollo]].map(([k,l,n])=>`<button class="chip${VERF===k?" on":""}" onclick="VERF='${k}';renderView()">${l} <b>${n}</b></button>`).join("")}</div>
   <div class="resmeta"><span><b>${rows.length}</b> siti autofinanziati di CF in Rete</span><span class="r"><button class="btn sm dark" onclick="bulkClaude()">${ICO.bolt}Verifica automatica dei siti da fare</button><button class="btn sm ghost" onclick="dispatchSimple(WF_STATO,'Controllo online dei siti')">Controlla se sono online</button></span></div>
-  <div class="tblwrap"><div class="chips" style="margin:0 0 10px"><span class="tiny" style="align-self:center;margin-right:4px">Ordine:</span><button class="chip${MAN?"":" on"}" onclick="setVSort(VSORT.k==='man'?'stato':VSORT.k)">Per colonna</button><button class="chip${MAN?" on":""}" onclick="setVSort('man')">Personale</button>${MAN?'<span class="tiny" style="align-self:center;margin-left:6px">Trascina le righe (⋮⋮) o usa ↑ ↓: l\'ordine si salva nell\'archivio.</span>':'<span class="tiny" style="align-self:center;margin-left:6px">Clicca un titolo di colonna per ordinare.</span>'}</div>
-  <table class="tb cards"><thead><tr>${MAN?'<th class="ns" style="width:58px"></th>':""}${[["nome","Consulente"],["sito","Sito"],["online","Online"],["aut","Autorizzato"],["stato",esc(periodLabel(PER))],["voto","Voto"],["com","Comunicazione"],["ultima","Ultima verifica"]].map(([k,l])=>MAN?`<th class="ns">${l}</th>`:`<th onclick="setVSort('${k}')">${l}${VSORT.k===k?`<span class="ar">${VSORT.d>0?"▲":"▼"}</span>`:""}</th>`).join("")}<th class="ns"></th></tr></thead><tbody>
-  ${rows.map((s,ri)=>{const c=CFX[s.cf];const v=verStatus(s,PER);const lv=lastVer(s);const auto=machVerFor(s);
-    return `<tr onclick="openSite('${s.id}')"${MAN?` draggable="true" ondragstart="dragV(event,'${s.id}')" ondragover="event.preventDefault();this.classList.add('dropv')" ondragleave="this.classList.remove('dropv')" ondrop="dropV(event,'${s.id}')"`:""}>${MAN?`<td class="vh" onclick="event.stopPropagation()"><span class="grip" title="Trascina">⋮⋮</span><button class="mv" ${ri?"":"disabled"} onclick="moveVer('${s.id}',verIdx('${ri?rows[ri-1].id:""}'))" aria-label="Su">↑</button><button class="mv" ${ri<rows.length-1?"":"disabled"} onclick="moveVer('${s.id}',verIdx('${ri<rows.length-1?rows[ri+1].id:""}'))" aria-label="Giù">↓</button></td>`:""}<td><span class="nm">${esc(c.nome)}<small>${esc(c.dm||"")} · ${esc(c.am||"")}</small></span></td><td><a class="url" href="${esc(href(s.url))}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(s.url)}</a></td><td>${bON(s.online)}</td>
+  <div class="tblwrap"><table class="tb cards"><thead><tr><th class="ns">Consulente</th><th class="ns">Sito</th><th class="ns">Online</th><th class="ns">Autorizzato</th><th class="ns">${esc(periodLabel(PER))}</th><th class="ns">Voto</th><th class="ns">Comunicazione</th><th class="ns">Ultima verifica</th><th class="ns"></th></tr></thead><tbody>
+  ${rows.map(s=>{const c=CFX[s.cf];const v=verStatus(s,PER);const lv=lastVer(s);const auto=machVerFor(s);
+    return `<tr onclick="openSite('${s.id}')"><td><span class="nm">${esc(c.nome)}<small>${esc(c.dm||"")} · ${esc(c.am||"")}</small></span></td><td><a class="url" href="${esc(href(s.url))}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(s.url)}</a></td><td>${bON(s.online)}</td>
     <td class="tiny">${s.autorizzato?"Sì":s.autorizzato===false?'<b style="color:var(--neg)">No</b>':"Da verificare"}</td>
     <td><span class="bd" style="color:${v.k==="ok"?"#3F7F6F":v.k==="draft"?"#B7791F":"#D03F65"}"><span class="d"></span>${v.l}</span>${auto?` <span class="bd" style="color:#4B778F;cursor:pointer" title="Apri l'esito automatico" onclick="event.stopPropagation();openAuto('${s.id}')">automatica pronta ›</span>`:""}${!s.redirWidiba&&MACH.ver&&MACH.ver[s.id]&&MACH.ver[s.id].redirWidiba?` <span class="bd" style="color:#4B778F;cursor:pointer" title="${esc(MACH.ver[s.id].redirWidiba)}" onclick="event.stopPropagation();toggleRedir('${s.id}')">rimanda a Widiba? ›</span>`:""}${MACH.ver&&MACH.ver[s.id]&&MACH.ver[s.id].errore?` <span class="bd" style="color:#A4475F" title="${esc(MACH.ver[s.id].errore)}">automatica non possibile</span>`:""}</td>
     <td>${v.v?bScore(v.v):'<span class="tiny">—</span>'}</td><td>${v.v?comBadge(v.v):'<span class="tiny">—</span>'}</td><td class="tiny">${lv?esc(fmtD(lv.data))+" · "+lv.score:"—"}</td>
-    <td onclick="event.stopPropagation()" style="white-space:nowrap">${!v.redir&&v.k!=="ok"&&(["offline","manutenzione","ssl"].includes(s.online)||(MACH.ver&&MACH.ver[s.id]&&MACH.ver[s.id].errore))?`<button class="btn sm ghost" onclick="closeOff('${s.id}')" title="Sito offline, in manutenzione o non raggiungibile">Chiudi: non online</button> `:""}${v.redir?`<button class="btn sm ghost" onclick="openSite('${s.id}')">Dettagli</button>`:`<button class="btn sm ${v.k==="ok"?"ghost":"primary"}" onclick="openReport('${s.id}'${v.v?",'"+v.v.id+"'":""})">${v.k==="ok"?"Apri report":v.k==="draft"?"Continua":"Verifica"}</button>`}</td></tr>`}).join("")}
+    <td onclick="event.stopPropagation()" style="white-space:nowrap">${!v.redir&&v.k!=="ok"&&(["offline","manutenzione"].includes(s.online)||(MACH.ver&&MACH.ver[s.id]&&MACH.ver[s.id].errore))?`<button class="btn sm ghost" onclick="closeOff('${s.id}')" title="Sito offline, in manutenzione o non raggiungibile">Chiudi: non online</button> `:""}${v.redir?`<button class="btn sm ghost" onclick="openSite('${s.id}')">Dettagli</button>`:`<button class="btn sm ${v.k==="ok"?"ghost":"primary"}" onclick="openReport('${s.id}'${v.v?",'"+v.v.id+"'":""})">${v.k==="ok"?"Apri report":v.k==="draft"?"Continua":"Verifica"}</button>`}</td></tr>`}).join("")}
   </tbody></table>${!rows.length?'<div class="empty">Nessun sito autofinanziato</div>':""}</div>`}
 function exportVer(){const rows=verRows().map(s=>{const c=CFX[s.cf];const v=verStatus(s,PER);const x=v.v;const e=x?esitoOf(x):null;
   const r=[c.nome,c.rui||"",c.dm||"",c.am||"",href(s.url),ON[s.online].l,s.autorizzato?"Sì":s.autorizzato===false?"No":"Da verificare",v.l,x&&!NVK(e.k)?x.score:"",e?e.l:"",x?(x.rilievi||[]).length:"",x?(x.rilievi||[]).filter(r=>r.tipo==="obbligatoria").length:"",x?fmtD(x.data):"",x?x.by:"",x?(x.metodo||""):"",x&&comStato(x)?comStato(x).l:"",x?fmtD(((x.com&&x.com.eventi)||[]).filter(e=>e.t==="inviata").map(e=>e.d)[0]||""):"",x?fmtD(((x.com&&x.com.eventi)||[]).filter(e=>e.t==="risposta").map(e=>e.d).pop()||""):""];
@@ -1328,11 +1295,11 @@ function scoreOf(rep){let w=0,g=0,ko=false,warn=false,miss=0;
   return {score:w?Math.round(g*100/w):0,ko,warn,miss}}
 function esitoKey(rep){const sc=rep.score!=null&&rep.miss!=null?rep:Object.assign({},rep,scoreOf(rep));
   if(rep.esitoMan) return rep.esitoMan;
-  const h1=(rep.risposte||{}).H1; if(h1&&h1.v==="no"&&/manutenz|raggiungibil|accessibil|SSL|HTTPS|certificat/i.test(h1.note||"")) return "nv";
+  const h1=(rep.risposte||{}).H1; if(h1&&h1.v==="no"&&/manutenz|raggiungibil|accessibil/i.test(h1.note||"")) return "nv";
   const _its=CHECK_ITEMS.filter(i=>inRep(i,rep));const valid=_its.filter(i=>{const a=(rep.risposte||{})[i.id];return a&&a.v&&a.v!=="na"}).length; if(valid<_its.length*0.5) return "nv";
   if(sc.ko||sc.score<60) return "ko"; if(sc.warn||sc.score<85||(rep.rilievi||[]).some(r=>r.tipo==="obbligatoria")) return "mod"; return "ok"}
 function NVK(k){return k==="nv"||k==="off"}
-const OFFM={offline:"sito offline o dominio inesistente",manutenzione:"sito in manutenzione",irraggiungibile:"sito non raggiungibile",ssl:"certificato SSL non valido o sito senza HTTPS"};
+const OFFM={offline:"sito offline o dominio inesistente",manutenzione:"sito in manutenzione",irraggiungibile:"sito non raggiungibile"};
 function esitoOf(rep){const k=esitoKey(rep);const aut=rep.contesto==="autorizzazione";
   return {k,l:{ok:aut?"Approvabile":"Conforme",mod:aut?"Approvabile con modifiche":"Conforme con rilievi",ko:aut?"Non approvabile":"Non conforme",nv:"Non valutabile",off:"Chiusa · "+(OFFM[rep.motivoOff]||"sito non online")}[k],c:{ok:"#3F7F6F",mod:"#B7791F",ko:"#A4475F",nv:"#6F6762",off:"#6F6762"}[k]}}
 function openReport(siteId,verId,prefill){const s=SITX[siteId];if(!s)return;let rep;
@@ -1358,7 +1325,7 @@ function _renderReport(){const {siteId,rep}=REP;const s=SITX[siteId];const c=CFX
       ${r.ai?`<div class="aisug">✦ proposta dalla verifica ${rep.metodo==="copilot"?"Copilot":"automatica"}: controlla e conferma</div>`:""}
       <div class="rn"><textarea class="inp${(r.note||r.ev)?" has":""}" placeholder="Nota o evidenza (pagina, frase, screenshot)…" onchange="setAnsNote('${it.id}',this.value)">${esc((r.note||"")+(r.ev?(r.note?"\n":"")+"Evidenza: "+r.ev:""))}</textarea></div></div>`}).join("")}</div>`}).join("");
   drawer(`<div class="dh"><div class="t"><div class="k">${rep.contesto==="autorizzazione"?"Nuovo sito · parere preliminare":"Verifica sito autofinanziato · "+esc(periodLabel(rep.periodo))}</div><div class="h">${esc(c.nome)} · ${esc(s.url)}</div><div class="s">DM ${esc(c.dm||"—")} · AM ${esc(c.am||"—")} · Checklist v${esc(rep.checkVer||CHECK_VER)}</div></div><button class="x" onclick="closeReport()">×</button></div>
-  <div class="db">${rep.stato==="conclusa"&&(s.verifiche||[]).some(v=>v.id===rep.id)?`<div class="notebox" style="display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap"><span><b>Verifica conclusa</b> il ${esc(fmtD(rep.data))}${rep.by?" da "+esc(rep.by):""}. Per correggere risposte o esito riaprila.</span><button class="btn sm dark" onclick="reopenVer('${siteId}','${rep.id}')">Riapri la verifica</button></div>`:""}${redirBanner(s,rep)}<div class="acts" style="margin-bottom:12px"><a class="btn ghost" href="${esc(href(s.url))}" target="_blank" rel="noopener">${ICO.ext}Apri il sito</a><button class="btn dark" onclick="runClaude('${siteId}')">${ICO.bolt}Verifica automatica (Claude)</button><button class="btn ghost" onclick="copilotPrompt()">${ICO.copy}Richiesta per Copilot</button><button class="btn ghost" onclick="copilotPaste()">Incolla risposta Copilot</button>${machVerFor(s)?`<button class="btn primary" onclick="loadMachVer('${siteId}')">Carica esito automatico</button>`:""}<button class="btn ghost" onclick="fillRest('si')">Segna i vuoti come «Rispettato»</button></div>
+  <div class="db">${redirBanner(s,rep)}<div class="acts" style="margin-bottom:12px"><a class="btn ghost" href="${esc(href(s.url))}" target="_blank" rel="noopener">${ICO.ext}Apri il sito</a><button class="btn dark" onclick="runClaude('${siteId}')">${ICO.bolt}Verifica automatica (Claude)</button><button class="btn ghost" onclick="copilotPrompt()">${ICO.copy}Richiesta per Copilot</button><button class="btn ghost" onclick="copilotPaste()">Incolla risposta Copilot</button>${machVerFor(s)?`<button class="btn primary" onclick="loadMachVer('${siteId}')">Carica esito automatico</button>`:""}<button class="btn ghost" onclick="fillRest('si')">Segna i vuoti come «Rispettato»</button></div>
    <div class="rep"><div><div class="tiny" style="margin:0 0 10px;padding:8px 12px;background:#F5F1E9;border-radius:8px"><b>Come rispondere:</b> «Rispettato» se il sito è in regola su quel punto. Per i divieti («Nessun…», «Non…») è rispettato quando la cosa vietata non c'è.</div>${areas}${rilieviHtml(rep)}</div>
    <div class="side"><div class="gauge">${g}<div class="es" style="color:${e.c}">${e.l}</div><div class="gs">${NVK(e.k)?"Istruttoria incompleta: l'assenza di rilievi non vale come conformità<br>":""}${(rep.rilievi||[]).length?`<b>${rep.rilievi.length}</b> rilievi (${rep.rilievi.filter(r=>r.tipo==="obbligatoria").length} obbligatori)<br>`:""}${sc.miss?`<b>${sc.miss}</b> requisiti da compilare<br>`:""}${sc.ko?"Almeno un requisito bloccante non rispettato<br>":""}${sc.warn?"Bloccante parziale: da approfondire<br>":""}</div></div>
     ${comPanel(rep)}<div class="panel" style="margin-top:12px"><label class="lb" style="margin-top:0">Tipo di verifica</label><select class="inp" onchange="REP.rep.contesto=this.value;renderReport()"><option value="semestrale"${rep.contesto!=="autorizzazione"?" selected":""}>Controllo semestrale (sito già online)</option><option value="autorizzazione"${rep.contesto==="autorizzazione"?" selected":""}>Nuovo sito · parere preliminare</option></select>
@@ -1412,12 +1379,6 @@ function saveReport(final){const {siteId,rep}=REP;const s=SITX[siteId];const sc=
   touch(s);logAdd(null,final?"Verifica conclusa":"Verifica in bozza",s.url+" · voto "+sc.score+" · "+esitoOf(rep).l,{sito:siteId,cf:s.cf});
   idx();markDirtyUI();renderSide();if(VIEW==="ver"||VIEW==="dash")renderView();toast(final?"Verifica confermata (ricordati di salvare)":"Bozza salvata");if(final)renderReport()}
 function closeReport(){REP=null;closeDrawer()}
-function reopenVer(siteId,verId){const s=SITX[siteId];const v=(s.verifiche||[]).find(x=>x.id===verId);if(!v)return;
-  if(v.periodo===PER&&(s.verifiche||[]).some(x=>x.id!==verId&&x.periodo===PER&&x.stato!=="conclusa")){toast("C'è già una bozza per questo semestre: aprila da «Continua»");return}
-  if(!confirm("Riaprire la verifica del "+fmtD(v.data)+"?\nTorna in bozza: puoi cambiare risposte ed esito e poi confermarla di nuovo."))return;
-  v.stato="bozza";if(v.esitoMan==="off"){v.esitoMan="";delete v.motivoOff}v.upd=nowIso();v.riaperta=(v.riaperta||0)+1;
-  touch(s);logAdd(null,"Verifica riaperta",s.url+" · "+periodLabel(v.periodo),{sito:siteId,cf:s.cf});idx();markDirtyUI();renderSide();if(VIEW==="ver"||VIEW==="dash")renderView();
-  openReport(siteId,verId);toast("Verifica riaperta in bozza (ricordati di salvare)")}
 
 /* stampa / html del report */
 function reportHtml(forMail){const {siteId,rep}=REP;const s=SITX[siteId];const c=CFX[s.cf];const sc=scoreOf(rep);const e=esitoOf(Object.assign({},rep,sc));
@@ -1477,11 +1438,13 @@ function openAuto(id){openReport(id);loadMachVer(id)}
 async function loadMachVer(siteId){const s=SITX[siteId];const v=MACH.ver[siteId];try{const t=await loadText(DATA_DIR+"verifiche/"+(v.file||siteId+".json"));const j=JSON.parse(t.text);
   if(!REP||REP.siteId!==siteId) openReport(siteId);mergePrefill(REP.rep,Object.assign({metodo:"claude"},j));REP.rep.autoAt=v.at;renderReport();toast("Esito automatico caricato: rivedi le risposte prima di confermare",4500)}catch(e){toast("Esito automatico non leggibile")}}
 async function runClaude(siteId){if(!ghCfg().token){toast("La verifica automatica parte da GitHub: inserisci il token in Impostazioni",4500);return}
-  if(runBusy())return;try{await ghDispatch(WF_VERIFICA,{siti:siteId});startRun(WF_VERIFICA,"Verifica automatica di "+(CFX[SITX[siteId].cf]||{}).nome,[siteId])}catch(e){toast(e.message,6000)}}
+  if(runBusy())return;if(!(await saveBeforeRun()))return;try{await ghDispatch(WF_VERIFICA,{siti:siteId});startRun(WF_VERIFICA,"Verifica automatica di "+(CFX[SITX[siteId].cf]||{}).nome,[siteId])}catch(e){toast(e.message,6000)}}
 async function bulkClaude(){const ids=verRows().filter(s=>verStatus(s,PER).k==="todo"&&s.online!=="offline"&&!machVerFor(s)).map(s=>s.id);if(!ids.length){toast("Nessun sito da verificare");return}
   if(runBusy())return;
   if(!confirm("Avviare la verifica automatica di "+ids.length+" siti? Ci vuole circa un minuto a sito: puoi chiudere il tool, il lavoro continua su GitHub. Gli esiti arrivano come proposta da rivedere."))return;
-  try{await ghDispatch(WF_VERIFICA,{siti:ids.join(",")});startRun(WF_VERIFICA,"Verifica automatica di "+ids.length+" siti",ids)}catch(e){toast(e.message,6000)}}
+  if(!(await saveBeforeRun()))return;try{await ghDispatch(WF_VERIFICA,{siti:ids.join(",")});startRun(WF_VERIFICA,"Verifica automatica di "+ids.length+" siti",ids)}catch(e){toast(e.message,6000)}}
+async function saveBeforeRun(){if(!isDirty())return true;toast("Salvo le modifiche prima di avviare la verifica…",3000);try{await saveAll()}catch(e){}
+  if(isDirty()){toast("Non sono riuscito a salvare: premi Salva e poi rilancia la verifica",6000);return false}return true}
 async function dispatchSimple(wf,msg){if(runBusy())return;try{await ghDispatch(wf,{});startRun(wf,msg,[])}catch(e){toast(e.message,6000)}}
 
 /* ---- avanzamento delle automazioni su GitHub ---- */
